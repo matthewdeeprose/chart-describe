@@ -633,3 +633,61 @@ test("a DataView holds no element Chart.js can read, so it is no data, not objec
   Object.defineProperty(counted, "length", { value: 3 });
   assert.deepEqual(lib.chartjs.describe(simpleBar(counted, ["A", "B", "C"])), { supported: false, reason: "null-values" });
 });
+
+// ---------------------------------------------------------------------------------------------------
+// CD-86a: the labels are read by index, as Chart.js reads them, and a hole is an undefined label.
+
+const labelledBar = (labels, type = "bar") => ({ type, data: { labels, datasets: [{ label: "S", data: [10, 20, 30] }] } });
+const labelledPie = (labels, data = [5, 1, 1]) => ({ type: "pie", data: { labels, datasets: [{ label: "S", data }] } });
+
+test("labels are read by index, so a replaced slice cannot rename the categories", () => {
+  const FAKE = ["U", "V", "W"];
+  class SliceSub extends Array {
+    slice() {
+      return FAKE;
+    }
+  }
+  const own = ["P", "Q", "R"];
+  own.slice = () => FAKE;
+  const forms = {
+    "own slice": own,
+    "a subclass overriding slice": SliceSub.from(["P", "Q", "R"]),
+    "a Proxy answering slice": new Proxy(["P", "Q", "R"], { get: (target, key) => (key === "slice" ? () => FAKE : target[key]) }),
+  };
+  for (const [name, labels] of Object.entries(forms)) {
+    for (const type of ["bar", "line"]) {
+      assert.deepEqual(lib.chartjs.describe(labelledBar(labels, type)), lib.chartjs.describe(labelledBar(["P", "Q", "R"], type)), type + ", " + name);
+    }
+    assert.deepEqual(lib.chartjs.describe(labelledPie(labels)), lib.chartjs.describe(labelledPie(["P", "Q", "R"])), "pie, " + name);
+  }
+  const said = lib.chartjs.describe(labelledPie(forms["own slice"]));
+  assert.match(said.short, /\bP is the largest segment at 71\.4%/);
+});
+
+test("labels that are not a list are still refused as a malformed config", () => {
+  const MALFORMED = { supported: false, reason: "invalid-config" };
+  for (const labels of ["ABC", null, 3, { 0: "A", 1: "B", 2: "C", length: 3 }, { slice: () => ["A", "B", "C"] }]) {
+    assert.deepEqual(lib.chartjs.describe(labelledBar(labels)), MALFORMED, "bar, " + JSON.stringify(labels));
+    assert.deepEqual(lib.chartjs.describe(labelledPie(labels, [1, 2, 3])), MALFORMED, "pie, " + JSON.stringify(labels));
+  }
+  const bytes = new Uint8Array([65, 66, 67]);
+  assert.deepEqual(lib.chartjs.describe(labelledBar(bytes)), { supported: false, reason: "non-string-label" }, "typed array labels are numbers");
+});
+
+test("a typed array of labels with a replaced slice is still numbers, not the names slice returns", () => {
+  const bytes = new Uint8Array([65, 66, 67]);
+  bytes.slice = () => ["X", "Y", "Z"];
+  assert.deepEqual(lib.chartjs.describe(labelledBar(bytes)), { supported: false, reason: "non-string-label" });
+});
+
+test("a hole in the labels is refused as a label that is not a string, as an explicit undefined is", () => {
+  const NON_STRING = { supported: false, reason: "non-string-label" };
+  const raised = ["A", "B", "C"];
+  raised.length = 5;
+  for (const [name, labels] of Object.entries({ "a hole": ["A", , "C"], "a hole at the end": ["A", "B", ,], "an explicit undefined": ["A", undefined, "C"], "a raised length": raised })) {
+    assert.deepEqual(lib.chartjs.describe(labelledBar(labels)), NON_STRING, "bar, " + name);
+    assert.deepEqual(lib.chartjs.describe(labelledBar(labels, "line")), NON_STRING, "line, " + name);
+    assert.deepEqual(lib.chartjs.describe(labelledPie(labels, [1, 2, 3])), NON_STRING, "pie, " + name);
+  }
+  assert.equal(lib.chartjs.describe(labelledBar(["A", "", "C"])).supported, true, "an empty string is still a label");
+});

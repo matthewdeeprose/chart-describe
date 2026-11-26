@@ -308,7 +308,7 @@
                 ? AXIS_KIND_BAND
                 : AXIS_KIND_RANGE,
             title: axisTitle(domainScale, GB_DECLARED.PLACEHOLDER_DOMAIN_TITLE),
-            labels: labels !== undefined ? labels.slice() : null,
+            labels: labels !== undefined ? readLabels(labels) : null,
             keys: null,
             min: null,
             max: null,
@@ -480,6 +480,19 @@
     if (ids.size > 1) return true;
     const scaleKeys = Object.keys(readScales(config.options || {}));
     return scaleKeys.some((k) => k !== valueKey && k !== domainKey);
+  }
+
+  /**
+   * The category labels as a new list, read as Chart.js reads them: element 0, 1, 2 and so on up to the array's `length`, by index. The array's own
+   * `slice` is never called, so a replaced one (own, on a subclass, or answered by a Proxy) cannot rename the categories. A hole reads as the
+   * `undefined` that an explicit `undefined` reads as, and Chart.js draws the two the same way, so both are refused as a label that is not a string.
+   * @param {*} labels - `data.labels` of a Chart.js config
+   * @returns {Array} A new list
+   * @throws {TypeError} When `labels` is neither an array nor a typed array, so the config is refused as malformed
+   */
+  function readLabels(labels) {
+    if (!Array.isArray(labels) && !ArrayBuffer.isView(labels)) throw new TypeError("labels is not a list");
+    return Array.from({ length: labels.length }, (_, index) => labels[index]);
   }
 
   /**
