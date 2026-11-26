@@ -135,13 +135,13 @@ Version 0.1. The wording is settled enough to test against, and the tests pin it
 
 These are behaviours we know about and have chosen to leave for now. Each entry says what you see, gives a small input that shows it, and explains why it stays. We checked each example on this version.
 
-### Pie data with no prototype speaks where Chart.js throws
+### A pie whose data or labels have lost their `map` method speaks where Chart.js throws
 
-**What you see.** A pie chart whose `data` array has a null prototype, with no colours set, gets a description. Chart.js 4.5.1 throws `t.data.map is not a function` when it draws the same chart.
+**What you see.** A pie chart whose `data` array or `labels` array has a null prototype gets a description. Chart.js 4.5.1 throws when it draws the same chart: `t.data.map is not a function` for `data`, and `e.labels.map is not a function` for `labels`. A `data` array throws only when no colours are set. A `labels` array throws whether colours are set or not.
 
-**Example.** `{ type: "pie", data: { labels: ["A", "B", "C"], datasets: [{ label: "S", data: Object.setPrototypeOf([4, 1, 1], null) }] } }` reads "A pie chart showing the distribution of three categories. A is the largest segment at 66.7%, representing over half of the total."
+**Example.** `{ type: "pie", data: { labels: ["A", "B", "C"], datasets: [{ label: "S", data: Object.setPrototypeOf([4, 1, 1], null) }] } }` reads "A pie chart showing the distribution of three categories. A is the largest segment at 66.7%, representing over half of the total." The same chart with the null prototype on the names instead, `{ type: "pie", data: { labels: Object.setPrototypeOf(["A", "B", "C"], null), datasets: [{ label: "S", data: [4, 1, 1] }] } }`, reads the same sentence.
 
-**Why it stays.** Only data that has lost its `map` method triggers it, and ordinary arrays never do. A refusal that matches Chart.js exactly needs a check on Chart.js's colour settings. We have not added that check.
+**Why it stays.** Only an array that has lost its `map` method triggers it, and ordinary arrays never do. For `data`, a refusal that matches Chart.js exactly needs a check on Chart.js's colour settings. We have not added that check, or a check for `labels`.
 
 ### A `datasets` array with its own `map` is refused
 
@@ -151,6 +151,22 @@ These are behaviours we know about and have chosen to leave for now. Each entry 
 
 **Why it stays.** The library builds its series by calling `datasets.map`, and the replaced `map` returns objects that carry no `shown` flag. A fix means reading `datasets` by index, as `labels` are now read. We have not made that change.
 
+### A list of category names on the scale with its own `map` names other categories than Chart.js draws
+
+**What you see.** When you set the category names on the scale (`options.scales.x.labels`) and that list has its own `map` function, the library names the elements of the list. Chart.js copies the list with `map` and draws whatever `map` returns.
+
+**Example.** A bar chart with `data: { labels: ["A", "B", "C", "D", "E"], datasets: [{ label: "S", data: [10, 20, 30, 40, 50] }] }`, where `options.scales.x` is `{ type: "category", labels }` and `labels` is `["P", "Q", "R", "S", "T"]` with its own `map` that returns `["X", "Y", "Z", "U", "V"]`, reads "The highest value, 50 at "T", is 67% above the average." Chart.js 4.5.1 draws the categories X, Y, Z, U and V.
+
+**Why it stays.** Nobody replaces `map` on an option array in ordinary use. A refusal needs a check that the list's `map` is the built-in one, and that check would also refuse some lists Chart.js draws as written. We have not added it.
+
+### Text category names on a linear or logarithmic index scale
+
+**What you see.** When the index scale is set to a linear or logarithmic type, the library still describes the text names as categories. Chart.js parses each name as a number, so it has no place to put a bar.
+
+**Example.** A bar chart with `labels: ["A", "B", "C", "D", "E"]`, one dataset of `[10, 20, 30, 40, 50]` and `options: { scales: { x: { type: "linear" } } }` reads "The highest value, 50 at "E", is 67% above the average." Chart.js 4.5.1 parses the five names to NaN on a linear scale and to null on a logarithmic one.
+
+**Why it stays.** Text names on a number scale are a mistake in the chart's own settings, and the chart shows it. A refusal needs a check on the scale's type for every bar and line chart. We have not added it.
+
 ### An average printed as an end of the range
 
 **What you see.** When values sit a few places apart in the last digit, the average can print as the lowest or highest value. The exact mean lies between them.
@@ -158,6 +174,14 @@ These are behaviours we know about and have chosen to leave for now. Each entry 
 **Example.** `[2, 2.0000000000000004]` reads "Values range from 2 to 2.0000000000000004 with an average of 2." The exact mean is 2.0000000000000002. Seven values of 2.71828182846 and one of 2.7182818284599986 read "with an average of 2.71828182846", which is the top end, although the mean is an eighth of the range below it.
 
 **Why it stays.** A fix has to judge the average on exact digits, and the search for a figure then goes beyond 17 figures. We measured it and chose not to build it yet. Values this close together are rare in real data.
+
+### An average that prints rounded beside a percentage worked from the exact average
+
+**What you see.** The sentence that gives the highest value works its percentage from the exact average. The average line below it prints the rounded average. The two can look as if they disagree.
+
+**Example.** A bar chart of `[0.01, 0.04]` with the names A and B reads "The highest value, 0.04 at "B", is 60% above the average." beside "Average value: 0.03." The exact average is 0.025, and 0.04 is 60% above it. Worked from the printed 0.03, the figure would be 33%. A Mermaid xychart of the same two values reads the same pair, with "at the second point" in place of the name.
+
+**Why it stays.** The percentage is right for the exact average, and the printed average is rounded. Changing either one changes wording that the tests pin. We have not made that change.
 
 ### A median half way between two adjacent doubles prints as one of them
 
