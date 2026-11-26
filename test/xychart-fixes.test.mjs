@@ -1265,8 +1265,9 @@ test("tie: the rule holds where the sentence changes its precision and where dec
   // A mean at the end of its range is written with more decimals until it lies inside, and those decimals round the same way: 0.00015.
   assert.equal(average([0.0003, 0]), "• Average value: 0.0002.");
   assert.equal(average([-0.0003, 0]), "• Average value: -0.0002.");
-  // 0.000125 is not a tie at four decimals (it is 1.25 of them), so it rounds down.
-  assert.equal(average([0.00025, 0]), "• Average value: 0.0001.");
+  // 0.000125 is not a tie at four decimals (it is 1.25 of them), so it rounds down: 0.0001 is a tenth of the range (0.00025) away, so (round 17)
+  // the ends' five decimals are used, and it is a tie at five: 0.00013.
+  assert.equal(average([0.00025, 0]), "• Average value: 0.00013.");
 });
 
 // The same rule at the other places a typed value is rounded for print: an end of the range in the short tier, and the median (a typed value
@@ -1356,7 +1357,8 @@ test("average: a mean below the smallest normal double is spoken from its exact 
   assert.equal(average([-5e-324, 0]), `• Average value: -0.${"0".repeat(323)}25.`);
   // Must not move: a mean whose two figures survive the double (1e-310 has 13 figures of precision), and a mean in the normal range.
   assert.equal(average([1e-310, 0]), `• Average value: 0.${"0".repeat(310)}5.`);
-  assert.equal(average([2.5e-308, 0]), `• Average value: 0.${"0".repeat(307)}1.`);
+  // Round 17: 1.25e-308 is the mean and 1e-308 was a tenth of the range (2.5e-308) away, so the bullet is written to two figures: 1.3e-308.
+  assert.equal(average([2.5e-308, 0]), `• Average value: 0.${"0".repeat(307)}13.`);
   assert.equal(average([1e-300, 0]), `• Average value: 0.${"0".repeat(300)}5.`);
 });
 
@@ -1483,7 +1485,8 @@ test("average: a mean too small for a double to hold is spoken from its exact di
   // [5e-324, 1e-323] has the exact mean 7.5e-324, which is the double 1e-323: it read 1e-323.
   assert.equal(average([5e-324, 1e-323]), `• Average value: 0.${"0".repeat(323)}75.`);
   // Must not move: a mean in the subnormal range that still holds three figures keeps the fewest-figures reading.
-  assert.equal(average([2.5e-308, 0]), `• Average value: 0.${"0".repeat(307)}1.`);
+  // Round 17: 1.25e-308 is the mean and 1e-308 was a tenth of the range (2.5e-308) away, so the bullet is written to two figures: 1.3e-308.
+  assert.equal(average([2.5e-308, 0]), `• Average value: 0.${"0".repeat(307)}13.`);
 });
 
 // Two ends under 0.1 are each written to two significant figures, and a pair closer together than one unit of
@@ -1700,8 +1703,9 @@ test("short tier: an average beside an end printed about is written to the decim
   assert.ok(detailed.includes("• Average value: 0.09822."));
   assert.ok(detailedOf([12.345, 19.876, 14.5]).includes("• Values range from 12.345 to 19.876 with an average of 15.6."));
   assert.ok(detailedOf([12.345, 19.876, 14.5]).includes("• Average value: 15.6."));
-  // A takeaway that is not the range sentence leaves the bullet as it was: 0.000125 is half way along 0 to 0.00025 and stays 0.0001.
-  assert.ok(detailedOf([0.00025, 0]).includes("• Average value: 0.0001."));
+  // A takeaway that is not the range sentence: round 17 gives the bullet the sentence's test too (it stood at 0.0001 for a mean of 0.000125,
+  // a tenth of the range 0.00025 away), so it is written to the typed ends' five decimals.
+  assert.ok(detailedOf([0.00025, 0]).includes("• Average value: 0.00013."));
   assert.ok(short([0.09468, 0.0952, 0.10479], line).includes('The "S" series rises, ranging from about 0.095 to about 0.105.'));
 });
 
@@ -1876,4 +1880,39 @@ test("average: a figure written from the exact digits is not rounded to the doub
   assert.ok(out.lines.includes("• Average value: 1.0000000000000912."));
   // The mean of 1 and 1.000000000000001 is exactly 1.0000000000000005; the double nearest it prints as 1.0000000000000004, 0.1 of the range low.
   assert.ok(describe(chart(band(null, ["A", "B"]), [bar("S", [1, 1.000000000000001])])).short.includes("with an average of 1.0000000000000005."));
+});
+
+// Round 17: the fourteenth review's xychart findings that this round fixes (CD-85x, CD-85a): the median at 1e21 and above (f1d) and the
+// bullet with no range sentence (m3a).
+// The double `steps` places above a positive value, so a series can hold two values a place apart.
+function stepFrom(value, steps) {
+  const view = new DataView(new ArrayBuffer(8));
+  view.setFloat64(0, value);
+  view.setBigUint64(0, view.getBigUint64(0) + BigInt(steps));
+  return view.getFloat64(0);
+}
+const barLines = (values) => describe(chart(band(null, label(values.length)), [bar("S", values)])).lines;
+const barLine = (values, prefix) => barLines(values).find((text) => text.startsWith(prefix));
+
+test("median: a median of 1e21 or more that is a typed value is spoken as that value, as the ends are", () => {
+  // Three of five values are the highest, so the median IS the highest. The 15-figure cut spoke the lowest: 3300000000000000000000.
+  const top = stepFrom(3.3e21, 2);
+  const out = barLines([3.3e21, 3.3e21, top, top, top]);
+  assert.ok(out.includes("• Median value: 3300000000000001000000."));
+  assert.ok(out.some((text) => text.startsWith("• Values range from 3300000000000000000000 to 3300000000000001000000")));
+  assert.equal(barLine([7.77e22, 7.77e22, stepFrom(7.77e22, 2), stepFrom(7.77e22, 2), stepFrom(7.77e22, 2)], "• Median value:"), "• Median value: 77700000000000040000000.");
+  // Just on the other side: a wide range keeps the 15 figures (the median is a whole number far from both ends), and so does a median below 1e21.
+  assert.equal(barLine([1e22, 2e22, 3e22, 4e22, 5e22], "• Median value:"), "• Median value: 30000000000000000000000.");
+  assert.equal(barLine([1e22, 2e22, 3e22, 4e22, 5e22, 6e22], "• Median value:"), "• Median value: 35000000000000000000000.");
+  assert.equal(barLine([1e20, 2e20, 3e20, 4e20, 5e20], "• Median value:"), "• Median value: 300000000000000000000.");
+});
+
+test("average: the bullet with no range sentence is written as the sentence would be, to the decimals of the typed ends", () => {
+  // Four values and one 0.01 below: the takeaway is not the range sentence, so the bullet stood at the two-decimal 0.01 for a mean of 0.0115.
+  assert.ok(!barLines([...Array(4).fill(0.0135), 0.0035]).some((text) => text.startsWith("• Values range from")));
+  assert.equal(barLine([...Array(4).fill(0.0135), 0.0035], "• Average value:"), "• Average value: 0.0115.");
+  assert.equal(barLine([...Array(4).fill(0.0175), 0.0075], "• Average value:"), "• Average value: 0.0155.");
+  // Just on the other side: a mean the magnitude rule already writes right stays (1.55), and the range sentence's bullet is as before.
+  assert.equal(barLine([...Array(4).fill(1.75), 0.75], "• Average value:"), "• Average value: 1.55.");
+  assert.ok(barLines([0.095, 0.095, 0.095, 0.105]).includes("• Average value: 0.098."));
 });
