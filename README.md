@@ -167,6 +167,22 @@ These are behaviours we know about and have chosen to leave for now. Each entry 
 
 **Why it stays.** Text names on a number scale are a mistake in the chart's own settings, and the chart shows it. A refusal needs a check on the scale's type for every bar and line chart. We have not added it.
 
+### A bar or line chart with a category list on `options.scale` is refused
+
+**What you see.** When you set the names of the categories on `options.scale` (the singular spelling), Chart.js uses them for the category scale of a bar or line chart, before the names in the data. The library does not read them, so it gives no description for that chart. A chart whose scale entry (`options.scales.x`) carries its own list is refused too, although Chart.js uses the entry's list there and not the one on `options.scale`.
+
+**Example.** A bar chart with `labels: ["A", "B", "C", "D", "E"]`, one dataset of `[10, 20, 30, 40, 50]` and `options: { scale: { labels: ["P", "Q", "R", "S", "T"] } }` is refused with the reason `invalid-config`. Chart.js 4.5.1 names the categories P, Q, R, S and T, where the data says A to E. Add `scales: { x: { type: "category", labels: ["V", "W", "X", "Y", "Z"] } }` and the library still refuses it, while Chart.js names the categories V, W, X, Y and Z.
+
+**Why it stays.** `options.scale` is meant for a radial scale, and Chart.js falls back to it for a bar's scale only when a scale entry leaves a setting unset. Reading the list the way Chart.js does would mean following that fallback and the entry's own list. Few people write this for a bar chart, and a refusal is safer than a description with the wrong names.
+
+### A window set on `options.scale` still describes every category
+
+**What you see.** When you set `min` or `max` on `options.scale` (the singular spelling) of a bar or line chart, Chart.js shows only the categories between them. The library describes every category. A window set on `options.scales.x` (the plural spelling) is refused instead.
+
+**Example.** A bar chart with `labels: ["A", "B", "C", "D", "E"]`, one dataset of `[10, 20, 30, 40, 50]` and `options: { scale: { min: 1, max: 3 } }` reads "The highest value, 50 at "E", is 67% above the average." Chart.js 4.5.1 shows the window 1 to 3, which is the categories B, C and D. The same window on the plural spelling, `options: { scales: { x: { min: 1, max: 3 } } }`, is refused with the reason `invalid-config`.
+
+**Why it stays.** Few people set a window on `options.scale` for a bar chart. A refusal here would have to tell that case apart from charts whose own scale entries carry a window. We have not built that change.
+
 ### An average printed as an end of the range
 
 **What you see.** When values sit a few places apart in the last digit, the average can print as the lowest or highest value. The exact mean lies between them.
