@@ -691,3 +691,136 @@ test("a hole in the labels is refused as a label that is not a string, as an exp
   }
   assert.equal(lib.chartjs.describe(labelledBar(["A", "", "C"])).supported, true, "an empty string is still a label");
 });
+
+// ---------------------------------------------------------------------------------------------------
+// CD-91a: which list names the categories of a bar or line, and what an empty list means.
+
+const r18Chart = (type, { labels, scales, dataExtra = {}, options = {}, values = [10, 20, 30, 40, 50] } = {}) => ({
+  type,
+  data: { ...(labels === undefined ? {} : { labels }), ...dataExtra, datasets: [{ label: "S", data: values }] },
+  options: { ...options, ...(scales === undefined ? {} : { scales }) },
+});
+const R18_AE = ["A", "B", "C", "D", "E"];
+const R18_PT = ["P", "Q", "R", "S", "T"];
+const R18_HORIZONTAL = { indexAxis: "y" };
+const r18Describe = (config) => lib.chartjs.describe(config);
+
+// The forms that name the index axis's categories, for the axis the chart indexes on, with `data.labels` naming other ones.
+const r18AxisForms = (type, horizontal, names) => {
+  const axis = horizontal ? "y" : "x";
+  const options = horizontal ? R18_HORIZONTAL : {};
+  return {
+    ["scales." + axis + ".labels"]: r18Chart(type, { labels: R18_AE, options, scales: { [axis]: { type: "category", labels: names } } }),
+    ["scales." + axis + ".labels without a type"]: r18Chart(type, { labels: R18_AE, options, scales: { [axis]: { labels: names } } }),
+    ["data." + axis + "Labels"]: r18Chart(type, { labels: R18_AE, options, dataExtra: { [axis + "Labels"]: names } }),
+    "both, the scale first": r18Chart(type, { labels: R18_AE, options, dataExtra: { [axis + "Labels"]: R18_AE }, scales: { [axis]: { labels: names } } }),
+  };
+};
+
+test("a bar or line names its categories from the index scale's labels, then data.xLabels or data.yLabels, then data.labels, as Chart.js does", () => {
+  for (const type of ["bar", "line"]) {
+    for (const horizontal of [false, true]) {
+      const options = horizontal ? R18_HORIZONTAL : {};
+      const plain = r18Describe(r18Chart(type, { labels: R18_PT, options }));
+      assert.equal(plain.supported, true);
+      for (const [name, config] of Object.entries(r18AxisForms(type, horizontal, R18_PT))) {
+        assert.deepEqual(r18Describe(config), plain, type + (horizontal ? " horizontal, " : ", ") + name);
+      }
+    }
+  }
+  const said = r18Describe(r18Chart("bar", { labels: R18_AE, scales: { x: { labels: R18_PT } } }));
+  assert.match(said.short, /\b50 at "T"/, "the highest value is at the last name Chart.js draws");
+  assert.doesNotMatch(said.detailed, /"E"/, "the names data.labels holds are not in the text");
+});
+
+test("the list of the other axis is not read: a vertical chart ignores yLabels and a horizontal one ignores xLabels", () => {
+  for (const type of ["bar", "line"]) {
+    const plain = r18Describe(r18Chart(type, { labels: R18_AE }));
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, dataExtra: { yLabels: R18_PT } })), plain, type + " vertical, yLabels");
+    const plainHorizontal = r18Describe(r18Chart(type, { labels: R18_AE, options: R18_HORIZONTAL }));
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, options: R18_HORIZONTAL, dataExtra: { xLabels: R18_PT } })), plainHorizontal, type + " horizontal, xLabels");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, options: R18_HORIZONTAL, scales: { x: { labels: R18_PT } } })), plainHorizontal, type + " horizontal, the value scale's labels");
+  }
+});
+
+test("a list on the scale or in data.xLabels with no data.labels names the categories, and no list at all is still missing labels", () => {
+  for (const type of ["bar", "line"]) {
+    for (const horizontal of [false, true]) {
+      const options = horizontal ? R18_HORIZONTAL : {};
+      const plain = r18Describe(r18Chart(type, { labels: R18_PT, options }));
+      const axis = horizontal ? "y" : "x";
+      assert.deepEqual(r18Describe(r18Chart(type, { options, scales: { [axis]: { labels: R18_PT } } })), plain, type + " scale labels alone");
+      assert.deepEqual(r18Describe(r18Chart(type, { options, dataExtra: { [axis + "Labels"]: R18_PT } })), plain, type + " " + axis + "Labels alone");
+    }
+    assert.deepEqual(r18Describe(r18Chart(type, {})), { supported: false, reason: "missing-labels" }, type + " no list at all");
+    assert.deepEqual(r18Describe(r18Chart(type, { dataExtra: { yLabels: R18_PT } })), { supported: false, reason: "missing-labels" }, type + " the other axis's list alone");
+  }
+});
+
+test("a scale list that is not set reads as Chart.js reads it: null, an empty string, 0 and false fall through to the next list", () => {
+  for (const type of ["bar", "line"]) {
+    const plain = r18Describe(r18Chart(type, { labels: R18_AE }));
+    for (const unset of [null, "", 0, false, undefined]) {
+      assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, scales: { x: { labels: unset } } })), plain, type + ", scale " + JSON.stringify(unset));
+      assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, dataExtra: { xLabels: unset } })), plain, type + ", xLabels " + JSON.stringify(unset));
+    }
+  }
+});
+
+test("a pie names its segments from data.labels alone, and a type refused for its type keeps that reason", () => {
+  const pie = (extra, withLabels = true) => ({ type: "pie", data: { ...(withLabels ? { labels: ["A", "B", "C"] } : {}), ...extra.data, datasets: [{ label: "S", data: [10, 20, 30] }] }, options: extra.options });
+  const plain = r18Describe(pie({}));
+  assert.equal(plain.supported, true);
+  assert.deepEqual(r18Describe(pie({ options: { scales: { x: { labels: ["P", "Q", "R"] } } } })), plain, "pie, scale labels");
+  assert.deepEqual(r18Describe(pie({ data: { xLabels: ["P", "Q", "R"] } })), plain, "pie, xLabels");
+  assert.deepEqual(r18Describe(pie({ data: { xLabels: ["P", "Q", "R"] } }, false)), { supported: false, reason: "missing-labels" }, "pie with xLabels and no data.labels");
+  assert.deepEqual(r18Describe(pie({ options: { scales: { x: { labels: ["P", "Q", "R"] } } } }, false)), { supported: false, reason: "missing-labels" }, "pie with scale labels and no data.labels");
+  for (const [type, reason] of [["scatter", "unsupported-type-scatter"], ["radar", "unsupported-type-radar"], ["doughnut", "unsupported-type-doughnut"]]) {
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, scales: { x: { labels: "not a list" } } })), { supported: false, reason }, type + " keeps its type reason");
+  }
+});
+
+test("a scale list is read as a list of names, as data.labels is: by index, with the same refusals", () => {
+  const NON_STRING = { supported: false, reason: "non-string-label" };
+  const MALFORMED = { supported: false, reason: "invalid-config" };
+  const replaced = [...R18_PT];
+  replaced.slice = () => ["X", "Y", "Z", "U", "V"];
+  for (const type of ["bar", "line"]) {
+    const plain = r18Describe(r18Chart(type, { labels: R18_PT }));
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, scales: { x: { labels: replaced } } })), plain, type + ", a replaced slice is not called");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, dataExtra: { xLabels: replaced } })), plain, type + ", a replaced slice on xLabels");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, scales: { x: { labels: ["P", , "R", "S", "T"] } } })), NON_STRING, type + ", a hole");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, scales: { x: { labels: [1, 2, 3, 4, 5] } } })), NON_STRING, type + ", numbers");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, scales: { x: { labels: new Uint8Array([80, 81, 82, 83, 84]) } } })), NON_STRING, type + ", a typed array");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, scales: { x: { labels: "PQRST" } } })), MALFORMED, type + ", a string");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, dataExtra: { xLabels: { 0: "P", 1: "Q", 2: "R", 3: "S", 4: "T", length: 5 } } })), MALFORMED, type + ", an object");
+    const shorter = r18Describe(r18Chart(type, { labels: R18_AE, scales: { x: { labels: ["P", "Q", "R"] } } }));
+    assert.deepEqual(shorter, r18Describe(r18Chart(type, { labels: ["P", "Q", "R"] })), type + ", a shorter list is read as a shorter data.labels is");
+  }
+});
+
+test("an empty list of category names beside values is refused as missing-labels, since Chart.js places no bar or point for it", () => {
+  const REFUSED = { supported: false, reason: "missing-labels" };
+  for (const type of ["bar", "line"]) {
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: [] })), REFUSED, type + ", five values");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: [], values: [7] })), REFUSED, type + ", one value");
+    const twoSeries = r18Chart(type, { labels: [] });
+    twoSeries.data.datasets.push({ label: "T", data: [1, 2, 3, 4, 5] });
+    assert.deepEqual(r18Describe(twoSeries), REFUSED, type + ", two series");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: [], values: [] })), { supported: false, reason: "no-data" }, type + ", no values stays no data");
+    assert.equal(r18Describe(r18Chart(type, { labels: ["A"] })).supported, true, type + ", one name beside five values is still described (the builder says four are not drawn)");
+  }
+  const pie = (labels, data) => ({ type: "pie", data: { labels, datasets: [{ label: "S", data }] } });
+  assert.deepEqual(r18Describe(pie([], [10, 20, 30])), { supported: false, reason: "pie-length-mismatch" }, "a pie keeps its own reason");
+  assert.equal(r18Describe(pie([], [])).supported, true, "a pie with no names and no values is still the empty pie it was");
+});
+
+test("an empty data.labels with a list on the scale names the categories from that list, and an empty scale list beats a full data.labels", () => {
+  for (const type of ["bar", "line"]) {
+    const plain = r18Describe(r18Chart(type, { labels: R18_PT }));
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: [], scales: { x: { labels: R18_PT } } })), plain, type + ", data.labels empty, scale full");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: [], dataExtra: { xLabels: R18_PT } })), plain, type + ", data.labels empty, xLabels full");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, scales: { x: { labels: [] } } })), { supported: false, reason: "missing-labels" }, type + ", an empty scale list wins and names nothing");
+    assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, dataExtra: { xLabels: [] } })), { supported: false, reason: "missing-labels" }, type + ", an empty xLabels wins and names nothing");
+  }
+});

@@ -270,7 +270,7 @@
     const domainScale = scales[horizontal ? "y" : "x"];
     const valueScale = scales[horizontal ? "x" : "y"];
     const data = config.data || {};
-    const labels = data.labels;
+    const labels = categoryNames(config.type, data, domainScale, horizontal);
     const datasets = data.datasets || [];
 
     const series = datasets.map((ds) => {
@@ -483,6 +483,22 @@
   }
 
   /**
+   * The list that names the categories of a bar or line chart, taken in the order Chart.js's own category scale takes it: the index scale's `labels`
+   * option, then `data.xLabels` (`data.yLabels` when the index axis is y), then `data.labels`. Chart.js tests each with `||`, so the first one that
+   * is not falsy wins, and an empty list is not falsy: it wins, and names no category. Any other chart type names its categories from `data.labels` alone,
+   * as a pie does, and a type that is refused for its type is refused for that whatever its lists hold.
+   * @param {string} type - The chart's type
+   * @param {Object} data - `config.data`
+   * @param {Object|undefined} domainScale - The index axis's scale object, when it has one
+   * @param {boolean} horizontal - True when the index axis is y
+   * @returns {*} The list as written (undefined when there is none), for readLabels
+   */
+  function categoryNames(type, data, domainScale, horizontal) {
+    if (!XYCHART_KINDS.includes(type)) return data.labels;
+    return (domainScale && domainScale.labels) || (horizontal ? data.yLabels : data.xLabels) || data.labels;
+  }
+
+  /**
    * The category labels as a new list, read as Chart.js reads them: element 0, 1, 2 and so on up to the array's `length`, by index. The array's own
    * `slice` is never called, so a replaced one (own, on a subclass, or answered by a Proxy) cannot rename the categories. A hole reads as the
    * `undefined` that an explicit `undefined` reads as, and Chart.js draws the two the same way, so both are refused as a label that is not a string.
@@ -674,6 +690,9 @@
 
     // A series with no values has no highest, lowest or average to state.
     if (model.series.some((r) => r.values.length === 0)) return unsupported(REASONS.NO_DATA);
+    // Chart.js reads the category names by index, so a list with none gives every value no place: it draws no bar or point. The shared builders
+    // would say the values are drawn, so a bar or line with values and an empty list of names is refused.
+    if (model.domainAxis.labels.length === 0) return unsupported(REASONS.MISSING_LABELS);
 
     // Finite values can still sum past the largest number, and the average of an infinite total is not a number
     // a reader can be told.
