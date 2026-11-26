@@ -131,6 +131,58 @@ chart-describe covers fewer chart types than a general tool would. It aims to co
 
 Version 0.1. The wording is settled enough to test against, and the tests pin it. Expect it to change as more people read the descriptions and tell us what helps.
 
+## Known issues
+
+These are behaviours we know about and have chosen to leave for now. Each entry says what you see, gives a small input that shows it, and explains why it stays. We checked each example on this version.
+
+### Pie data with no prototype speaks where Chart.js throws
+
+**What you see.** A pie chart whose `data` array has a null prototype, with no colours set, gets a description. Chart.js 4.5.1 throws `t.data.map is not a function` when it draws the same chart.
+
+**Example.** `{ type: "pie", data: { labels: ["A", "B", "C"], datasets: [{ label: "S", data: Object.setPrototypeOf([4, 1, 1], null) }] } }` reads "A pie chart showing the distribution of three categories. A is the largest segment at 66.7%, representing over half of the total."
+
+**Why it stays.** Only data that has lost its `map` method triggers it, and ordinary arrays never do. A refusal that matches Chart.js exactly needs a check on Chart.js's colour settings. We have not added that check.
+
+### A `datasets` array with its own `map` is refused
+
+**What you see.** The library refuses the chart as `hidden-series`. Chart.js draws it.
+
+**Example.** A bar chart whose `datasets` array has its own `map` function that returns a different series is refused with the reason `hidden-series`. Chart.js draws the real dataset.
+
+**Why it stays.** The library builds its series by calling `datasets.map`, and the replaced `map` returns objects that carry no `shown` flag. A fix means reading `datasets` by index, as `labels` are now read. We have not made that change.
+
+### An average printed as an end of the range
+
+**What you see.** When values sit a few places apart in the last digit, the average can print as the lowest or highest value. The exact mean lies between them.
+
+**Example.** `[2, 2.0000000000000004]` reads "Values range from 2 to 2.0000000000000004 with an average of 2." The exact mean is 2.0000000000000002. Seven values of 2.71828182846 and one of 2.7182818284599986 read "with an average of 2.71828182846", which is the top end, although the mean is an eighth of the range below it.
+
+**Why it stays.** A fix has to judge the average on exact digits, and the search for a figure then goes beyond 17 figures. We measured it and chose not to build it yet. Values this close together are rare in real data.
+
+### A median half way between two adjacent doubles prints as one of them
+
+**What you see.** The median line names one of the two values when the exact median is half way between them.
+
+**Example.** Four values of 5 and four values of 5.000000000000001 read "Median value: 5." The exact median is 5.0000000000000005.
+
+**Why it stays.** The exact-digit work that would cure the average above would cure this too. It stays for the same reason.
+
+### A median exactly a twentieth of the range from a shorter figure can print one more decimal
+
+**What you see.** The median is correct, but it can carry one decimal more than the band needs.
+
+**Example.** `[-12.2, -12.8, -12.9, -12.4, -12.9, -13, -12.6, -12.6, -12.7, -12]` reads "Median value: -12.65." The band would print -12.7. `[0.21, 0.19, 0.2, 0.11, 0.12, 0.16]` reads "Median value: 0.175" where the band would print 0.18.
+
+**Why it stays.** The printed figure is the exact median, so nothing is wrong. It is only longer than it needs to be at an exact tie.
+
+### From 2^53 up, an average can print as an end
+
+**What you see.** For whole numbers at or above 2^53, the average can print as the highest value although the exact mean is slightly below it.
+
+**Example.** Seven values of 1e18 and one value three doubles below read "Values range from 999999999999999600 to 1000000000000000000 with an average of 1000000000000000000."
+
+**Why it stays.** A printed end is the shortest digits of its double, not the double's exact value. No figure is both near the exact mean and between the two printed ends, so no change in digits can name it.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
