@@ -251,6 +251,68 @@
       : null;
   }
 
+  /**
+   * The axes the bar and line datasets of a chart are indexed on, each taken as Chart.js takes it: the dataset's own `indexAxis`, then
+   * `options.datasets.<type>.indexAxis`, then `options.indexAxis`, then "x". Each is tested with `||`, so a falsy value falls through. Only "y" is
+   * horizontal here, as before. A dataset of another kind is refused for its kind and a pie has no index axis, so neither is counted.
+   * @param {Object} config - A Chart.js config
+   * @param {Object} options - `config.options`, or an empty object
+   * @returns {Set<string>} "x" and/or "y": one entry when every dataset agrees, two when they do not
+   */
+  function indexAxesOf(config, options) {
+    const perType = Object(options.datasets || {});
+    const listed = config.data && Array.isArray(config.data.datasets) ? config.data.datasets : [];
+    const axes = new Set();
+    for (const dataset of listed.length ? listed : [{}]) {
+      const type = (dataset && dataset.type) || config.type;
+      if (!XYCHART_KINDS.includes(KIND_BY_TYPE[type])) continue;
+      const own = (dataset && dataset.indexAxis) || (perType[type] && perType[type].indexAxis) || options.indexAxis;
+      axes.add(own === "y" ? "y" : "x");
+    }
+    return axes;
+  }
+
+  /**
+   * Does an entry of `options.scales` that has no `type` get a different kind of scale in Chart.js from the one this text takes it for? Chart.js types such an entry
+   * from the CHART's index axis alone (`options.datasets[<chart type>].indexAxis`, then `options.indexAxis`, then "x"), never from a dataset's own `indexAxis`: the entry on
+   * that axis becomes a category scale and the entry on the other axis a linear one. This text takes the entry on the index axis it resolved for the category scale and the
+   * other for the value scale, so the two disagree for a typeless entry whenever a dataset's own `indexAxis` moves the index axis away from the chart's. An entry with a `type`
+   * is not read here (text names on a number scale are a known issue of their own).
+   * @param {Object} config - A Chart.js config
+   * @param {Object} options - `config.options`, or an empty object
+   * @param {Object} scales - The scale objects by id, from readScales
+   * @param {string} indexAxis - The index axis this text resolved, "x" or "y"
+   * @returns {boolean} True when an entry with no type is a different kind of scale in Chart.js
+   */
+  function hasMistypedScale(config, options, scales, indexAxis) {
+    const perType = Object(options.datasets || {});
+    const chartAxis = (perType[config.type] && perType[config.type].indexAxis) || options.indexAxis || "x";
+    return ["x", "y"].some((id) => !!scales[id] && !scales[id].type && (id === indexAxis) !== (id === chartAxis));
+  }
+
+  /**
+   * True when a category index scale carries a window: a `min` or a `max` that is set. Chart.js then shows only some of the categories, and the shared
+   * builders would describe all of them. A scale of another type is not read for this (a text list on a number scale is a separate known issue).
+   * @param {Object|undefined} scale - The index axis's scale object, when it has one
+   * @returns {boolean} True when a window is set
+   */
+  function hasCategoryWindow(scale) {
+    return !!scale && (!scale.type || scale.type === "category") && (scale.min != null || scale.max != null);
+  }
+
+  /**
+   * Does `options.scale` carry a list of names? Chart.js 4.5.1 describes `options.scales` with a fallback to `scale`, so a property that a scale entry leaves unset
+   * is read from `options.scale`, and a category scale takes its names from `labels` there before `data.xLabels`, `data.yLabels` and `data.labels` (it reads them with `||`).
+   * The names this text reads from the data are then not the ones Chart.js draws, or Chart.js draws none. `labels` is tested for being set as Chart.js tests it (`||`), so a falsy
+   * value falls through to the data's own list. Chart.js reads `labels` off whatever `options.scale` is, so an array or a function that carries one is read too, and a null or a
+   * string, which has none, changes nothing. A bar or line is refused for it whichever of its scales is the category scale.
+   * @param {Object} options - `config.options`, or an empty object
+   * @returns {boolean} True when `options.scale` names the categories
+   */
+  function hasOptionsScaleLabels(options) {
+    return !!(options.scale && options.scale.labels);
+  }
+
   const authorBound = (scale, key) =>
     scale && typeof scale[key] === "number" ? scale[key] : null;
 
@@ -266,7 +328,8 @@
     const family = FAMILY_BY_TYPE[config.type];
     const options = config.options || {};
     const scales = readScales(options);
-    const horizontal = family === "cartesian" && options.indexAxis === "y";
+    const axes = family === "cartesian" ? indexAxesOf(config, options) : new Set();
+    const horizontal = axes.size === 1 && axes.has("y");
     const domainScale = scales[horizontal ? "y" : "x"];
     const valueScale = scales[horizontal ? "x" : "y"];
     const data = config.data || {};
@@ -711,12 +774,20 @@
     if (config.data.datasets.some((ds) => ds.stack !== undefined)) {
       return unsupported(REASONS.NAMED_STACK_GROUPS);
     }
-    if (hasMultipleValueAxes(config, options.indexAxis === "y")) {
+    if (hasMultipleValueAxes(config, model.orientation === ORIENTATION_HORIZONTAL)) {
       return unsupported(REASONS.MULTIPLE_VALUE_AXES);
     }
     if (model.series.some((r) => !XYCHART_KINDS.includes(r.kind))) {
       return unsupported(REASONS.UNSUPPORTED_SERIES_TYPE);
     }
+    // Chart.js indexes each dataset on its own axis, so datasets that disagree are not one chart this text can describe.
+    if (indexAxesOf(config, options).size > 1) return unsupported(REASONS.INVALID_CONFIG);
+    // Chart.js types a scale entry that has no type from the chart's own index axis, not from a dataset's own, so the text would describe the wrong kind of scale.
+    if (hasMistypedScale(config, options, scales, model.orientation === ORIENTATION_HORIZONTAL ? "y" : "x")) return unsupported(REASONS.INVALID_CONFIG);
+    // Chart.js reads a list of names from options.scale before the data's own lists, so the names read here would not be the ones it draws.
+    if (hasOptionsScaleLabels(options)) return unsupported(REASONS.INVALID_CONFIG);
+    // Chart.js shows only the categories between the index scale's min and max, and the shared builders would describe every one.
+    if (hasCategoryWindow(scales[model.orientation === ORIENTATION_HORIZONTAL ? "y" : "x"])) return unsupported(REASONS.INVALID_CONFIG);
     return SUPPORTED;
   }
 

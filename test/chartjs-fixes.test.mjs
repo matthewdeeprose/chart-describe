@@ -824,3 +824,200 @@ test("an empty data.labels with a list on the scale names the categories from th
     assert.deepEqual(r18Describe(r18Chart(type, { labels: R18_AE, dataExtra: { xLabels: [] } })), { supported: false, reason: "missing-labels" }, type + ", an empty xLabels wins and names nothing");
   }
 });
+
+// ---------------------------------------------------------------------------------------------------
+// CD-95a: which axis a bar or line is indexed on, and what a window on the category scale means.
+
+const r19Chart = (type, { labels, options = {}, scales, dataExtra = {}, dsExtra = {}, values = [10, 20, 30, 40, 50], more = [] } = {}) => ({
+  type,
+  data: { ...(labels === undefined ? {} : { labels }), ...dataExtra, datasets: [{ label: "S", data: values, ...dsExtra }, ...more] },
+  options: { ...options, ...(scales === undefined ? {} : { scales }) },
+});
+const R19_AE = ["A", "B", "C", "D", "E"];
+const R19_PT = ["P", "Q", "R", "S", "T"];
+const r19Describe = (config) => lib.chartjs.describe(config);
+
+test("a dataset's own indexAxis, then options.datasets.<type>.indexAxis, then options.indexAxis, gives the orientation, as Chart.js reads them", () => {
+  for (const type of ["bar", "line"]) {
+    const viaOptions = r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" } }));
+    assert.equal(viaOptions.supported, true);
+    assert.match(viaOptions.detailed, /The chart is drawn horizontally/);
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, dsExtra: { indexAxis: "y" } })), viaOptions, type + ", on the dataset");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { datasets: { [type]: { indexAxis: "y" } } } })), viaOptions, type + ", in options.datasets");
+    const vertical = r19Describe(r19Chart(type, { labels: R19_AE }));
+    assert.doesNotMatch(vertical.detailed, /drawn horizontally/);
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" }, dsExtra: { indexAxis: "x" } })), vertical, type + ", the dataset's x beats options.indexAxis y");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y", datasets: { [type]: { indexAxis: "x" } } } })), vertical, type + ", options.datasets x beats options.indexAxis y");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { datasets: { [type]: { indexAxis: "x" } } }, dsExtra: { indexAxis: "y" } })), viaOptions, type + ", the dataset's y beats options.datasets x");
+    for (const unset of [null, "", 0, false, undefined]) {
+      assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" }, dsExtra: { indexAxis: unset } })), viaOptions, type + ", an unset dataset axis " + JSON.stringify(unset) + " falls through");
+    }
+  }
+});
+
+test("the list that names the categories is the one of the axis the chart is really indexed on, wherever that axis is set", () => {
+  for (const type of ["bar", "line"]) {
+    const horizontalAE = r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" } }));
+    // A second list on the OTHER axis is not read: the dataset's y makes y the index axis, so data.xLabels names nothing.
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, dataExtra: { xLabels: R19_PT }, dsExtra: { indexAxis: "y" } })), horizontalAE, type + ", xLabels beside a dataset y");
+    const horizontalPT = r19Describe(r19Chart(type, { labels: R19_PT, options: { indexAxis: "y" } }));
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, dataExtra: { yLabels: R19_PT }, dsExtra: { indexAxis: "y" } })), horizontalPT, type + ", yLabels beside a dataset y");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { datasets: { [type]: { indexAxis: "y" } } }, scales: { y: { type: "category", labels: R19_PT } } })), horizontalPT, type + ", scales.y.labels beside options.datasets y");
+    const said = r19Describe(r19Chart(type, { labels: R19_AE, dataExtra: { xLabels: R19_PT }, dsExtra: { indexAxis: "y" } }));
+    assert.match(said.detailed, /"A" to "E"/, type + ", the categories run from the first name to the last that Chart.js draws");
+    assert.doesNotMatch(said.detailed, /"T"/, type + ", a name from the list of the other axis is not in the text");
+  }
+});
+
+test("datasets that are indexed on different axes are refused as invalid-config, and datasets that agree are described", () => {
+  const REFUSED = { supported: false, reason: "invalid-config" };
+  for (const type of ["bar", "line"]) {
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, dsExtra: { indexAxis: "y" }, more: [{ label: "T", data: [1, 2, 3, 4, 5] }] })), REFUSED, type + ", one dataset y and one unset");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" }, more: [{ label: "T", data: [1, 2, 3, 4, 5], indexAxis: "x" }] })), REFUSED, type + ", options y and one dataset x");
+    const together = r19Chart(type, { labels: R19_AE, dsExtra: { indexAxis: "y" }, more: [{ label: "T", data: [1, 2, 3, 4, 5], indexAxis: "y" }] });
+    const viaOptions = r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" }, more: [{ label: "T", data: [1, 2, 3, 4, 5] }] });
+    assert.equal(r19Describe(together).supported, true, type + ", two datasets that agree");
+    assert.deepEqual(r19Describe(together), r19Describe(viaOptions), type + ", two datasets that agree read as options.indexAxis y does");
+  }
+  const mixed = r19Chart("bar", { labels: R19_AE, options: { datasets: { bar: { indexAxis: "y" }, line: { indexAxis: "x" } } }, more: [{ type: "line", label: "T", data: [1, 2, 3, 4, 5] }] });
+  assert.deepEqual(r19Describe(mixed), REFUSED, "a bar and a line chart whose two types name different axes");
+  const agreeing = r19Chart("bar", { labels: R19_AE, options: { datasets: { bar: { indexAxis: "y" }, line: { indexAxis: "y" } } }, more: [{ type: "line", label: "T", data: [1, 2, 3, 4, 5] }] });
+  assert.equal(r19Describe(agreeing).supported, true, "a bar and a line chart whose two types name the same axis");
+});
+
+test("a dataset's indexAxis on a pie changes nothing, since a pie has no index axis", () => {
+  const pie = (dsExtra, options) => ({ type: "pie", data: { labels: ["A", "B", "C"], datasets: [{ label: "S", data: [10, 20, 30], ...dsExtra }] }, options });
+  const plain = r19Describe(pie({}, {}));
+  assert.equal(plain.supported, true);
+  assert.deepEqual(r19Describe(pie({ indexAxis: "y" }, {})), plain, "pie, dataset y");
+  assert.deepEqual(r19Describe(pie({}, { datasets: { pie: { indexAxis: "y" } } })), plain, "pie, options.datasets y");
+  assert.deepEqual(r19Describe(pie({ indexAxis: "y" }, { indexAxis: "x" })), plain, "pie, dataset y and options x");
+});
+
+test("a window on the category index scale is refused as invalid-config, whichever bound is set and however it is written", () => {
+  const REFUSED = { supported: false, reason: "invalid-config" };
+  const windows = { "min and max": { min: 1, max: 3 }, "min only": { min: 2 }, "max only": { max: 2 }, "a name": { min: "B" }, "min 0": { min: 0 }, "a typed scale": { type: "category", min: 1, max: 3 } };
+  for (const type of ["bar", "line"]) {
+    for (const [name, window] of Object.entries(windows)) {
+      assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, scales: { x: window } })), REFUSED, type + ", " + name);
+      assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" }, scales: { y: window } })), REFUSED, type + " horizontal, " + name);
+    }
+    const plain = r19Describe(r19Chart(type, { labels: R19_AE }));
+    for (const unset of [null, undefined]) {
+      assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, scales: { x: { min: unset, max: unset } } })), plain, type + ", a bound that is " + JSON.stringify(unset) + " is no window");
+    }
+    assert.equal(r19Describe(r19Chart(type, { labels: R19_AE, scales: { y: { min: 0, max: 100 } } })).supported, true, type + ", a window on the VALUE scale is still read");
+    assert.equal(r19Describe(r19Chart(type, { labels: R19_AE, scales: { x: { type: "linear", min: 1, max: 3 } } })).supported, true, type + ", a bound on a scale that is not a category scale is not read by this rule (text names on a number scale are a known issue of their own)");
+  }
+});
+
+test("a scale entry with no type beside a dataset's own index axis is refused, because Chart.js makes the index axis's entry a number scale", () => {
+  const REFUSED = { supported: false, reason: "invalid-config" };
+  for (const type of ["bar", "line"]) {
+    // Chart.js 4.5.1: the index scale is y, of type linear (min 0, max 1), so no category can sit on it.
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, dsExtra: { indexAxis: "y" }, scales: { y: { grid: { display: false } } } })), REFUSED, type + ", dataset y, a styled y entry");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, dsExtra: { indexAxis: "y" }, scales: { y: { min: 1, max: 3 } } })), REFUSED, type + ", dataset y, a window on the y entry is refused for its type, not as a category window");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, dsExtra: { indexAxis: "y" }, scales: { y: { type: undefined } } })), REFUSED, type + ", dataset y, a type that is undefined is no type");
+  }
+  const mixed = { type: "bar", data: { labels: R19_AE, datasets: [{ type: "line", label: "S", data: [10, 20, 30, 40, 50] }] }, options: { datasets: { line: { indexAxis: "y" } }, scales: { y: {} } } };
+  assert.deepEqual(r19Describe(mixed), REFUSED, "a bar chart whose only dataset is a line with its own y axis from options.datasets.line: the chart's index axis is bar's, so the y entry is a number scale");
+});
+
+test("the same entry beside options.indexAxis is a category scale in Chart.js, and is described as a horizontal chart", () => {
+  for (const type of ["bar", "line"]) {
+    const entry = { y: { grid: { display: false } } };
+    const said = r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" }, scales: entry }));
+    assert.equal(said.supported, true, type);
+    assert.match(said.detailed, /The chart is drawn horizontally/, type);
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" } })), said, type + ", the entry adds nothing the text reads");
+  }
+});
+
+test("a scale entry with no type beside options.datasets.<type>.indexAxis is a category scale in Chart.js (measured), so it is described, as the options.indexAxis chart is", () => {
+  for (const type of ["bar", "line"]) {
+    const entry = { y: { ticks: { display: true } } };
+    const viaOptions = r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" }, scales: entry }));
+    assert.equal(viaOptions.supported, true, type);
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { datasets: { [type]: { indexAxis: "y" } } }, scales: entry })), viaOptions, type);
+  }
+});
+
+test("a scale entry that has a type is not refused for it, beside a dataset's own index axis", () => {
+  for (const type of ["bar", "line"]) {
+    const viaOptions = r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" }, scales: { y: { type: "category" } } }));
+    assert.equal(viaOptions.supported, true, type);
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, dsExtra: { indexAxis: "y" }, scales: { y: { type: "category" } } })), viaOptions, type + ", a typed category entry beside a dataset's y");
+    assert.equal(r19Describe(r19Chart(type, { labels: R19_AE, dsExtra: { indexAxis: "y" }, scales: { y: { type: "category" }, x: { type: "linear" } } })).supported, true, type + ", both entries typed");
+  }
+});
+
+test("a scale entry with no type on the VALUE axis, beside a dataset's own index axis, is a category scale in Chart.js and is refused", () => {
+  const REFUSED = { supported: false, reason: "invalid-config" };
+  const title = { title: { display: true, text: "Score" } };
+  for (const type of ["bar", "line"]) {
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, dsExtra: { indexAxis: "y" }, scales: { x: title } })), REFUSED, type + ", dataset y, a titled x entry (the value axis)");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" }, dsExtra: { indexAxis: "x" }, scales: { y: title } })), REFUSED, type + ", options y, dataset x, a titled y entry (the value axis)");
+    const said = r19Describe(r19Chart(type, { labels: R19_AE, options: { indexAxis: "y" }, scales: { x: title } }));
+    assert.equal(said.supported, true, type + ", the same entry beside options.indexAxis y is a number scale and is read");
+  }
+});
+
+// ---------------------------------------------------------------------------------------------------
+// CD-95c: an options.scale object that carries a list of names.
+
+test("a bar or line whose options.scale carries labels is refused, because Chart.js names the categories from that list and not from the data", () => {
+  const REFUSED = { supported: false, reason: "invalid-config" };
+  for (const type of ["bar", "line"]) {
+    // The README's example: Chart.js draws P to T where the data says A to E.
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { scale: { labels: R19_PT } } })), REFUSED, type + ", labels A to E, options.scale.labels P to T");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { scale: { labels: R19_PT }, indexAxis: "y" } })), REFUSED, type + ", horizontal");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { scale: { labels: R19_PT } }, dsExtra: { indexAxis: "y" } })), REFUSED, type + ", on a dataset's own y axis");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { scale: { labels: [] } } })), REFUSED, type + ", an empty list draws no category at all");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { scale: { labels: ["P", "Q"] } } })), REFUSED, type + ", fewer names than values");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { scale: { labels: R19_AE } }, scales: { x: { type: "category" } } })), REFUSED, type + ", the same names as the data are refused as well");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { scale: { labels: "PQRST" } } })), REFUSED, type + ", a string is a list to Chart.js");
+    // Chart.js reads labels off an array or a function that carries one (measured, probe95c-exotic.cjs), so a test for a plain object would miss them.
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { scale: Object.assign(["x"], { labels: R19_PT }) } })), REFUSED, type + ", an array that carries labels");
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { scale: Object.assign(() => 0, { labels: R19_PT }) } })), REFUSED, type + ", a function that carries labels");
+  }
+  // CD-95b's four configs, which 874d0da refused for want of a list on the axis it read and which the axis reading then made speak.
+  const four = [
+    { type: "bar", data: { labels: "", yLabels: ["D1", "D2", "D3", "D4", "D5", "D6"], datasets: [{ label: "S", data: [59, 46, 64, 86, 92, 81], indexAxis: "y" }] }, options: { scale: { labels: ["W1", "W2", "W3", "W4", "W5", "W6"] } } },
+    { type: "line", data: { yLabels: ["D1", "D2", "D3"], datasets: [{ label: "S", data: [87, 74], indexAxis: "y" }] }, options: { scale: { labels: ["W1", "W2"] } } },
+    { type: "line", data: { yLabels: ["D1", "D2", "D3", "D4"], datasets: [{ label: "S", data: [37, 45, 84, 87] }] }, options: { datasets: { line: { indexAxis: "y" } }, scale: { labels: [] } } },
+    { type: "line", data: { yLabels: ["D1", "D2", "D3", "D4", "D5", "D6", "D7"], datasets: [{ label: "S", data: [63, 34, 33, 86, 19, 85, 94], indexAxis: "y" }] }, options: { scale: { labels: ["W1", "W2", "W3", "W4", "W5", "W6", "W7", "W8", "W9"] } } },
+  ];
+  for (const [i, config] of four.entries()) assert.deepEqual(r19Describe(config), REFUSED, "CD-95b's REGRESSED config " + (i + 1));
+  const mixed = { type: "bar", data: { labels: R19_AE, datasets: [{ label: "S", data: [10, 20, 30, 40, 50] }, { type: "line", label: "T", data: [1, 2, 3, 4, 5] }] }, options: { scale: { labels: R19_PT } } };
+  assert.deepEqual(r19Describe(mixed), REFUSED, "a bar and a line dataset together");
+});
+
+test("an options.scale that carries no list, or one Chart.js does not read, changes nothing for a bar or line", () => {
+  for (const type of ["bar", "line"]) {
+    const plain = r19Describe(r19Chart(type, { labels: R19_AE }));
+    assert.equal(plain.supported, true, type);
+    // Chart.js 4.5.1, measured: the names stay A to E for each of these.
+    for (const [name, scale] of Object.entries({ "an empty object": {}, "a title": { title: { display: true, text: "T" } }, "a type": { type: "linear" }, "no labels key": { offset: false, reverse: false }, "labels null": { labels: null }, "labels undefined": { labels: undefined }, "labels an empty string": { labels: "" }, "labels 0": { labels: 0 }, "labels false": { labels: false } })) {
+      assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { scale } })), plain, type + ", options.scale " + name);
+    }
+    // Chart.js reads options.scale only when it is an object.
+    for (const [name, scale] of Object.entries({ null: null, "a string": "labels", "an array of names": R19_PT })) {
+      assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, options: { scale } })), plain, type + ", options.scale is " + name);
+    }
+    // The list that the chart's own scales entry carries is a different place and is read as before.
+    assert.deepEqual(r19Describe(r19Chart(type, { labels: R19_AE, scales: { x: { type: "category", labels: R19_AE } } })), plain, type + ", scales.x.labels is not options.scale");
+  }
+});
+
+test("options.scale on a pie names no category and does not move it, and a radar is refused as it was", () => {
+  const pie = (options) => ({ type: "pie", data: { labels: ["A", "B", "C"], datasets: [{ label: "S", data: [10, 20, 30] }] }, options });
+  const plain = r19Describe(pie({}));
+  assert.equal(plain.supported, true);
+  assert.deepEqual(r19Describe(pie({ scale: { labels: ["P", "Q", "R"] } })), plain, "pie, options.scale.labels");
+  assert.deepEqual(r19Describe(pie({ scale: { pointLabels: { display: true } } })), plain, "pie, options.scale.pointLabels");
+  const radar = (options) => ({ type: "radar", data: { labels: ["A", "B", "C"], datasets: [{ label: "S", data: [10, 20, 30] }] }, options });
+  const refused = r19Describe(radar({}));
+  assert.equal(refused.supported, false, "a radar is not described by this adapter");
+  assert.deepEqual(r19Describe(radar({ scale: { pointLabels: { display: true }, ticks: { display: false } } })), refused, "radar, options.scale with pointLabels and ticks");
+  assert.deepEqual(r19Describe(radar({ scale: { labels: ["P", "Q", "R"] } })), refused, "radar, options.scale.labels");
+});
