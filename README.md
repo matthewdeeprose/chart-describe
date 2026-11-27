@@ -167,6 +167,14 @@ These are behaviours we know about and have chosen to leave for now. Each entry 
 
 **Why it stays.** Text names on a number scale are a mistake in the chart's own settings, and the chart shows it. A refusal needs a check on the scale's type for every bar and line chart. We have not added it.
 
+### A window on a linear or logarithmic index scale still describes every category
+
+**What you see.** Years and other numbers written as text can sit on a linear or logarithmic index scale, and you can set `min` or `max` on that scale. Chart.js then shows only the categories inside the window. The library describes every category, and works the lowest value and the change over time from all of them. The same window on a category scale is refused.
+
+**Example.** A line chart with `labels: ["2019", "2020", "2021", "2022", "2023"]`, one dataset of `[10, 20, 30, 40, 50]` and `options: { scales: { x: { type: "linear", min: 2021 } } }` reads "A line chart showing "S" over five years. The "S" series shows a consistently increasing trend, ranging from 10 to 50." The detailed text adds "from "2019" to "2023"", "reaches its lowest point at 10 ("2019")" and "Overall increase of 400.0% from start to end." Chart.js 4.5.1 shows the window 2021 to 2023, with the 2019 and 2020 points outside the drawn area. The same window on a category scale, `options: { scales: { x: { min: 2, max: 4 } } }`, is refused with the reason `invalid-config`.
+
+**Why it stays.** A refusal needs a check for a window on every index scale, where today the library checks only the category scale. We have not added it.
+
 ### A bar or line chart with a category list on `options.scale` is refused
 
 **What you see.** When you set the names of the categories on `options.scale` (the singular spelling), Chart.js uses them for the category scale of a bar or line chart, before the names in the data. The library does not read them, so it gives no description for that chart. A chart whose scale entry (`options.scales.x`) carries its own list is refused too, although Chart.js uses the entry's list there and not the one on `options.scale`.
@@ -182,6 +190,38 @@ These are behaviours we know about and have chosen to leave for now. Each entry 
 **Example.** A bar chart with `labels: ["A", "B", "C", "D", "E"]`, one dataset of `[10, 20, 30, 40, 50]` and `options: { scale: { min: 1, max: 3 } }` reads "The highest value, 50 at "E", is 67% above the average." Chart.js 4.5.1 shows the window 1 to 3, which is the categories B, C and D. The same window on the plural spelling, `options: { scales: { x: { min: 1, max: 3 } } }`, is refused with the reason `invalid-config`.
 
 **Why it stays.** Few people set a window on `options.scale` for a bar chart. A refusal here would have to tell that case apart from charts whose own scale entries carry a window. We have not built that change.
+
+### `stacked` on `options.scale` stacks in Chart.js and is described as unstacked
+
+**What you see.** When you set `stacked` on `options.scale` (the singular spelling) of a bar or line chart with more than one dataset, Chart.js stacks the datasets. The library describes them as separate series. `stacked` on `options.scales.x` or `options.scales.y` (the plural spelling) is refused instead.
+
+**Example.** A bar chart with `labels: ["A", "B", "C", "D", "E"]`, a dataset "S" of `[10, 20, 30, 40, 50]`, a dataset "T" of `[5, 15, 25, 35, 45]` and `options: { scale: { stacked: true } }` reads "A bar chart for five categories. The "S" series shows the highest overall values." Chart.js 4.5.1 stacks the two datasets, and the value scale runs from 0 to 100, where the same chart without `stacked` runs from 0 to 50. With `options: { scales: { x: { stacked: true }, y: { stacked: true } } }` the library refuses the chart with the reason `stacked`.
+
+**Why it stays.** Few people set `stacked` on the singular spelling. A refusal means following the way Chart.js falls back to `options.scale`, as the two entries above describe. We have not added it.
+
+### An `indexAxis` other than "x" or "y" is read as "x"
+
+**What you see.** When `indexAxis` holds any other value, such as "Y" in capitals, the library describes the chart as one drawn with its categories along the x-axis. Chart.js throws for such a chart on its own. Beside a dataset with a valid axis, it draws the other dataset with its values read as positions, not as the numbers you gave.
+
+**Example.** A bar chart with `labels: ["A", "B", "C", "D", "E"]`, one dataset of `[10, 20, 30, 40, 50]` and `options: { indexAxis: "Y" }` reads "The highest value, 50 at "E", is 67% above the average." Chart.js 4.5.1 throws `Cannot read properties of undefined (reading 'axis')`. With two datasets, one carrying `indexAxis: "x"` and the other `indexAxis: "z"`, the library reads "A bar chart for five categories. The "S" series shows the highest overall values." Chart.js 4.5.1 draws the second dataset's values of 5 to 45 as the positions 0 to 4.
+
+**Why it stays.** A value other than "x" or "y" is a mistake in the chart's own settings, and on its own the chart does not draw. A refusal needs a check on the value in every place Chart.js reads it. We have not added it.
+
+### A value scale set to `type: "category"` is described by its values, where Chart.js draws positions
+
+**What you see.** When the scale that carries the values (the vertical scale of a vertical bar or line chart) is set to the category type, Chart.js places each value at its position in the list, as 0, 1, 2 and so on. The bars or the line then follow those positions, not the values. The library describes the values.
+
+**Example.** A bar chart with `labels: ["A", "B", "C", "D", "E"]`, one dataset of `[10, 20, 30, 40, 50]` and `options: { scales: { y: { type: "category" } } }` reads "The highest value, 50 at "E", is 67% above the average." Chart.js 4.5.1 reads the five values as 0, 1, 2, 3 and 4.
+
+**Why it stays.** A category scale for the values is a mistake in the chart's own settings, and the chart shows it. A refusal needs a check on the type of the value scale for every bar and line chart. We have not added it.
+
+### A reversed index scale is described in the order of the data
+
+**What you see.** When you set `reverse: true` on the index scale of a bar or line chart, Chart.js draws the categories in the other direction, and the words follow the order of the data, which is true of the data.
+
+**Example.** A line chart with `labels: ["A", "B", "C", "D", "E"]`, one dataset of `[10, 20, 30, 40, 50]` and `options: { scales: { x: { reverse: true } } }` reads "A line chart showing "S" over five categories. The "S" series shows a consistently increasing trend, ranging from 10 to 50." The detailed text says "from "A" to "E"". Chart.js 4.5.1 draws A at the right-hand end and E at the left-hand end.
+
+**Why it stays.** Nothing the description says is untrue. Saying which way the chart runs needs a check on `reverse` for every scale. We have not added it.
 
 ### An average printed as an end of the range
 
