@@ -31,9 +31,12 @@ test("narrationNumber speaks a fraction above 9 as digits", () => {
   assert.equal(narrationNumber(9.5), "9.5");
 });
 
-test("narrationNumber returns undefined for a fraction between 0 and 9", () => {
-  assert.equal(narrationNumber(2.5), undefined);
-  assert.equal(narrationNumber(0.5), undefined);
+test("narrationNumber reads a fraction between 0 and 9 as its digits, never in exponent form", () => {
+  assert.equal(narrationNumber(2.5), "2.5");
+  assert.equal(narrationNumber(0.5), "0.5");
+  assert.equal(narrationNumber(1.5), "1.5");
+  assert.equal(narrationNumber(8.999), "8.999");
+  assert.equal(narrationNumber(1e-7), "0.0000001");
 });
 
 test("narrationNumber reads a numeric string as its number", () => {
