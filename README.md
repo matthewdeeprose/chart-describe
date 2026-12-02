@@ -358,6 +358,7 @@ These descriptions were reviewed against the drawn picture, type by type, until 
 - Where several items tie for "most" or "longest", the description names them all, however many there are.
 - When a drawn diagram's describer fails, the fallback message suggests `accTitle` and `accDescr`. On block and venn diagrams these are parse errors, and on kanban, ishikawa and mindmap diagrams Mermaid draws them as nodes or columns. Rare: only a diagram that draws but whose describer fails reaches this message.
 - An `accTitle:` line replaces the short description on every type that accepts it. On kanban, ishikawa and mindmap diagrams, Mermaid also draws that line as a column or a node, so the detailed description counts it as one.
+- The standalone page was tested without the toolkit's five private files (theme, controls, full screen, view controls and diagram export). In that test, the core's six calls into those files are guarded and do nothing, and the description panel's copy and download buttons were not run.
 
 ### Flowchart
 
