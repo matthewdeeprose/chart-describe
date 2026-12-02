@@ -1,0 +1,21 @@
+{
+  "note": "Item 194 build 1, GA-1 (rulings GR1, GR4, GR5). A 47-hour task is delivered ending at 23:00 on 6 January, the case closest to a whole 48 hours, and was narrated as running on 5 January only. The end day is the delivered end's own day, 6 January, with clock times on both ends.",
+  "labels": ["C"],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with one task, running from 5 January 2026 to 6 January 2026.",
+  "shortHTML": "A Gantt chart with one task, running from 5 January 2026 to 6 January 2026.",
+  "expectedSubstrings": [
+    "<li>\"C\" runs from 00:00 on 5 January 2026 to 23:00 on 6 January 2026, lasting 47 hours.</li>",
+    "<td>5 January 2026, 00:00</td><td>6 January 2026, 23:00</td>"
+  ],
+  "forbiddenSubstrings": [
+    "\"C\" runs on 5 January 2026, lasting 47 hours.",
+    "<td>5 January 2026</td><td>5 January 2026</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 715,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

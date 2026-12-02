@@ -1,0 +1,25 @@
+{
+  "note": "CLOSES THE THIRTEEN-TYPE SWEEP'S UNAUTHORED GAP — AS A GATE, 30 August 2026. The sweep of 27 August 2026 gave eight of its 26 diagrams an accTitle and recorded plainly (docs/mermaid-thirteen-type-capture-2026-08-27.md section 3.2) that 'Git graph was deliberately left without an accTitle, so its override path is not exercised here. That is a gap in this sweep, stated rather than glossed.' The session of 29 August measured the path and found it CORRECT, which closed the gap as EVIDENCE but not as a gate, because no assertion key could reach the core production path. The design seat's ruling of 29 August added `coreShort` and `coreDetailed` to run.mjs, and this fixture upgrades that evidence-only closure to a gated one. Git graph is the SECOND type to gate X3 and the pair matters: the override is a REGEX OVER THE RAW SOURCE in mermaid-accessibility-utils.js, applied in the core after the generator block, so it reaches every type identically — gating two structurally unrelated types is what makes it a claim about the mechanism rather than about a module. The generator halves keep narrating the graph, accTitle and accDescr both absent from them; `coreShort` pins the accTitle and `coreDetailed` the accDescr. The accTitle string 'Release branch history' is deliberately NOT in `labels`: the completeness clause compares against the GENERATOR's detailed text, where it must never appear. NO forbiddenSubstrings, for the reason given in the sibling gantt fixture — the whole-fragment needle subsumes them and none could be proved to bite in scope.",
+  "labels": [
+    "main",
+    "release",
+    "initial",
+    "prepare"
+  ],
+  "detectedType": "gitGraph",
+  "short": "A git graph with 3 commits on 2 branches.",
+  "shortHTML": "A git graph with 3 commits on 2 branches.",
+  "coreShort": "Release branch history",
+  "coreDetailed": "Two commits on main, a release branch, and a merge back.",
+  "expectedSubstrings": [
+    "<section class=\"mermaid-section\">\n<h4 class=\"mermaid-details-heading\">Overview</h4>\n<p>This git graph shows 3 commits on 2 branches. The branches are main and release.</p>\n<h4 class=\"mermaid-details-heading\">History</h4>\n<ol class=\"git-history\">\n<li>Commit \"initial\" on main.</li>\n<li>Commit \"prepare\" on release.</li>\n<li>Merge of release into main.</li>\n</ol>\n</section>",
+    "<p>This git graph shows 3 commits on 2 branches. The branches are main and release.</p>",
+    "<li>Merge of release into main.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 372,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

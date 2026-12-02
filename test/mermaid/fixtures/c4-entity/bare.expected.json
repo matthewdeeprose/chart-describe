@@ -1,0 +1,28 @@
+{
+  "note": "Register item 82, entity slice, enactment 2 (6 October 2026). Ruling (Matthew, 6 October 2026): where the picture prints an entity code for a character the author typed plainly (a bare `<` `>` `&`), the words read the author's character, and the canvas behaviour is an upstream watch. THE CARVE-OUT'S BARE HALF IS NOT REACHED ON THE C4 ELEMENT: the canvas prints a bare character as the character. Canvas read on 11.17.2 for this file: `Tom & Jerry`, `Compares a < b and c > d.`, `Fish & Chips`, `[Container: C < D]`, `Holds e & f.`. (The title position is different, and is enactment 3's: there a bare `&` prints as `&amp;`.) The words read the characters, escaped once. A bare `>` after a space is dropped by the canvas in the technology frame (`C > D` draws `C D`), an upstream quirk observed and not isolated; this file keeps it out by using `<` there. The forbidden `Tom &amp;amp; Jerry` and `a &amp;lt; b` are the title canvas's entity-code reading applied to an element, which would double-escape what the picture prints plainly.",
+  "labels": [
+    "Tom & Jerry",
+    "Fish & Chips",
+    "C < D",
+    "Holds e & f"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 container diagram titled \"Bare characters\" with two elements and one relationship.",
+  "shortHTML": "A C4 container diagram titled &quot;Bare characters&quot; with two elements and one relationship.",
+  "coreShort": "A C4 container diagram titled \"Bare characters\" with two elements and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 container diagram titled \"Bare characters\" with two elements and one relationship.</p>\n<p>The elements are one person and one container.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Tom &amp; Jerry\", a person: Compares a &lt; b and c &gt; d.</li>\n<li>\"Fish &amp; Chips\", a container using \"C &lt; D\": Holds e &amp; f.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Tom &amp; Jerry\", \"Uses\", \"Fish &amp; Chips\", using \"HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>\"Tom &amp; Jerry\", a person: Compares a &lt; b and c &gt; d.</li>",
+    "<li>\"Fish &amp; Chips\", a container using \"C &lt; D\": Holds e &amp; f.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Tom &amp;amp; Jerry",
+    "a &amp;lt; b"
+  ],
+  "fingerprint": {
+    "detailedChars": 446,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

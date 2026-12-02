@@ -1,0 +1,30 @@
+{
+  "note": "Register item 82, markup slice, enactment 3 (5 October 2026), kanban surface: the ticket TEXT is read as plain and the ticket ADDRESS is not. `ticketUrl` is the address the canvas links to, verbatim (rule K15 and KS8), and the canvas builds its anchor href from the RAW ticket with any tags in it (measured 5 October 2026, six cards under frontmatter and directive bases: the delivered ticketUrl equalled the anchor's xlink:href in 12 of 12). So a ticket written `T<b>1</b>` reads `ticket \"T1\"` inside a link to `https://tracker.example/browse/T<b>1</b>`, escaped once in the href as `T&lt;b&gt;1&lt;/b&gt;`; the author-escaped `T&lt;b&gt;2&lt;/b&gt;` reads as the characters and its href carries the entity text, escaped once more (`&amp;lt;`); `**T4**` reads `T4` while the address keeps its asterisks. The bite that matters is the one that strips the tags from the address build: it reddens this file alone. A mismatch between link text and link address is deliberate and is the canvas's own. The kanban short tier is count-only (rule K1) and carries no author label, so contract clause C2 is not reached.",
+  "labels": [
+    "Todo",
+    "Typed ticket",
+    "Escaped ticket",
+    "Plain ticket",
+    "Emphasis ticket"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and four cards.",
+  "shortHTML": "A Kanban board with one column and four cards.",
+  "fingerprint": {
+    "detailedChars": 612,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"Typed ticket\", <a href=\"https://tracker.example/browse/T&lt;b&gt;1&lt;/b&gt;\">ticket \"T1\"</a>.</li>",
+    "<li>\"Escaped ticket\", <a href=\"https://tracker.example/browse/T&amp;lt;b&amp;gt;2&amp;lt;/b&amp;gt;\">ticket \"T&lt;b&gt;2&lt;/b&gt;\"</a>.</li>",
+    "<li>\"Plain ticket\", <a href=\"https://tracker.example/browse/T3\">ticket \"T3\"</a>.</li>",
+    "<li>\"Emphasis ticket\", <a href=\"https://tracker.example/browse/**T4**\">ticket \"T4\"</a>.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "browse/T1\"",
+    "ticket \"T&lt;b&gt;1",
+    "ticket \"**T4**\""
+  ]
+}

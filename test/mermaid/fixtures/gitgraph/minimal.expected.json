@@ -1,0 +1,13 @@
+{
+  "note": "The floor case (stage 2): two unnamed commits on main. Pins the unnamed-commit wording ('A commit on main.') and that auto-generated ids — random per parse, git stage 0 G1 — are never spoken. Matched byte for byte against the authored acceptance target.",
+  "labels": ["main"],
+  "detectedType": "gitGraph",
+  "short": "A git graph with 2 commits on 1 branch.",
+  "shortHTML": "A git graph with 2 commits on 1 branch.",
+  "fingerprint": {
+    "detailedChars": 279,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "GOLD EXEMPLAR 3 of 6 — the metadata matrix: one column, each K7 key alone, all FOUR drawn priorities, and two values the canvas does not draw. SOURCE AND EVERY EXPECTED TIER EXTRACTED from the FROZEN gold document and confirmed against the capture byte for byte. WHAT IT PINS THAT NO OTHER KANBAN FIXTURE DOES: K4's C-of-one form (`The column is …`), K5's first sentence with all four families non-zero, and — the part rulings KR9 and KR10 moved latest — K5's SECOND sentence CARRYING THE WORD `more`, because P is not zero here. `kanban/undrawn-only` pins the other arm of that same word and the two redden under DISJOINT inversions, which is the only way to show the branch is a branch. The two forbidden needles are K8's NEVER RE-CASED clause: the author wrote `Default` and `Urgent` and the words must quote them as written, because the canvas destroys the difference between a documented value and a typo and the description must not imply one.",
+  "labels": [
+    "Work",
+    "Assigned only",
+    "Ticket only",
+    "All three",
+    "High card",
+    "Low card",
+    "Very low card",
+    "Default card",
+    "Unknown value card"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and eight cards.",
+  "shortHTML": "A Kanban board with one column and eight cards.",
+  "expectedSubstrings": [
+    "<p>The column is \"Work\" with eight cards.</p>",
+    "<p>Four cards carry a priority: one very high, one high, one low and one very low.</p>",
+    "<p>Two more cards have a priority in the code that the picture does not draw.</p>",
+    "<li>\"Very low card\", very low priority.</li>",
+    "<li>\"Default card\", priority \"Default\" (written in the code, not drawn in the picture).</li>",
+    "<li>\"Unknown value card\", priority \"Urgent\" (written in the code, not drawn in the picture).</li>"
+  ],
+  "forbiddenSubstrings": [
+    "priority \"default\"",
+    "priority \"urgent\""
+  ],
+  "fingerprint": {
+    "detailedChars": 830,
+    "headings": 2,
+    "listItems": 9,
+    "tables": 0
+  }
+}

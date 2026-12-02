@@ -1,0 +1,28 @@
+{
+  "note": "Item 65, case B: two periods whose labels carry no chronology at all. This is the capture's R2 shape, and Mermaid accepts any string as a period label, so it is ordinary input rather than abuse. The closing section must claim SEQUENCE rather than time order — heading 'Period Sequence', and a sentence that says the periods are presented in the order listed. The three forbidden entries are all reddened by one bite, disabling the date-like predicate so this diagram takes the chronological branch again; they are separate entries rather than one because the heading, the chronology verb and the develop-over-time clause are three distinct claims and a future partial repair could leave any one of them standing. Note the labels are unquoted and escaped once, which is exactly how the chronological branch has always treated them — the fix changed the frame, not the treatment of author text.",
+  "labels": [
+    "Programme phases",
+    "Phase one",
+    "Phase two",
+    "Discovery",
+    "Build"
+  ],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Programme phases\" spanning from Phase one to Phase two with 2 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Programme phases</span>\" spanning from <span class=\"timeline-start\">Phase one</span> to <span class=\"timeline-end\">Phase two</span> with <span class=\"timeline-events\">2</span> events.",
+  "expectedSubstrings": [
+    "<h4 class=\"timeline-section-heading\">Period Sequence</h4>",
+    "<p>The timeline presents 2 periods in the order listed, from Phase one to Phase two.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Chronological Progression",
+    "progresses chronologically",
+    "displaying how events develop over time"
+  ],
+  "fingerprint": {
+    "detailedChars": 1414,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

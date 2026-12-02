@@ -1,0 +1,19 @@
+{
+  "note": "ITEM 135 FIX 1. F3. Two accTitle: lines and two accDescr: lines: Mermaid draws the LAST of each as the svg's title and desc (measured on every type that draws the directive), so the author's override on the production path is the LAST line too: the words follow the picture.",
+  "labels": [
+    "Alice",
+    "Bob",
+    "Hello"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with one message between \"Alice\" and \"Bob\".",
+  "shortHTML": "A sequence diagram with one message between &quot;Alice&quot; and &quot;Bob&quot;.",
+  "coreShort": "Second title",
+  "coreDetailed": "Second description",
+  "fingerprint": {
+    "detailedChars": 227,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "Escaping-adoption fixture for the mindmap module. The root concept carries an ampersand and a LEAF carries HTML tag characters. REPOINTED 5 October 2026 (register item 82, markup slice, enactment 4): the leaf's `<b>bold</b>` is formatting the picture DRAWS, so it is read as the plain text it formats, `bold`, and the old escaped-tag expectations became the forbidden strings below; the labels array carries the plain reading. The tag-bearing label is deliberately a leaf rather than a main branch: mindmap's PLAIN short tier names the root concept and the MAIN BRANCHES, so demoting the tag one level keeps it out of the short and contract clause C2 (short-no-html) green. The third expectedSubstring pins the deepest-path insight, a site the A1 census missed; its arrow separators are furniture that must stay unescaped, and the node names either side of them are escaped per item BEFORE the join. Item 64 (28 August 2026) moved this fixture's detailedChars by -111: its only non-default shape is the root's own ((...)), so it is a case-C diagram and the Visual Representation section no longer carries a shape sentence at all. The markup rule moved it by a further -38: the escaped `<b>` and `</b>` (19 characters at each of two sites, the node text and the deepest path) are gone. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2378 to 2377. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Tom & Jerry",
+    "Plain branch",
+    "bold",
+    "Second branch",
+    "Leaf two"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Tom & Jerry\" containing 5 concepts organised into 3 levels. The main branches are: Plain branch, Second branch.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Tom &amp; Jerry</span>\" containing <span class=\"diagram-node-count\">5</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Plain branch</span>, <span class=\"diagram-branch-name\">Second branch</span></span>.",
+  "expectedSubstrings": [
+    "<span class=\"mindmap-root-concept\">Tom &amp; Jerry</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">bold</span>",
+    "Tom &amp; Jerry → Plain branch → bold"
+  ],
+  "forbiddenSubstrings": ["<b>", "&lt;b&gt;"],
+  "fingerprint": {
+    "detailedChars": 2377,
+    "headings": 4,
+    "listItems": 10,
+    "tables": 0
+  }
+}

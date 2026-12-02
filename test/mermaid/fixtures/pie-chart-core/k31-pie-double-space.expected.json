@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source k31-pie-double-space in the CD-31m message of 11 November 2026). BEHAVIOUR: the repeat key: two pie names that differ only in the number of spaces between words are a repeat, so each carries its declaration position. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A pie chart showing the distribution of three categories. North End (segment 1) is the largest segment at 50.0%, representing exactly half of the total. || This pie chart shows the distribution of categories.The chart shows three categories:North End (segment 1)North End (segment 2)Other\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. The label [\"North  End\"] is not in \"labels\" because the completeness clause reads white-space-collapsed text (or, for a mark that draws nothing, the library now says 'unlabelled'). Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "North End",
+    "Other"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. North End (segment 1) is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. North End (segment 1) is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">North End (segment 1)</span> is the largest segment at <span class=\"diagram-percentage\">50.0%</span>, representing <span class=\"diagram-proportion\">exactly half</span> of the total.</strong></li>",
+    "<li class=\"diagram-insight diagram-insight-largest\">Largest segment: <span class=\"diagram-segment\">North End (segment 1)</span> (<span class=\"diagram-value\">30</span>, <span class=\"diagram-percentage\">50.0%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">North End</span> is the largest segment at <span class=\"diagram-percentage\">50.0%</span>, representing <span class=\"diagram-proportion\">exactly half</span> of the total.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2167,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

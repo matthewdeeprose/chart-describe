@@ -1,0 +1,27 @@
+{
+  "note": "ITEM 130 SESSION 7, WF1 (sweep 6 F1). The author override in mermaid-accessibility-utils.js read an empty directive line with a gap that ran across the newline, so the NEXT source line became the aria-label (accTitle) or the detailed panel (accDescr). The gap is now spaces and tabs only and a value that trims to nothing is no override: the generated tier stands. coreShort and coreDetailed pin the GENERATED tiers. An empty accTitle: line, then a participant line, on sequence. As on flowchart, Mermaid's lexer takes that next line as its accessibility title, so the participant is not drawn; the label pinned is the one still drawn.",
+  "labels": [
+    "Service"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between \"Service\" and \"M\".",
+  "shortHTML": "A sequence diagram with two messages between &quot;Service&quot; and &quot;M&quot;.",
+  "coreShort": "A sequence diagram with two messages between \"Service\" and \"M\".",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This sequence diagram shows two messages between two participants.</p>\n<h4>Participants</h4>\n<ul>\n<li>\"Service\".</li>\n<li>\"M\".</li>\n</ul>\n<h4>Messages</h4>\n<ol>\n<li>\"M\" sends \"Ask for a reset link\" to \"Service\".</li>\n<li>\"Service\" replies to \"M\" with \"Send the link\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows two messages between two participants.</p>",
+    "<li>\"Service\".</li>",
+    "<li>\"M\".</li>",
+    "<li>\"M\" sends \"Ask for a reset link\" to \"Service\".</li>",
+    "<li>\"Service\" replies to \"M\" with \"Send the link\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "participant M as Member"
+  ],
+  "fingerprint": {
+    "detailedChars": 299,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

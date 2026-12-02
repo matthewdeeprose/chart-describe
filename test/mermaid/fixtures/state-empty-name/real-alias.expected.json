@@ -1,0 +1,17 @@
+{
+  "note": "Empty-name fix, W-P2 (control), 7 November 2026. `state \"Zed\" as z` is the form Mermaid DOES hold (db: z, root_start, s2, s3) and draws (4 nodes against 3 without the line). The M2 fix must not touch it: 3 states, and the state list names it by its display name Zed. Needles verbatim from capture.mjs output; the short was authored at creation.",
+  "labels": ["Zed", "s2", "s3"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the s2 state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1923,
+    "headings": 2,
+    "listItems": 1,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<dt><span class=\"diagram-state\">Zed</span></dt>"
+  ],
+  "forbiddenSubstrings": []
+}

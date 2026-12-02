@@ -1,0 +1,21 @@
+{
+  "note": "Item 11 ledger entry 12 (docs/mermaid-entry12-fix-2026-08-15.md). The TWO-STATE branch of identifyCycles with ONE cycle labelled and one not — the mixed pair, which is the case that decides whether the branch can speak a label at all without manufacturing one for the other state. The Review cycle reaches arm (b) of cycleLabelPhrase (a label already opening with a condition word is spoken as-is, first character lowered), and the Approved cycle reaches arm (a) (no label, so no clause) — so this fixture pins that an unlabelled half stays bare inside a sentence whose other half speaks. Before the fix this read \"Both the Review and Approved states can return to the initial state, creating cycles that allow the process to restart\" — measured on this source before the edit. NO forbiddenSubstrings are authored, deliberately: the expectedSubstring is a per-state sentence shape the old code structurally cannot produce, so the expectation is its own bite, and this absence is recorded so it is not read as an omission. The substring runs the whole sentence rather than naming the label alone, both because the join either side of the label is what this branch decides and because the SECOND half — \"and the Approved state can return to the initial state,\" with nothing between the state and the comma — is the actual assertion that arm (a) added no filler. \"Submit\" and \"Approve\" are deliberately absent from labels: each reaches the output only lower-cased (\"after submit\", \"after approve\"), and \"Approve\" would additionally match inside the state name \"Approved\", passing the completeness clause without the label ever appearing. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": [
+    "Draft",
+    "Review",
+    "Approved",
+    "when changes are requested"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the Draft state and ending at the Approved state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "The <span class=\"diagram-state\">Review</span> state can return to the initial state <span class=\"diagram-label\">when changes are requested</span>, and the <span class=\"diagram-state\">Approved</span> state can return to the initial state, creating cycles that allow the process to restart."
+  ],
+  "fingerprint": {
+    "detailedChars": 3508,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

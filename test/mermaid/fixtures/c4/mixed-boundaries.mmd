@@ -1,0 +1,11 @@
+C4Deployment
+    title Mixed Containment
+    System_Boundary(sb, "A System Boundary") {
+        Deployment_Node(nib, "Node Inside A Boundary", "Ubuntu 16.04 LTS") {
+            Container(one, "First Application", "Java and Spring MVC", "Runs inside a node inside a boundary.")
+        }
+    }
+    System_Boundary(other, "Another System Boundary") {
+        Container(two, "Second Application", "C# and ASP.NET", "Runs inside a boundary with no node.")
+    }
+    Rel(one, two, "Calls", "HTTPS")

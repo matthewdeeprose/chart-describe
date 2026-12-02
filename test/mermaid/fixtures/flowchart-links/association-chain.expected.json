@@ -1,0 +1,24 @@
+{
+  "note": "Item 187 round A, FA5 (CD-43a FC-6a), 21 November 2026. Three steps joined by open links (no arrowheads, so no direction): the only start is also the only end, so the short read 'from \"First\" to \"First\"' and the overview 'its main path ends at \"First\"'. Both clauses are dropped; the overview keeps 'It begins at \"First\".' and the thread sentence carries the rest. The wording for a plain chain of threads is a separate ruling (FC-6b, round B) and is not changed here. Authored from the captured output.",
+  "labels": [
+    "First",
+    "Second",
+    "Third"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps, with two linked follow-on threads.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps, with two linked follow-on threads.",
+  "expectedSubstrings": [
+    "through 3 steps. It begins at \"First\". An open link joins step one to a one-step thread"
+  ],
+  "forbiddenSubstrings": [
+    "to \"First\"",
+    "ends at \"First\""
+  ],
+  "fingerprint": {
+    "detailedChars": 793,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

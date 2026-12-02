@@ -1,0 +1,29 @@
+{
+  "note": "Register item 112, enact 1, iteration 5 (kanban, 23 October 2026): a label is cut at a lone < before a letter, keeping the text before it, as the canvas draws `a` for `a<b`. At the column and card labels (group P) Mermaid's database step makes the same cut before the adapter sees the string, so there this fixture pins the delivered reading; at the TICKET text and `assigned` (group Q) the raw `Tx<d trailing` and `Sam<e trailing words` reach the adapter and the cut is the adapter's, so contentTags forced false reddens the ticket and assigned line alone. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Check first",
+    "Plain card",
+    "Then second"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and two cards.",
+  "shortHTML": "A Kanban board with one column and two cards.",
+  "expectedSubstrings": [
+    "<p>The column is \"Check first\" with two cards.</p>",
+    "<li>\"Plain card\", ticket \"Tx\", assigned to \"Sam\".</li>",
+    "<li>\"Then second\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "first&lt;b",
+    "second&lt;c",
+    "Tx&lt;d",
+    "Sam&lt;e",
+    "trailing"
+  ],
+  "fingerprint": {
+    "detailedChars": 276,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

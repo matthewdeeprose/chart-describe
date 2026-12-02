@@ -1,0 +1,24 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR22 on RO-4, witness p14b taken verbatim (sweep F5). The renderer's graticule loop draws the CEILING of ticks: three rings at 2.5 (sweep), and re-measured this session on the canvas at 1.5 (two rings) and 0.5 (one ring) in both grid modes, with 2.5 and 2 as controls, before this was built. WHAT IT PINS: RD5 narrating the ring count drawn, in words. Disjoint from ticks-zero: removing the ceiling reddens this fixture alone. The forbidden needle is the pre-RR22 reading, the delivered digits.",
+  "labels": [
+    "Attack",
+    "Defence",
+    "Speed",
+    "Team A"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<p>The grid has three circular rings, and a legend names the series.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "2.5 circular rings"
+  ],
+  "fingerprint": {
+    "detailedChars": 796,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

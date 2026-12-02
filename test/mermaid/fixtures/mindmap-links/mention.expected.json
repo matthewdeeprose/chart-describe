@@ -1,0 +1,35 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 4 (6 October 2026), mindmap surface. MENTION: a linked main branch that is also the parent of two nodes is named in the short tier, in the overview's main-topics list, in the structure list, in the branch-balance insight and in the deepest-path insight. The anchor is written once, at its tree item in Complete Mindmap Structure, the node's own place in the structure list; every other mention reads the text, and no short tier carries an anchor. Needles taken verbatim from capture.mjs --out output. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2549 to 2548. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. Nothing else in this output moved; both short tiers are unchanged. 28 November 2026 (item 189 build 2c, ruling MM9, CD-102b M7): the overview line for `Linked branch` moved from `(contains 2 sub-topics)` to `(contains 3 sub-topics)`, and the branch-balance insight from `containing the most sub-topics (4)` to `(3)`. The overview counted only the branch's direct children, so it ignored `Grandchild`; the insight counted the whole subtree including the branch itself. Both now count the concepts below the branch at every depth (Child one, Grandchild, Child two = 3). Nothing else in this output moved.",
+  "labels": [
+    "Links mention",
+    "Linked branch",
+    "Child one",
+    "Grandchild",
+    "Child two",
+    "Other branch"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Links mention\" containing 6 concepts organised into 4 levels. The main branches are: Linked branch, Other branch.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Links mention</span>\" containing <span class=\"diagram-node-count\">6</span> concepts organised into <span class=\"diagram-level-count\">4</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Linked branch</span>, <span class=\"diagram-branch-name\">Other branch</span></span>.",
+  "fingerprint": {
+    "detailedChars": 2548,
+    "headings": 4,
+    "listItems": 11,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<span class=\"mindmap-node-text mindmap-level-2\"><a href=\"https://example.org/b\">Linked branch</a></span>",
+    "<span class=\"mindmap-topic\">Linked branch</span> (contains 3 sub-topics)",
+    "with the \"Linked branch\" branch containing the most sub-topics (3).",
+    "Links mention → Linked branch → Child one → Grandchild"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;a",
+    "<span class=\"mindmap-topic\"><a ",
+    "<span class=\"diagram-branch-name\"><a ",
+    "<span class=\"mindmap-node-text mindmap-level-2\">Linked branch</span>",
+    "with the \"<a ",
+    "Links mention → <a ",
+    "The main branches are: <a "
+  ]
+}

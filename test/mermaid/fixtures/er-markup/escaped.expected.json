@@ -1,0 +1,37 @@
+{
+  "note": "Register item 82, markup slice, enactment 2 (5 October 2026), ER surface: a tag the picture PRINTS as characters is read as written, escaped once. The author wrote the characters with `&lt;b&gt;` (alias, comment and role) or Mermaid's own `#lt;i#gt;` (alias, comment and role). Both reach the adapter as something other than a typed tag (the raw string keeps them apart, measurement 3 section 6), so the markup rule leaves them alone and the module escapes the characters once: `Read &lt;b&gt;x&lt;/b&gt; carefully`. The forbidden strings are the STRIPPED readings, which only a rule applied after the decode would produce; the after-decode bite reddens this fixture and not er-markup/typed. The ER short tier is count-only and carries no author label (measurement 2 section 3(c)), so contract clause C2 is not reached. No bare double quote appears in an alias or a role (upstream #8054).",
+  "labels": [
+    "Read <b>x</b> carefully",
+    "Read <i>y</i> carefully",
+    "name",
+    "Read <em>n</em> carefully",
+    "Read <s>m</s> carefully",
+    "Read <u>z</u> carefully",
+    "Read <a>w</a> carefully"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 2 entities and 2 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1250,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Read &lt;b&gt;x&lt;/b&gt; carefully: one attribute.",
+    "Comment: Read &lt;em&gt;n&lt;/em&gt; carefully.</li>",
+    "<li>Read &lt;i&gt;y&lt;/i&gt; carefully: one attribute.",
+    "Comment: Read &lt;s&gt;m&lt;/s&gt; carefully.</li>",
+    "<li>The \"Read &lt;u&gt;z&lt;/u&gt; carefully\" relationship links",
+    "<li>The \"Read &lt;a&gt;w&lt;/a&gt; carefully\" relationship links"
+  ],
+  "forbiddenSubstrings": [
+    "Read x carefully",
+    "Read y carefully",
+    "Read z carefully",
+    "Read n carefully",
+    "Read m carefully",
+    "Read w carefully"
+  ]
+}

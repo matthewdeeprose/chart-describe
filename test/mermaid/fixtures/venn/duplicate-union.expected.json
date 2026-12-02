@@ -1,0 +1,28 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold EDGE 8 (VN8). A union declared twice is two intersection items, both with the later label, and an item on the pair is listed under both.",
+  "labels": [
+    "Second",
+    "Shared"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with two circles, two intersections and one item.",
+  "shortHTML": "A Venn diagram with two circles, two intersections and one item.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with two circles, two intersections and one item. The two circles are labelled \"A\" and \"B\".</p>",
+    "<li>\"A\". This circle contains no items.</li>",
+    "<li>\"B\". This circle contains no items.</li>",
+    "<li>\"A\" and \"B\", labelled \"Second\". This intersection includes one item, as follows.",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>two</dd>",
+    "<dt>Items</dt><dd>one</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"A\". This circle contains no items.</li>\n<li>\"B\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"A\" and \"B\", labelled \"Second\". This intersection includes one item, as follows.\n<ol>\n<li>\"Shared\".</li>\n</ol>\n</li>\n<li>\"A\" and \"B\", labelled \"Second\". This intersection includes one item, as follows.\n<ol>\n<li>\"Shared\".</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 713,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

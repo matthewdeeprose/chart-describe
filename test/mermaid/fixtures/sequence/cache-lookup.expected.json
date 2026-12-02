@@ -1,0 +1,24 @@
+{
+  "note": "REPOINTED 3 September 2026, item 70 step 5, at the gold-first rebuild of the sequence module. WHAT IT USED TO PIN, AND WHY THAT WAS WRONG: the old baseline pinned the sentence 'A sequence diagram showing a message exchange process illustrating the interaction between 2 participants. The diagram contains 4 messages with conditional branches.' Every clause of it is a defect the gold rules delete. 'message exchange process' is a FABRICATED flow name with no source in the diagram (rule S14); 'illustrating the interaction between' is inferred purpose (S14); '2 participants' and '4 messages' use digits where the house convention spells numbers to nine; and the detailed tier behind it carried eight headings and 5,600 characters of 'What is a sequence diagram' and happy-path prose that rule S3 removes. The fixture was ALSO one of the two that pinned the old module's ARROW DEGRADATION (grounding A4.5): the old module read arrows with its own regex over the diagram source and decided 'response' by whether the author had typed a space around the arrow, so 'S-->>U' and 'S -->> U' narrated differently and four of the ten arrow forms were degraded to two. The rebuilt module reads the LINETYPE integer off Mermaid's own db, so the ten forms are ten forms and spacing is invisible to it. WHAT IT PINS NOW: rule S1's untitled opener on both tiers (no title clause, and NO fallback title - the old module invented one); S1's up-to-four participant naming, quoted; S2's structure clause on the short and its 'It includes' sentence in the overview, with 'one alternative' singular; S3's three headings and nothing else; S5's bare participant lines; S7's type-0 'sends X to Y' and type-1 'replies to Y with X' verbs, and the self-message form 'to itself'; S8's attachment, with the alt opener attaching FORWARD to message two, the else FORWARD to message three, and the closer BACKWARD to message four; and S10's alt vocabulary at K of two. The expectedSubstrings are verbatim from a capture.mjs run against the rebuilt module, not predicted. shortHTML is escapeHtml(short) and pins the figcaption tier, which no other key reaches.",
+  "labels": [
+    "User",
+    "Server",
+    "Request"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with four messages between \"User\" and \"Server\", including one alternative.",
+  "shortHTML": "A sequence diagram with four messages between &quot;User&quot; and &quot;Server&quot;, including one alternative.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows four messages between two participants. It includes one alternative.</p>",
+    "<li>\"User\" sends \"Request\" to \"Server\".</li>",
+    "<li>Branch \"cached\" begins, the first of two alternatives. \"Server\" replies to \"User\" with \"Cached copy\".</li>",
+    "<li>Otherwise, branch \"miss\" begins. \"Server\" sends \"Compute\" to itself.</li>",
+    "<li>\"Server\" replies to \"User\" with \"Fresh copy\". The alternatives end.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 530,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

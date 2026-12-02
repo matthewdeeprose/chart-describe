@@ -1,0 +1,17 @@
+{
+  "note": "Item 189 build 2 (mindmap), 21 November 2026, ruling R3 of the design seat. Item 64, case B again, with a PLAIN root. The singular sentence 'The diagram uses the rounded shape to visually mark some concepts.' needs exactly one distinct non-default shape, carried below the root. marked-child.mmd used to reach it with a circle root that the module wrongly read as rounded; MM3 made that root a circle, so marked-child now gets the plural sentence and nothing reached the singular branch (the only fixture that did was repointed). This fixture restores that pin with a default-shaped root (Assessment), one rounded child and one plain child, built from marked-child by removing the root's `((` and `))`. It adds a pin and changes no wording. Needles and both shorts taken verbatim from capture.mjs output; the fingerprint is the gate's reported value.",
+  "labels": ["Assessment", "Formative", "Summative"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Assessment\" containing 3 concepts organised into 2 levels. The main branches are: Formative, Summative.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Assessment</span>\" containing <span class=\"diagram-node-count\">3</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Formative</span>, <span class=\"diagram-branch-name\">Summative</span></span>.",
+  "expectedSubstrings": [
+    "<p>The diagram uses the rounded shape to visually mark some concepts.</p>"
+  ],
+  "forbiddenSubstrings": ["The diagram uses different shapes"],
+  "fingerprint": {
+    "detailedChars": 2074,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  }
+}

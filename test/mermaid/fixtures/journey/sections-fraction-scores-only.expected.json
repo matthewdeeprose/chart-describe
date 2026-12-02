@@ -1,0 +1,24 @@
+{
+  "note": "1 December 2026 (journey round 3, CD-102ab JB34 and JB35). Here two bands whose tasks are scored 3/5 and 4/5 (a score the words do not read, JB34) are two drawn bands, so the words say two sections and no tasks, where the old words said no sections at all. The old fragment is the forbidden needle where the words changed. The short, shortHTML and coreShort below are the journey module's own output on a clean copy after the change. Measured in docs/mermaid-journey-round3-2026-12-01.md.",
+  "labels": [
+    "Plan",
+    "Polish"
+  ],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram showing 0 tasks across 2 sections.",
+  "shortHTML": "A user journey diagram showing <span class=\"diagram-count\">0</span> tasks across <span class=\"diagram-count\">2</span> sections<span class=\"diagram-scores\"></span>.",
+  "coreShort": "A user journey diagram showing 0 tasks across 2 sections.",
+  "expectedSubstrings": [
+    "organised into <span class=\"diagram-count\">2</span> sections",
+    "<h5 class=\"journey-section-name\">Section 2: Polish</h5>"
+  ],
+  "forbiddenSubstrings": [
+    "organised into <span class=\"diagram-count\">0</span> sections"
+  ],
+  "fingerprint": {
+    "detailedChars": 1120,
+    "headings": 6,
+    "listItems": 0,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source p-invisible-repeat-180b in the message of 9 November 2026). BEHAVIOUR: a name that repeats its neighbour only by a trailing U+180B is a repeat: each carries its declaration position and the name is narrated as written. The chart seat quoted (a labelled expectation, matched by the capture): \"Smallest segment: North\u180b (segment 2) (20, 20.0%)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md).",
+  "labels": [
+    "South",
+    "North"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. South is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. South is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-segment\">North (segment 1)</span></li>",
+    "Smallest segment: <span class=\"diagram-segment\">North\u180b (segment 2)</span> (<span class=\"diagram-value\">20</span>, <span class=\"diagram-percentage\">20.0%</span>)"
+  ],
+  "forbiddenSubstrings": [
+    "<li><span class=\"diagram-segment\">North</span></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2133,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

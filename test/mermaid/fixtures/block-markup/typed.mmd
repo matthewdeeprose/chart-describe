@@ -1,0 +1,7 @@
+block-beta
+    columns 3
+    a["<b>Bold</b> and <i>italic</i> with <u>under</u> and <s>struck</s>"] b["<span style='color:red'>Red</span> then <code>mono</code> then <mark>marked</mark>"] c["A <a href='https://example.org'>link</a> and <img src='x' alt='a picture'> and <img src='x'> done"]
+    d["**Strong** and _slanted_ and `tick` and a*b*c"] e["<strong>Strong</strong> and <em>Emphasis</em>"] f["<b><i>Nested</i></b> and <b>unclosed"]
+    a -- "<b>Bold</b> and <i>slanted</i>" --> b
+    b -- "A <a href='https://example.org'>link</a> and <img src='x' alt='a picture'> done" --> c
+    d -- "**Strong** and `tick` and <span style='color:red'>red</span>" --> e

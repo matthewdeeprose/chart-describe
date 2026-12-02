@@ -1,0 +1,18 @@
+{
+  "note": "Pie fix session (29 October 2026), PQ3: a slice of 4 in 10000 is 0.04 percent, which toFixed(1) printed as 0.0%, saying a non-zero value is zero. It now reads \"less than 0.1%\" in the Smallest segment line and the Complete Data Points. Record only (PS4, item 108): Mermaid does not DRAW a slice this small, so the picture shows two slices while the legend and these words still list the third. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes. 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); the detailed text no longer carries the average segment size sentence or the Distribution Pattern section, so detailedChars went 2357 to 2143 and headings 4 to 3; the new forbidden needles \"The average segment size is\" and \"Distribution Pattern\" keep the old text out.",
+  "labels": ["Tiny share", "Big", "Medium", "Sliver"],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Tiny share\" showing the distribution of three categories. Big is the largest segment at 60.0%, representing over half of the total.",
+  "shortHTML": "A pie chart titled &quot;Tiny share&quot; showing the distribution of three categories. Big is the largest segment at 60.0%, representing over half of the total.",
+  "expectedSubstrings": [
+    "Smallest segment: <span class=\"diagram-segment\">Sliver</span> (<span class=\"diagram-value\">4</span>, <span class=\"diagram-percentage\">less than 0.1%</span>)</li>",
+    "<span class=\"diagram-segment\">Sliver</span>: <span class=\"diagram-value\">4</span> (<span class=\"diagram-percentage\">less than 0.1%</span>)</li>"
+  ],
+  "forbiddenSubstrings": ["<span class=\"diagram-percentage\">0.0%</span>", "The average segment size is", "Distribution Pattern"],
+  "fingerprint": {
+    "detailedChars": 2143,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

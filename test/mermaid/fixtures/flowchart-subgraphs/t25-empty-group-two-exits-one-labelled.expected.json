@@ -1,0 +1,25 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD1 (H1), CD-102t source t25. An empty group with one labelled and one unlabelled exit read \"From the group \"Empty\": If ok, go to step three, \"Beta\". Go to step four, \"Gamma\".\" with no split lead; it now reads \"From the group \"Empty\", the flow splits two ways.\" followed by the same two ways as sentences (a group exit is one appended string, so there is no nested list). Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Start",
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Start\" or \"Empty\" to one of three outcomes.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Start\" or \"Empty\" to one of three outcomes.",
+  "expectedSubstrings": [
+    "From the group \"Empty\", the flow splits two ways. If ok, go to step three, \"Beta\". Go to step four, \"Gamma\"."
+  ],
+  "forbiddenSubstrings": [
+    "From the group \"Empty\": If ok"
+  ],
+  "fingerprint": {
+    "detailedChars": 1085,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

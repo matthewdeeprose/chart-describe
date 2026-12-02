@@ -1,0 +1,18 @@
+{
+  "note": "ITEM 135 FIX 1. F4. An accTitle: and an accDescr: whose value is only a format character (and a word joiner) draw nothing, so they are ABSENT: the production path reads the generator's own short and detailed, never an override that would leave the diagram with no spoken name (the item 131 rule for an empty line, extended to the format-character class). 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes.",
+  "labels": [
+    "Cats",
+    "Dogs"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of two categories. Cats is the largest segment at 60.0%, representing over half of the total.",
+  "shortHTML": "A pie chart showing the distribution of two categories. Cats is the largest segment at 60.0%, representing over half of the total.",
+  "coreShort": "A pie chart showing the distribution of two categories. Cats is the largest segment at 60.0%, representing over half of the total.",
+  "coreDetailed": "<section class=\"mermaid-section chart-construction\">\n          <h4 class=\"mermaid-details-heading\">Chart Construction</h4>\n          <p>This pie chart shows the distribution of categories.</p><p>The chart shows <span class=\"diagram-count\">two</span> categories:</p><ul class=\"diagram-segment-list\"><li><span class=\"diagram-segment\">Cats</span></li><li><span class=\"diagram-segment\">Dogs</span></li></ul></section><section class=\"mermaid-section chart-insights\">\n          <h4 class=\"mermaid-details-heading\">Key Insights</h4><ul class=\"diagram-insights-list\"><li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">Cats</span> is the largest segment at <span class=\"diagram-percentage\">60.0%</span>, representing <span class=\"diagram-proportion\">over half</span> of the total.</strong></li><li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">5</span></li><li class=\"diagram-insight diagram-insight-largest\">Largest segment: <span class=\"diagram-segment\">Cats</span> (<span class=\"diagram-value\">3</span>, <span class=\"diagram-percentage\">60.0%</span>)</li><li class=\"diagram-insight diagram-insight-smallest\">Smallest segment: <span class=\"diagram-segment\">Dogs</span> (<span class=\"diagram-value\">2</span>, <span class=\"diagram-percentage\">40.0%</span>)</li></ul></section><section class=\"mermaid-section chart-data\">\n          <h4 class=\"mermaid-details-heading\">Complete Data Points</h4>\n          <ul class=\"diagram-data-list\"><li class=\"diagram-data-item\"><span class=\"diagram-segment\">Cats</span>: <span class=\"diagram-value\">3</span> (<span class=\"diagram-percentage\">60.0%</span>)</li><li class=\"diagram-data-item\"><span class=\"diagram-segment\">Dogs</span>: <span class=\"diagram-value\">2</span> (<span class=\"diagram-percentage\">40.0%</span>)</li></ul></section>",
+  "fingerprint": {
+    "detailedChars": 1837,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

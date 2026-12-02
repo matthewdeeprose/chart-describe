@@ -1,0 +1,31 @@
+{
+  "note": "ITEM 125 SESSION 5. New. IR7: the same two causes appear under two categories, in opposite order; each is read where it stands, with no qualifier, and nothing is merged.",
+  "labels": [
+    "Repeat offenders",
+    "Late supplier",
+    "Rework"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Repeat offenders\" with two categories and four causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Repeat offenders&quot; with two categories and four causes.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Repeat offenders\" at the head of the fish. It has two categories and four causes, up to one level deep.</p>",
+    "<li>Category \"People\". This category has two causes, as follows.",
+    "<li>Cause \"Late supplier\".</li>",
+    "<li>Cause \"Rework\".</li>",
+    "<li>Category \"Process\". This category has two causes, as follows.",
+    "<dt>Categories</dt><dd>two</dd>",
+    "<dt>Causes</dt><dd>four</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>two, in \"People\" and \"Process\"</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"People\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Late supplier\".</li>\n<li>Cause \"Rework\".</li>\n</ol>\n</li>\n<li>Category \"Process\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Rework\".</li>\n<li>Cause \"Late supplier\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>two</dd>\n<dt>Causes</dt><dd>four</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>two, in \"People\" and \"Process\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 728,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-repeat-key-3164 in the CD-26m message of 10 November 2026). BEHAVIOUR: x-axis labels that differ only by a trailing U+3164 are told apart by position in the opening paragraph, the highest and lowest lines and the table. The chart seat quoted (a labelled expectation, matched by the capture): \"Highest value: 2 (\"Autumn\\u3164\", the second position).\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Repeat key",
+    "Autumn"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Repeat key\" showing \"Y\" for two categories. Values range from 1 to 2 with an average of 1.5.",
+  "shortHTML": "A bar chart titled &quot;Repeat key&quot; showing &quot;Y&quot; for two categories. Values range from 1 to 2 with an average of 1.5.",
+  "expectedSubstrings": [
+    "<li>Highest value: 2 (\"Autumn\u3164\", the second position).</li>",
+    "<tr><th scope=\"row\">Autumn\u3164 (position 2)</th><td>2</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Highest value: 2 (\"Autumn\u3164\").</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 827,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

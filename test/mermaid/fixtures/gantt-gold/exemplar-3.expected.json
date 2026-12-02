@@ -1,0 +1,27 @@
+{
+  "note": "GOLD EXEMPLAR 3 of 6 — an `after` dependency chain with a MILESTONE as a dependency target. Source, short and detailed VERBATIM from the frozen targets document; the .mmd was EXTRACTED from it programmatically. It is the sole witness for rule G5's two distinct phrasings, and the pair is the whole point: a task takes 'starting after \"X\"' while a milestone takes 'following \"X\"', because G5 was AMENDED on 29 August 2026 away from 'starts when X finishes' — a milestone has no finish, it is a point. Both needles are present so a change collapsing the two back into one phrase reddens here. It also pins the milestone-as-target case that follows from that: 'Import data' depends on the milestone 'Freeze complete', so its start is the milestone's own date and the two share 6 May 2026 — a chart where a naive last-task-end reading of the chain would drift. The Status column appears with no flag anywhere on the chart, because a milestone alone triggers it (G11), and every other row therefore reads Status None; that is the only fixture in the corpus exercising that combination.",
+  "labels": [
+    "Export data",
+    "Freeze complete",
+    "Import data",
+    "Verify records"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Data migration\" with four tasks, one of them a milestone, running from 4 May 2026 to 10 May 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Data migration&quot; with four tasks, one of them a milestone, running from 4 May 2026 to 10 May 2026.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This Gantt chart titled \"Data migration\" shows four tasks, one of them a milestone, running from 4 May 2026 to 10 May 2026.</p>\n<h4>Schedule</h4>\n<ul>\n<li>\"Export data\" runs from 4 May 2026 to 5 May 2026, lasting 2 days.</li>\n<li>\"Freeze complete\" is a milestone on 6 May 2026, following \"Export data\".</li>\n<li>\"Import data\" runs from 6 May 2026 to 8 May 2026, lasting 3 days, starting after \"Freeze complete\".</li>\n<li>\"Verify records\" runs from 9 May 2026 to 10 May 2026, lasting 2 days, starting after \"Import data\".</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>The longest task is \"Import data\", lasting 3 days.</strong></p>\n<p>\"Freeze complete\" is a milestone on 6 May 2026.</p>\n<p>The schedule spans seven calendar days.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Data migration</caption>\n<thead>\n<tr><th scope=\"col\">Task</th><th scope=\"col\">Start</th><th scope=\"col\">End</th><th scope=\"col\">Duration</th><th scope=\"col\">Status</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Export data</th><td>4 May 2026</td><td>5 May 2026</td><td>2 days</td><td>None</td></tr>\n<tr><th scope=\"row\">Freeze complete</th><td>6 May 2026</td><td>6 May 2026</td><td>0 days</td><td>Milestone</td></tr>\n<tr><th scope=\"row\">Import data</th><td>6 May 2026</td><td>8 May 2026</td><td>3 days</td><td>None</td></tr>\n<tr><th scope=\"row\">Verify records</th><td>9 May 2026</td><td>10 May 2026</td><td>2 days</td><td>None</td></tr>\n</tbody>\n</table>",
+    "<p>This Gantt chart titled \"Data migration\" shows four tasks, one of them a milestone, running from 4 May 2026 to 10 May 2026.</p>",
+    "<li>\"Freeze complete\" is a milestone on 6 May 2026, following \"Export data\".</li>",
+    "<li>\"Import data\" runs from 6 May 2026 to 8 May 2026, lasting 3 days, starting after \"Freeze complete\".</li>",
+    "<p>\"Freeze complete\" is a milestone on 6 May 2026.</p>",
+    "<p>The schedule spans seven calendar days.</p>",
+    "<tr><th scope=\"row\">Freeze complete</th><td>6 May 2026</td><td>6 May 2026</td><td>0 days</td><td>Milestone</td></tr>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1468,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

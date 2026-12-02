@@ -1,0 +1,17 @@
+erDiagram
+    ALPHA["<b>Bold</b> and <i>italic</i> with <u>under</u> and <s>struck</s>"] {
+        string name "<strong>Strong</strong> and <u>under</u>"
+    }
+    BETA["<span style='color:red'>Red</span> then <code>mono</code> then <mark>marked</mark>"] {
+        string name "**Bold** and `tick` and <span style='color:red'>red</span>"
+    }
+    GAMMA["A <a href='https://example.org'>link</a> and <img src='x' alt='a picture'> and <img src='x'> done"] {
+        string name "A <a href='https://example.org'>link</a> note"
+    }
+    DELTA["**Strong** and _slanted_ and *star* and __double__"] {
+        string name "Tick `code` and a*b*c and snake_case_id"
+    }
+    ALPHA ||--o{ BETA : "<b>Bold</b> and <i>slanted</i>"
+    BETA ||--o{ GAMMA : "**Strong** then `tick` then _soft_"
+    GAMMA ||--o{ DELTA : "<em>Emphasis</em> and a*b*c"
+    DELTA ||--o{ ALPHA : "<a href='https://example.org'>go</a>"

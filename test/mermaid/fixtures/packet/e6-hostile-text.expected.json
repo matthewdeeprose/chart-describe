@@ -1,0 +1,34 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), E6, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. Hostile text: quote placeholders, a typed <br>, a long name, a repeated name and a 96-bit field over three rows (so a piece reads (continued and continues)). Pins escaping once at the sink: x<br>y reads x&lt;br&gt;y in the HTML and x<br>y in the plain string.",
+  "labels": [
+    "Payload \"body\"",
+    "x<br>y",
+    "Same",
+    "Same",
+    "A deliberately long field name that goes on and on and on and on and on and on and on and on and on and on and on and on"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Audit \"trail\" & co\" with five fields over 128 bits in four rows of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;Audit &quot;trail&quot; &amp; co&quot; with five fields over 128 bits in four rows of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Audit &quot;trail&quot; &amp; co\" with five fields over 128 bits in four rows of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"Payload &quot;body&quot;\"</td><td>bits 0 to 95</td><td>96 bits</td><td>rows one to three</td></tr>",
+    "<li>Row four, bits 96 to 127: \"x&lt;br&gt;y\", \"Same\", \"Same\", \"A deliberately long field name that goes on and on and on and on and on and on and on and on and on and on and on and on\".</li>",
+    "<li>Row one, bits 0 to 31: \"Payload &quot;body&quot;\" (continues).</li>",
+    "<li>Row two, bits 32 to 63: \"Payload &quot;body&quot;\" (continued and continues).</li>",
+    "<li>Row three, bits 64 to 95: \"Payload &quot;body&quot;\" (continued).</li>",
+    "<dt>Length</dt><dd>128 bits (16 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>\"x&lt;br&gt;y\", \"Same\", \"Same\" and \"A deliberately long field name that goes on and on and on and on and on and on and on and on and on and on and on and on\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>",
+    "\"x&lt;br&gt;y\" and \"Same\" and \"Same\" and \"A deliberately long field name that goes on and on and on and on and on and on and on and on and on and on and on and on\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1708,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

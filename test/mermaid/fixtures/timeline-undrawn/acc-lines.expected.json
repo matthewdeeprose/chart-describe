@@ -1,0 +1,26 @@
+{
+  "note": "Item 189 build 1 (21 November 2026), TL1, finding T4, with the core override pinned. Source taken byte for byte from the measurement (T4): an `accTitle:` and an `accDescr:` line above one period. Mermaid reads both as the accessible title and description, never as events. The reader used to match them as periods named `accTitle` and `accDescr` (`spanning from accTitle to 2000 with 3 events`). Both lines are now dropped. `coreShort` and `coreDetailed` are the core's override path, which hands the reader the author's own text; they are pinned because the generator tiers cannot see it. One period, so TL6 applies: no span clause. Needles verbatim from capture.mjs output.",
+  "labels": ["a"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram with 1 event.",
+  "shortHTML": "A timeline diagram with <span class=\"timeline-events\">1</span> event.",
+  "coreShort": "Author title",
+  "coreDetailed": "Author description.",
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">a</li>",
+    "<p>The timeline presents a single period, 2000.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "spanning from accTitle",
+    "accTitle",
+    "accDescr",
+    "Author title",
+    "Author description"
+  ],
+  "fingerprint": {
+    "detailedChars": 998,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 0
+  }
+}

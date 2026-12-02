@@ -1,0 +1,8 @@
+gitGraph
+    commit id: "Base"
+    branch side
+    commit id: "Patch" tag: "wip" tag: "urgent"
+    checkout main
+    commit id: "Mainline" type: REVERSE
+    cherry-pick id: "Patch"
+    commit id: "Wrap" type: HIGHLIGHT

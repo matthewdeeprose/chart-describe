@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Prep
+    Prep --> Work
+    state Work {
+        Step1 --> Step2
+    }
+    Work --> Clean
+    Clean --> [*]

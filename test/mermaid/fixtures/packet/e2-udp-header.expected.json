@@ -1,0 +1,31 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), E2, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. A UDP header: a frontmatter title, 32-bit rows, nothing crossing, four fields tied as the narrowest.",
+  "labels": [
+    "Source Port",
+    "Destination Port",
+    "Length",
+    "Checksum",
+    "Data"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"UDP Datagram\" with five fields over 96 bits in three rows of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;UDP Datagram&quot; with five fields over 96 bits in three rows of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"UDP Datagram\" with five fields over 96 bits in three rows of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"Source Port\"</td><td>bits 0 to 15</td><td>16 bits</td><td>row one</td></tr>",
+    "<li>Row three, bits 64 to 95: \"Data\".</li>",
+    "<dt>Length</dt><dd>96 bits (12 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>\"Source Port\", \"Destination Port\", \"Length\" and \"Checksum\", 16 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>",
+    "\"Source Port\" and \"Destination Port\" and \"Length\" and \"Checksum\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1175,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

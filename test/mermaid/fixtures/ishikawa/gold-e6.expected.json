@@ -1,0 +1,57 @@
+{
+  "note": "ITEM 125 SESSION 5. EXTRACTED from docs/mermaid-ishikawa-gold-targets-2026-10-26.md (VERSION 1, FROZEN) by scratch/ishikawa-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold E6. Twelve categories (digits from 10, IK9), five with no causes (the largest number that is NAMED), a tie of two for Most causes counted at every level, no cap (IK9).",
+  "labels": [
+    "Customer complaints",
+    "Billing",
+    "Support"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Customer complaints\" with 12 categories and 13 causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Customer complaints&quot; with 12 categories and 13 causes.",
+  "coreShort": "An Ishikawa diagram of \"Customer complaints\" with 12 categories and 13 causes.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Customer complaints\" at the head of the fish. It has 12 categories and 13 causes, up to two levels deep.</p>\n<h4>Categories</h4>\n<ol>\n<li>Category \"Billing\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Wrong invoice\". This cause has one sub-cause, as follows.\n<ol>\n<li>Cause \"Old price list\".</li>\n</ol>\n</li>\n<li>Cause \"Late invoice\".</li>\n</ol>\n</li>\n<li>Category \"Shipping\" has no causes.</li>\n<li>Category \"Packaging\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Damaged box\".</li>\n</ol>\n</li>\n<li>Category \"Support\". This category has three causes, as follows.\n<ol>\n<li>Cause \"Long waits\".</li>\n<li>Cause \"No call back\".</li>\n<li>Cause \"Script too rigid\".</li>\n</ol>\n</li>\n<li>Category \"Returns\" has no causes.</li>\n<li>Category \"Website\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Slow pages\".</li>\n<li>Cause \"Broken search\".</li>\n</ol>\n</li>\n<li>Category \"Stock\" has no causes.</li>\n<li>Category \"Pricing\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Hidden fees\".</li>\n</ol>\n</li>\n<li>Category \"Training\" has no causes.</li>\n<li>Category \"Warranty\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Unclear terms\".</li>\n<li>Cause \"Slow claims\".</li>\n</ol>\n</li>\n<li>Category \"Delivery windows\" has no causes.</li>\n<li>Category \"Accounts\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Password resets\".</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>12</dd>\n<dt>Causes</dt><dd>13</dd>\n<dt>Cause levels</dt><dd>two</dd>\n<dt>Most causes</dt><dd>three, in \"Billing\" and \"Support\"</dd>\n<dt>Categories with no causes</dt><dd>\"Shipping\", \"Returns\", \"Stock\", \"Training\" and \"Delivery windows\"</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Customer complaints\" at the head of the fish. It has 12 categories and 13 causes, up to two levels deep.</p>",
+    "<li>Category \"Billing\". This category has two causes, as follows.",
+    "<li>Cause \"Wrong invoice\". This cause has one sub-cause, as follows.",
+    "<li>Cause \"Old price list\".</li>",
+    "<li>Cause \"Late invoice\".</li>",
+    "<li>Category \"Shipping\" has no causes.</li>",
+    "<li>Category \"Packaging\". This category has one cause, as follows.",
+    "<li>Cause \"Damaged box\".</li>",
+    "<li>Category \"Support\". This category has three causes, as follows.",
+    "<li>Cause \"Long waits\".</li>",
+    "<li>Cause \"No call back\".</li>",
+    "<li>Cause \"Script too rigid\".</li>",
+    "<li>Category \"Returns\" has no causes.</li>",
+    "<li>Category \"Website\". This category has two causes, as follows.",
+    "<li>Cause \"Slow pages\".</li>",
+    "<li>Cause \"Broken search\".</li>",
+    "<li>Category \"Stock\" has no causes.</li>",
+    "<li>Category \"Pricing\". This category has one cause, as follows.",
+    "<li>Cause \"Hidden fees\".</li>",
+    "<li>Category \"Training\" has no causes.</li>",
+    "<li>Category \"Warranty\". This category has two causes, as follows.",
+    "<li>Cause \"Unclear terms\".</li>",
+    "<li>Cause \"Slow claims\".</li>",
+    "<li>Category \"Delivery windows\" has no causes.</li>",
+    "<li>Category \"Accounts\". This category has one cause, as follows.",
+    "<li>Cause \"Password resets\".</li>",
+    "<dt>Categories</dt><dd>12</dd>",
+    "<dt>Causes</dt><dd>13</dd>",
+    "<dt>Cause levels</dt><dd>two</dd>",
+    "<dt>Most causes</dt><dd>three, in \"Billing\" and \"Support\"</dd>",
+    "<dt>Categories with no causes</dt><dd>\"Shipping\", \"Returns\", \"Stock\", \"Training\" and \"Delivery windows\"</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Billing\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Wrong invoice\". This cause has one sub-cause, as follows.\n<ol>\n<li>Cause \"Old price list\".</li>\n</ol>\n</li>\n<li>Cause \"Late invoice\".</li>\n</ol>\n</li>\n<li>Category \"Shipping\" has no causes.</li>\n<li>Category \"Packaging\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Damaged box\".</li>\n</ol>\n</li>\n<li>Category \"Support\". This category has three causes, as follows.\n<ol>\n<li>Cause \"Long waits\".</li>\n<li>Cause \"No call back\".</li>\n<li>Cause \"Script too rigid\".</li>\n</ol>\n</li>\n<li>Category \"Returns\" has no causes.</li>\n<li>Category \"Website\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Slow pages\".</li>\n<li>Cause \"Broken search\".</li>\n</ol>\n</li>\n<li>Category \"Stock\" has no causes.</li>\n<li>Category \"Pricing\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Hidden fees\".</li>\n</ol>\n</li>\n<li>Category \"Training\" has no causes.</li>\n<li>Category \"Warranty\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Unclear terms\".</li>\n<li>Cause \"Slow claims\".</li>\n</ol>\n</li>\n<li>Category \"Delivery windows\" has no causes.</li>\n<li>Category \"Accounts\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Password resets\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>12</dd>\n<dt>Causes</dt><dd>13</dd>\n<dt>Cause levels</dt><dd>two</dd>\n<dt>Most causes</dt><dd>three, in \"Billing\" and \"Support\"</dd>\n<dt>Categories with no causes</dt><dd>\"Shipping\", \"Returns\", \"Stock\", \"Training\" and \"Delivery windows\"</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "five categories"
+  ],
+  "fingerprint": {
+    "detailedChars": 1781,
+    "headings": 3,
+    "listItems": 25,
+    "tables": 0
+  }
+}

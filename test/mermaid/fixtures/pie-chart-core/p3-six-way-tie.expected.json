@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source p3-six-way-tie in the CD-26m message of 10 November 2026). BEHAVIOUR: a six-way tie for the largest: the primary line names five and says 'and one more' (the short reads the same; register item on the detailed Largest-segments line is separate, see the note). The chart seat quoted (a labelled expectation, matched by the capture): \"(short) A pie chart showing the distribution of seven categories. T1, T2, T3, T4, T5 and one more are the joint largest segments, at 16.1% each.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Observation for the design seat (R3-5 b): the short reads 'T1, T2, T3, T4, T5 and one more' while the detailed 'Largest segments' line, which round 3 did not change, names all six with a serial comma ('T1, T2, T3, T4, T5, and T6'). Pinned as the capture reads today; no wording was changed. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "T1",
+    "T6",
+    "U"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of seven categories. T1, T2, T3, T4, T5 and one more are the joint largest segments, at 16.1% each.",
+  "shortHTML": "A pie chart showing the distribution of seven categories. T1, T2, T3, T4, T5 and one more are the joint largest segments, at 16.1% each.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">T1</span>, <span class=\"diagram-segment\">T2</span>, <span class=\"diagram-segment\">T3</span>, <span class=\"diagram-segment\">T4</span>, <span class=\"diagram-segment\">T5</span> and one more are the joint largest segments, at <span class=\"diagram-percentage\">16.1%</span> each.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    ", and <span class=\"diagram-segment\">T6</span> are the joint largest segments"
+  ],
+  "fingerprint": {
+    "detailedChars": 3485,
+    "headings": 4,
+    "listItems": 18,
+    "tables": 0
+  }
+}

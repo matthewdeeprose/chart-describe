@@ -1,0 +1,22 @@
+{
+  "note": "Item 189 build 1 (21 November 2026), TL1, finding T2. Source taken byte for byte from the measurement (T2). A YAML frontmatter block at the start of the source is read by Mermaid and drawn as nothing on a timeline (measured: no title is drawn). The reader used to match `title: Study plan` as a period named `title`, so the short said `spanning from title to 2021 with 3 events`. The block is now dropped whole. Needles verbatim from capture.mjs output; none of the forbidden strings is a prefix of the correct output.",
+  "labels": ["A", "B"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram spanning from 2020 to 2021 with 2 events.",
+  "shortHTML": "A timeline diagram spanning from <span class=\"timeline-start\">2020</span> to <span class=\"timeline-end\">2021</span> with <span class=\"timeline-events\">2</span> events.",
+  "expectedSubstrings": [
+    "spanning from <span class=\"timeline-start\">2020</span> to <span class=\"timeline-end\">2021</span> with <span class=\"timeline-events\">2</span> total events.",
+    "<p>The timeline progresses chronologically from 2020 to 2021,"
+  ],
+  "forbiddenSubstrings": [
+    "spanning from <span class=\"timeline-start\">title</span>",
+    "<span class=\"timeline-time\">title</span>",
+    "Study plan"
+  ],
+  "fingerprint": {
+    "detailedChars": 1358,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "note": "GOLD EXEMPLAR 4 of 6 — emptiness and the short spellings: a bare-text column, a card with no id, and an EMPTY COLUMN IN THE MIDDLE of the board. SOURCE AND EVERY EXPECTED TIER EXTRACTED from the FROZEN gold document and confirmed against the capture byte for byte. WHAT IT PINS THAT NO OTHER KANBAN FIXTURE DOES: K4's and K6's no-cards arm on a board that HAS cards, which `kanban/no-cards` cannot reach — there every count is zero, so a builder that had lost the zero arm entirely would redden there in a way indistinguishable from one that had lost the whole board. Here the empty column sits between two populated ones, so the zero arm is the only thing that can be wrong. It also pins K10's REASON rather than K10 itself: a card written with no id is narrated by its label, `\"Card with no id\"`, and the id is never narrated (KS7). The forbidden `no cards:<ol>` is K6's rule that a column with no cards opens NO nested list.",
+  "labels": [
+    "Backlog",
+    "Blocked",
+    "In progress",
+    "Card with no id",
+    "First card",
+    "Second card"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with three columns and three cards.",
+  "shortHTML": "A Kanban board with three columns and three cards.",
+  "expectedSubstrings": [
+    "<p>From left to right, the columns are \"Backlog\" with one card, \"Blocked\" with no cards and \"In progress\" with two cards.</p>",
+    "<li>\"Blocked\", no cards.</li>",
+    "<li>\"Card with no id\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    ", and ",
+    "no cards:<ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 422,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-same-name-trailing-space in the CD-26m message of 10 November 2026). BEHAVIOUR: two bar series named 'Total' and 'Total ' (a trailing space) are told apart by 'first' and 'second' in the insights and by series number in the table header. The chart seat quoted (a labelled expectation, matched by the capture): \"Highest value in the second \"Total \" series: 6 (\"L3\").\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Same names",
+    "Total"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Same names\" showing \"Y\" for three categories. The second \"Total \" series shows the highest overall values.",
+  "shortHTML": "A bar chart titled &quot;Same names&quot; showing &quot;Y&quot; for three categories. The second &quot;Total &quot; series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<li><strong>The second \"Total \" series shows the highest overall values.</strong></li>",
+    "<tr><th scope=\"col\">Category</th><th scope=\"col\">Total (series 1)</th><th scope=\"col\">Total  (series 2)</th></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The \"Total \" series shows the highest overall values.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1051,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

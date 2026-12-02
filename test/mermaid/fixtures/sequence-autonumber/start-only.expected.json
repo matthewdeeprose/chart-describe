@@ -1,0 +1,26 @@
+{
+  "note": "THE R18 FIXTURE. Added 4 September 2026, item 70 fix session. WHAT WENT WRONG: `autonumber 5` delivers `{ start: 5, step: 1 }` — Mermaid supplies the step the author did not write — so rule S12's middle form, `from START` with no steps clause, was UNREACHABLE, and the module always emitted `from five in steps of one` (docs/mermaid-item-70-sequence-sweep-2026-09-04.md finding F6, probe p19c). THE SENTENCE WAS NOT FALSE: the canvas draws 5 and 6, so the step really is one. It was OVER-SPECIFIED — asserting as authored a value Mermaid defaulted — and one of S12's three forms was dead code no fixture could reach. R18 drops the `from` clause at a start of one and the `in steps of` clause at a step of one, and reads an undefined start or step as one. WHAT IT PINS: `Messages are numbered in the diagram from five.` — the middle form, now reachable for the first time — and the forbidden substring is the pre-R18 `in steps of one`, which is what an inversion restoring the old branch produces. WHY THIS FIXTURE DOES NOT ALSO COVER THE OTHER TWO FORMS: gold exemplar 2 carries the bare `autonumber` case, where start and step are both undefined and both clauses drop, and gold exemplar 3 carries `autonumber 10 10`, where both are past one and both clauses stand. Neither of those moved under R18, and that is the point — the ruling is reachable only through this third shape, which no fixture held until now. Short tiers guarded by `short` and `shortHTML`; verbatim from a capture.mjs run.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "One",
+    "Two",
+    "Three"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with three messages between \"Alpha\" and \"Beta\".",
+  "shortHTML": "A sequence diagram with three messages between &quot;Alpha&quot; and &quot;Beta&quot;.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows three messages between two participants. Messages are numbered in the diagram from five.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "in steps of one",
+    "Only some messages are numbered"
+  ],
+  "fingerprint": {
+    "detailedChars": 367,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

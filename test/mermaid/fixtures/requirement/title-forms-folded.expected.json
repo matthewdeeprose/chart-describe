@@ -1,0 +1,22 @@
+{
+  "note": "ITEM 110, SESSION 7b (F2, R3): a `>-` folded block scalar frontmatter title, matched to the canvas (titles-canvas.mjs, fixture-block-folded: the two lines fold to one with a space). Before this the title was narrated as the single character `>-`. The forbidden needle is the indicator at the start of the title, as the detailed tier escapes it (with the block reader off the indented lines fold onto it).",
+  "labels": [
+    "r",
+    "e"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram titled \"folded one folded two\" with one requirement, one element and one relationship.",
+  "shortHTML": "A requirement diagram titled &quot;folded one folded two&quot; with one requirement, one element and one relationship.",
+  "expectedSubstrings": [
+    "<p>A requirement diagram titled \"folded one folded two\" with one requirement, one element and one relationship.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "titled \"&gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 516,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

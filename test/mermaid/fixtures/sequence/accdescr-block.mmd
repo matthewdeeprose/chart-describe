@@ -1,0 +1,10 @@
+sequenceDiagram
+    accTitle: Password reset handshake
+    accDescr {
+        The member asks for a reset link.
+        The service sends one.
+    }
+    participant M as Member
+    participant Svc as Service
+    M->>Svc: Request reset link
+    Svc-->>M: Reset link sent

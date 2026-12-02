@@ -1,0 +1,31 @@
+{
+  "note": "ITEM 125 SESSION 5. New. IR8, census M11: a title: line and the statement word style are ordinary text lines in this grammar and are read as the nodes they are drawn as (a category and a cause), with no disclosure. No acc line is used.",
+  "labels": [
+    "Late report",
+    "style",
+    "title: Quarterly review"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Late report\" with two categories and two causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Late report&quot; with two categories and two causes.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Late report\" at the head of the fish. It has two categories and two causes, up to one level deep.</p>",
+    "<li>Category \"Data\". This category has one cause, as follows.",
+    "<li>Cause \"style\".</li>",
+    "<li>Category \"title: Quarterly review\". This category has one cause, as follows.",
+    "<li>Cause \"Draft one\".</li>",
+    "<dt>Categories</dt><dd>two</dd>",
+    "<dt>Causes</dt><dd>two</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>one, in \"Data\" and \"title: Quarterly review\"</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Data\". This category has one cause, as follows.\n<ol>\n<li>Cause \"style\".</li>\n</ol>\n</li>\n<li>Category \"title: Quarterly review\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Draft one\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>two</dd>\n<dt>Causes</dt><dd>two</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>one, in \"Data\" and \"title: Quarterly review\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 685,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

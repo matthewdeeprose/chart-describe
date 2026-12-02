@@ -1,0 +1,29 @@
+{
+  "note": "The below-average takeaway branch READING CORRECTLY, on a positive minimum — the half of rule XC19 that says what the guard must NOT reach. Mean 34, minimum 5, `5/34` = 0.147, so the figure is 85 and the sentence is the one the design intended: it identifies the outlier, quantifies it against the average and names its position. THIS FIXTURE'S TARGET IS BYTE-IDENTICAL TO THE PRE-XC19 MODULE, deliberately and necessarily: a witness whose output moved could not prove the guard does not over-suppress. It is the pair to `negative-minimum`, and the probe sweep's own warning is that a fix session minting only one of the two has closed half the gate. The branch was ALSO unpinned by anything before this fixture — its corpus predicate was EMPTY across all 105 — so this is the first thing in the repository that reddens if it disappears. Source is probe 16 verbatim. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Bookings by room\" shows \"Bookings\" for five categories. The chart has It now says: This bar chart titled \"Bookings by room\" shows \"Bookings\" for five categories, from \"Building 2\" to \"Building 9\". The chart has",
+  "labels": [
+    "Building 2",
+    "Building 4",
+    "Building 6",
+    "Building 7",
+    "Building 9",
+    "Bookings"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Bookings by room\" showing \"Bookings\" for five categories. The lowest value, 5 at \"Building 2\", is 85% below the average.",
+  "shortHTML": "A bar chart titled &quot;Bookings by room&quot; showing &quot;Bookings&quot; for five categories. The lowest value, 5 at &quot;Building 2&quot;, is 85% below the average.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Bookings by room\" shows \"Bookings\" for five categories, from \"Building 2\" to \"Building 9\". The chart has one data series.</p>\n<p>Categories are plotted on the x-axis, and the y-axis, \"Bookings\", runs from 0 to 50.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The lowest value, 5 at \"Building 2\", is 85% below the average.</strong></li>\n<li>Highest value: 45 (\"Building 9\").</li>\n<li>Lowest value: 5 (\"Building 2\").</li>\n<li>Average value: 34.</li>\n<li>Standard deviation: 14.7.</li>\n<li>Median value: 40.</li>\n<li>Distribution is negatively skewed (left-tailed).</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Bookings by room</caption>\n<thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Bookings</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Building 2</th><td>5</td></tr>\n<tr><th scope=\"row\">Building 4</th><td>40</td></tr>\n<tr><th scope=\"row\">Building 6</th><td>42</td></tr>\n<tr><th scope=\"row\">Building 7</th><td>38</td></tr>\n<tr><th scope=\"row\">Building 9</th><td>45</td></tr>\n</tbody>\n</table>",
+    "<li><strong>The lowest value, 5 at \"Building 2\", is 85% below the average.</strong></li>",
+    "<li>Lowest value: 5 (\"Building 2\").</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Values range from 5 to 45",
+    "Values range from"
+  ],
+  "fingerprint": {
+    "detailedChars": 1073,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "note": "Item 194 build 1, GA-14 (rulings GR1, GR2, GR4, GR6). A 15-hour task from 09:00 on 5 January ends at exactly 00:00 on 6 January. Its start is away from midnight, so both ends carry a time (GR2), and the clock end is written as 00:00 on the NEXT day, so the two-day form is used (GR4, last form). The project span lines stay in dates and use the GR1 end day for a midnight end, the last day before it: 5 January, so the short and Key Insights still say one day. That is the ruled reading, recorded as a finding because the sentence and the span line then name different last days.",
+  "labels": ["Long"],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with one task, on 5 January 2026.",
+  "shortHTML": "A Gantt chart with one task, on 5 January 2026.",
+  "expectedSubstrings": [
+    "<li>\"Long\" runs from 09:00 on 5 January 2026 to 00:00 on 6 January 2026, lasting 15 hours.</li>",
+    "<td>5 January 2026, 09:00</td><td>6 January 2026, 00:00</td>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Long\" runs on 5 January 2026, lasting 15 hours.",
+    "<td>5 January 2026</td><td>5 January 2026</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 695,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

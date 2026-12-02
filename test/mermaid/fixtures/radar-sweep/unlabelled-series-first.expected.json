@@ -1,0 +1,35 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, close session 8, 28 September 2026) - ruling RR34 on RR24's phrase: 'unlabelled series N' is capitalised when it OPENS a sentence and lower case everywhere else. AUTHORED: three series, the first unlabelled by an empty label, the second quoted, the third unlabelled by a whitespace-only label, so the Comparison carries the phrase as a subject against a quoted object, as a subject against an unlabelled object, and as an object after a quoted subject. Expected bytes were derived by hand from the rules first and matched the capture byte for byte (1573 of 1573). WHAT IT PINS: the capitalised subject in both pair sentences that open with the phrase; the lower-case phrase as an object, in the series items and in the table headers. READING, for the design seat: a series item opens with the phrase too ('unlabelled series 1, averaging 43.') and is left lower case, because the dispatch placed RR34 at the one choke point where the pair sentence opens. Two bites: reverting the choke point reddens the lower-case-opening needle; capitalising the object as well reddens the capitalised-object needle. RE-AUTHORED 29 September 2026 (housekeeping): the seat ruled on the READING above, and RR34 now reaches every opening position, so both series items and all three column headers carrying the phrase open with a capital; four characters moved, all u to U, detailedChars unchanged at 1573. The label 'unlabelled series 1' is withdrawn, because series 1 is never an object and so no longer appears in lower case; 'Unlabelled series 3' is added beside the lower-case object form it keeps. Two forbidden needles were added so that no list item and no column header may open lower case. Derived by hand first, then taken from the capture.",
+  "labels": [
+    "Attack",
+    "Defence",
+    "Speed",
+    "Team B",
+    "Unlabelled series 1",
+    "Unlabelled series 3",
+    "unlabelled series 3"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and three series.",
+  "shortHTML": "A radar chart with three axes and three series.",
+  "expectedSubstrings": [
+    "<li>Unlabelled series 1 is higher than \"Team B\" on \"Attack\", and lower on \"Defence\" and \"Speed\".</li>",
+    "<li>Unlabelled series 1 is higher than unlabelled series 3 on \"Attack\" and \"Speed\", and lower on \"Defence\".</li>",
+    "<li>\"Team B\" is higher than unlabelled series 3 on every axis.</li>",
+    "<li>Unlabelled series 1, averaging 43. Highest on \"Attack\", lowest on \"Defence\".",
+    "<li>Unlabelled series 3, averaging 30. The same value on every axis.",
+    "<thead><tr><th scope=\"col\">Axis</th><th scope=\"col\">Unlabelled series 1</th><th scope=\"col\">Team B</th><th scope=\"col\">Unlabelled series 3</th></tr></thead>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>unlabelled series 1 is",
+    "than Unlabelled series",
+    "<li>unlabelled",
+    "<th scope=\"col\">unlabelled"
+  ],
+  "fingerprint": {
+    "detailedChars": 1573,
+    "headings": 4,
+    "listItems": 15,
+    "tables": 1
+  }
+}

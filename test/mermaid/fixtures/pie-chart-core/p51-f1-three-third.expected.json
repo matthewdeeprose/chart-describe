@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 11 (16 November 2026; the chart-describe seat's round 11 (sync 85fc83d, public 183cdea), source p51-f1-three-third in the chart seat's round 11 combined pre-run message (15 November 2026, with its cover note of 16 November), section \"THE SENTENCES THAT MOVE, WHOLE\", tagged there \"F1\"). BEHAVIOUR: moved by F1 (\"the share from the exact whole sum\", section 3). On the library at 85fc83d^ the detailed tier read \"A: 4360941109061079 (33.1%)\" and now reads \"A: 4360941109061079 (33.0%)\". The source data line and the chart seat's before and \"becomes\" lines were taken from the message's bytes (the whole .mmd from the chart seat's CD-52m reach builder, proved against the message), and each \"becomes\" line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at 85fc83d^, checked not to be a prefix of any part of the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round11-2026-11-16.md).",
+  "labels": [
+    "Share test",
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of three categories. C is the largest segment at 57.7%, representing over half of the total.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of three categories. C is the largest segment at 57.7%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">A</span>: <span class=\"diagram-value\">4360941109061079</span> (<span class=\"diagram-percentage\">33.0%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">A</span>: <span class=\"diagram-value\">4360941109061079</span> (<span class=\"diagram-percentage\">33.1%</span>)</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2168,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

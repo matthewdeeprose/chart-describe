@@ -1,0 +1,33 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 4 (6 October 2026), state surface. MENTION: a linked alias is named in the overview, in the per-state list and in three transitions into it (s1, s3 and s4 each transition to it). The anchor is written once, in the per-state list `<dt>`, the alias's own place in the state list; every other mention reads the text, and no short tier carries an anchor. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Plain start",
+    "Linked state",
+    "Third",
+    "Fourth",
+    "Plain end",
+    "back"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 5 states, starting from the Plain start state and ending at the Plain end state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 3515,
+    "headings": 2,
+    "listItems": 8,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<dt><span class=\"diagram-state\"><a href=\"https://example.org/b\">Linked state</a></span></dt>",
+    "proceeds to the <span class=\"diagram-state\">Linked state</span> state, and then either to the",
+    "<li>Transitions to the <strong><span class=\"diagram-state\">Linked state</span></strong> state.</li>",
+    "<li>Transitions to the <strong><span class=\"diagram-state\">Linked state</span></strong> state, labelled \"<span class=\"diagram-label\">back</span>\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;a",
+    "<dt><span class=\"diagram-state\">Linked state</span></dt>",
+    "<strong><span class=\"diagram-state\"><a ",
+    "proceeds to the <span class=\"diagram-state\"><a ",
+    "begins in the <span class=\"diagram-state\"><a "
+  ]
+}

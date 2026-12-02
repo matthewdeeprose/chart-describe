@@ -1,0 +1,22 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 1 (5 October 2026), on Matthew's rulings of 5 and 6 October 2026: a link the picture draws is a working link in the words (L2), the anchor goes on the FIRST narration of the label in the detailed tier's own structure list (for flowchart the step list; an edge label at its single list item; a subgraph at its heading), and every other mention of that label reads the text. The parse adapter delivers segments (the plain text unchanged, plus [{ text }, { text, href }]); the href is decoded once and must equal the href attribute the canvas draws, which was read from the rendered SVG for every anchor in this fixture; admission is the kanban ticket link's test (http: or https: after resolving against document.baseURI). The anchor is written in one place, Common.renderSegmentsHtml, with no target, rel or title. No anchor ever reaches a short tier. Needles taken verbatim from capture.mjs --out output. GROUP REPEAT: a subgraph whose steps are split by an ungrouped step, so its heading is written twice. A link is drawn once, so only the first heading carries the anchor and the second reads the text. Moved 30 November 2026 (item 210 round D, RD3): the overview said \"whose names appear as headings in the list below\" for its one group; it now says \"whose name appears as a heading in the list below\". Changed from the gate's reported values (detailedChars 987 to 988).",
+  "labels": [
+    "One",
+    "Two",
+    "Three",
+    "Team work"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps in one group, from \"One\" to \"Three\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps in one group, from \"One\" to \"Three\".",
+  "expectedSubstrings": [
+    "<h5 class=\"flow-heading group-heading\"><a href=\"https://example.org/g\">Team</a> work</h5>",
+    "<h5 class=\"flow-heading group-heading\">Team work</h5>"
+  ],
+  "fingerprint": {
+    "detailedChars": 988,
+    "headings": 5,
+    "listItems": 3,
+    "tables": 0
+  }
+}

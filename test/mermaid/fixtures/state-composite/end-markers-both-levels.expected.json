@@ -1,0 +1,19 @@
+{
+  "note": "Item 188 round A follow-up, SA3c CONTROL (22 November 2026; source e3 of the follow-up measurement). A depth-0 end marker (Busy to the end) plus an end marker inside the composite Busy. SA3c must NOT let the inner end stand in here: a diagram with an end marker at depth 0 keeps only its depth-0 ends, so the short reads 'ending at the Busy state', not 'the Busy and b states' as it did before round A. This source reads the same on 77d5e56 and after SA3c, and it must not flip. The forbidden needle is the pre-round-A sentence naming both; it is not a prefix of the correct 'The process can end from the Busy state.'. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Idle", "Busy", "a", "b"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the Idle state and ending at the Busy state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "The process can end from the <span class=\"diagram-state\">Busy</span> state."
+  ],
+  "forbiddenSubstrings": [
+    "The process can end from the <span class=\"diagram-state\">Busy</span> state or the"
+  ],
+  "fingerprint": {
+    "detailedChars": 2641,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

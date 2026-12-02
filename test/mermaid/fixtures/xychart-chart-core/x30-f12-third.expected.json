@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source x30-f12-third in the CD-31m message of 11 November 2026). BEHAVIOUR: a whole-number mean with a repeating fraction (a sum of 1 over three values) reads 'an average of 0.33', not 0. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A bar chart titled \"t\" showing \"Y\" for three categories. Values range from -10000000000000000 to 10000000000000000 with an average of 0.33. || Values range from -10000000000000000 to 10000000000000000 with an average of 0.33.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for three categories. Values range from -10000000000000000 to 10000000000000000 with an average of 0.33.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for three categories. Values range from -10000000000000000 to 10000000000000000 with an average of 0.33.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from -10000000000000000 to 10000000000000000 with an average of 0.33.</strong></li>",
+    "<li>Average value: 0.33.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>Values range from -10000000000000000 to 10000000000000000 with an average of 0.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 818,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

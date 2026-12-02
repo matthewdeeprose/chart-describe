@@ -1,0 +1,38 @@
+{
+  "note": "GOLD EXEMPLAR 3 of 6 - all six kinds, every risk value and every verification value, no elements and no relationships. Source and tiers extracted from the frozen gold by script. WHAT IT PINS: RQ4's six kind words including the article before a vowel (an interface requirement, clause C9), RQ3's full Risk and Verification rows, RQ1's no-elements and no-relationships forms, and the omission of the Elements section (RQ2). The forbidden needle 'a interface' is the wrong-article defect and is reddened by the interface-article bite.",
+  "labels": [
+    "plain_req",
+    "func_req",
+    "iface_req",
+    "perf_req",
+    "phys_req",
+    "design_con"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram titled \"Six kinds\" with six requirements, no elements and no relationships.",
+  "shortHTML": "A requirement diagram titled &quot;Six kinds&quot; with six requirements, no elements and no relationships.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram titled \"Six kinds\" with six requirements, no elements and no relationships.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"plain_req\", a requirement, id \"1\": \"a plain requirement\". Risk low, verified by analysis.</li>",
+    "<li>\"func_req\", a functional requirement, id \"2\": \"a functional requirement\". Risk medium, verified by inspection.</li>",
+    "<li>\"iface_req\", an interface requirement, id \"3\": \"an interface requirement\". Risk high, verified by test.</li>",
+    "<li>\"perf_req\", a performance requirement, id \"4\": \"a performance requirement\". Risk low, verified by demonstration.</li>",
+    "<li>\"phys_req\", a physical requirement, id \"5\": \"a physical requirement\". Risk medium, verified by test.</li>",
+    "<li>\"design_con\", a design constraint, id \"6\": \"a design constraint\". Risk high, verified by analysis.</li>",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>two high, two medium and two low</dd>",
+    "<dt>Verification</dt><dd>two by test, two by analysis, one by inspection and one by demonstration</dd>",
+    "<dt>Relationships</dt><dd>none</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "a interface"
+  ],
+  "fingerprint": {
+    "detailedChars": 1050,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "note": "ITEM 119 SESSION 5. EXTRACTED from docs/mermaid-treemap-gold-targets-2026-10-21.md (VERSION 1, FROZEN, amendment 5 applied), E5, by a script that types nothing; the module's capture agreed with those bytes on short, detailed and HTML short exactly, which is the two routes to one number this fixture rests on. A flat list with a tie and a zero and no title: There are no groups., a tie in author order, a zero drawn last and named with the standing disclosure (MR2), both tied extremes named.",
+  "labels": [
+    "Apples",
+    "Pears",
+    "Plums",
+    "Cherries"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with four items, totalling 105.",
+  "shortHTML": "A treemap with four items, totalling 105.",
+  "expectedSubstrings": [
+    "<p>A treemap with four items, totalling 105. There are no groups.</p>",
+    "<li>\"Cherries\", 0 (written in the code, not drawn in the picture).</li>",
+    "<dt>Smallest item</dt><dd>\"Cherries\", 0 per cent of the whole (written in the code, not drawn in the picture)</dd>",
+    "<li>\"Plums\", 25 (24 per cent of the whole).</li>",
+    "<dt>Largest item</dt><dd>\"Apples\" and \"Pears\", 38 per cent of the whole</dd>",
+    "<dt>Total</dt><dd>105</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Cherries\", 0 (0 per cent of the whole)",
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 583,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

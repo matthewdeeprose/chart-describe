@@ -1,0 +1,13 @@
+classDiagram
+    class Alpha["<b>Bold</b> and <i>italic</i> with <u>under</u> and <s>struck</s>"]
+    class Beta["<span style='color:red'>Red</span> then <code>mono</code> then <mark>marked</mark>"]
+    class Gamma["A <a href='https://example.org'>link</a> and <img src='x' alt='a picture'> and <img src='x'> done"]
+    class Delta["**Strong** and _slanted_ and *star* and __double__"]
+    class Epsilon["Tick `code` and a*b*c and snake_case_id"]
+    Alpha --> Beta : "<b>Bold</b> and <i>slanted</i>"
+    Beta --> Gamma : "**Strong** then `tick` then _soft_"
+    Gamma --> Delta : "<em>Emphasis</em> and a*b*c"
+    Delta --> Epsilon : "<a href="/relative">go</a>"
+    note for Alpha "<strong>Strong</strong> and <u>underlined</u>"
+    note for Beta "**Bold** and `tick` and <span style='color:red'>red</span>"
+    note "<mark>Marked</mark> free note"

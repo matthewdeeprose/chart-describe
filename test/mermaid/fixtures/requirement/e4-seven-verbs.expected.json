@@ -1,0 +1,45 @@
+{
+  "note": "GOLD EXEMPLAR 4 of 6 - all seven verbs, both arrow spellings, a derives chain, a self-relationship read once and a document reference. Source and tiers extracted from the frozen gold by script. WHAT IT PINS: RQ3's seven-verb Relationships row in its fixed order, RQ5 reading each relationship in the DRAWN direction whichever way it was written (the two reversed spellings), a self-relationship appearing once under its one box, and RQ6's document reference.",
+  "labels": [
+    "r_top",
+    "r_mid",
+    "r_low",
+    "r_con",
+    "sys",
+    "sim"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with four requirements, two elements and nine relationships.",
+  "shortHTML": "A requirement diagram with four requirements, two elements and nine relationships.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with four requirements, two elements and nine relationships.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"r_top\", a requirement, id \"1\": \"top-level need\". Risk high, verified by test.",
+    "<li>\"r_top\" contains \"r_con\".</li>",
+    "<li>\"r_mid\" derives \"r_top\".</li>",
+    "<li>\"sys\" satisfies \"r_top\".</li>",
+    "<li>\"r_mid\", a functional requirement, id \"2\": \"middle need\". Risk medium, verified by analysis.",
+    "<li>\"r_con\" copies \"r_mid\".</li>",
+    "<li>\"r_low\" derives \"r_mid\".</li>",
+    "<li>\"sim\" refines \"r_mid\".</li>",
+    "<li>\"r_low\", a performance requirement, id \"3\": \"lowest need\". Risk low, verified by inspection.",
+    "<li>\"sim\" verifies \"r_low\".</li>",
+    "<li>\"sim\" traces \"r_low\".</li>",
+    "<li>\"r_con\", a design constraint, id \"4\": \"a constraint\". Risk low, verified by demonstration.",
+    "<li>\"r_con\" refines itself.</li>",
+    "<h4>Elements</h4>",
+    "<li>\"sys\", type \"system\", document reference \"spec/sys-1\".",
+    "<li>\"sim\", type \"simulation\".",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one high, one medium and two low</dd>",
+    "<dt>Verification</dt><dd>one by test, one by analysis, one by inspection and one by demonstration</dd>",
+    "<dt>Relationships</dt><dd>one contains, one copies, two derives, one satisfies, one verifies, two refines and one traces</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1609,
+    "headings": 4,
+    "listItems": 23,
+    "tables": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "THE R17 FIXTURE, `off` ARM — sweep finding F4, the one only the SVG reading could find. Added 4 September 2026, item 70 fix session. WHAT WENT WRONG: `autonumber` at the top, two messages, then `autonumber off` and one more. The canvas DRAWS the numbers 1 and 2 beside the first two messages and nothing beside the third; the description said NOTHING AT ALL about numbering. The surface kept ONE autonumber object, the trailing `off` overwrote it with `visible: false`, and rule S12 emitted no sentence (docs/mermaid-item-70-sequence-sweep-2026-09-04.md finding F4, probe p19a). NO TIER READING COULD HAVE REVEALED IT, because every tier was internally consistent — a sighted reader sees numbers and a listener is not told they exist. R17 makes the surface deliver EVERY directive, as an array carrying the ordinal each starts governing at, and rules that anything other than one visible directive governing from message one reads `Only some messages are numbered in the diagram.` and says nothing further. THE INVERSION MATTERS HERE MORE THAN ANYWHERE ELSE IN THIS SET: a fixture written against the pre-R17 output would have pinned SILENCE — no numbering sentence at all — and been perfectly green while the defect stood. What reddens it is the presence of the sentence, so the expectedSubstring carries the whole overview paragraph. ITS SIBLING `mid-diagram` PINS THE OTHER HALF: this file has TWO directives, that one has ONE at an ordinal past the first, and the two reach the same sentence by different routes. Neither proves the other. Short tiers guarded by `short` and `shortHTML`; the short tier deliberately says nothing about numbering, which is rule S1 and S2's scope rather than an omission. Verbatim from a capture.mjs run.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "One",
+    "Two",
+    "Three"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with three messages between \"Alpha\" and \"Beta\".",
+  "shortHTML": "A sequence diagram with three messages between &quot;Alpha&quot; and &quot;Beta&quot;.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows three messages between two participants. Only some messages are numbered in the diagram.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Messages are numbered in the diagram."
+  ],
+  "fingerprint": {
+    "detailedChars": 367,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

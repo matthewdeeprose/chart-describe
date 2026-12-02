@@ -1,0 +1,28 @@
+{
+  "note": "ITEMS 115/120 ENACT 1. A copy of kanban/e6-digits-linked (two ticket links, two list levels). The text reader does not show an address; the raw HTML carries the href the plain-text export now prints in angle brackets (X5), pinned in expectedSubstrings. Its labels cross a level boundary. Pins ruling X7 (24 October 2026): the harness text reader shows a cell boundary and a list level. run.mjs reaches only its own text reader and the detailed HTML, not the export buttons, so the export paths themselves are bound by render-guard rows E1 to E4.",
+  "labels": [
+    "\"To do\", one card:\n  \"Plan the next release\"",
+    "\"In progress\", one card:\n  \"Write the release notes\", ticket \"REL-19\""
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with three columns and 12 cards.",
+  "shortHTML": "A Kanban board with three columns and 12 cards.",
+  "expectedSubstrings": [
+    "<p>This Kanban board shows 12 cards in three columns.</p>",
+    "<p>From left to right, the columns are \"To do\" with one card, \"In progress\" with one card and \"Done\" with 10 cards.</p>",
+    "<p>One card carries a priority: very low.</p>",
+    "<li>\"Plan the next release\", <a href=\"https://example.org/browse/REL-20\">ticket \"REL-20\"</a>, very low priority.</li>",
+    "<li>\"Write the release notes\", <a href=\"https://example.org/browse/REL-19\">ticket \"REL-19\"</a>, assigned to \"Ana\".</li>",
+    "<a href=\"https://example.org/browse/REL-20\">ticket \"REL-20\"</a>",
+    "<a href=\"https://example.org/browse/REL-19\">ticket \"REL-19\"</a>"
+  ],
+  "forbiddenSubstrings": [
+    ", and "
+  ],
+  "fingerprint": {
+    "detailedChars": 816,
+    "headings": 2,
+    "listItems": 15,
+    "tables": 0
+  }
+}

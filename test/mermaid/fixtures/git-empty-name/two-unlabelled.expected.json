@@ -1,0 +1,21 @@
+{
+  "note": "Empty-name fix, 7 November 2026 (EF4 numbering). Two branches whose names draw nothing, a main of one space and a branch of one zero-width space (U+200B, written into the source by a script with an explicit escape), are numbered in creation order: `unlabelled branch 1` and `unlabelled branch 2`. The single form `an unlabelled branch` is forbidden: the numbered text has `and unlabelled`, never `an unlabelled`. Needles verbatim from capture.mjs output; the short was authored at creation.",
+  "labels": ["c1", "d1"],
+  "detectedType": "gitGraph",
+  "short": "A git graph with 2 commits on 2 branches.",
+  "shortHTML": "A git graph with 2 commits on 2 branches.",
+  "fingerprint": {
+    "detailedChars": 379,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "The branches are unlabelled branch 1 and unlabelled branch 2.",
+    "<li>Commit \"c1\" on unlabelled branch 1.</li>",
+    "<li>Commit \"d1\" on unlabelled branch 2.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "an unlabelled branch"
+  ]
+}

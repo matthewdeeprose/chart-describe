@@ -1,0 +1,21 @@
+{
+  "note": "Ruling D7c (30 Oct 2026, the Mermaid seat) positive witness, SEVERAL series. A band axis, no y-axis title and a bar and a line (both unnamed) give the merged sentence with the comma closing the span: `for three shared months, from \"Jan\" to \"Mar\", has two data series: a bar series and a line series.` Pair: one-unnamed-series. Needles copied from the capture of the changed engine, not typed. 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); the line series' repeated trend bullet is no longer printed after the takeaway, so detailedChars went 1024 to 992; the new forbidden needle \"The line series shows a consistently increasing trend.\" (with its full stop) keeps the old bullet out.",
+  "labels": [],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"Fixture chart\" with one bar series and one line series over three shared months. The bar series shows the highest overall values.",
+  "shortHTML": "A combined chart titled &quot;Fixture chart&quot; with one bar series and one line series over three shared months. The bar series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<p>This combined chart titled \"Fixture chart\" for three shared months, from \"Jan\" to \"Mar\", has two data series: a bar series and a line series.</p>",
+    "<p>Months are plotted on the x-axis, and the y-axis runs from 0 to 30.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Mar\" has two data series",
+    "The line series shows a consistently increasing trend."
+  ],
+  "fingerprint": {
+    "detailedChars": 992,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold EDGE 11 (VR12). One declared pair and a four-way union: Mermaid draws five more pairs that the author never wrote, so the Overview names five derived intersections and the count is seven.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Delta"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with four circles, seven intersections and no items.",
+  "shortHTML": "A Venn diagram with four circles, seven intersections and no items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with four circles, seven intersections and no items. The four circles are labelled \"Alpha\", \"Beta\", \"Gamma\" and \"Delta\". Five intersections are drawn in the picture and not written in the code.</p>",
+    "<li>\"Alpha\". This circle contains no items.</li>",
+    "<li>\"Beta\". This circle contains no items.</li>",
+    "<li>\"Gamma\". This circle contains no items.</li>",
+    "<li>\"Delta\". This circle contains no items.</li>",
+    "<li>\"Alpha\" and \"Beta\". This intersection includes no items.</li>",
+    "<li>\"Alpha\" and \"Beta\" and \"Gamma\" and \"Delta\". This intersection includes no items.</li>",
+    "<li>\"Alpha\" and \"Gamma\" (drawn in the picture, not written in the code). This intersection includes no items.</li>",
+    "<li>\"Alpha\" and \"Delta\" (drawn in the picture, not written in the code). This intersection includes no items.</li>",
+    "<li>\"Beta\" and \"Gamma\" (drawn in the picture, not written in the code). This intersection includes no items.</li>",
+    "<li>\"Beta\" and \"Delta\" (drawn in the picture, not written in the code). This intersection includes no items.</li>",
+    "<li>\"Gamma\" and \"Delta\" (drawn in the picture, not written in the code). This intersection includes no items.</li>",
+    "<dt>Circles</dt><dd>four</dd>",
+    "<dt>Intersections</dt><dd>seven</dd>",
+    "<dt>Items</dt><dd>none</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Alpha\". This circle contains no items.</li>\n<li>\"Beta\". This circle contains no items.</li>\n<li>\"Gamma\". This circle contains no items.</li>\n<li>\"Delta\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Alpha\" and \"Beta\". This intersection includes no items.</li>\n<li>\"Alpha\" and \"Beta\" and \"Gamma\" and \"Delta\". This intersection includes no items.</li>\n<li>\"Alpha\" and \"Gamma\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n<li>\"Alpha\" and \"Delta\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n<li>\"Beta\" and \"Gamma\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n<li>\"Beta\" and \"Delta\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n<li>\"Gamma\" and \"Delta\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1411,
+    "headings": 4,
+    "listItems": 11,
+    "tables": 0
+  }
+}

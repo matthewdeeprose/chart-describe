@@ -1,0 +1,25 @@
+{
+  "note": "GOLD EXEMPLAR 1 of 6 — C4Context, minimal. Source EXTRACTED from the FROZEN targets document (docs/mermaid-c4-gold-targets-2026-09-16.md) by the same regexes gold-compare's own parser carries, never typed, with the document's named count asserted before a single capture; every tier below was asserted BYTE-EQUAL to that document's own SHORT, SHORT HTML and DETAILED blocks before this file was written, and a difference would have been a STOP back to the design seat. Added 17 September 2026, register item 84 session 5 (fixtures). WHAT IT PINS THAT NO OTHER GOLD FIXTURE DOES: rule C1's ZERO-BOUNDARY DROP — the delivery carries one boundary and it is the synthetic root, excluded by C2, so the `in B boundaries` clause goes entirely — together with C1's SINGULAR `one relationship` and its titled clause. C4's DESCR arm on a shape with NO techn KEY AT ALL, which is C13's absent-key arm rather than its empty-wrapper one; both shapes end in the author's own full stop, so CR4's supplied stop fires on neither line. C6 in CR14's plain labelled form with a technology. `coreShort` and `coreDetailed` are MEASURED from getDiagramDescriptions and asserted equal to the gold's own tiers, not copied from them: c4 is NOT block — accTitle and accDescr DO parse on this grammar (rule C9), so clause X3's core-side override is reachable here, and this source carrying neither is what the pair pins, along with the core REACHING the module at all rather than answering the honest-unsupported fallback. Before the detector row of 16 September 2026 it would have returned `A C4 diagram. No generated description is available for this diagram type.`",
+  "labels": [
+    "Personal Banking Customer",
+    "Internet Banking System"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Internet Banking System Context\" with two elements and one relationship.",
+  "shortHTML": "A C4 system context diagram titled &quot;Internet Banking System Context&quot; with two elements and one relationship.",
+  "coreShort": "A C4 system context diagram titled \"Internet Banking System Context\" with two elements and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram titled \"Internet Banking System Context\" with two elements and one relationship.</p>\n<p>The elements are one person and one software system.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Personal Banking Customer\", a person: A customer of the bank.</li>\n<li>\"Internet Banking System\", a software system: Allows customers to view information about their bank accounts.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Personal Banking Customer\", \"Views account balances\", \"Internet Banking System\", using \"HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 system context diagram titled \"Internet Banking System Context\" with two elements and one relationship.</p>",
+    "<p>The elements are one person and one software system.</p>",
+    "<li>\"Personal Banking Customer\", a person: A customer of the bank.</li>",
+    "<li>\"Internet Banking System\", a software system: Allows customers to view information about their bank accounts.</li>",
+    "<li>\"Personal Banking Customer\", \"Views account balances\", \"Internet Banking System\", using \"HTTPS\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 553,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

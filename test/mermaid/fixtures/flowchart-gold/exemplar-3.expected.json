@@ -1,0 +1,30 @@
+{
+  "note": "GOLD EXEMPLAR 3 of 6, research ethics review. Source verbatim from the targets document. Two loops, and it is the corpus's witness for the PINNED CYCLE-BREAK RULE: the module removes nothing up front, lets the Kahn queue block, and forces the earliest-mention unnumbered node, which breaks this diagram's G-H-J-G cycle at J->G. The third needle is that rule's whole evidence - 'The process returns to step seven' rather than to any other step. A depth-first back-edge rule would break the cycle at a different arrow and reword that line, so the needle reddens on exactly the change the targets document forbids without a re-derivation. The first needle pins R6's several-loops overview form together with R11's word-or-digit split in one string ('from step four and from step 10').",
+  "labels": [
+    "Researcher submits the application in ERGO",
+    "Ethics administrator screens the submission",
+    "Submission complete?",
+    "Returned with a list of missing documents",
+    "Risk level",
+    "Chair reviews under the expedited route",
+    "Full committee reviews at the next meeting",
+    "Committee decision",
+    "Ethical approval issued",
+    "Researcher addresses the committee comments",
+    "Application closed with reasons"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 11 steps from \"Researcher submits the application in ERGO\" to \"Ethical approval issued\" or \"Application closed with reasons\", with three decision points and two loops.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">11</span> steps from \"Researcher submits the application in ERGO\" to \"Ethical approval issued\" or \"Application closed with reasons\", with three decision points and two loops.",
+  "expectedSubstrings": [
+    "Two loops return the flow to earlier steps, from step four and from step 10.",
+    "<li><span class=\"diagram-action\">Returned with a list of missing documents</span>. The process returns to step one.</li>",
+    "<li><span class=\"diagram-action\">Researcher addresses the committee comments</span>. The process returns to step seven.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2235,
+    "headings": 2,
+    "listItems": 18,
+    "tables": 0
+  }
+}

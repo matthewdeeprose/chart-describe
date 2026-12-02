@@ -1,0 +1,29 @@
+{
+  "note": "EDGE FIXTURE for ruling CR20. Added 18 September 2026, register item 84 session 7; every expected value DERIVED from the VERSION 2 rules, detailed fragment ASSEMBLED from the derived lines, --record-baseline not used. WHAT IT PINS THAT NO OTHER FIXTURE DOES: TWO SHAPES SHARING ONE LABEL, both as relationship endpoints. Sweep finding F4 measured the two relationship lines coming out WORD-FOR-WORD SYMMETRICAL - `\"Payments\", \"Replicates to\", \"Payments\"` and `\"Payments\", \"Acknowledges to\", \"Payments\"` - so a listener could not map either line onto either element, while the canvas distinguishes the two boxes by position and by the arrowhead. Note they never collided with the SELF-relationship form, which reads `\"X\" to itself`, so nobody was misled into hearing a loop; what was lost was which end was which. Every narration of a shared label now carries `(alias ALIAS)`, on the element line AND at both ends, which is why the three element lines and the two relationship lines are all asserted rather than a sample. `unique` is the IN-FIXTURE POSITIVE CANARY and the forbidden substring is its negative half: a label no other element carries must NOT gain a suffix, so a module that appended the alias unconditionally would redden here instead of reading clean. THE SWEEP RECOMMENDED CHANGING NOTHING here, on the reasoning that the element list already tells the two apart by their descriptions; the seat ruled otherwise because the loss is in the RELATIONSHIP lines, which a reader meets after the element list and cannot map back onto it. THIS IS NOT THE DUPLICATE-id CASE, which is a different thing the corpus still does not reach: the db keeps only the last declaration of a repeated id, so two shapes cannot share one.",
+  "labels": [
+    "Payments",
+    "Settlements"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Duplicate Labels\" with three elements and two relationships.",
+  "shortHTML": "A C4 system context diagram titled &quot;Duplicate Labels&quot; with three elements and two relationships.",
+  "coreShort": "A C4 system context diagram titled \"Duplicate Labels\" with three elements and two relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram titled \"Duplicate Labels\" with three elements and two relationships.</p>\n<p>The elements are three software systems.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Payments\" (alias first), a software system: The first one.</li>\n<li>\"Payments\" (alias second), a software system: The second one.</li>\n<li>\"Settlements\", a software system: A label no other element carries.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Payments\" (alias first), \"Replicates to\", \"Payments\" (alias second), using \"TCP\".</li>\n<li>\"Payments\" (alias second), \"Reports to\", \"Settlements\", using \"TCP\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 system context diagram titled \"Duplicate Labels\" with three elements and two relationships.</p>",
+    "<li>\"Payments\" (alias first), a software system: The first one.</li>",
+    "<li>\"Payments\" (alias second), a software system: The second one.</li>",
+    "<li>\"Settlements\", a software system: A label no other element carries.</li>",
+    "<li>\"Payments\" (alias first), \"Replicates to\", \"Payments\" (alias second), using \"TCP\".</li>",
+    "<li>\"Payments\" (alias second), \"Reports to\", \"Settlements\", using \"TCP\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Settlements\" (alias unique)"
+  ],
+  "fingerprint": {
+    "detailedChars": 619,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

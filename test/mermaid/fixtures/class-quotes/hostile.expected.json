@@ -1,0 +1,22 @@
+{
+  "note": "Item 9 rider, 8 August 2026: the class counterpart to er-quotes/hostile, and it exists for the same reason — the class decode calls were adopted and pinned by NOTHING, so disabling them reddened the corpus not at all. Class's measured verdict is C-FULL: its labels are drawn inside an HTML label subtree (foreignObject, 1 measured), so the browser resolves the author's own character references on the canvas and the description must resolve them too. THE BODY DIVERGES FROM THE RIDER'S BRIEF, DELIBERATELY AND AFTER MEASUREMENT. The brief authored the raw-entity route as a member string, 'Order : +note a &quot; b'. That REJECTS with a lexical error, which is not a surprise: the capture report's section 1 already recorded class.member/S3 as REJECTED, so the briefed body contradicted the measurement it was drawn from. Rather than substitute silently, the rejection is reported in the adoption report's addendum, and the raw-entity route is carried here by a second bracket label instead — the nearest grammar-legal form, measured before it was authored. The fixture therefore still exercises both token classes, and it additionally pins BOTH of the class surface's transform calls rather than only one: classes[0].displayName and classes[1].displayName cover the bracket-label call, and classes[0].members[0].declaration covers the member-declaration call, which would otherwise have been left as unguarded as the gap this rider closes. classes[].name is delivered RAW and is not transformed: it holds the class IDENTIFIER ('Order', 'Line'), never the bracket label, and relations reference it through their own raw id1/id2, so it is a join key rather than author text. Verdict table in docs/mermaid-quot-adoption-2026-08-08.md section 1; mechanism in docs/mermaid-quot-placeholder-capture-2026-08-08.md section 3. No bare double quote and no numeric character reference appear anywhere, per the corpus rules the adoption set. The forbiddenSubstrings pin the failure in BOTH directions and each was demonstrated to redden by a counted bite: the delimiter prefix catches an under-decode of the placeholder routes, and '&amp;quot;' catches the un-decoded second bracket label, whose raw entity Common.escapeHtml would double-escape so a reader hears the characters 'a &quot; b' where the canvas shows a real quote. The labels array carries the DECODED character forms and lists class display names only, matching class-escaping, which omits member text. shortHTML is asserted null: the class module registers no generateShortHTML, so null asserts the tier's ABSENCE rather than the value of that field.",
+  "labels": [
+    "say \"stop\" now",
+    "a \" b"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 2 classes and no relationships.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "say &quot;stop&quot; now",
+    "a &quot; b",
+    "note a &quot; b"
+  ],
+  "forbiddenSubstrings": ["\uFB02\u00B0", "&amp;quot;"],
+  "fingerprint": {
+    "detailedChars": 411,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

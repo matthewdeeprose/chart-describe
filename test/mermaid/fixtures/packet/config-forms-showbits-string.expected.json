@@ -1,0 +1,23 @@
+{
+  "note": "ITEM 114 FIX 6B, R3. `showBits: no`. YAML 1.2 reads `no` as the string \"no\", which is truthy, so Mermaid DRAWS the bit numbers (canvas, 16 October 2026); the surface used to STOP on it (sweep 6, F3). Bound by the truthiness rule of applyPacketShowBits.",
+  "labels": [
+    "Source",
+    "Destination"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Show bits no\" with two fields over 32 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;Show bits no&quot; with two fields over 32 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Show bits no\" with two fields over 32 bits in one row of 32 bits. Bit numbers are shown.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Bit numbers are not shown",
+    "could not be generated"
+  ],
+  "fingerprint": {
+    "detailedChars": 795,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

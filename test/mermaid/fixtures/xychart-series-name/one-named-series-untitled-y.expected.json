@@ -1,0 +1,21 @@
+{
+  "note": "Rule XC25 (ruling D7b, 30 Oct 2026) POSITIVE witness. The y-axis has no title, there is exactly one series, it is named, and Mermaid 11.17.2 draws the name (as a legend entry, measured 30 Oct 2026), so the name stands in for the y-descriptor in the short opening (`showing \"Sales\"`) and in Construction (`shows \"Sales\"`). The y-axis sentence still describes the axis as untitled: it must not call the axis by the series name. Pair: two-named-series-untitled-y (the negative). Needles copied from the capture of the changed engine, not typed.",
+  "labels": [],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Fixture chart\" showing \"Sales\" for five months. Values range from 8 to 22 with an average of 15.2.",
+  "shortHTML": "A bar chart titled &quot;Fixture chart&quot; showing &quot;Sales&quot; for five months. Values range from 8 to 22 with an average of 15.2.",
+  "expectedSubstrings": [
+    "<p>This bar chart titled \"Fixture chart\" shows \"Sales\" for five months, from \"Jan\" to \"May\". The chart has one data series.</p>",
+    "<p>Months are plotted on the x-axis, and the y-axis runs from 0 to 30.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "y-axis, \"Sales\"",
+    "the y-axis \"Sales\""
+  ],
+  "fingerprint": {
+    "detailedChars": 965,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

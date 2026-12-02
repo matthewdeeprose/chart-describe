@@ -1,0 +1,9 @@
+classDiagram
+    class Intake["Receive<br>the form"]
+    class Review["Check&lt;br&gt;the evidence"]
+    class Archive["File#lt;br#gt;the papers"]
+    Intake --> Review : "Pass<br>forward"
+    Review --> Archive
+    note for Intake "First line<br>second line"
+    note for Review "Escaped&lt;br&gt;note"
+    note "<br>Lead and trail<br>"

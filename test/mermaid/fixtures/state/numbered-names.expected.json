@@ -1,0 +1,20 @@
+{
+  "note": "Item 188 round A2, SA6 (27 November 2026; finding SS-R1 of the CD-100a second review, a regression from round A's SA4). The whole-word rule split names at non-letters and at a lower-to-upper hump only, so `Error1`, `Error2`, `Done1` and `Done2` were single words that are on neither list and were filed under 'Operational States: States representing active processing or operations', which the old substring rule had filed correctly under Error and Completion. The splitter now also splits at every boundary between a letter and a digit, in both directions, and a run of digits is not a word, so `Error1` gives `error` and `Done2` gives `done`. Run stays in Starting States. The forbidden needle is the Operational group heading, taken verbatim from the capture of the module at HEAD 37af70b; it is not a prefix of the correct output, which has no Operational group at all, because the only other name, Run, is a start state. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Run", "Error1", "Error2", "Done1", "Done2"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 5 states, starting from the Run state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<dt class=\"state-group-heading\">Completion States</dt>",
+    "<dt class=\"state-group-heading\">Error States</dt>"
+  ],
+  "forbiddenSubstrings": [
+    "<dt class=\"state-group-heading\">Operational States</dt>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2738,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

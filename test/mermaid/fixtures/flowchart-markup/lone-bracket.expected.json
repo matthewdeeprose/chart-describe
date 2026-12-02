@@ -1,0 +1,24 @@
+{
+  "note": "Register item 112, enact 1, iteration 2 (flowchart, 23 October 2026): a label is cut at a lone < before a letter, keeping the text before it, as the canvas draws `a` for `a<b`. At the flowchart positions Mermaid's database step makes the same cut before the adapter sees the string (measurement 1 section 3: the lone bracket is already narrated `a` at group P), so this fixture pins the delivered reading and cannot be reddened by contentTags here; the cut is bound on the surfaces whose raw string reaches the helper. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Check a",
+    "Then finish"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Check a\" to \"Then finish\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Check a\" to \"Then finish\".",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Check a</span>.</li>",
+    "<li><span class=\"diagram-node\">Then finish</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "a&lt;b",
+    "Check a b now"
+  ],
+  "fingerprint": {
+    "detailedChars": 495,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

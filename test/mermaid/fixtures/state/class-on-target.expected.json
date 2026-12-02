@@ -1,0 +1,20 @@
+{
+  "note": "Item 188 round A3, SA11 (28 November 2026; finding S3-1 of the CD-102c third review). A class shorthand on the end of a transition (`Still --> Moving:::movement`) styles the target and is not a label. Mermaid 11.17.2 lexes `:::` as its own token and takes it after a state on either side of an arrow, and the picture draws three states and no label on any arrow. The module split the target at its first colon, so it read '::movement' as a label and said 'proceeds to the Moving state, labelled \"::movement\"'. The shorthand is now cut from the target before the split. The forbidden needles are the old label text as the detailed HTML held it at HEAD 74b64e3 (the span-wrapped form; the plain-text form in the dispatch is not a substring of raw HTML), and neither is a prefix of the correct text. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Still", "Moving", "Crash"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the Still state and ending at the Crash state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "proceeds to the <span class=\"diagram-state\">Moving</span> state, and then to the <span class=\"diagram-state\">Crash</span> state."
+  ],
+  "forbiddenSubstrings": [
+    "::movement",
+    "::badBadEvent"
+  ],
+  "fingerprint": {
+    "detailedChars": 2487,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

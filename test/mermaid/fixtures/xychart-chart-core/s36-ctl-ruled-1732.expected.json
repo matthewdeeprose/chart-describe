@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 16 (25 November 2026; the chart-describe seat's round 16, arm mc (CD-81x, public 384ef91), synced as ff49074 (CD-84s, public 475075a), source s36-ctl-ruled-1732 in the chart seat's round 16 messages (CD-82m2 pre-run message, 24 November 2026, and the CD-84s SYNC LANDED note, 25 November 2026)). BEHAVIOUR: an earlier round's control (the chart seat's F4: it moves on its Median value line only, caused by the median change and by nothing else). Round 16, arm mc (CD-81x, public 384ef91): the \"Median value:\" line of a bar chart is written at the fewest decimals the magnitude rule gives, never coarser, and gains decimals while the figure is more than a twentieth of the printed range from the median, so a median is no longer rounded onto a figure a long way from it. On the library at ff49074^ the median line read \"Median value: 0.000000001732051.\" and now reads \"Median value: 0.0000000017320507.\". The whole .mmd, the before and after lines and the quoted source all came from the CD-82m2 message and equal the chart seat's own builders (make-reach76.mjs and make-reach81.mjs run unchanged, and the literals in make-reach72.mjs and make-reach82.mjs), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD and is a whole list item, and each forbidden needle is the whole list item the library printed at ff49074^ (closing tag included), checked by script not to occur in, or be a prefix of any list item of, the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round16-2026-11-25.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for six categories. Values range from 0.0000000017320507 to 0.0000000017320512 with an average of 0.0000000017320508.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for six categories. Values range from 0.0000000017320507 to 0.0000000017320512 with an average of 0.0000000017320508.",
+  "expectedSubstrings": [
+    "<li>Median value: 0.0000000017320507.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Median value: 0.000000001732051.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1222,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

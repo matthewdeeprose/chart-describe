@@ -1,0 +1,13 @@
+{
+  "note": "Item 67, 28 August 2026. Pins the accTitle-only case: a source carrying an accTitle and NO title must narrate NO title. Until this fixture the state module read its title from Utils.extractTitleFromSVG, which returns the rendered SVG's <title> element — and that is exactly where Mermaid writes an accTitle — so this diagram narrated 'A state diagram titled \"Accessibility issue lifecycle\"' over a source with no title at all. An accTitle is an accessible name; a title is a caption. The exact-match `short` key is what bites here, and it is reddenable by construction: against the pre-fix module it reads the titled form. `forbiddenSubstrings` deliberately carries no entry, because its haystack is the RAW DETAILED HTML (run.mjs:510-530) and the state module narrates the title in the short tier only — a forbidden entry here would be green whatever the module did. The detailed fingerprint is byte-identical to state/frontmatter-title's (3104 chars, 2 headings, 5 list items), which is the same fact measured a second way: this pair shares one diagram body and differs only in how the title is authored. The accessible name is unaffected by the fix — the core production path's short is still the author's 'Accessibility issue lifecycle', delivered by clause X3's raw-source override, which reads accTitle directly and never touched this site. shortHTML is an explicit null, pinning the state module's deliberate absence of an HTML short tier.",
+  "labels": ["Reported", "Triaged", "InProgress", "Closed"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the Reported state and ending at the Closed state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 3104,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

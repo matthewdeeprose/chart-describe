@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-blank-title-3164 in the CD-26m message of 10 November 2026). BEHAVIOUR: a chart title made only of U+3164 reads as no title, in the short, the opening paragraph and the table caption. The chart seat quoted (a labelled expectation, matched by the capture): \"This bar chart shows \"Y\" for three categories, from \"L1\" to \"L3\". The chart has one data series.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "L1",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart showing \"Y\" for three categories. Values range from 1 to 3 with an average of 2.",
+  "shortHTML": "A bar chart showing &quot;Y&quot; for three categories. Values range from 1 to 3 with an average of 2.",
+  "expectedSubstrings": [
+    "<p>This bar chart shows \"Y\" for three categories, from \"L1\" to \"L3\". The chart has one data series.</p>",
+    "<caption>Data table</caption>"
+  ],
+  "forbiddenSubstrings": [
+    "<caption>Data table for: \u3164</caption>"
+  ],
+  "fingerprint": {
+    "detailedChars": 695,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

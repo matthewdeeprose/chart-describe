@@ -1,0 +1,33 @@
+{
+  "note": "GOLD EXEMPLAR 2 of 6 — the representative diagram, and the census probe s1. Source VERBATIM from the FROZEN targets document (docs/mermaid-sequence-gold-targets-2026-09-03.md), asserted byte-identical to the document's own SOURCE block by a comparator carrying its own positive control, not typed from memory. Added 3 September 2026, item 70 step 5. WHAT IT PINS: rule S5's actor kind, ', shown as a person', which no other fixture in the corpus carries; rule S7's CROSS suffix (LINETYPE 3, ', marked with a cross') and both ASYNC forms (24 outbound 'sends … asynchronously', 25 inbound 'replies … asynchronously') — four of the ten arrow forms the old module's source regex degraded to two (grounding A4.5), and the reason this fixture exists at all; rule S9's BOTH activation spellings reaching one code path, the standalone 'activate P' and the '+/-' suffix form, narrated as the suffixes ', which becomes active' and ' and becomes inactive'; rule S9's third arm, the STANDALONE deactivate — the trailing 'deactivate P' does not immediately follow a message whose from is P, so it becomes its own sentence '\"Portal\" becomes inactive.' rather than a suffix, and that split is the whole of what S9 rules; rule S11's SPANNING note form, 'Note over \"A\" and \"B\"', which needs from !== to in the db; rule S12's PLAIN autonumber form, 'Messages are numbered in the diagram.' with start and step both undefined; and rule S8's backward attachment stacking two entries on message six in source order, the note before the standalone deactivation. Short tiers are guarded by `short` and `shortHTML`, which are the only keys that reach them; `shortHTML` is escapeHtml(short), the invariant gold-compare asserts as its third column. The expectedSubstrings are verbatim from a capture.mjs run, never predicted.",
+  "labels": [
+    "Student",
+    "Portal",
+    "Database",
+    "Request enrolment",
+    "Check prerequisites",
+    "Prerequisites met",
+    "Log request",
+    "Confirm place",
+    "Send receipt",
+    "Email confirmation follows"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram titled \"Module enrolment\" with six messages between \"Student\", \"Portal\" and \"Database\".",
+  "shortHTML": "A sequence diagram titled &quot;Module enrolment&quot; with six messages between &quot;Student&quot;, &quot;Portal&quot; and &quot;Database&quot;.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram titled \"Module enrolment\" shows six messages between three participants. Messages are numbered in the diagram.</p>",
+    "<li>\"Student\", shown as a person.</li>",
+    "<li>\"Student\" sends \"Request enrolment\" to \"Portal\", which becomes active.</li>",
+    "<li>\"Database\" replies to \"Portal\" with \"Prerequisites met\" and becomes inactive.</li>",
+    "<li>\"Portal\" sends \"Log request\" to \"Database\" asynchronously.</li>",
+    "<li>\"Portal\" replies to \"Student\" with \"Confirm place\" asynchronously.</li>",
+    "<li>\"Portal\" sends \"Send receipt\" to \"Student\", marked with a cross. Note over \"Student\" and \"Portal\": \"Email confirmation follows\". \"Portal\" becomes inactive.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 857,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  }
+}

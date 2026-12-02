@@ -1,0 +1,27 @@
+{
+  "note": "THE ITEM 77 WITNESS ON THIS DIAGRAM TYPE, and the fixture ruling R9's dated note calls for. Added 4 September 2026, item 70 fix session. WHAT IT PINS: a diagram whose ONLY title is a frontmatter `title:` narrates as UNTITLED on both tiers — the short opens `A sequence diagram with two messages` with no title clause, and the detailed opens `This sequence diagram shows two messages` with none either. That is what rule S1 and ruling R9 require, and it is CORRECT OUTPUT UNDER THE CURRENT RULES, not a defect pinned as a baseline. THE COST IS MEASURED, AND THAT IS WHY THIS FILE EXISTS. The hostile sweep rendered this shape and read every SVG text node Mermaid draws: THE FRONTMATTER TITLE IS DRAWN ON THE CANVAS (docs/mermaid-item-70-sequence-sweep-2026-09-04.md finding F7, probe P20). So a sighted reader sees a title a listener is not given. `getDiagramTitle()` does not deliver it — the frontmatter form never reaches the sequence db's title store — and the repair belongs upstream, or to the core's raw-source override path that clause X3 already owns, NOT to this module: widening that override to read a second title source is a decision the design seat declined on 4 September 2026, recorded as the R9 note. REGISTER ITEM 77 CARRIES IT. THE DAY ITEM 77 LANDS, THIS FIXTURE REDDENS, and that is its whole purpose — the forbidden substrings are the titled forms on both tiers, so a change that starts narrating the frontmatter title cannot land quietly. Whoever repairs item 77 should expect this file in the flip set and update it deliberately rather than treating the red as a regression. Short tiers guarded by `short` and `shortHTML`; verbatim from a capture.mjs run.",
+  "labels": [
+    "Student",
+    "Portal",
+    "Request enrolment",
+    "Place confirmed"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between \"Student\" and \"Portal\".",
+  "shortHTML": "A sequence diagram with two messages between &quot;Student&quot; and &quot;Portal&quot;.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows two messages between two participants.</p>",
+    "<li>\"Student\" sends \"Request enrolment\" to \"Portal\".</li>",
+    "<li>\"Portal\" replies to \"Student\" with \"Place confirmed\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Frontmatter enrolment",
+    "titled"
+  ],
+  "fingerprint": {
+    "detailedChars": 313,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

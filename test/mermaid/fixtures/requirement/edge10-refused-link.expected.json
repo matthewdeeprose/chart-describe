@@ -1,0 +1,29 @@
+{
+  "note": "RULED EDGE 10 - a link the picture refuses (a javascript: address). Source and tiers extracted from the frozen gold by script. Pins L2: the words read the text with no anchor and no address. Both forbidden needles are shown reddenable by the adapter bite that admits every link address (with the requirement health read bypassed on the same copy), which reddens this fixture alone among requirement fixtures.",
+  "labels": [
+    "a_req"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with one requirement, no elements and no relationships.",
+  "shortHTML": "A requirement diagram with one requirement, no elements and no relationships.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with one requirement, no elements and no relationships.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"a_req\", a requirement, id \"1\": \"see bad now\". Risk low, verified by test.</li>",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one low</dd>",
+    "<dt>Verification</dt><dd>one by test</dd>",
+    "<dt>Relationships</dt><dd>none</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "javascript:",
+    "<a href"
+  ],
+  "fingerprint": {
+    "detailedChars": 355,
+    "headings": 3,
+    "listItems": 1,
+    "tables": 0
+  }
+}

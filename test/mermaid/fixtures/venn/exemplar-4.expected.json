@@ -1,0 +1,43 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold E4. Four circles and three chained unions; the item Coach on North and West has no region, so it reads in the Not drawn section and the Overview names it (VR7). The two arms of VR12 and VR7 are pinned disjointly by pair-derived-only and pair-not-drawn-only.",
+  "labels": [
+    "North",
+    "East",
+    "South",
+    "West",
+    "Rail",
+    "Bus",
+    "Tram",
+    "Ferry",
+    "Coach"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram titled \"Transport links\" with four circles, three intersections and five items.",
+  "shortHTML": "A Venn diagram titled &quot;Transport links&quot; with four circles, three intersections and five items.",
+  "coreShort": "A Venn diagram titled \"Transport links\" with four circles, three intersections and five items.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A Venn diagram titled \"Transport links\" with four circles, three intersections and five items. The four circles are labelled \"North\", \"East\", \"South\" and \"West\". One item is written in the code and not drawn in the picture.</p>\n<h4>Circles</h4>\n<ol>\n<li>\"North\". This circle contains one item, as follows.\n<ol>\n<li>\"Rail\".</li>\n</ol>\n</li>\n<li>\"East\". This circle contains one item, as follows.\n<ol>\n<li>\"Bus\".</li>\n</ol>\n</li>\n<li>\"South\". This circle contains one item, as follows.\n<ol>\n<li>\"Tram\".</li>\n</ol>\n</li>\n<li>\"West\". This circle contains no items.</li>\n</ol>\n<h4>Intersections</h4>\n<ol>\n<li>\"North\" and \"East\". This intersection includes one item, as follows.\n<ol>\n<li>\"Ferry\".</li>\n</ol>\n</li>\n<li>\"East\" and \"South\". This intersection includes no items.</li>\n<li>\"South\" and \"West\". This intersection includes no items.</li>\n</ol>\n<h4>Not drawn</h4>\n<ol>\n<li>\"Coach\", in \"North\" and \"West\" (written in the code, not drawn in the picture).</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Circles</dt><dd>four</dd>\n<dt>Intersections</dt><dd>three</dd>\n<dt>Items</dt><dd>five</dd>\n<dt>Largest circle</dt><dd>none; every circle has the same size</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>A Venn diagram titled \"Transport links\" with four circles, three intersections and five items. The four circles are labelled \"North\", \"East\", \"South\" and \"West\". One item is written in the code and not drawn in the picture.</p>",
+    "<li>\"North\". This circle contains one item, as follows.",
+    "<li>\"East\". This circle contains one item, as follows.",
+    "<li>\"South\". This circle contains one item, as follows.",
+    "<li>\"West\". This circle contains no items.</li>",
+    "<li>\"North\" and \"East\". This intersection includes one item, as follows.",
+    "<li>\"East\" and \"South\". This intersection includes no items.</li>",
+    "<li>\"South\" and \"West\". This intersection includes no items.</li>",
+    "<dt>Circles</dt><dd>four</dd>",
+    "<dt>Intersections</dt><dd>three</dd>",
+    "<dt>Items</dt><dd>five</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"North\". This circle contains one item, as follows.\n<ol>\n<li>\"Rail\".</li>\n</ol>\n</li>\n<li>\"East\". This circle contains one item, as follows.\n<ol>\n<li>\"Bus\".</li>\n</ol>\n</li>\n<li>\"South\". This circle contains one item, as follows.\n<ol>\n<li>\"Tram\".</li>\n</ol>\n</li>\n<li>\"West\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"North\" and \"East\". This intersection includes one item, as follows.\n<ol>\n<li>\"Ferry\".</li>\n</ol>\n</li>\n<li>\"East\" and \"South\". This intersection includes no items.</li>\n<li>\"South\" and \"West\". This intersection includes no items.</li>\n</ol>",
+    "<li>\"Coach\", in \"North\" and \"West\" (written in the code, not drawn in the picture).</li>",
+    "<h4>Not drawn</h4>\n<ol>\n<li>\"Coach\", in \"North\" and \"West\" (written in the code, not drawn in the picture).</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1177,
+    "headings": 5,
+    "listItems": 12,
+    "tables": 0
+  }
+}

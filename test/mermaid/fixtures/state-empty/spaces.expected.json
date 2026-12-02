@@ -1,0 +1,26 @@
+{
+  "note": "Register item 82, held empties slice, 6 October 2026. A spaces-only alias, `state \"   \" as s9`: the canvas draws the id `s9` in place of the name (measured on 11.17.2, as enactment 5 recorded), so the picture shows a name and, until this slice, the words omitted it (`ending at the     state`, `begins in the state`). Under the seat's state form (6 October 2026, by delegation) an alias that draws nothing is named by its id in every sentence, which here is also what the picture draws, and the state list carries the disclosure sentence `State \"s9\" has an empty name.` s9 is the state the overview proceeds to, a transition target and the one final state, so the short, the overview's ending and the Final States list name it. Authored as predictions from the step 0 draft; needles then taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Zq go"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the a state and ending at the s9 state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 2297,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "begins in the <span class=\"diagram-state\">a</span> state, proceeds to the <span class=\"diagram-state\">s9</span> state",
+    "The process can end from the <span class=\"diagram-state\">s9</span> state.",
+    "<dt><span class=\"diagram-state\">s9</span></dt>\n        <dd>\n          <p>State \"s9\" has an empty name.</p>",
+    "Transitions to the <strong><span class=\"diagram-state\">s9</span></strong> state, labelled",
+    "<li><strong><span class=\"diagram-state\">s9</span></strong></li>",
+    "<dt><span class=\"diagram-state\">a</span></dt>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-state\">   </span>"
+  ]
+}

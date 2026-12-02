@@ -1,0 +1,24 @@
+{
+  "note": "UNNAMED-SLICE WITNESS (7 November 2026; Matthew's ruling of that date: an unnamed pie slice reads 'Unlabelled segment N', N its declaration position, and counts in the total and every share). SOURCE: a pie row whose name is one space (\" \" : 30) beside Real 50 and Other 20. This is the sibling of unnamed-empty-name: a one-space name always reached the chart core, so this fixture pins the same words by the route that was never broken, and the pair shows the empty name and the space name read alike. Every needle is verbatim from capture.mjs output on a clean copy of HEAD with the fix laid on top. Record: docs/mermaid-pie-unnamed-slice-2026-11-07.md.",
+  "labels": [
+    "Unnamed slice",
+    "Real"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Unnamed slice\" showing the distribution of three categories. Real is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart titled &quot;Unnamed slice&quot; showing the distribution of three categories. Real is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<span class=\"diagram-segment\">Unlabelled segment 1</span>: <span class=\"diagram-value\">30</span> (<span class=\"diagram-percentage\">30.0%</span>)",
+    "<span class=\"diagram-segment\">Real</span> is the largest segment at <span class=\"diagram-percentage\">50.0%</span>",
+    "Total: <span class=\"diagram-value\">100</span>"
+  ],
+  "forbiddenSubstrings": [
+    "71.4%"
+  ],
+  "fingerprint": {
+    "detailedChars": 2154,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

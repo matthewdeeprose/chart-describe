@@ -1,0 +1,25 @@
+{
+  "note": "Item 187 round A3, FA9b (CD-102d FC-A, third source), 28 November 2026. An invisible link points at a group of bare steps beside a flow. The invisible link is not drawn, so the group's steps are unconnected and not numbered, and the list has no group heading. Before the fix the overview promised headings that do not appear. Now it names the group. Authored from the captured output.",
+  "labels": [
+    "Start",
+    "Finish",
+    "One",
+    "Two",
+    "Extras"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Start\" to \"Finish\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Start\" to \"Finish\".",
+  "expectedSubstrings": [
+    "The steps fall into one group, \"Extras\"; steps one and two sit outside the group."
+  ],
+  "forbiddenSubstrings": [
+    "whose names appear as headings"
+  ],
+  "fingerprint": {
+    "detailedChars": 673,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

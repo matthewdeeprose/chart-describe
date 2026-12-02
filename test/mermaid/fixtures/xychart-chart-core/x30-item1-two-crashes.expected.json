@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source x30-item1-two-crashes in the CD-31m message of 11 November 2026). BEHAVIOUR: a repeatedly rising and falling line whose highest value sits on its last point reads 'and it ends at its highest value' after the peak and trough count. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"The data rises and falls repeatedly, with two peaks and two troughs, and it ends at its highest value.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"t\" showing \"Y\" over 13 categories. The line series peaks at 100 during \"L4\", \"L7\", and \"L13\", well above its average.",
+  "shortHTML": "A line chart titled &quot;t&quot; showing &quot;Y&quot; over 13 categories. The line series peaks at 100 during &quot;L4&quot;, &quot;L7&quot;, and &quot;L13&quot;, well above its average.",
+  "expectedSubstrings": [
+    "<li>The data rises and falls repeatedly, with two peaks and two troughs, and it ends at its highest value.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The data rises and falls repeatedly, with two peaks and two troughs.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1424,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

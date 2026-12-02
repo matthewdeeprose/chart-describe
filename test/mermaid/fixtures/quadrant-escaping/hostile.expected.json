@@ -1,0 +1,31 @@
+{
+  "note": "REPOINTED 1 September 2026 for the gold-first rebuild. WHY THE OLD NEEDLES WENT, and it matters: both of them pinned OLD-MODULE WORDING rather than an escaping property. `<strong>Tom &amp; Jerry</strong>` pinned the fact that the old module bolded the TITLE — rule Q7 bolds the takeaway, which is a sentence about quadrants, and the title is emphasised nowhere; and `<td data-label=\"Point Name\">Tom &amp; Jerry</td>` pinned the old table's `data-label` attribute and its use of `<td>` for the row header, where rule Q9 uses `<th scope=\"row\">` with no such attribute. Neither needle would have survived any rewrite, and neither was testing the escape. This is the pie-escaping precedent: a needle that names the generator's phrasing is a baseline pin wearing a substring's clothes. THE NEW NEEDLES TEST THE ESCAPE AND NOTHING ELSE — the table row and the caption, both carrying `Tom &amp; Jerry`, taken verbatim from a capture. `&amp;amp;` is kept as the double-escape guard and was proved to bite by making the module escape the point name twice. `<b>` WAS REMOVED as unbittable: quadrant's grammar REJECTS a bare tag character in a point name, an axis label and a quadrant label (measured, surface session grammar census), so no source can put one there and no bite can make the needle fire. The corpus rule is that a needle nothing can redden is decoration. The `labels` array carries the RAW labels deliberately: the completeness clause compares against the detailed output's textContent, in which a correctly escaped entity is decoded again. The short tiers are guarded by `short` and `shortHTML` — note `short` carries the bare `&` and `shortHTML` the escaped `&amp;`, which is the plain-tier/HTML-tier split. REPOINTED 1 September 2026 (session 3a): the module's HTML short tier is now the plain tier escaped exactly once — `escapeText(text)` over a single composed string — rather than a second composition escaped field by field, so the two short tiers cannot disagree about what the chart says. The furniture quotation marks this module puts around author text are escaped with it, which is harmless (the figcaption sink is `innerHTML`, which decodes `&quot;` back) and is what gantt and xychart already do. gold-compare.mjs asserts the invariant `shortHTML === escapeHtml(short)` as its third column.",
+  "labels": [
+    "Low effort",
+    "High effort",
+    "Low impact",
+    "High impact",
+    "Do now",
+    "Plan",
+    "Drop",
+    "Quick wins",
+    "Tom & Jerry",
+    "Plain point"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"Tom & Jerry\" with two points, plotting \"Low effort\" to \"High effort\" against \"Low impact\" to \"High impact\".",
+  "shortHTML": "A quadrant chart titled &quot;Tom &amp; Jerry&quot; with two points, plotting &quot;Low effort&quot; to &quot;High effort&quot; against &quot;Low impact&quot; to &quot;High impact&quot;.",
+  "expectedSubstrings": [
+    "<tr><th scope=\"row\">Tom &amp; Jerry</th><td>0.3</td><td>0.9</td><td>Plan (top left)</td></tr>",
+    "<caption>Data table for: Tom &amp; Jerry</caption>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;"
+  ],
+  "fingerprint": {
+    "detailedChars": 1300,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

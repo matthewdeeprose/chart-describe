@@ -1,0 +1,34 @@
+{
+  "note": "Rule XC21, both halves, on the probe sweep's duplicate-label chart (probe 9 verbatim). The axis is [Autumn, Spring, Autumn, Spring], so NO label identifies a position. The prose half: the extremes named a label the chart carries twice, and a reader was told the maximum was at \"Autumn\" while the other Autumn held 150 — told where it was and unable to use the answer (XP20). The table half is a STRUCTURAL accessibility fault rather than a prose one (XP21): a `scope=\"row\"` header is how a screen reader names a cell's row on entry, so two rows headed `Autumn` left a reader hearing \"Autumn, 150\" and later \"Autumn, 170\" with nothing to tell them apart. THE TWO GRAMMATICAL SHAPES ARE BOTH PINNED HERE and they are deliberately different: the takeaway takes the standalone form `at \"Autumn\" (the third position)`, and the insight, already inside brackets, takes the comma form `(\"Autumn\", the third position)` — nesting a bracket in a bracket is unreadable aloud. EVERY instance of a duplicated label is numbered in the table, not just the repeats, because numbering only the second would leave the first looking like the only one. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Intake by cohort\" shows \"Students\" for four categories. The chart has It now says: This bar chart titled \"Intake by cohort\" shows \"Students\" for four categories, from \"Autumn\" (the first position) to \"Spring\" (the fourth position). The chart has",
+  "labels": [
+    "Autumn",
+    "Spring",
+    "Students"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Intake by cohort\" showing \"Students\" for four categories. The highest value, 170 at \"Autumn\" (the third position), is 56% above the average.",
+  "shortHTML": "A bar chart titled &quot;Intake by cohort&quot; showing &quot;Students&quot; for four categories. The highest value, 170 at &quot;Autumn&quot; (the third position), is 56% above the average.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Intake by cohort\" shows \"Students\" for four categories, from \"Autumn\" (the first position) to \"Spring\" (the fourth position). The chart has one data series.</p>\n<p>Categories are plotted on the x-axis, and the y-axis, \"Students\", runs from 0 to 200.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The highest value, 170 at \"Autumn\" (the third position), is 56% above the average.</strong></li>\n<li>Highest value: 170 (\"Autumn\", the third position).</li>\n<li>Lowest value: 55 (\"Spring\", the fourth position).</li>\n<li>Average value: 109.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Intake by cohort</caption>\n<thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Students</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Autumn (position 1)</th><td>150</td></tr>\n<tr><th scope=\"row\">Spring (position 2)</th><td>60</td></tr>\n<tr><th scope=\"row\">Autumn (position 3)</th><td>170</td></tr>\n<tr><th scope=\"row\">Spring (position 4)</th><td>55</td></tr>\n</tbody>\n</table>",
+    "<li><strong>The highest value, 170 at \"Autumn\" (the third position), is 56% above the average.</strong></li>",
+    "<li>Highest value: 170 (\"Autumn\", the third position).</li>",
+    "<li>Lowest value: 55 (\"Spring\", the fourth position).</li>",
+    "<tr><th scope=\"row\">Autumn (position 1)</th><td>150</td></tr>",
+    "<tr><th scope=\"row\">Autumn (position 3)</th><td>170</td></tr>",
+    "<tr><th scope=\"row\">Spring (position 4)</th><td>55</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "<th scope=\"row\">Autumn</th>",
+    "<th scope=\"row\">Spring</th>",
+    "Highest value: 170 (\"Autumn\").",
+    "Lowest value: 55 (\"Spring\").",
+    "170 at \"Autumn\", is",
+    "((\"Autumn\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1032,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

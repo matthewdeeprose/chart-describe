@@ -1,0 +1,24 @@
+{
+  "note": "Item 187 round A2, FA9 and FA10 (CD-100a FF-4 and FF-7), 28 November 2026. A group that holds only unconnected steps: no step is numbered, so there is no step list and no headings. Before the fix the overview said the group's names 'appear as headings in the list below' and never said the name Pair, and the short read 'in one group,, with no distinct end point' with two commas in a row. Now the overview names the group and the short has one comma. Authored from the captured output.",
+  "labels": [
+    "One",
+    "Two",
+    "Pair"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps in one group, with no distinct end point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps in one group, with no distinct end point.",
+  "expectedSubstrings": [
+    "The steps fall into one group, \"Pair\"."
+  ],
+  "forbiddenSubstrings": [
+    "whose names appear as headings",
+    ",,"
+  ],
+  "fingerprint": {
+    "detailedChars": 307,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

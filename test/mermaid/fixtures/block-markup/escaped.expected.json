@@ -1,0 +1,31 @@
+{
+  "note": "Register item 82, markup slice, enactment 3 (5 October 2026), block surface: a tag the AUTHOR ESCAPED is read as written, because the picture prints it as characters. `&lt;b&gt;escaped&lt;/b&gt;` (an HTML character reference) and `#lt;i#gt;placeholder#lt;/i#gt;` (Mermaid's own escape) are both delivered as the characters `<b>` and `<i>` and escaped once at the sink, on the block label and on the edge label. The file carries no typed tag on purpose, so a bite that stops the markup rule reading typed tags reddens block-markup/typed and not this file (the disjoint pair): the markup rule runs on the RAW db string before the decode, where a typed tag and an escaped one are still different strings (measurement 3 section 6). The forbidden strings are what the rule would produce if it ran AFTER the decode, which the after-decode bite does. The block short tier is count-only and carries no author label (measurement 2 section 3(c)), so contract clause C2 is not reached.",
+  "labels": [
+    "<b>escaped</b> once",
+    "<i>placeholder</i> once",
+    "Plain control",
+    "Other"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with four blocks in two rows across two columns, and two arrows.",
+  "shortHTML": "A block diagram with four blocks in two rows across two columns, and two arrows.",
+  "fingerprint": {
+    "detailedChars": 668,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"&lt;b&gt;escaped&lt;/b&gt; once\", with one arrow.</li>",
+    "<li>\"&lt;i&gt;placeholder&lt;/i&gt; once\", with one arrow.</li>",
+    "<li>\"Plain control\", with one arrow.</li>",
+    "labelled \"&lt;u&gt;edge&lt;/u&gt;\".</li>",
+    "labelled \"&lt;s&gt;edge two&lt;/s&gt;\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"escaped once\"",
+    "\"placeholder once\"",
+    "labelled \"edge\"",
+    "labelled \"edge two\""
+  ]
+}

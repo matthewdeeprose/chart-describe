@@ -1,0 +1,19 @@
+requirementDiagram
+  requirement "Line<br>break <a href='https://example.org/r'>named</a>" {
+    id: 1
+    text: "first<br>second, <b>bold</b>, #lt;b#gt; typed and #quot;quoted#quot;"
+    risk: low
+    verifymethod: test
+  }
+  requirement "<b></b>" {
+    id: 2
+    text: "tag only name"
+    risk: medium
+    verifymethod: analysis
+  }
+  element "Plain element" {
+    type: "doc<br>type"
+    docref: "ref <a href='https://example.org/e'>one</a>"
+  }
+  "<b></b>" - derives -> "Line<br>break <a href='https://example.org/r'>named</a>"
+  "Plain element" - satisfies -> "<b></b>"

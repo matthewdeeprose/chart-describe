@@ -1,0 +1,36 @@
+{
+  "note": "ITEM 122 SESSION 5. New. Both arms of TR3 / MQ2 in one small source: a folder with nothing under it reads Empty folder, and a file with a child reads as a file with its count and no disagreement named. The two arms are bound separately by empty-folder-only and file-with-children-only.",
+  "labels": [
+    "vault",
+    "guide.md",
+    "appendix.md"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with three items in two levels.",
+  "shortHTML": "A tree view with three items in two levels.",
+  "expectedSubstrings": [
+    "<p>The tree view has three items in two levels: one folder and two files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>Empty folder \"vault\".</li>",
+    "<li>File \"guide.md\". This file contains one item, as follows.",
+    "<li>File \"appendix.md\".</li>",
+    "<dt>Items</dt><dd>three</dd>",
+    "<dt>Folders</dt><dd>one</dd>",
+    "<dt>Files</dt><dd>two</dd>",
+    "<dt>Leaves</dt><dd>two</dd>",
+    "<dt>Deepest level</dt><dd>two, with \"appendix.md\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>Empty folder \"vault\".</li>\n<li>File \"guide.md\". This file contains one item, as follows.\n<ol>\n<li>File \"appendix.md\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>three</dd>\n<dt>Folders</dt><dd>one</dd>\n<dt>Files</dt><dd>two</dd>\n<dt>Leaves</dt><dd>two</dd>\n<dt>Deepest level</dt><dd>two, with \"appendix.md\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Folder \"vault\".</li>",
+    "Folder \"guide.md\""
+  ],
+  "fingerprint": {
+    "detailedChars": 611,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "note": "Pie fix session (29 October 2026), PQ1 exact arm: a largest share of exactly 50 percent reads \"exactly half\". Before the fix the test ran on the toFixed(1) string with a greater-than-50 test, so exactly half read \"over a third\". The OVER arm is pie/browser-share (62 percent, \"over half\"); the two arms are disjoint. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes. 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); the detailed text no longer carries the average segment size sentence or the Distribution Pattern section, so detailedChars went 2339 to 2125 and headings 4 to 3; the new forbidden needles \"The average segment size is\" and \"Distribution Pattern\" keep the old text out.",
+  "labels": ["Exactly half", "Alpha", "Beta", "Gamma"],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Exactly half\" showing the distribution of three categories. Alpha is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart titled &quot;Exactly half&quot; showing the distribution of three categories. Alpha is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "representing <span class=\"diagram-proportion\">exactly half</span> of the total.</strong></li>"
+  ],
+  "forbiddenSubstrings": ["over a third", "<span class=\"diagram-proportion\">over half</span>", "The average segment size is", "Distribution Pattern"],
+  "fingerprint": {
+    "detailedChars": 2125,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

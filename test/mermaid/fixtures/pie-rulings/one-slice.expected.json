@@ -1,0 +1,17 @@
+{
+  "note": "Pie fix session (29 October 2026), PS1: one slice reads \"one category\", singular, in the short tiers and in Chart Construction. Before the fix this read \"1 categories\" and failed contract clause C8. The share is 100.0% and the phrase stays \"over half\": a fuller shape for a single slice (\"all of the total\") was NOT ruled and is not pinned here. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes. 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); a one-slice pie now says \"Everything is the only segment, at 100.0% of the total.\" in place of \"the largest segment at 100.0%, representing over half of the total\", and drops its Largest and Smallest lines, so short, shortHTML, detailedChars (1719 to 1231) and listItems (6 to 4) were re-recorded from the run; the new forbidden needle \"Largest segment:\" keeps the old line out.",
+  "labels": ["One slice", "Everything"],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"One slice\" showing the distribution of one category. Everything is the only segment, at 100.0% of the total.",
+  "shortHTML": "A pie chart titled &quot;One slice&quot; showing the distribution of one category. Everything is the only segment, at 100.0% of the total.",
+  "expectedSubstrings": [
+    "The chart shows <span class=\"diagram-count\">one</span> category:"
+  ],
+  "forbiddenSubstrings": ["one categories", "1 categories", "Largest segment:"],
+  "fingerprint": {
+    "detailedChars": 1231,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

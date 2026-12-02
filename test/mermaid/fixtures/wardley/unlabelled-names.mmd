@@ -1,0 +1,14 @@
+wardley-beta
+anchor "​" [0.95, 0.40]
+anchor "  " [0.95, 0.70]
+component Kettle [0.70, 0.55]
+component "​​" [0.50, 0.45]
+component "	" [0.30, 0.65]
+"​" -> Kettle
+"  " -> Kettle
+Kettle -> "​​"
+"​​" -> "	"
+pipeline "	" {
+  component Gas [0.2]
+  component "​​​" [0.7]
+}

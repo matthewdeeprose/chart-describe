@@ -1,0 +1,38 @@
+{
+  "note": "ITEM 121 SESSION 7. The pins are taken verbatim from capture.mjs by scratch/venn-fix-7/build-fixtures-7.mjs, which types none, after each output was read against its rule. VR21 (sweep 6 F5, gold EDGE 17). An item whose set list names one id twice is drawn nowhere: it reads in Not drawn with the repeated name kept, and the item written on A,B,A is NOT folded into the declared union A,B (which is what de-duplicating the ids did). The placed forms of both items are FORBIDDEN. Once, on A alone, is the control that a placed item still reads under its circle.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Once",
+    "Twice",
+    "Twice and Beta"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with two circles, one intersection and three items.",
+  "shortHTML": "A Venn diagram with two circles, one intersection and three items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with two circles, one intersection and three items. The two circles are labelled \"Alpha\" and \"Beta\". Two items are written in the code and not drawn in the picture.</p>",
+    "<li>\"Alpha\". This circle contains one item, as follows.",
+    "<li>\"Beta\". This circle contains no items.</li>",
+    "<li>\"Alpha\" and \"Beta\". This intersection includes no items.</li>",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>three</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Alpha\". This circle contains one item, as follows.\n<ol>\n<li>\"Once\".</li>\n</ol>\n</li>\n<li>\"Beta\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Alpha\" and \"Beta\". This intersection includes no items.</li>\n</ol>",
+    "<li>\"Twice\", in \"Alpha\" and \"Alpha\" (written in the code, not drawn in the picture).</li>",
+    "<li>\"Twice and Beta\", in \"Alpha\" and \"Alpha\" and \"Beta\" (written in the code, not drawn in the picture).</li>",
+    "<h4>Not drawn</h4>\n<ol>\n<li>\"Twice\", in \"Alpha\" and \"Alpha\" (written in the code, not drawn in the picture).</li>\n<li>\"Twice and Beta\", in \"Alpha\" and \"Alpha\" and \"Beta\" (written in the code, not drawn in the picture).</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Twice\".</li>",
+    "<li>\"Twice and Beta\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 890,
+    "headings": 5,
+    "listItems": 6,
+    "tables": 0
+  }
+}

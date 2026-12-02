@@ -1,0 +1,19 @@
+{
+  "note": "Item 11 ledger entry 7 (docs/mermaid-entry7-fix-2026-08-14.md), and the fixture for the SECOND defect that entry uncovered. identifyCycles stored `transition.label || \"a transition\"`, so the empty arm of the call site's ternary was unreachable and an unlabelled cycle edge read \"can return to the initial state via the <span class=\"diagram-label\">a transition</span> action\" — the filler narrated as though the author had written it. That was MEASURED on this exact source before the fix, not inferred from the source alone, because the unlabelled arm's design assumes that reading. The map now keeps the raw label and cycleLabelPhrase arm (a) returns \"\", so the sentence carries no clause at all. The expectedSubstring is the join itself — \"initial state,\" with nothing between — which is the only shape that breaks if any filler returns; a substring naming a label cannot be authored for a fixture whose point is that there is none. `Running --> Idle` is the unlabelled edge and is the cycle edge deliberately: `Idle --> Running : start` is labelled so that the diagram still exercises the per-state transition list and this fixture is not silently a test of an empty diagram. \"start\" is NOT declared in labels, for the reason state/labelled-transitions records for the same word: it would also match inside \"Starting States\", so the completeness clause could not tell a real appearance from an incidental one, and a guard that cannot fail is not a guard. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": [
+    "Idle",
+    "Running"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the Idle state and ending at the Running state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "can return to the initial state, allowing the process to restart."
+  ],
+  "fingerprint": {
+    "detailedChars": 2700,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

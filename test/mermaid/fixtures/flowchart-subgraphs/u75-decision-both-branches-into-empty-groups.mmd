@@ -1,0 +1,8 @@
+flowchart TD
+  S[Start] --> D{Ready}
+  D -->|yes| E1
+  D -->|no| E2
+  subgraph E1 [Yes group]
+  end
+  subgraph E2 [No group]
+  end

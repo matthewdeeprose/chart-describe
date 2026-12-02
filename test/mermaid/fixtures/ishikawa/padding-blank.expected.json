@@ -1,0 +1,30 @@
+{
+  "note": "ITEM 125 SESSION 5. EXTRACTED from docs/mermaid-ishikawa-gold-targets-2026-10-26.md (VERSION 1, FROZEN) by scratch/ishikawa-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold EDGE 4. diagramPadding \"wide\": the picture is blank, paddingDrawn is false, and the Overview carries the IK11 sentence (the effect, every category and every cause are written in the code and not drawn in the picture) after the counts.",
+  "labels": [
+    "Wide padding",
+    "People",
+    "Too few drivers"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Wide padding\" with two categories and one cause.",
+  "shortHTML": "An Ishikawa diagram of &quot;Wide padding&quot; with two categories and one cause.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Wide padding\" at the head of the fish. It has two categories and one cause, up to one level deep. The effect, every category and every cause are written in the code and not drawn in the picture.</p>",
+    "<li>Category \"People\". This category has one cause, as follows.",
+    "<li>Cause \"Too few drivers\".</li>",
+    "<li>Category \"Process\" has no causes.</li>",
+    "<dt>Categories</dt><dd>two</dd>",
+    "<dt>Causes</dt><dd>one</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>one, in \"People\"</dd>",
+    "<dt>Categories with no causes</dt><dd>\"Process\"</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"People\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Too few drivers\".</li>\n</ol>\n</li>\n<li>Category \"Process\" has no causes.</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>two</dd>\n<dt>Causes</dt><dd>one</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>one, in \"People\"</dd>\n<dt>Categories with no causes</dt><dd>\"Process\"</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 688,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

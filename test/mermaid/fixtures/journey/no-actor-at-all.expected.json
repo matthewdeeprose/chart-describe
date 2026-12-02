@@ -1,0 +1,21 @@
+{
+  "note": "Journey stopgap 2, JY12 (CD-100d JB2, 29 November 2026). A journey in which no task has an actor ('Lonely: 3'). The picture draws no actor: no dot on the task, no key. Before this change the Visual Representation paragraph still said 'The actors involved in each task are listed alongside the task name.', which is not true of this picture and not true of any journey picture (it draws a coloured dot per task and lists the actor names once, in a key). The sentence is removed from every journey description; 'In the diagram, each task is represented as a step within its section.' stays. The forbidden needle is the removed sentence's own words, which the correct output no longer carries. detailedChars is 2154; the old module wrote 2232 for this source (78 more, the sentence with its indent). The overview has no actors sentence, and no Actors line is written for the task (JY1, unchanged).",
+  "labels": ["Lonely"],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"T\" showing 1 task across 1 section with a satisfaction score of 3.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">T</span>\" showing <span class=\"diagram-count\">1</span> task across <span class=\"diagram-count\">1</span> section<span class=\"diagram-scores\"> with a satisfaction score of 3</span>.",
+  "expectedSubstrings": [
+    "<span class=\"task-name\">Lonely</span>",
+    "<p>In the diagram, each task is represented as a step within its section.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "listed alongside the task name",
+    "detail-label\">Actors:"
+  ],
+  "fingerprint": {
+    "detailedChars": 2154,
+    "headings": 5,
+    "listItems": 5,
+    "tables": 0
+  }
+}

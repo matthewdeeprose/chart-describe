@@ -1,0 +1,47 @@
+{
+  "note": "ITEM 130 SESSION 5. EXTRACTED from docs/mermaid-wardley-gold-targets-2026-10-27.md (VERSION 1, FROZEN) by scratch/wardley-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold EDGE 8. A pipeline with one variant: the Overview says one variant and the Pipelines item reads has one variant, at evolution (WD7, O9).",
+  "labels": [
+    "Driver",
+    "Car",
+    "Electric"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map with one anchor, two components and one link.",
+  "shortHTML": "A Wardley map with one anchor, two components and one link.",
+  "expectedSubstrings": [
+    "<li>This Wardley map has one anchor, two components and one link.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Genesis\", from 0 up to 25.</li>",
+    "<li>\"Custom Built\", from 25 up to 50.</li>",
+    "<li>\"Product\", from 50 up to 75.</li>",
+    "<li>\"Commodity\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<li>The components include one pipeline, \"Car\", with one variant.</li>",
+    "<tr><td>\"Driver\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Car\"</td><td>pipeline</td><td>Custom Built</td><td>30</td><td>63</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Electric\"</td><td>pipeline variant</td><td>Custom Built</td><td>30</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<li>\"Driver\" is joined to \"Car\".</li>",
+    "<li>Pipeline \"Car\" has one variant, \"Electric\", at evolution 30.</li>",
+    "<dt>Anchors</dt><dd>one</dd>",
+    "<dt>Components</dt><dd>two</dd>",
+    "<dt>Links</dt><dd>one</dd>",
+    "<dt>Pipelines</dt><dd>one</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>\"Driver\" and \"Car\", with one link each</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Driver\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Car\"</td><td>pipeline</td><td>Custom Built</td><td>30</td><td>63</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Electric\"</td><td>pipeline variant</td><td>Custom Built</td><td>30</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Links</h4>\n<ol>\n<li>\"Driver\" is joined to \"Car\".</li>\n</ol>",
+    "<h4>Pipelines</h4>\n<ol>\n<li>Pipeline \"Car\" has one variant, \"Electric\", at evolution 30.</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>one</dd>\n<dt>Components</dt><dd>two</dd>\n<dt>Links</dt><dd>one</dd>\n<dt>Pipelines</dt><dd>one</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>\"Driver\" and \"Car\", with one link each</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "one variants"
+  ],
+  "fingerprint": {
+    "detailedChars": 1821,
+    "headings": 5,
+    "listItems": 11,
+    "tables": 1
+  }
+}

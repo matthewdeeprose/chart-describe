@@ -1,0 +1,30 @@
+{
+  "note": "ITEM 119 SESSION 6b (sweep F3, ruling R3). A treemap directive with an unquoted key, which Mermaid cannot parse and ignores (it draws the values). The surface used to STOP on it. The words must read as for a treemap with no directive and must not claim the values are hidden.",
+  "labels": [
+    "Shop",
+    "Till",
+    "Stock"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with two items in one group, totalling 7.",
+  "shortHTML": "A treemap with two items in one group, totalling 7.",
+  "expectedSubstrings": [
+    "<p>A treemap with two items in one group, totalling 7. Groups do not nest.</p>",
+    "<li>\"Stock\", 5 (71 per cent of \"Shop\").</li>",
+    "<li>\"Till\", 2 (29 per cent of \"Shop\").</li>",
+    "<dt>Total</dt><dd>7</dd>",
+    "<dt>Largest item</dt><dd>\"Stock\" in \"Shop\", 71 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"Till\" in \"Shop\", 29 per cent of the whole</dd>",
+    "<h4>Contents</h4>\n<ol>\n<li>\"Shop\", total 7 (100 per cent of the whole), two items.\n<ol>\n<li>\"Stock\", 5 (71 per cent of \"Shop\").</li>\n<li>\"Till\", 2 (29 per cent of \"Shop\").</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "A description could not be generated",
+    "Values are not shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 544,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

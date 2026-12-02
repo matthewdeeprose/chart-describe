@@ -1,0 +1,31 @@
+{
+  "note": "ITEM 114 SESSION 5. The +bits form WITH a title and a field crossing a row (E5 is the untitled form with an unnamed field): ranges follow from the widths in declaration order, so Length runs bits 16 to 39 across rows one and two.",
+  "labels": [
+    "Type",
+    "Code",
+    "Length",
+    "Flag"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Compact form\" with four fields over 48 bits in two rows of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;Compact form&quot; with four fields over 48 bits in two rows of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Compact form\" with four fields over 48 bits in two rows of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"Type\"</td><td>bits 0 to 7</td><td>8 bits</td><td>row one</td></tr>",
+    "<li>Row two, bits 32 to 47: \"Length\" (continued), \"Flag\".</li>",
+    "<li>Row one, bits 0 to 31: \"Type\", \"Code\", \"Length\" (continues).</li>",
+    "<dt>Length</dt><dd>48 bits (6 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>\"Type\", \"Code\" and \"Flag\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>",
+    "\"Type\" and \"Code\" and \"Flag\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1007,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

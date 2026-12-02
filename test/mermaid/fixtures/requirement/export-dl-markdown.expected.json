@@ -1,0 +1,31 @@
+{
+  "note": "ITEMS 115/120 ENACT 1. A copy of requirement/e1-titled-minimal (a Summary <dl> and a bullet list under a numbered item). The text reader still reads a <dl> as 'Term: detail' (item 111), the form the Markdown export now writes as '**Term:** detail' (X4); its labels pin the pairs and a level boundary. Pins ruling X7 (24 October 2026): the harness text reader shows a cell boundary and a list level. run.mjs reaches only its own text reader and the detailed HTML, not the export buttons, so the export paths themselves are bound by render-guard rows E1 to E4.",
+  "labels": [
+    "Risk: one high Verification: one by test Relationships: one satisfies",
+    "Risk high, verified by test.\n  \"audit_service\" satisfies \"signin_logging\"."
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram titled \"Sign-in logging\" with one requirement, one element and one relationship.",
+  "shortHTML": "A requirement diagram titled &quot;Sign-in logging&quot; with one requirement, one element and one relationship.",
+  "coreShort": "A requirement diagram titled \"Sign-in logging\" with one requirement, one element and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A requirement diagram titled \"Sign-in logging\" with one requirement, one element and one relationship.</p>\n<h4>Requirements</h4>\n<ol>\n<li>\"signin_logging\", a requirement, id \"1\": \"the system shall log every failed sign-in attempt\". Risk high, verified by test.\n<ul>\n<li>\"audit_service\" satisfies \"signin_logging\".</li>\n</ul>\n</li>\n</ol>\n<h4>Elements</h4>\n<ol>\n<li>\"audit_service\", type \"service\".\n<ul>\n<li>\"audit_service\" satisfies \"signin_logging\".</li>\n</ul>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Risk</dt><dd>one high</dd>\n<dt>Verification</dt><dd>one by test</dd>\n<dt>Relationships</dt><dd>one satisfies</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram titled \"Sign-in logging\" with one requirement, one element and one relationship.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"signin_logging\", a requirement, id \"1\": \"the system shall log every failed sign-in attempt\". Risk high, verified by test.",
+    "<li>\"audit_service\" satisfies \"signin_logging\".</li>",
+    "<h4>Elements</h4>",
+    "<li>\"audit_service\", type \"service\".",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one high</dd>",
+    "<dt>Verification</dt><dd>one by test</dd>",
+    "<dt>Relationships</dt><dd>one satisfies</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 639,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

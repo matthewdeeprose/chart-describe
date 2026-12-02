@@ -1,0 +1,26 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), EDGE9, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. A name of spaces only: Mermaid parses it and draws an empty label inside an ordinary box with its bit numbers, so the words read Unnamed field N (PK6).",
+  "labels": [
+    "b"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram with two fields over 16 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram with two fields over 16 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram with two fields over 16 bits in one row of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>Unnamed field 1</td><td>bits 0 to 7</td><td>8 bits</td><td>row one</td></tr>",
+    "<li>Row one, bits 0 to 15: unnamed field 1, \"b\".</li>",
+    "<dt>Length</dt><dd>16 bits (2 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>Unnamed field 1 and \"b\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 755,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

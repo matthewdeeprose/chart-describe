@@ -1,0 +1,8 @@
+stateDiagram-v2
+    state "Start<script>alert(1)</script> here" as s1
+    state "Middle<iframe src=x></iframe> step" as s2
+    state "Note<style>hidden</style> text<script>alert(2)</script> end" as s3
+    [*] --> s1
+    s1 --> s2 : Link<script>alert(3)</script> now
+    s2 --> s3
+    s3 --> [*]

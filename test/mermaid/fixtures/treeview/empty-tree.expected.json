@@ -1,0 +1,20 @@
+{
+  "note": "ITEM 122 SESSION 5. EXTRACTED from docs/mermaid-treeview-gold-targets-2026-10-24.md (VERSION 1, FROZEN) by scratch/treeview-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold EDGE 1. A header and nothing else: the Overview reads the tree as empty and still reads the drawn root; the Tree and Summary are omitted because there is nothing for them to be true of.",
+  "labels": [],
+  "detectedType": "treeView",
+  "short": "A tree view with no items.",
+  "shortHTML": "A tree view with no items.",
+  "expectedSubstrings": [
+    "<p>The tree view has no items. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Tree</h4>",
+    "<h4>Summary</h4>"
+  ],
+  "fingerprint": {
+    "detailedChars": 139,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "Item 195 part 3, 29 November 2026, rule C14 (rulings C4P4 and C4P5; chart seat CD-102h finding 1, source P5). A reused alias at the middle level, with nothing else drawn: the picture draws Alpha as an empty box. The ruling's text expected only a boundary to be left out here; the delivery also leaves out the person P (its parent is the unreached boundary b), so the sentence is the combined form. The old words said `with one element in two boundaries`. Now the short follows CR9's zero-element form and the Overview says what is written and not drawn. Values from the gate's own capture, never --record-baseline. Item 195 part 4, 29 November 2026 (rulings C4P8 and C4P10, CD-102 fourth c4 review V-1 and V-2; this is part 4's source V2, byte for byte): the disclosure sentence said `One element and one boundary written in the code are not drawn in the picture: ...` and the Overview never said that the picture draws the box Alpha. It now gives no boundary number, and says `The picture draws one boundary, \"Alpha\", with nothing in it.` after the counts and before the disclosure. The short is unchanged. Values from the gate's own reported value, never --record-baseline.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram with no elements and no relationships.",
+  "shortHTML": "A C4 system context diagram with no elements and no relationships.",
+  "coreShort": "A C4 system context diagram with no elements and no relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram with no elements and no relationships. The picture draws one boundary, \"Alpha\", with nothing in it. One element written in the code is not drawn in the picture: a boundary reuses the alias \"b\" of the boundary that holds it.</p>",
+  "expectedSubstrings": [
+    "The picture draws one boundary, \"Alpha\", with nothing in it.",
+    "One element written in the code is not drawn in the picture: a boundary reuses the alias \"b\" of the boundary that holds it."
+  ],
+  "forbiddenSubstrings": [
+    "one element in two boundaries",
+    "<h4>Elements</h4>",
+    "and one boundary written in the code"
+  ],
+  "fingerprint": {
+    "detailedChars": 276,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

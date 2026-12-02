@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 8 (14 November 2026; the chart-describe seat's round 8 (sync 0fb2db2, public 5f4ec5f), source r39-x6-i6-highest-0.00000025 in the CD-39m pre-run message of 13 November 2026 (section 7, item X6)). BEHAVIOUR: X6, C1b: no \"about\" where the printed digits are the typed digits (the takeaway sentence). On the library at 0fb2db2^ the short tier read \"The highest value, about 0.00000025 at \"L3\", is 114% above the average.\" and now reads \"The highest value, 0.00000025 at \"L3\", is 114% above the average.\". The source and the chart seat's before and after lines were taken from the message's bytes and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD. The change is in the short tiers only, so this fixture carries no forbidden needle (forbiddenSubstrings reads the detailed HTML only) and its one needle is an unchanged line; the exact short and shortHTML are the pins that go red under the old library. Bound by serving the pre-round-8 library file (record: docs/mermaid-chart-core-witnesses-round8-2026-11-14.md). 26 November 2026 (round 17, item m3a): the Average value bullet moved when the chart-describe seat's round 17 (xychart arm m3a, CD-86x, public 08cc282) was synced as public f8b3ef4 in CD-89s, having been measured on the page in CD-87m and agreed by the Mermaid seat (reply of 25 November 2026, Q2 and Q3). Re-baselined: the bullet read \"Average value: 0.0000001.\" and now reads \"Average value: 0.00000012.\", and fingerprint.detailedChars moved from 794 to 795 (+1). No other line, and neither short tier, moved. No needle pins that line; the character count is the only pin that moves. Both values came from the run on the synced copy, none retyped. 26 November 2026 (round 17 witnesses, docs/mermaid-chart-core-witnesses-round17-2026-11-26.md): added an expected needle for the new \"Average value:\" list item and a forbidden needle for the old one (each the whole list item: the new one verbatim from capture on a clean copy of HEAD, the old one from the library at 84ee6dc^), so the line is pinned by its text and no longer only by the character count. Before the sync the bullet read \"Average value: 0.0000001.\" and it now reads \"Average value: 0.00000012.\". Nothing else in this file changed.",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for three categories. The highest value, 0.00000025 at \"L3\", is 114% above the average.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for three categories. The highest value, 0.00000025 at &quot;L3&quot;, is 114% above the average.",
+  "expectedSubstrings": [
+    "<li><strong>The highest value, 0.00000025 at \"L3\", is 114% above the average.</strong></li>",
+    "<li>Average value: 0.00000012.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Average value: 0.0000001.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 795,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

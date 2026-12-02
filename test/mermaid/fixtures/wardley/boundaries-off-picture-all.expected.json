@@ -1,0 +1,42 @@
+{
+  "note": "ITEM 130 SESSION 5. EXTRACTED from docs/mermaid-wardley-gold-targets-2026-10-27.md (VERSION 1, FROZEN) by scratch/wardley-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold EDGE 2. Boundaries written as percentages (@20.0 and so on) are drawn outside the picture: EVERY stage label is off it, so the disclosure sits on the lead-in (through three stages (written in the code, not drawn in the picture):), O3's whole-item form. Disjoint from boundaries-off-picture-some, which carries the per-stage form.",
+  "labels": [
+    "Early",
+    "Middle",
+    "Late"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map with one anchor, one component and one link.",
+  "shortHTML": "A Wardley map with one anchor, one component and one link.",
+  "expectedSubstrings": [
+    "<li>This Wardley map has one anchor, one component and one link.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through three stages (written in the code, not drawn in the picture):",
+    "<li>\"Early\", from 0 up to 2000.</li>",
+    "<li>\"Middle\", from 2000 up to 6500.</li>",
+    "<li>\"Late\", from 6500 to 10000.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<tr><td>\"User\"</td><td>anchor</td><td>Early</td><td>50</td><td>90</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Service\"</td><td>component</td><td>Early</td><td>40</td><td>50</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<li>\"User\" is joined to \"Service\".</li>",
+    "<dt>Anchors</dt><dd>one</dd>",
+    "<dt>Components</dt><dd>one</dd>",
+    "<dt>Links</dt><dd>one</dd>",
+    "<dt>Pipelines</dt><dd>none</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>\"User\" and \"Service\", with one link each</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"User\"</td><td>anchor</td><td>Early</td><td>50</td><td>90</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Service\"</td><td>component</td><td>Early</td><td>40</td><td>50</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Links</h4>\n<ol>\n<li>\"User\" is joined to \"Service\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>one</dd>\n<dt>Components</dt><dd>one</dd>\n<dt>Links</dt><dd>one</dd>\n<dt>Pipelines</dt><dd>none</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>\"User\" and \"Service\", with one link each</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "up to 2000 (written"
+  ],
+  "fingerprint": {
+    "detailedChars": 1516,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 1
+  }
+}

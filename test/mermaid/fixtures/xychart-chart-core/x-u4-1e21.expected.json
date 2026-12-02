@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source x-u4-1e21 in the message of 9 November 2026). BEHAVIOUR: values of 1e21 to 2e21 print as positional digits in the range line. The chart seat quoted (a labelled expectation, matched by the capture): \"Values range from 1000000000000000000000 to 2000000000000000000000 with an average of 1500000000000000000000.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md).",
+  "labels": [
+    "u4 big",
+    "L1",
+    "L2"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"u4 big\" showing \"Y\" for two categories. Values range from 1000000000000000000000 to 2000000000000000000000 with an average of 1500000000000000000000.",
+  "shortHTML": "A bar chart titled &quot;u4 big&quot; showing &quot;Y&quot; for two categories. Values range from 1000000000000000000000 to 2000000000000000000000 with an average of 1500000000000000000000.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from 1000000000000000000000 to 2000000000000000000000 with an average of 1500000000000000000000.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>Values range from 1e+21 to 2e+21 with an average of 1.5e+21.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 846,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

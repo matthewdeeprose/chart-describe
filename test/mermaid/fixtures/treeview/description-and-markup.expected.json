@@ -1,0 +1,41 @@
+{
+  "note": "ITEM 122 SESSION 5. New. TR8 and TR9: a description read as drawn (a quote escaped, a typed tag escaped); a label holding a link and a typed tag read as written; an entity placeholder decoded to a&b;c; a bare & and < in a label escaped exactly once. A description holding a bare & is NOT pinned: Mermaid's own sanitiser delivers it as &amp; and the canvas prints that text, so it reads &amp;amp; (recorded in the session record, DEPARTURES).",
+  "labels": [
+    "docs",
+    "the \"docs\" <i>more</i>",
+    "[link](https://example.org) and <b>bold</b>",
+    "a&b;c",
+    "R&D < ok"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with four items in two levels.",
+  "shortHTML": "A tree view with four items in two levels.",
+  "expectedSubstrings": [
+    "<p>The tree view has four items in two levels: one folder and three files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>Folder \"docs\", described as \"the &quot;docs&quot; &lt;i&gt;more&lt;/i&gt;\". This folder contains three items, as follows.",
+    "<li>File \"[link](https://example.org) and &lt;b&gt;bold&lt;/b&gt;\".</li>",
+    "<li>File \"a&amp;b;c\".</li>",
+    "<li>File \"R&amp;D &lt; ok\".</li>",
+    "<dt>Items</dt><dd>four</dd>",
+    "<dt>Folders</dt><dd>one</dd>",
+    "<dt>Files</dt><dd>three</dd>",
+    "<dt>Leaves</dt><dd>three</dd>",
+    "<dt>Deepest level</dt><dd>two, with \"[link](https://example.org) and &lt;b&gt;bold&lt;/b&gt;\", \"a&amp;b;c\" and \"R&amp;D &lt; ok\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>one</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>Folder \"docs\", described as \"the &quot;docs&quot; &lt;i&gt;more&lt;/i&gt;\". This folder contains three items, as follows.\n<ol>\n<li>File \"[link](https://example.org) and &lt;b&gt;bold&lt;/b&gt;\".</li>\n<li>File \"a&amp;b;c\".</li>\n<li>File \"R&amp;D &lt; ok\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>four</dd>\n<dt>Folders</dt><dd>one</dd>\n<dt>Files</dt><dd>three</dd>\n<dt>Leaves</dt><dd>three</dd>\n<dt>Deepest level</dt><dd>two, with \"[link](https://example.org) and &lt;b&gt;bold&lt;/b&gt;\", \"a&amp;b;c\" and \"R&amp;D &lt; ok\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>one</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "&amp;lt;",
+    "<b>",
+    "<i>"
+  ],
+  "fingerprint": {
+    "detailedChars": 830,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "SWEEP FINDING F7 (probe P04), RULED as R15 — the HALF-DECLARED axis, `x-axis Low -->`, which parses and delivers one end and nothing else. WHAT IT PINS: the detailed clause `the x-axis is labelled \"Low\" on the left only`, joined with the same \", and\" as every other Q1 clause. THE TRAILING PLACEMENT PHRASE IS THE WHOLE DISCRIMINATOR: without \"on the left only\" this form is byte-identical to R6's single-label form for a completely different author declaration, which is the confusion R6 exists to prevent — so a bite that shortens it is as much a defect as one that deletes it. NO POLARITY IS INVENTED for the end the author did not write, which is R6's principle reaching a case R6 did not name. The `short` key pins the matching short form, `plotting \"Low\" on the left of the x-axis against \"Slow\" to \"Fast\"`, and the table header `X (Low)` rides in the detailed alongside the needle. Authored 1 September 2026 by the item 69 FIX SESSION 1, which enacted the seven hostile-sweep rulings as gold VERSION 2. `short` and `shortHTML` are the gate's own reported values; the needle was extracted from the capture and asserted to occur exactly once. See docs/mermaid-item-69-quadrant-fix1-2026-09-01.md.",
+  "labels": [
+    "Dangling arrow",
+    "Low",
+    "Slow",
+    "Fast",
+    "Alpha",
+    "Bravo"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"Dangling arrow\" with two points, plotting \"Low\" on the left of the x-axis against \"Slow\" to \"Fast\".",
+  "shortHTML": "A quadrant chart titled &quot;Dangling arrow&quot; with two points, plotting &quot;Low&quot; on the left of the x-axis against &quot;Slow&quot; to &quot;Fast&quot;.",
+  "expectedSubstrings": [
+    "The x-axis is labelled \"Low\" on the left only, and"
+  ],
+  "fingerprint": {
+    "detailedChars": 1087,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

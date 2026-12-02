@@ -1,0 +1,15 @@
+erDiagram
+    ALPHA["Write to <a href='mailto:a@example.org'>the team</a>"] {
+        string name "Mail <a href='mailto:a@example.org'>the team</a> now"
+    }
+    BETA["<a href='javascript:alert(1)'>Run it</a>"] {
+        string size "<a>No address</a> note"
+    }
+    GAMMA["<a>No address</a> here"] {
+        string code "Empty <a href='https://example.org'></a>comment"
+    }
+    DELTA["Empty <a href='https://example.org'></a>link"] {
+        string id
+    }
+    ALPHA ||--o{ BETA : "<a href='mailto:a@example.org'>mail</a> role"
+    GAMMA ||--o{ DELTA : "<a>No address</a> role"

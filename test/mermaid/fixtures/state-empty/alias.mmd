@@ -1,0 +1,9 @@
+stateDiagram-v2
+    state "<br>" as s1
+    state "<b></b>" as s2
+    state "Zq review" as s3
+    [*] --> s1
+    s1 --> s2 : Zq submit
+    s2 --> s3 : Zq onward
+    s2 --> s1 : Zq redo
+    s3 --> [*]

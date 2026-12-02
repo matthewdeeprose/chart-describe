@@ -1,0 +1,22 @@
+{
+  "note": "Item 195 part 4, 29 November 2026, rule C14 (ruling C4P8; chart seat CD-102 fourth c4 review V-1, source V1a). A boundary reuses its GRANDPARENT's alias, so Mermaid's db keeps one entry per alias: the picture draws only Beside, and the three persons Q, R and S are not drawn. The code writes three boundary lines, the delivery holds two entries for them, so a boundary count would be one too few. The sentence gives the element count only. HEAD said `Three elements and two boundaries written in the code are not drawn in the picture: ...`. Values from the gate's own capture, never --record-baseline.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram with one element and no relationships.",
+  "shortHTML": "A C4 system context diagram with one element and no relationships.",
+  "coreShort": "A C4 system context diagram with one element and no relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram with one element and no relationships. Three elements written in the code are not drawn in the picture: a boundary reuses the alias \"a\" of the boundary that holds it.</p>\n<p>The element is one person.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Beside\", a person.</li>\n</ul>\n<h4>Relationships</h4>\n<p>None.</p>",
+  "expectedSubstrings": [
+    "Three elements written in the code are not drawn in the picture: a boundary reuses the alias \"a\" of the boundary that holds it.",
+    "<p>The element is one person.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "and two boundaries written"
+  ],
+  "fingerprint": {
+    "detailedChars": 347,
+    "headings": 3,
+    "listItems": 1,
+    "tables": 0
+  }
+}

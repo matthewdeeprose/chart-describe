@@ -1,0 +1,6 @@
+flowchart TD
+  S[Start] --> D{Approved}
+  D -->|yes| E
+  D -->|no| U[Rework]
+  subgraph E [Empty]
+  end

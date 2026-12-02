@@ -1,0 +1,29 @@
+{
+  "note": "ITEM 121 SESSION 7. The pins are taken verbatim from capture.mjs by scratch/venn-fix-7/build-fixtures-7.mjs, which types none, after each output was read against its rule. VR16 (gold EDGE 16, treemap EDGE 19's route). A FRONTMATTER title holding a typed tag and bare ampersands: the canvas removes the tag and leaves two spaces, so the words read R&D  & co (two spaces), escaped once in the detailed Overview. The plain short carries no tag (it is removed), so no per-fixture C2 exemption is wanted. Before VR16 the delivery read the sanitiser's R&amp;D  &amp; co.",
+  "labels": [],
+  "detectedType": "venn",
+  "short": "A Venn diagram titled \"R&D  & co\" with two circles, one intersection and no items.",
+  "shortHTML": "A Venn diagram titled &quot;R&amp;D  &amp; co&quot; with two circles, one intersection and no items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram titled \"R&amp;D  &amp; co\" with two circles, one intersection and no items. The two circles are labelled \"A\" and \"B\".</p>",
+    "<li>\"A\". This circle contains no items.</li>",
+    "<li>\"B\". This circle contains no items.</li>",
+    "<li>\"A\" and \"B\". This intersection includes no items.</li>",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>none</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"A\". This circle contains no items.</li>\n<li>\"B\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"A\" and \"B\". This intersection includes no items.</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "R&amp;amp;D",
+    "&lt;team"
+  ],
+  "fingerprint": {
+    "detailedChars": 557,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 0
+  }
+}

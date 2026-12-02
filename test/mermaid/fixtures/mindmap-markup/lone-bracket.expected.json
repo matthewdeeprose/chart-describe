@@ -1,0 +1,29 @@
+{
+  "note": "Register item 112, enact 2 (mindmap, 23 October 2026): a label is cut at a lone < before a letter, keeping the text before it, as the canvas draws `a` for `a<b`. The node text is group Q, so the raw `Check first<b now` reaches the adapter and the cut is the adapter's: contentTags forced false reddens every line here. Needles taken verbatim from capture.mjs --out output. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2346 to 2345. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Check first",
+    "Then second",
+    "Note third",
+    "Plain control"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Lone bracket\" containing 5 concepts organised into 3 levels. The main branches are: Check first, Plain control.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Lone bracket</span>\" containing <span class=\"diagram-node-count\">5</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Check first</span>, <span class=\"diagram-branch-name\">Plain control</span></span>.",
+  "expectedSubstrings": [
+    "<span class=\"mindmap-topic\">Check first</span> (contains 2 sub-topics)",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Then second</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Note third</span>"
+  ],
+  "forbiddenSubstrings": [
+    "first&lt;b",
+    "second&lt;c",
+    "third&lt;d",
+    "trailing"
+  ],
+  "fingerprint": {
+    "detailedChars": 2345,
+    "headings": 4,
+    "listItems": 10,
+    "tables": 0
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "Item 187 round B2, FA9d, 28 November 2026. CD-102m g19 (FF-6's last case, FALSE, real): a group holding steps beside an empty group. The overview promised that both group names appear as headings, but the empty group 'Hollow' gets no heading. FA9d names every group in FA9's form, and adds one sentence naming the group that does get a heading. The existing 'holds no steps' paragraph is unchanged. Source written from the dispatch's words (subgraph Outer holding two linked steps, subgraph Hollow empty). Expected values authored from the captured output of the edited module. 28 November 2026, item 187 round B3, FB7 (CD-102q finding 4): the short counts only the groups that hold a step, and only Outer does, so it reads 'in one group'. Before B3 it read 'A flowchart of 2 steps in two groups, from \"Alpha\" to \"Beta\".'. The detailed text (691, its group clause naming both groups) did not move.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Outer",
+    "Hollow"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps in one group, from \"Alpha\" to \"Beta\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps in one group, from \"Alpha\" to \"Beta\".",
+  "expectedSubstrings": [
+    "The steps fall into two groups: \"Outer\" and \"Hollow\".",
+    "The group \"Outer\" appears as a heading in the list below.",
+    "The group \"Hollow\" holds no steps."
+  ],
+  "forbiddenSubstrings": [
+    "whose names appear as headings"
+  ],
+  "fingerprint": {
+    "detailedChars": 691,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

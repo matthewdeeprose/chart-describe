@@ -1,0 +1,26 @@
+{
+  "note": "Register item 208, 1 December 2026 (journey round 2, CD-102aa JB28 to JB30). Here a section with no tasks draws nothing and does not split a run, so Day, an empty Other, then Day draws one band of two; the words say one section (the old words said three, counting the empty one). The old fragment is the forbidden needle where the words changed. The short, shortHTML and coreShort below are the journey module's own output on a clean copy after the change. Measured in docs/mermaid-journey-round2-2026-12-01.md.",
+  "labels": [
+    "A",
+    "B",
+    "Me"
+  ],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"T\" showing 2 tasks across 1 section involving Me with satisfaction scores ranging from 3 to 4.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">T</span>\" showing <span class=\"diagram-count\">2</span> tasks across <span class=\"diagram-count\">1</span> section involving <span class=\"diagram-actors\">Me</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 3 to 4</span>.",
+  "coreShort": "A user journey diagram titled \"T\" showing 2 tasks across 1 section involving Me with satisfaction scores ranging from 3 to 4.",
+  "expectedSubstrings": [
+    "organised into <span class=\"diagram-count\">1</span> section",
+    "The \"<span class=\"stage-name\">Day</span>\" section has the most steps with 2 tasks."
+  ],
+  "forbiddenSubstrings": [
+    "organised into <span class=\"diagram-count\">3</span> sections",
+    "The \"<span class=\"stage-name\">Day</span>\" section has the most steps with 1 task."
+  ],
+  "fingerprint": {
+    "detailedChars": 3656,
+    "headings": 5,
+    "listItems": 12,
+    "tables": 0
+  }
+}

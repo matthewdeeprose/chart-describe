@@ -1,0 +1,25 @@
+{
+  "note": "RULE G17's WITNESS, minted 30 August 2026 and RE-DERIVED the same day for rule G3 as amended — the sweep's own circular pair (docs/mermaid-gantt-probe-sweep-2026-08-30.md finding F2), verbatim. Alpha depends on Beta and Beta on Alpha, so Mermaid resolves NEITHER and the surface delivers startDate and endDate as null for both, honestly, while reporting the parse healthy. BEFORE G17 THIS DIAGRAM THREW: `buildTaskSentence` computed `sameDay` as false on a null start — correctly — and then fell straight through into `formatBritishDate(task.start)`, so `generateDetailed` died with `Cannot read properties of null (reading 'getFullYear')` and the ENTIRE detailed tier was lost while the short tier carried on as though nothing were wrong. That inconsistent pair, one tier confident and the other absent, is what made F2 the sweep's worst finding: it is reachable from an ordinary typo. The fixture pins all four consequences of the rule at once — the Schedule sentence, the three Not resolved cells, the dropped running-from clause in BOTH the opening and the construction paragraph, and the dropped span sentence. RULE G3 AS AMENDED 30 August 2026 (docs/mermaid-item-68-fix-a-2026-08-30.md § 5.2) IS THE RE-DERIVATION. Fix A recorded that Key Insights stood here as a HEADING WITH NOTHING UNDER IT — with no resolvable task there is no takeaway, no milestone, no flag and no span — and left it for the design seat rather than inventing a rule. The seat ruled that a heading introducing no content is omitted entirely, generally and not as a Key Insights special case, because a heading is a promise that something follows and a reader who navigates to one and finds the next heading has been sent somewhere for nothing. The section is now gone, the fingerprint's heading count falls from four to three, and the forbidden needle is the heading itself. G17's own assertions are unchanged by that; only the empty section left.",
+  "labels": [
+    "Alpha",
+    "Beta"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Circular pair\" with two tasks.",
+  "shortHTML": "A Gantt chart titled &quot;Circular pair&quot; with two tasks.",
+  "expectedSubstrings": [
+    "<p>This Gantt chart titled \"Circular pair\" shows two tasks.</p>",
+    "<li>\"Alpha\" has no resolvable dates.</li>",
+    "<tr><th scope=\"row\">Alpha</th><td>Not resolved</td><td>Not resolved</td><td>Not resolved</td></tr>",
+    "<h4>Schedule</h4>\n<ul>\n<li>\"Alpha\" has no resolvable dates.</li>\n<li>\"Beta\" has no resolvable dates.</li>\n</ul>\n<h4>Data Table</h4>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Key Insights</h4>"
+  ],
+  "fingerprint": {
+    "detailedChars": 634,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 1
+  }
+}

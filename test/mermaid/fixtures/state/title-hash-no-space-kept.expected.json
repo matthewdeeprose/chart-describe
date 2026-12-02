@@ -1,0 +1,22 @@
+{
+  "note": "Register item 113, 30 November 2026, form T7 (title: Order#5). A hash with no space before it is part of the YAML text, not a comment, so the picture draws Order#5 and the words keep the hash. It pins that no later fix cuts the title at every hash (ruling R9). Measured in docs/mermaid-measure-113-81-2026-11-30.md; the short below is the state module's own output on a clean copy after the fix, and the form's old reading was titled \"Order#5\" (unchanged). forbiddenSubstrings and expectedSubstrings read the DETAILED tier only, and the detailed tier never carries the title, so the guard on the title sentence is the short, shortHTML and coreShort pins; shortHTML is the explicit null because the state module publishes no HTML short tier.",
+  "labels": [
+    "Idle",
+    "Busy"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram titled \"Order#5\" showing a lifecycle with 2 states, starting from the Idle state and ending at the Busy state.",
+  "shortHTML": null,
+  "coreShort": "A state diagram titled \"Order#5\" showing a lifecycle with 2 states, starting from the Idle state and ending at the Busy state.",
+  "fingerprint": {
+    "detailedChars": 2274,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "The process starts in the <strong><span class=\"diagram-state\">Idle</span></strong> state.",
+    "<li>Transitions to the <strong><span class=\"diagram-state\">Busy</span></strong> state, labelled \"<span class=\"diagram-label\">start</span>\".</li>"
+  ],
+  "forbiddenSubstrings": []
+}

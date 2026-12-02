@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 13 (21 November 2026; the chart-describe seat's round 13 (sync 486f750, public a072c52), source p61-ctl-noise in the chart seat's round 13 pre-run message (CD-64m, 21 November 2026, section A) and its SYNC LANDED note (CD-67s)). BEHAVIOUR: moved by pie F3 option (b) (a Total that is not the sum of the values reads \"about\", at any size). On the library at 486f750^ (public 2a9b2c6) the detailed list item read \"Total: 0.6\" and now reads \"Total: about 0.6\". The before and after lines came from those messages' bytes, the whole .mmd from the chart seat's reach builders (make-reach61p.mjs, make-reach64.mjs's x64 sources), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at 486f750^, checked not to be a prefix of any part of the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round13-2026-11-21.md). ROUND 14 (22 November 2026; re-baselined, the chart-describe seat's CD-74s sync, public 9f0423c): on the earlier library (public a072c52) the short tiers read \"Both segments are equal, at 50.0% each.\" and now read \"Both segments are about equal, at 50.0% each.\"; and the detailed item \"Both segments are equal, at 50.0% each.\" now reads \"Both segments are about equal, at 50.0% each.\"; and the fingerprint detailedChars read 1392 and now reads 1398. It was moved by round 14 item: two values are equal only when they print the same digits (\"about equal\" otherwise). The short tiers are pinned, and are re-baselined. The detailed list items \"Both segments are equal, at 50.0% each.\" are not pinned by this fixture (unpinned, output moves); only the character count pins them. This fixture is a must-not-move control first pinned in round 13; round 14 (two values are equal only when they print the same digits (\"about equal\" otherwise)) moved it, which the Mermaid seat agreed in the CD-70m reply (Q1, Q3, F4). Every moved value was re-recorded from the run on the synced copy, none retyped. ROUND 14 PINNING (24 November 2026): the CD-74s sync (0105378) left 1 moved detailed line(s) of this fixture unpinned by any needle, so the round 14 pinning adds 1 expected needle(s) and 1 forbidden needle(s) for them: \"Both segments are equal, at 50.0% each.\" becomes \"Both segments are about equal, at 50.0% each.\". Each is the element verbatim from capture.mjs output on a clean copy of HEAD (the old one from the library at 0105378^), and each forbidden needle is checked by script not to occur in, or be a prefix of, any part of the new output. The lines are from the chart seat's round 14 messages (CD-70m pre-run message and CD-71p wording message, 22 November 2026; CD-74s SYNC LANDED note) and CD-72m's sync note (.claude/measurements/cd-72m-round14-final/sync-note-lines.md), equal to the captures. Nothing else in this file was changed. Record: docs/mermaid-chart-core-witnesses-round14-2026-11-24.md.",
+  "labels": [
+    "Share test",
+    "A",
+    "B"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of two categories. Both segments are about equal, at 50.0% each.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of two categories. Both segments are about equal, at 50.0% each.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">about 0.6</span></li>",
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong>Both segments are about equal, at <span class=\"diagram-percentage\">50.0%</span> each.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">0.6</span></li>",
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong>Both segments are equal, at <span class=\"diagram-percentage\">50.0%</span> each.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1398,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

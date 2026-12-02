@@ -1,0 +1,28 @@
+{
+  "note": "THE R14 FIXTURE, and the sweep's most consequential finding. Added 4 September 2026, item 70 fix session, in the same change that enacted the ruling. WHAT WENT WRONG: a `loop` whose only content is a NOTE. Before R14, rule S8 said notes attach BACKWARD to the preceding message item with no qualifier, while its closer clause already carried one — 'the nearest preceding message item THAT LIES INSIDE THE BLOCK'. So the note was narrated on message item ONE, outside the loop entirely, and the loop was then narrated as if it were empty: a listener heard the note attached to a message it has nothing to do with, and heard a loop containing nothing (docs/mermaid-item-70-sequence-sweep-2026-09-04.md finding F1, probe P04). THE THREE-WORLDS READING IS WHAT MADE IT ATTRIBUTABLE: the surface delivered the note at event index 9, correctly between the blockStart at 8 and the blockEnd at 10, and the module did exactly what S8 said, so S8 was the thing that was wrong. Without the delivery reading, 'the note came out in the wrong place' would have been equally consistent with a surface that had lost the note's position. WHAT IT PINS: item two reads opener, note, closer, IN THAT ORDER, before the next message sentence — 'Loop \"Note only\" begins. Note over \"Alpha\": \"Just a note\". The loop ends. \"Beta\" replies to \"Alpha\" with \"Last\".' — and item one is pinned SEPARATELY as carrying its message sentence and NOTHING ELSE, because the defect's whole signature was an extra sentence there. The forbiddenSubstrings hold the pre-R14 shapes: the note appearing on item one, and the empty-looking closer following its opener with nothing between them. A FIXTURE WHOSE NOTE HAPPENS TO SIT IN A BLOCK THAT ALSO HAS A MESSAGE CANNOT REDDEN — the note would attach to that message under either rule — which is why the loop here holds nothing else, and why a message before AND after it are both present: the one before is what the defect stole the note onto, and the one after is what proves the forward queue drains in source order rather than accumulating. Short tiers guarded by `short` and `shortHTML`; expectedSubstrings verbatim from a capture.mjs run.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "First",
+    "Note only",
+    "Just a note",
+    "Last"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between \"Alpha\" and \"Beta\", including one loop.",
+  "shortHTML": "A sequence diagram with two messages between &quot;Alpha&quot; and &quot;Beta&quot;, including one loop.",
+  "expectedSubstrings": [
+    "<li>\"Alpha\" sends \"First\" to \"Beta\".</li>",
+    "<li>Loop \"Note only\" begins. Note over \"Alpha\": \"Just a note\". The loop ends. \"Beta\" replies to \"Alpha\" with \"Last\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Alpha\" sends \"First\" to \"Beta\". Note over",
+    "Loop \"Note only\" begins. The loop ends."
+  ],
+  "fingerprint": {
+    "detailedChars": 374,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

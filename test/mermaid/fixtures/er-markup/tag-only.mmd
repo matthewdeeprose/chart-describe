@@ -1,0 +1,13 @@
+erDiagram
+    qa["<b></b>"] {
+        string x "<i></i>"
+    }
+    BETA {
+        string y "<u> </u>"
+    }
+    GAMMA {
+        string z "<a href='https://example.org'></a>"
+    }
+    qa ||--o{ BETA : "pays"
+    BETA ||--o{ GAMMA : "<u></u>"
+    GAMMA ||--o{ BETA : "<i> </i>"

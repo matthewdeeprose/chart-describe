@@ -1,0 +1,23 @@
+{
+  "note": "RADAR AVERAGING WITNESS W4 (6 November 2026; ruling RA1 on the CD-15e change to RD7). Source taken verbatim from the ruling. Values 1, 2, 3 and 4: the mean is exactly 2.5, a half. WHAT IT PINS: the whole-number arm of RD7 (halves away from zero gives 3, which lies inside 1 to 4, so the decimal search does not start) and the half rule on an exact half. The series line is taken verbatim from capture.mjs output. There is no forbidden needle: the old rule also printed 3 for this source, so no false text exists to forbid. Bite: B3 (halves to even, which gives 2) reddens it.",
+  "labels": [
+    "Speed",
+    "Power",
+    "Skill",
+    "Range",
+    "S"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with four axes and one series.",
+  "shortHTML": "A radar chart with four axes and one series.",
+  "expectedSubstrings": [
+    "<li>\"S\", averaging 3. Highest on \"Range\", lowest on \"Speed\"."
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 839,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

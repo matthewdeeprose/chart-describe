@@ -1,0 +1,46 @@
+{
+  "note": "ITEM 130 SESSION 5. New. O2: a value exactly on a stage line belongs to the LATER stage (25 reads Custom Built, 50 Product, 75 Commodity), 100 belongs to the last and 0 to the first; 49 stays in Custom Built. Axis labels are never renamed (no source can), so the gloss-drop arm of MQ4 has no fixture.",
+  "labels": [
+    "Stage lines",
+    "At half",
+    "At one hundred"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map titled \"Stage lines\" with six components.",
+  "shortHTML": "A Wardley map titled &quot;Stage lines&quot; with six components.",
+  "expectedSubstrings": [
+    "<p>This Wardley map is titled \"Stage lines\".</p>",
+    "<li>It has six components.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Genesis\", from 0 up to 25.</li>",
+    "<li>\"Custom Built\", from 25 up to 50.</li>",
+    "<li>\"Product\", from 50 up to 75.</li>",
+    "<li>\"Commodity\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<tr><td>\"At zero\"</td><td>component</td><td>Genesis</td><td>0</td><td>90</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"At quarter\"</td><td>component</td><td>Custom Built</td><td>25</td><td>75</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"At half\"</td><td>component</td><td>Product</td><td>50</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"At three quarters\"</td><td>component</td><td>Commodity</td><td>75</td><td>45</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"At one hundred\"</td><td>component</td><td>Commodity</td><td>100</td><td>30</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Just below\"</td><td>component</td><td>Custom Built</td><td>49</td><td>15</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<dt>Anchors</dt><dd>none</dd>",
+    "<dt>Components</dt><dd>six</dd>",
+    "<dt>Links</dt><dd>none</dd>",
+    "<dt>Pipelines</dt><dd>none</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>none</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"At zero\"</td><td>component</td><td>Genesis</td><td>0</td><td>90</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"At quarter\"</td><td>component</td><td>Custom Built</td><td>25</td><td>75</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"At half\"</td><td>component</td><td>Product</td><td>50</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"At three quarters\"</td><td>component</td><td>Commodity</td><td>75</td><td>45</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"At one hundred\"</td><td>component</td><td>Commodity</td><td>100</td><td>30</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Just below\"</td><td>component</td><td>Custom Built</td><td>49</td><td>15</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>none</dd>\n<dt>Components</dt><dd>six</dd>\n<dt>Links</dt><dd>none</dd>\n<dt>Pipelines</dt><dd>none</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>none</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "<td>\"At half\"</td><td>component</td><td>Custom Built"
+  ],
+  "fingerprint": {
+    "detailedChars": 1956,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 1
+  }
+}

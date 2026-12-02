@@ -1,0 +1,24 @@
+{
+  "note": "RULE G11's Duration clause, enacted 30 August 2026 (sweep finding F3). `Fat milestone :milestone, m1, 2026-01-05, 5d` declares five days in the end slot on a task that is a POINT. G11 has always said milestones show Duration 0 days; the module read `endDeclaration` without consulting `isMilestone`, so the row stated a five-day duration beside a Start and an End one day apart — internally contradictory in a single row. The forbiddenSubstring `<td>5 days</td>` is REDDENABLE and not decoration: reverting the guard reproduces it exactly, proved by temporary reversion in docs/mermaid-item-68-fix-a-2026-08-30.md. A second task is present so the chart has a longest task and a span, which keeps this fixture about the milestone row and nothing else. THE SWEEP'S OWN p11 ALSO CARRIED A NEGATIVE DURATION and that line is deliberately NOT carried here: its `one calendar day` output is sweep finding F11, which belongs to session B, and pinning it would make this fixture flip on a change it is not about.",
+  "labels": [
+    "Fat milestone",
+    "Real work"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Degenerate durations\" with two tasks, one of them a milestone, running from 5 January 2026 to 15 January 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Degenerate durations&quot; with two tasks, one of them a milestone, running from 5 January 2026 to 15 January 2026.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This Gantt chart titled \"Degenerate durations\" shows two tasks, one of them a milestone, running from 5 January 2026 to 15 January 2026.</p>\n<h4>Schedule</h4>\n<ul>\n<li>\"Fat milestone\" is a milestone on 5 January 2026.</li>\n<li>\"Real work\" runs from 12 January 2026 to 15 January 2026, lasting 4 days.</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>The longest task is \"Real work\", lasting 4 days.</strong></p>\n<p>\"Fat milestone\" is a milestone on 5 January 2026.</p>\n<p>The schedule spans 11 calendar days.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Degenerate durations</caption>\n<thead>\n<tr><th scope=\"col\">Task</th><th scope=\"col\">Start</th><th scope=\"col\">End</th><th scope=\"col\">Duration</th><th scope=\"col\">Status</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Fat milestone</th><td>5 January 2026</td><td>5 January 2026</td><td>0 days</td><td>Milestone</td></tr>\n<tr><th scope=\"row\">Real work</th><td>12 January 2026</td><td>15 January 2026</td><td>4 days</td><td>None</td></tr>\n</tbody>\n</table>",
+    "<li>\"Fat milestone\" is a milestone on 5 January 2026.</li>",
+    "<tr><th scope=\"row\">Fat milestone</th><td>5 January 2026</td><td>5 January 2026</td><td>0 days</td><td>Milestone</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "<td>5 days</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1045,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

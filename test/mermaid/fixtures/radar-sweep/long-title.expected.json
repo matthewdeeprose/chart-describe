@@ -1,0 +1,23 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR27 on RO-8, witness p15f taken verbatim (sweep F9). A 200-character title makes a 255-character short. RR27 rules that the title is NOT truncated, since RD1 narrates it verbatim, and that a fixture carrying one uses C1's per-fixture override with a note, on the xychart exemplar-5 precedent. No code changed for it. WHAT IT PINS: the verbatim long title in the short, in the HTML short and in the table caption. Bite: tightening the override to 254 reddens this fixture alone on C1.",
+  "labels": [
+    "Attack",
+    "Defence",
+    "Speed",
+    "Team A"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart titled \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqr\" with three axes and one series.",
+  "shortHTML": "A radar chart titled &quot;abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqr&quot; with three axes and one series.",
+  "shortMaxChars": 260,
+  "shortMaxCharsNote": "Gold ruling RR27 (radar gold VERSION 3, 29 September 2026): a title that pushes the short past 250 characters is NOT truncated, because RD1 narrates the author's title verbatim. 200 of this short's 255 characters are that title. The cap is 260, not null, so a generator padding its own prose here would still redden (the xychart exemplar-5 precedent).",
+  "expectedSubstrings": [
+    "<caption>Data table for: abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqr</caption>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1190,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

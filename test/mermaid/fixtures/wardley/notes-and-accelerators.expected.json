@@ -1,0 +1,47 @@
+{
+  "note": "ITEM 130 SESSION 5. EXTRACTED from docs/mermaid-wardley-gold-targets-2026-10-27.md (VERSION 1, FROZEN) by scratch/wardley-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold EDGE 4. A note, two annotations, an annotation box, an accelerator and a deaccelerator: Notes reads them in that order with their places, the annotation number in digits, the box not read (WD15, O5).",
+  "labels": [
+    "Notes map",
+    "Watch the costs",
+    "Regulation"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map titled \"Notes map\" with one anchor, one component and one link.",
+  "shortHTML": "A Wardley map titled &quot;Notes map&quot; with one anchor, one component and one link.",
+  "expectedSubstrings": [
+    "<p>This Wardley map is titled \"Notes map\".</p>",
+    "<li>It has one anchor, one component and one link.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Genesis\", from 0 up to 25.</li>",
+    "<li>\"Custom Built\", from 25 up to 50.</li>",
+    "<li>\"Product\", from 50 up to 75.</li>",
+    "<li>\"Commodity\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<tr><td>\"User\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"App\"</td><td>component</td><td>Custom Built</td><td>40</td><td>70</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<li>\"User\" is joined to \"App\".</li>",
+    "<li>Note \"Watch the costs\", at evolution 80, visibility 60.</li>",
+    "<li>Annotation 1, \"Hard to change\", at evolution 40, visibility 70.</li>",
+    "<li>Annotation 2, \"Two places\", at evolution 20, visibility 30.</li>",
+    "<li>Accelerator \"Open source\", at evolution 50, visibility 50.</li>",
+    "<li>Deaccelerator \"Regulation\", at evolution 70, visibility 40.</li>",
+    "<dt>Anchors</dt><dd>one</dd>",
+    "<dt>Components</dt><dd>one</dd>",
+    "<dt>Links</dt><dd>one</dd>",
+    "<dt>Pipelines</dt><dd>none</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>\"User\" and \"App\", with one link each</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"User\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"App\"</td><td>component</td><td>Custom Built</td><td>40</td><td>70</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Links</h4>\n<ol>\n<li>\"User\" is joined to \"App\".</li>\n</ol>",
+    "<h4>Notes</h4>\n<ul>\n<li>Note \"Watch the costs\", at evolution 80, visibility 60.</li>\n<li>Annotation 1, \"Hard to change\", at evolution 40, visibility 70.</li>\n<li>Annotation 2, \"Two places\", at evolution 20, visibility 30.</li>\n<li>Accelerator \"Open source\", at evolution 50, visibility 50.</li>\n<li>Deaccelerator \"Regulation\", at evolution 70, visibility 40.</li>\n</ul>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>one</dd>\n<dt>Components</dt><dd>one</dd>\n<dt>Links</dt><dd>one</dd>\n<dt>Pipelines</dt><dd>none</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>\"User\" and \"App\", with one link each</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1914,
+    "headings": 5,
+    "listItems": 14,
+    "tables": 1
+  }
+}

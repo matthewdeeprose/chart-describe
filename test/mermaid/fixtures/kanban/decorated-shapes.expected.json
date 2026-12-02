@@ -1,0 +1,28 @@
+{
+  "note": "EDGE FIXTURE for rule K11's NEVER-NARRATE-A-SHAPE clause, listed BOUND BY NOTHING by the fixtures session and confirmed good by the hostile sweep's P07. SOURCE WRITTEN THIS SESSION, EXPECTED TIERS DERIVED BY HAND and only then compared with the capture. It carries all four spellings the grammar accepts — `((…))` on the column, `(…)`, `{{…}}` and `[…]` on the cards — and its expectation is WORD FOR WORD what the plain `[…]` form produces. READ THIS BEFORE INVERTING IT. The four spellings do NOT reach this project's code at all: the raw db was read on 21 September 2026 and every node arrives carrying `shape: kanbanSection` or `shape: kanbanItem` with a label already stripped of its brackets, so the distinction is destroyed by Mermaid before the surface sees anything. THERE IS THEREFORE NO PATCH TO EITHER THE ADAPTER OR THE GENERATOR THAT REDDENS THIS FIXTURE AND NO OTHER — a shape narration reddens every kanban fixture, because every card has a shape, and that was measured rather than argued. This fixture is an UPSTREAM TRIPWIRE and is kept as one: it fails the day a Mermaid build stops normalising the spellings, or starts letting a bracket into a label, and neither is a change this project would otherwise see. It is the same kind of assertion as the self-check's pinned absences. Recorded honestly as BOUND BY NO ISOLATING INVERSION in docs/mermaid-item-88-fix-7-2026-09-21.md rather than given a bite that proves something else.",
+  "labels": [
+    "Round column",
+    "Rounded card",
+    "Hexagon card",
+    "Square card"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and three cards.",
+  "shortHTML": "A Kanban board with one column and three cards.",
+  "expectedSubstrings": [
+    "<p>The column is \"Round column\" with three cards.</p>",
+    "<li>\"Round column\", three cards:<ol>",
+    "<li>\"Rounded card\".</li>",
+    "<li>\"Hexagon card\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "(Rounded card)",
+    "((Round column))"
+  ],
+  "fingerprint": {
+    "detailedChars": 279,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

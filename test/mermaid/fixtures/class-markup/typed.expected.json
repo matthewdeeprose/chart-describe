@@ -1,0 +1,55 @@
+{
+  "note": "Register item 82, markup slice, enactment 2 (5 October 2026), class surface: markup the picture DRAWS is read as the plain text it formats (Matthew's ruling of 4 and 5 October 2026), at the three positions measurement 3 probed on class: the class label, the relation label and a note. Typed tags are read as their text (b, i, u, s, strong, em, code, mark, span, an anchor as its text, an image as its alt or nothing); markdown emphasis is read as its text because the class canvas DRAWS it (`**x**` `_x_` `*x*` `__x__`), the CommonMark way (`a*b*c` draws abc, `snake_case_id` is left alone); and a backtick span is read AS WRITTEN because the class canvas PRINTS backticks, which is why the backtick forms are expected with their backticks. The class short tier is count-only and carries no author label (measurement 2 section 3(c)), so contract clause C2 is not reached by this fixture. The relation labels are the quoted spelling, because the unquoted one rejects most forms; a link there only authors in the relative form. Needles are taken verbatim from capture.mjs output after the rule landed. Bound by the six bites recorded in docs/mermaid-item-82-markup-enact-2-2026-10-05.md: formatting off, images off, links off, collapse and trim off, emphasis off, and codespan on. REPOINTED 6 October 2026 (item 82, L2 enactment 2): this fixture pinned the interim reading in which the class label's link read as plain text. The link the picture draws on the Gamma class is now a working link at its Classes list heading (the first narration), so that one list item carries the anchor; every other mention, is unchanged. REPOINTED AGAIN 6 October 2026 (item 82, L2 enactment 3, departure 1 of enactment 2): the relation label's relative link, which the picture draws as a working link, is now a working link at its Labelled sentence, so that needle carries the anchor. The link rules themselves are bound by fixtures/class-links.",
+  "labels": [
+    "Bold and italic with under and struck",
+    "Red then mono then marked",
+    "A link and a picture and done",
+    "Strong and slanted and star and double",
+    "Tick `code` and abc and snake_case_id",
+    "Bold and slanted",
+    "Strong then `tick` then soft",
+    "Emphasis and abc",
+    "go",
+    "Strong and underlined",
+    "Bold and `tick` and red",
+    "Marked free note"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 5 classes and 4 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1618,
+    "headings": 4,
+    "listItems": 12,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Bold and italic with under and struck: no attributes or methods listed.</li>",
+    "<li>Red then mono then marked: no attributes or methods listed.</li>",
+    "<li>A <a href=\"https://example.org\">link</a> and a picture and done: no attributes or methods listed.</li>",
+    "<li>Strong and slanted and star and double: no attributes or methods listed.</li>",
+    "<li>Tick `code` and abc and snake_case_id: no attributes or methods listed.</li>",
+    "Labelled \"Bold and slanted\".</li>",
+    "Labelled \"Strong then `tick` then soft\".</li>",
+    "Labelled \"Emphasis and abc\".</li>",
+    "Labelled \"<a href=\"/relative\">go</a>\".</li>",
+    "<li>A note on Bold and italic with under and struck reads: Strong and underlined.</li>",
+    "<li>A note on Red then mono then marked reads: Bold and `tick` and red.</li>",
+    "<li>A note reads: Marked free note.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;b&gt;",
+    "&lt;span",
+    "&lt;strong&gt;",
+    "&lt;em&gt;",
+    "&lt;mark&gt;",
+    "&lt;img",
+    "&lt;a ",
+    "**",
+    "__double__",
+    "_slanted_",
+    "a*b*c",
+    "Tick code and",
+    "then tick then"
+  ]
+}

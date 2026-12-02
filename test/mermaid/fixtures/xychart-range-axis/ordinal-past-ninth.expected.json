@@ -1,0 +1,28 @@
+{
+  "note": "Banks probe-sweep XP28 — `the 10th point`, the ordinal-past-ninth form's only live observation and previously witnessed by nothing. `RANKING_WORDS` runs out at \"ninth\", and past it `ordinalWord` falls to a digit-plus-suffix rule whose 11-to-13 special case and 1/2/3 endings had never been exercised by any fixture. The maximum sits at index 9 deliberately, so the ordinal is the FIRST one past the word list. It also pins rule XC6's suppressions on a twelve-point range axis: no trend, no cyclic and no start-to-end sentence fires, and the series is not unimodal (900, then 780, then 860 rises again) so no unimodal sentence either — three list items only, on a chart with twelve values.",
+  "labels": [
+    "Percentile",
+    "Milliseconds"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Response latency by percentile\" showing \"Milliseconds\" across \"Percentile\" from 0 to 100. Values range from 80 to 900 with an average of 364.",
+  "shortHTML": "A line chart titled &quot;Response latency by percentile&quot; showing &quot;Milliseconds&quot; across &quot;Percentile&quot; from 0 to 100. Values range from 80 to 900 with an average of 364.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This line chart titled \"Response latency by percentile\" shows \"Milliseconds\" across \"Percentile\". The chart has one data series.</p>\n<p>The x-axis, \"Percentile\", runs from 0 to 100, and the y-axis, \"Milliseconds\", runs from 0 to 900.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 80 to 900 with an average of 364.</strong></li>\n<li>The line series peaks at 900 (the 10th point).</li>\n<li>The line series reaches its lowest point at 80 (the first point).</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Response latency by percentile</caption>\n<thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Milliseconds</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">1</th><td>80</td></tr>\n<tr><th scope=\"row\">2</th><td>95</td></tr>\n<tr><th scope=\"row\">3</th><td>110</td></tr>\n<tr><th scope=\"row\">4</th><td>130</td></tr>\n<tr><th scope=\"row\">5</th><td>160</td></tr>\n<tr><th scope=\"row\">6</th><td>200</td></tr>\n<tr><th scope=\"row\">7</th><td>260</td></tr>\n<tr><th scope=\"row\">8</th><td>340</td></tr>\n<tr><th scope=\"row\">9</th><td>450</td></tr>\n<tr><th scope=\"row\">10</th><td>900</td></tr>\n<tr><th scope=\"row\">11</th><td>780</td></tr>\n<tr><th scope=\"row\">12</th><td>860</td></tr>\n</tbody>\n</table>",
+    "<li>The line series peaks at 900 (the 10th point).</li>",
+    "<li>The line series reaches its lowest point at 80 (the first point).</li>",
+    "<tr><th scope=\"row\">10</th><td>900</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "the tenth point",
+    "Values rise to a single peak",
+    "trend",
+    "Overall increase"
+  ],
+  "fingerprint": {
+    "detailedChars": 1243,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 1
+  }
+}

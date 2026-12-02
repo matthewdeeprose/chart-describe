@@ -1,0 +1,30 @@
+{
+  "note": "GOLD EXEMPLAR 5 of 6 — block arrows, and two link spellings that draw and narrate as single-headed. Source EXTRACTED from the FROZEN targets document by gold-compare's own parser, never typed; every tier asserted BYTE-EQUAL to that document before this file was written. Added 13 September 2026, register item 80 session 5 (fixtures). WHAT IT PINS, AND IT IS THE ONLY FIXTURE THAT PINS EITHER: rule B6's BLOCK-ARROW clause in both of its reachable spellings — `, shown as an arrow pointing right` from directions [\"right\"], and `, shown as an arrow pointing left and right` from the SINGLE token [\"x\"] by B6's own one-token mapping, NOT by the two-token join, which the EDGE GAP row records as unreachable because (x) and (y) each deliver one token; and, on the 11.6.0 canvas it was written on, ruling R4's one reachable arrow form, where `---` and `<-->` both read `points to` because every spelling delivered arrow_open at the start and drew one head at the end, byte-identical to `-->` with marker-start null. THAT CHANGED AT THE PIN FLIP TO mermaid@11.17.2 (1 October 2026): Mermaid 11.17.2 draws `---` with no head and `<-->` with two, so the Arrows list now pins `is joined to` for the headless `---` and `, point to each other` for `<-->`, per rulings R20 to R23 (enacted in the module at 190f960 and measured at 65ec2c3). The two Arrows sentences and detailedChars (578 to 596) were re-derived by hand from the gold's E5 amendment and checked against the gate, never recorded; the short tier and every count are unchanged, because counts come from the delivered edge list (R22). THE DISTINCTION THIS EXEMPLAR EXISTS FOR: \"Next\" and \"Either\" are blocks that LOOK like arrows and take NO arrow qualifier, because no edge touches either and R6's absent-when-zero clause fires, while the four ordinary blocks each carry `, with one arrow`. A block drawn as an arrow and a block an arrow touches are different things, and the four bare-versus-qualified lines are what assert the description says so. `coreShort` and `coreDetailed` are the gold's own bytes, hand-authored from the frozen document (B10). The expectedSubstrings are verbatim lines of the frozen DETAILED target.",
+  "labels": [
+    "Input",
+    "Next",
+    "Output",
+    "Left",
+    "Either",
+    "Right"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with six blocks in two rows across three columns, and two arrows.",
+  "shortHTML": "A block diagram with six blocks in two rows across three columns, and two arrows.",
+  "coreShort": "A block diagram with six blocks in two rows across three columns, and two arrows.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows six blocks in two rows across three columns, connected by two arrows.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Input\", with one arrow.</li>\n<li>\"Next\", shown as an arrow pointing right.</li>\n<li>\"Output\", with one arrow.</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"Left\", with one arrow.</li>\n<li>\"Either\", shown as an arrow pointing left and right.</li>\n<li>\"Right\", with one arrow.</li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"Input\" is joined to \"Output\", to its right.</li>\n<li>\"Left\" and \"Right\", to its right, point to each other.</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This block diagram shows six blocks in two rows across three columns, connected by two arrows.</p>",
+    "<li>\"Next\", shown as an arrow pointing right.</li>",
+    "<li>\"Either\", shown as an arrow pointing left and right.</li>",
+    "<li>\"Input\", with one arrow.</li>",
+    "<li>\"Input\" is joined to \"Output\", to its right.</li>",
+    "<li>\"Left\" and \"Right\", to its right, point to each other.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 596,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

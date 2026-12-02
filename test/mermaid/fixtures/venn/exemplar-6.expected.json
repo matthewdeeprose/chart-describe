@@ -1,0 +1,38 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold E6. Hostile text: the title R&D & co, a set label with #quot; and one with a typed <b>, an item with a typed <b>, two items both called Same (never de-duplicated) and a long item label. Markup reads as written because the canvas prints it; every author string is escaped exactly once.",
+  "labels": [
+    "Quoted \"name\"",
+    "<b>Bold</b> set",
+    "Same",
+    "x<b>bold</b>y",
+    "A very long item label that runs well past the edge of its region and keeps going"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram titled \"R&D & co\" with two circles, one intersection and four items.",
+  "shortHTML": "A Venn diagram titled &quot;R&amp;D &amp; co&quot; with two circles, one intersection and four items.",
+  "coreShort": "A Venn diagram titled \"R&D & co\" with two circles, one intersection and four items.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A Venn diagram titled \"R&amp;D &amp; co\" with two circles, one intersection and four items. The two circles are labelled \"Quoted &quot;name&quot;\" and \"&lt;b&gt;Bold&lt;/b&gt; set\".</p>\n<h4>Circles</h4>\n<ol>\n<li>\"Quoted &quot;name&quot;\", size 12.5. This circle contains two items, as follows.\n<ol>\n<li>\"Same\".</li>\n<li>\"Same\".</li>\n</ol>\n</li>\n<li>\"&lt;b&gt;Bold&lt;/b&gt; set\", size 7.5. This circle contains one item, as follows.\n<ol>\n<li>\"x&lt;b&gt;bold&lt;/b&gt;y\".</li>\n</ol>\n</li>\n</ol>\n<h4>Intersections</h4>\n<ol>\n<li>\"Quoted &quot;name&quot;\" and \"&lt;b&gt;Bold&lt;/b&gt; set\". This intersection includes one item, as follows.\n<ol>\n<li>\"A very long item label that runs well past the edge of its region and keeps going\".</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Circles</dt><dd>two</dd>\n<dt>Intersections</dt><dd>one</dd>\n<dt>Items</dt><dd>four</dd>\n<dt>Largest circle</dt><dd>\"Quoted &quot;name&quot;\", size 12.5</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>A Venn diagram titled \"R&amp;D &amp; co\" with two circles, one intersection and four items. The two circles are labelled \"Quoted &quot;name&quot;\" and \"&lt;b&gt;Bold&lt;/b&gt; set\".</p>",
+    "<li>\"Quoted &quot;name&quot;\", size 12.5. This circle contains two items, as follows.",
+    "<li>\"&lt;b&gt;Bold&lt;/b&gt; set\", size 7.5. This circle contains one item, as follows.",
+    "<li>\"Quoted &quot;name&quot;\" and \"&lt;b&gt;Bold&lt;/b&gt; set\". This intersection includes one item, as follows.",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>four</dd>",
+    "<dt>Largest circle</dt><dd>\"Quoted &quot;name&quot;\", size 12.5</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Quoted &quot;name&quot;\", size 12.5. This circle contains two items, as follows.\n<ol>\n<li>\"Same\".</li>\n<li>\"Same\".</li>\n</ol>\n</li>\n<li>\"&lt;b&gt;Bold&lt;/b&gt; set\", size 7.5. This circle contains one item, as follows.\n<ol>\n<li>\"x&lt;b&gt;bold&lt;/b&gt;y\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Quoted &quot;name&quot;\" and \"&lt;b&gt;Bold&lt;/b&gt; set\". This intersection includes one item, as follows.\n<ol>\n<li>\"A very long item label that runs well past the edge of its region and keeps going\".</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;quot;",
+    "&amp;lt;",
+    "&amp;amp;"
+  ],
+  "fingerprint": {
+    "detailedChars": 962,
+    "headings": 4,
+    "listItems": 7,
+    "tables": 0
+  }
+}

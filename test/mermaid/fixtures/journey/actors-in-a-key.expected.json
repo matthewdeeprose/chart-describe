@@ -1,0 +1,20 @@
+{
+  "note": "Journey stopgap 2, JY12 (CD-100d JB3, 29 November 2026). Three tasks with actors Me, Me and Me+Cat. The picture draws a coloured dot on each task and lists the actor names once, in a key (Cat, Me, measured with render-parts.mjs); no name sits beside a task. The Visual Representation paragraph used to say 'The actors involved in each task are listed alongside the task name.', which describes the picture wrongly. It is removed from every journey description, because the detailed tier already says which actors take part in each task: each task has an Actors line, here 'Me', 'Me' and 'Me and Cat' (confirmed from the capture before the edit, as the ruling required). The expected needles pin those three Actors lines; the forbidden needle is the removed sentence's own words. detailedChars is 4583; the old module wrote 4661 (78 more). KNOWN CONTRACT RED, in ratchet.json: clause C8 (no-singular-plural) reads 'Actors' as a plural noun after a count, because the last task's score is 1 and the flattened detailed text runs '... Satisfaction: 1 Actors: Me and Cat'. The count and the word sit in different list items, so this is the instrument reading across an item boundary, not a defect in the description; the old module trips it identically (measured at B1).",
+  "labels": ["Make tea", "Go upstairs", "Do work", "Me", "Cat"],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"Working day\" showing 3 tasks across 1 section involving Me and Cat with satisfaction scores ranging from 1 to 5.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">Working day</span>\" showing <span class=\"diagram-count\">3</span> tasks across <span class=\"diagram-count\">1</span> section involving <span class=\"diagram-actors\">Me and Cat</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 1 to 5</span>.",
+  "expectedSubstrings": [
+    "<span class=\"actor-list\">Me and Cat</span>",
+    "<p>In the diagram, each task is represented as a step within its section.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "listed alongside the task name"
+  ],
+  "fingerprint": {
+    "detailedChars": 4583,
+    "headings": 5,
+    "listItems": 15,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source p26-f4-integer-straddle in the CD-27m message of 10 November 2026). BEHAVIOUR: two near-equal segments straddling a percentage boundary read their two shares ('12.3% and ...'), not 'each'. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"Key InsightsC is the largest segment at 75.5%, representing over half of the total.Total: 800000000000000Largest segment: C (604000000000001, 75.5%)Smallest segments: A and B (98000000000000 and 97999999999999, 12.3% and 12.2%)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. C is the largest segment at 75.5%, representing over half of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. C is the largest segment at 75.5%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segments: <span class=\"diagram-segment\">A</span> and <span class=\"diagram-segment\">B</span> (<span class=\"diagram-value\">98000000000000</span> and <span class=\"diagram-value\">97999999999999</span>, <span class=\"diagram-percentage\">12.3%</span> and <span class=\"diagram-percentage\">12.2%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segments: <span class=\"diagram-segment\">A</span> and <span class=\"diagram-segment\">B</span> (<span class=\"diagram-value\">98000000000000</span> and <span class=\"diagram-value\">97999999999999</span>, <span class=\"diagram-percentage\">12.3%</span> each)</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2253,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

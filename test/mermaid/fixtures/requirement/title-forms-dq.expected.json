@@ -1,0 +1,23 @@
+{
+  "note": "ITEM 110, SESSION 7b (F2, R3): a double-quoted frontmatter title read as YAML reads it, matched to the canvas (titles-canvas.mjs, fixture-dq-combo: drawn title is the string below). The backslash-quote pair is unescaped, the hash inside the quotes is kept, the comment after the closing quote is dropped. Two forbidden needles: the word of the dropped comment and a backslash before the escaped quote as the detailed tier writes it (a backslash then the entity). Bites (measured): the comment handling off reddens the dropped-word needle, the unescape off reddens the backslash needle, each with the adapter health read bypassed on the same copy.",
+  "labels": [
+    "r",
+    "e"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram titled \"say \"hi\" # kept\" with one requirement, one element and one relationship.",
+  "shortHTML": "A requirement diagram titled &quot;say &quot;hi&quot; # kept&quot; with one requirement, one element and one relationship.",
+  "expectedSubstrings": [
+    "<p>A requirement diagram titled \"say &quot;hi&quot; # kept\" with one requirement, one element and one relationship.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "dropped",
+    "\\&quot;"
+  ],
+  "fingerprint": {
+    "detailedChars": 520,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "note": "GOLD EXEMPLAR 3 of 6 (register item 93) - untitled, a polygon grid of four rings, a derived scale, and a flat series. SOURCE AND EVERY EXPECTED TIER TAKEN from the FROZEN gold document (VERSION 2) and written by hand before the gate ran. WHAT IT PINS THAT NO OTHER RADAR FIXTURE DOES: RD7's SAME-VALUE form ('The same value on every axis.'), RD5's polygonal rings with a non-default count, RD1 and RD9 untitled (the short and the caption), and three pairs in the Comparison. The forbidden needle is the start of the highest/lowest sentence a flat series would read if the same-value branch were lost.",
+  "labels": [
+    "Cost",
+    "Speed",
+    "Quality",
+    "Range",
+    "Plan A",
+    "Plan B",
+    "Plan C"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with four axes and three series.",
+  "shortHTML": "A radar chart with four axes and three series.",
+  "expectedSubstrings": [
+    "<li>\"Plan B\", averaging 50. The same value on every axis.",
+    "<p>The grid has four polygonal rings, and a legend names the series.</p>",
+    "<caption>Data table for this radar chart</caption>",
+    "<li>\"Plan B\" is higher than \"Plan C\" on \"Cost\", \"Speed\" and \"Range\", and lower on \"Quality\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Plan B\", averaging 50. Highest on"
+  ],
+  "fingerprint": {
+    "detailedChars": 1665,
+    "headings": 4,
+    "listItems": 18,
+    "tables": 1
+  }
+}

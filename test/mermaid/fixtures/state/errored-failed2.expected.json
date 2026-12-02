@@ -1,0 +1,19 @@
+{
+  "note": "Item 188 round A2, SA6 and SA7 (27 November 2026; finding SS-R1 of the CD-100a second review). Two names, the smallest source that shows both causes: `Errored` was filed under Error by the old substring rule and by no list since SA4, because `errored` was not on the error list (SA7 adds it); `Failed2` is the numbered form of a listed word and was unfiled for the same reason as `Error1` (SA6 splits at the letter-digit boundary). Both now sit under 'Error States: States representing error conditions or failures.'. The pair is the smallest source the finding names; with SA6 put back, Failed2 alone drops out, so this fixture also bites SA6. The forbidden needle is the Operational group heading taken verbatim from the capture at HEAD 37af70b; the correct output has no Operational group (Run is the start state). shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Run", "Errored", "Failed2"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the Run state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<dt class=\"state-group-heading\">Error States</dt>"
+  ],
+  "forbiddenSubstrings": [
+    "<dt class=\"state-group-heading\">Operational States</dt>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2049,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

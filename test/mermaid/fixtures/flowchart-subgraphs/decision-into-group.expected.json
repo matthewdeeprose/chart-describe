@@ -1,0 +1,26 @@
+{
+  "note": "Item 187 round B3, FB5 (finding 6), 28 November 2026. CD-102q: a decision's labelled branch into a group lost its condition. The yes branch read 'Go to the group \"Pair\".' with no 'If yes'. Under FB5 a way on to a group takes the same form as a way on to a step, conditions included, so the yes branch reads 'If yes, go to the group \"Pair\".' The no branch is unchanged. Authored at HEAD (B1, predicted needle, HEAD pins) and REPOINTED after the edit from scratch capture-FB-edited.md, which is the authority. The predicted needle held. Moved 30 November 2026 (item 210 round D, RD3): the overview said \"whose names appear as headings in the list below\" for its one group; it now says \"whose name appears as a heading in the list below\". Changed from the gate's reported values (detailedChars 1116 to 1117).",
+  "labels": [
+    "Start",
+    "Choose",
+    "No end",
+    "Alpha",
+    "Beta",
+    "Pair"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps in one group, from \"Start\" to \"No end\" or \"Beta\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps in one group, from \"Start\" to \"No end\" or \"Beta\", with one decision point.",
+  "expectedSubstrings": [
+    "If yes, go to the group \"Pair\"."
+  ],
+  "forbiddenSubstrings": [
+    "Go to the group \"Pair\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 1117,
+    "headings": 4,
+    "listItems": 7,
+    "tables": 0
+  }
+}

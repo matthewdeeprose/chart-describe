@@ -1,0 +1,22 @@
+{
+  "note": "SWEEP FINDING F6 (probe P02), RULED as R15 — one axis declared, the other not. WHAT IT PINS: rule Q1's amended detailed form, in which the UNDECLARED axis gets its OWN SENTENCE, `The y-axis is not labelled.`, after the declared axis's clause. Before VERSION 2 the undeclared axis was omitted from the construction paragraph altogether, so a reader was never told the chart had only one labelled axis — the sentence simply ended early and nothing said why. The `short` key carries the OTHER half of R15's one-axis ruling: `plotting \"Low effort\" to \"High effort\" on the x-axis`, where a lone two-ended axis gains its own name because there is no \"against\" to separate two phrases and the reader would otherwise not know which axis the range belongs to. THIS IS NOT THE NO-AXIS CASE: `The chart declares no axis labels.` is a different sentence for a different declaration and is unchanged. Authored 1 September 2026 by the item 69 FIX SESSION 1, which enacted the seven hostile-sweep rulings as gold VERSION 2. `short` and `shortHTML` are the gate's own reported values; the needle was extracted from the capture and asserted to occur exactly once. See docs/mermaid-item-69-quadrant-fix1-2026-09-01.md.",
+  "labels": [
+    "Effort only",
+    "Low effort",
+    "High effort",
+    "Alpha",
+    "Bravo"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"Effort only\" with two points, plotting \"Low effort\" to \"High effort\" on the x-axis.",
+  "shortHTML": "A quadrant chart titled &quot;Effort only&quot; with two points, plotting &quot;Low effort&quot; to &quot;High effort&quot; on the x-axis.",
+  "expectedSubstrings": [
+    "The y-axis is not labelled."
+  ],
+  "fingerprint": {
+    "detailedChars": 1078,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

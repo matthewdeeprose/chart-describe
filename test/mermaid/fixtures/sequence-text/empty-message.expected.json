@@ -1,0 +1,26 @@
+{
+  "note": "THE R16 FIXTURE. Added 4 September 2026, item 70 fix session, in the same change that enacted the ruling. WHAT WENT WRONG: a message whose text is empty narrated as `\"Alpha\" sends \"\" to \"Beta\".` — an empty pair of quotation marks the canvas does not draw, since Mermaid renders a zero-width space for that message (docs/mermaid-item-70-sequence-sweep-2026-09-04.md finding F3, probe p02b). Same shape as the unnamed box, F2. R16 names the absence instead: `sends an empty message to`, `replies to ... with an empty message`, `exchange an empty message`, with the S7 decorations and the S9 activation suffixes unchanged and in their usual places. THE FILE HAS THREE TRAILING SPACES ON TWO LINES AND THAT IS LOAD-BEARING, NOT UNTIDINESS. `A->>B:` with NOTHING after the colon is a PARSE ERROR — measured at sweep p02a, `Expecting ... got 'INVALID'` — so the whitespace form is the ONLY authorable route to an empty message text, and Mermaid trims it to the empty string on the way through. An editor or hook that strips trailing whitespace turns this fixture into a parse error, which reddens the whole file loudly rather than silently weakening it; that is the safe direction, but anyone who sees this fixture fail wholesale should check the two message lines still end in spaces before looking anywhere else. WHAT IT PINS: BOTH DIRECTIONS — the outbound `sends an empty message to` and the inbound `replies to ... with an empty message`, which are different branches of `messageClause` and would not both be caught by one — beside an ORDINARY message in the same diagram, so an inversion that replaced every text with the empty form would redden rather than pass. The forbidden substrings are the pre-R16 empty-quote shapes in both directions. Short tiers guarded by `short` and `shortHTML`; expectedSubstrings verbatim from a capture.mjs run. Note that the empty text is deliberately ABSENT from `labels`: the completeness clause looks for author text in the detailed tier, and there is none to find.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Ordinary"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with three messages between \"Alpha\" and \"Beta\".",
+  "shortHTML": "A sequence diagram with three messages between &quot;Alpha&quot; and &quot;Beta&quot;.",
+  "expectedSubstrings": [
+    "<li>\"Alpha\" sends an empty message to \"Beta\".</li>",
+    "<li>\"Beta\" replies to \"Alpha\" with an empty message.</li>",
+    "<li>\"Alpha\" sends \"Ordinary\" to \"Beta\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "sends \"\" to",
+    "with \"\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 344,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

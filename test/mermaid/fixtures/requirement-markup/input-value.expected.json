@@ -1,0 +1,24 @@
+{
+  "note": "Register item 112, enact 1, iteration 7 (requirement, 23 October 2026), R2c: an input tag reads as its value attribute's text, and as nothing when it has none. Measurement 1 section 5: Mermaid keeps the input and the canvas draws a text box at every requirement position, so the words read the value it carries (the drawn control is item 107's). `<input value=Ann>` in a name, `<input value=Cy>` and a bare `<input>` in a text, `<input value=Bob>` in a document reference. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Name Ann here",
+    "Text Cy then end",
+    "Via Bob relay"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with two requirements, one element and one relationship.",
+  "shortHTML": "A requirement diagram with two requirements, one element and one relationship.",
+  "expectedSubstrings": [
+    "<li>\"Name Ann here\", a requirement, id \"1\": \"Text Cy then end\". Risk low, verified by test.</li>",
+    "<li>\"e1\", type \"service\", document reference \"Via Bob relay\"."
+  ],
+  "forbiddenSubstrings": [
+    "&lt;input"
+  ],
+  "fingerprint": {
+    "detailedChars": 664,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

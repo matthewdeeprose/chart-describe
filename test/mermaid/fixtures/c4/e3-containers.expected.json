@@ -1,0 +1,34 @@
+{
+  "note": "GOLD EXEMPLAR 3 of 6 — C4Container. Source EXTRACTED from the FROZEN targets document by gold-compare's own parser regexes, never typed; every tier asserted BYTE-EQUAL to the document before this file was written. Added 17 September 2026, register item 84 session 5 (fixtures). WHAT IT PINS THAT NO OTHER GOLD FIXTURE DOES: C4's TECHN-WITHOUT-DESCR arm — `API Application` has a technology and an empty description, so its line takes the technology clause, takes CR4's SUPPLIED FULL STOP and takes no colon, the only element line of the six to do all three. The absent-key trap in one diagram: the person carries no techn key at all while the four containers each carry one. And C6's UNLABELLED form in CR14's spelling, which keeps `to` between the endpoints because there is no run to put between them and reports the absence last — the canvas agrees, drawing an EMPTY text element where the label would be followed by `[JSON over HTTPS]`, so `unlabelled` reports an absence a sighted reader is also shown rather than inventing one. `coreShort` and `coreDetailed` are MEASURED and asserted equal to the gold's tiers — see exemplar 1's note.",
+  "labels": [
+    "Retail Customer",
+    "Single Page Application",
+    "API Application",
+    "Database",
+    "Event Bus"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 container diagram titled \"Internet Banking Containers\" with five elements and four relationships.",
+  "shortHTML": "A C4 container diagram titled &quot;Internet Banking Containers&quot; with five elements and four relationships.",
+  "coreShort": "A C4 container diagram titled \"Internet Banking Containers\" with five elements and four relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 container diagram titled \"Internet Banking Containers\" with five elements and four relationships.</p>\n<p>The elements are one person and four containers.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Retail Customer\", a person: Holds a current account.</li>\n<li>\"Single Page Application\", a container using \"JavaScript and Angular\": Provides all the banking functionality in the browser.</li>\n<li>\"API Application\", a container using \"Java and Spring MVC\".</li>\n<li>\"Database\", a database container using \"Oracle Database Schema\": Stores user registration information and hashed credentials.</li>\n<li>\"Event Bus\", a queue container using \"Apache Kafka\": Carries domain events between containers.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Retail Customer\", \"Uses\", \"Single Page Application\", using \"HTTPS\".</li>\n<li>\"Single Page Application\" to \"API Application\", unlabelled, using \"JSON over HTTPS\".</li>\n<li>\"API Application\", \"Reads from and writes to\", \"Database\", using \"JDBC\".</li>\n<li>\"API Application\", \"Publishes to\", \"Event Bus\", using \"Kafka protocol\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 container diagram titled \"Internet Banking Containers\" with five elements and four relationships.</p>",
+    "<p>The elements are one person and four containers.</p>",
+    "<li>\"Retail Customer\", a person: Holds a current account.</li>",
+    "<li>\"Single Page Application\", a container using \"JavaScript and Angular\": Provides all the banking functionality in the browser.</li>",
+    "<li>\"API Application\", a container using \"Java and Spring MVC\".</li>",
+    "<li>\"Database\", a database container using \"Oracle Database Schema\": Stores user registration information and hashed credentials.</li>",
+    "<li>\"Event Bus\", a queue container using \"Apache Kafka\": Carries domain events between containers.</li>",
+    "<li>\"Retail Customer\", \"Uses\", \"Single Page Application\", using \"HTTPS\".</li>",
+    "<li>\"Single Page Application\" to \"API Application\", unlabelled, using \"JSON over HTTPS\".</li>",
+    "<li>\"API Application\", \"Reads from and writes to\", \"Database\", using \"JDBC\".</li>",
+    "<li>\"API Application\", \"Publishes to\", \"Event Bus\", using \"Kafka protocol\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1087,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  }
+}

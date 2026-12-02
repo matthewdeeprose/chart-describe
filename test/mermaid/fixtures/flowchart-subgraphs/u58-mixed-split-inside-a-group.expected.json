@@ -1,0 +1,24 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD3, CD-102u source u58 (a mixed split inside the one group Work, with no ungrouped step). Only the overview clause moved. RD3: the overview clause for one headed group reads \"whose name appears as a heading in the list below\" (it read \"whose names appear as headings in the list below\"). Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Work",
+    "Start",
+    "Alpha",
+    "Beta"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps in one group, from \"Start\" to \"Alpha\" or \"Beta\", with a two-way split.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps in one group, from \"Start\" to \"Alpha\" or \"Beta\", with a two-way split.",
+  "expectedSubstrings": [
+    "whose name appears as a heading in the list below"
+  ],
+  "forbiddenSubstrings": [
+    "whose names appear as headings in the list below"
+  ],
+  "fingerprint": {
+    "detailedChars": 876,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

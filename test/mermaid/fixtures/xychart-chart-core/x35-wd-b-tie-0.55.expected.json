@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 7 (14 November 2026; the chart-describe seat's CD-35c round 7 (sync 9d74b72, public 8ac6c92), source x35-wd-b-tie-0.55 in the CD-35c message of 13 November 2026). BEHAVIOUR: an exact decimal tie in the mean (0.545) rounds half away from zero to 0.55, not down to 0.54. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A bar chart titled \"t\" showing \"Y\" for two categories. Values range from -5.54 to 6.63 with an average of 0.55. || Values range from -5.54 to 6.63 with an average of 0.55.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 9d74b72. Bound by serving the pre-round-7 library file (record: docs/mermaid-chart-core-witnesses-round7-2026-11-14.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for two categories. Values range from -5.54 to 6.63 with an average of 0.55.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for two categories. Values range from -5.54 to 6.63 with an average of 0.55.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from -5.54 to 6.63 with an average of 0.55.</strong></li>",
+    "<li>Average value: 0.55.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>Values range from -5.54 to 6.63 with an average of 0.54.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 695,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

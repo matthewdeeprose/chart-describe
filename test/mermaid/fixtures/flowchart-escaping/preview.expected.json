@@ -1,0 +1,27 @@
+{
+  "note": "HOSTILE LABEL MEETS PREVIEW - Session 4's missing witness, added 19 August 2026 (Session 6). Session 4 measured that the corpus had hostile labels and R4 preview sites but NO fixture where the two met, so the escape-exactly-once decision at the preview site was evidenced only by a cross-check against gold exemplar 6 and by nothing under the harness. Both hostile labels here are BRANCH TARGETS, so each is spoken twice - once as its own step and once inside R4's preview on the decision point's branch list - and the first two needles pin both sites of the same label. Node C carries the escaping family's payloads (ampersand and tag characters) and node D carries a quote via Mermaid's own #quot; escape, which reaches the adapter as private delimiter bytes. NEITHER hostile node is a start or an end, and that is load-bearing rather than incidental: since Session 5 the plain short names the start and end labels, so a tag-bearing label on either would put a live tag into the short tier and contract clause C2 could not be satisfied at all. The two forbiddenSubstrings pin the failure in both directions and each was demonstrated to redden by a counted bite - '<b>' catches escaping being dropped, '&amp;quot;' catches a second escaping pass at the preview site. No author-typed &#nn; appears, per the corpus rule. REPOINTED 5 October 2026 (register item 82, markup enactment 1): node C was pinned at both sites as `Tom &amp; Jerry &lt;b&gt;bold&lt;/b&gt;`, i.e. the words read the tag aloud. The picture draws `<b>bold</b>` as the word bold in bold, and Matthew's ruling of 4 October 2026 (formatting the picture draws is read as the plain text it formats, with no tags) calls that reading a defect, so C now reads `Tom &amp; Jerry bold` at both sites and its label entry is `Tom & Jerry bold`. The ampersand still pins escape-exactly-once at the preview site, with `&amp;quot;` on node D. The tag no longer reaches the module from this source, so the forbidden `<b>` no longer witnesses a dropped escape; flowchart-markup/escaped now carries that witness. The forbidden `<b>` was REMOVED on 5 October 2026 (markup enactment 2, housekeeping): no bite can redden it now, and an unreddenable forbidden entry comes out. `&amp;quot;` stays.",
+  "labels": [
+    "Request received",
+    "Route the request?",
+    "Tom & Jerry bold",
+    "say \"stop\" now",
+    "Outcome recorded"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps from \"Request received\" to \"Outcome recorded\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps from \"Request received\" to \"Outcome recorded\", with one decision point.",
+  "expectedSubstrings": [
+    "<li>If Accept, go to step three, \"Tom &amp; Jerry bold\".</li>",
+    "<li><span class=\"diagram-action\">Tom &amp; Jerry bold</span>. Proceed to step five.</li>",
+    "<li>If Reject, go to step four, \"say &quot;stop&quot; now\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;quot;"
+  ],
+  "fingerprint": {
+    "detailedChars": 1056,
+    "headings": 2,
+    "listItems": 7,
+    "tables": 0
+  }
+}

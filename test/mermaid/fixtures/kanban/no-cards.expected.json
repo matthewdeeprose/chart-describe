@@ -1,0 +1,23 @@
+{
+  "note": "EDGE FIXTURE for RULED EDGE 1 of the frozen gold — a board with no cards. Its SOURCE, SHORT and DETAILED are the gold's own RULED EDGES text, extracted by a sibling parser and confirmed against the capture byte for byte; the ruled edges are deliberately headed so gold-compare.mjs cannot read them as targets, which is why they need fixtures at all. WHAT IT BINDS: the ZERO arm of K1, K3, K4 and K6 at once — `and no cards` in the short, `shows no cards` in the overview, `with no cards` in the C-of-one distribution sentence and `, no cards.` in the Columns list — which is four spellings of one count from the one builder `cardCountPhrase(0)`. `kanban/e4-emptiness` binds the same arm on a board that has cards; the two are not interchangeable, because here every count is zero and a module that had lost the whole board would redden identically. The forbidden needle is K6's rule that a no-cards column opens NO nested list.",
+  "labels": [
+    "Only column"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and no cards.",
+  "shortHTML": "A Kanban board with one column and no cards.",
+  "expectedSubstrings": [
+    "<p>This Kanban board shows no cards in one column.</p>",
+    "<p>The column is \"Only column\" with no cards.</p>",
+    "<li>\"Only column\", no cards.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "no cards:<ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 184,
+    "headings": 2,
+    "listItems": 1,
+    "tables": 0
+  }
+}

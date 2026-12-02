@@ -1,0 +1,22 @@
+{
+  "note": "Stage 3 fixture: a cycle (D returns to A via a labelled edge), so no in-degree-zero start exists. Pins forced-start selection, the go-back-to narration, and the overview loop sentence.",
+  "labels": [
+    "Submit form",
+    "Valid?",
+    "Save",
+    "Show errors",
+    "Done",
+    "Yes",
+    "No",
+    "Retry"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps from \"Submit form\" to \"Done\", with one decision point and one loop.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps from \"Submit form\" to \"Done\", with one decision point and one loop.",
+  "fingerprint": {
+    "detailedChars": 990,
+    "headings": 2,
+    "listItems": 8,
+    "tables": 0
+  }
+}

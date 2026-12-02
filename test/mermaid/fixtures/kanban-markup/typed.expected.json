@@ -1,0 +1,49 @@
+{
+  "note": "Register item 82, markup slice, enactment 3 (5 October 2026), kanban surface: markup the picture DRAWS is read as the plain text it formats (Matthew's ruling of 4 and 5 October 2026), at the four text positions kanban has: the column label, the card label, the ticket and the assigned. Typed tags are read as their text (b, i, u, s, em, strong, code, mark, span; an anchor as its text; an image as its alt, or nothing when it has none). Kanban DRAWS markdown emphasis at all four positions, the CommonMark way (`a*b*c` draws abc, `snake_case_id` is left alone), so it is read as its text, and PRINTS backticks, so a backtick span is read AS WRITTEN: the expected substrings that carry them are what the emphasis-off and codespan-on bites redden. The ticket here has no base URL, so this file pins the ticket TEXT; kanban-markup/ticket-link pins the address. The priority is not in scope: the picture draws a priority only on a raw exact match. The kanban short tier is count-only (rule K1) and carries no author label, so contract clause C2 is not reached. REPOINTED 6 October 2026 (item 82, L2 enactment 3): this fixture pinned the interim reading in which a link read as plain text. The link the picture draws on card b's label and on card d's assignee is now a working link at the card's own item, so those two needles carry the anchor. The link rules themselves are bound by fixtures/kanban-links.",
+  "labels": [
+    "Bold and italic with under and struck",
+    "Red then mono then marked",
+    "A link and a picture and done",
+    "Strong and slanted and star and double",
+    "Tick `code` and abc and snake_case_id",
+    "Nested and unclosed"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with two columns and four cards.",
+  "shortHTML": "A Kanban board with two columns and four cards.",
+  "fingerprint": {
+    "detailedChars": 760,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"Bold and italic with under and struck\", two cards:",
+    "<li>\"Strong and slanted and star and double\", two cards:",
+    "<li>\"Red then mono then marked\", ticket \"T1\", assigned to \"Sam and Kim\".</li>",
+    "<li>\"A <a href=\"https://example.org\">link</a> and a picture and done\".</li>",
+    "<li>\"Tick `code` and abc and snake_case_id\", ticket \"T2 and `tick`\", assigned to \"Pat and `tick`\".</li>",
+    "<li>\"Nested and unclosed\", assigned to \"<a href=\"https://example.org\">Lee</a> and an icon\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;b&gt;",
+    "&lt;i&gt;",
+    "&lt;u&gt;",
+    "&lt;s&gt;",
+    "&lt;span",
+    "&lt;code&gt;",
+    "&lt;mark&gt;",
+    "&lt;em&gt;",
+    "&lt;strong&gt;",
+    "&lt;a ",
+    "&lt;img",
+    "and  done",
+    "**",
+    "__double__",
+    "_slanted_",
+    "*star*",
+    "a*b*c",
+    "Tick code and",
+    "T2 and tick"
+  ]
+}

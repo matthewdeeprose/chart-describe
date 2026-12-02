@@ -1,0 +1,21 @@
+{
+  "note": "Item 194 build 1, GA-14 (rulings GR2 to GR5). A 4-hour task from 09:00 on 5 January under dateFormat YYYY-MM-DD HH:mm: one calendar day, so the one-day clock form. The old text named only the date and hid the time of day entirely. The span lines stay in dates (GR6): the project is one calendar day.",
+  "labels": ["Morning"],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with one task, on 5 January 2026.",
+  "shortHTML": "A Gantt chart with one task, on 5 January 2026.",
+  "expectedSubstrings": [
+    "<li>\"Morning\" runs from 09:00 to 13:00 on 5 January 2026, lasting 4 hours.</li>",
+    "<td>5 January 2026, 09:00</td><td>5 January 2026, 13:00</td>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Morning\" runs on 5 January 2026, lasting 4 hours.",
+    "<td>5 January 2026</td><td>5 January 2026</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 683,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

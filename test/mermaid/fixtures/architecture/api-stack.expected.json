@@ -1,0 +1,17 @@
+{
+  "note": "Grouped services with typed icons and connections. The shortHTML key was added 5 August 2026 to pin the PLAIN-TIER REBUILD: the plain short is no longer derived by stripping tags off this string, so the two tiers are now independent and each needs its own pin. Their correctness on clean input is the equality between them — this shortHTML with its tags removed equals the short above byte-for-byte. Architecture's grammar rejects both '&' and '<' in every author-controlled field (measured, capture report section 1), so no renderable fixture can exercise the module's escaping; there is deliberately no architecture-escaping hostile fixture and the escaping is defence in depth.",
+  "labels": [
+    "Database",
+    "Server",
+    "Storage"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram containing 3 services organised into 1 group with 2 connections. The main group is: API.",
+  "shortHTML": "An architecture diagram containing <span class=\"diagram-count\">3</span> services organised into <span class=\"diagram-count\">1</span> group with <span class=\"diagram-count\">2</span> connections. The main group is: <span class=\"architecture-main-groups\"><span class=\"architecture-group-name\">API</span></span>.",
+  "fingerprint": {
+    "detailedChars": 3682,
+    "headings": 5,
+    "listItems": 9,
+    "tables": 0
+  }
+}

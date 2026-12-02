@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS X4 (7 November 2026; the chart-describe seat's CD-15 (the chart-describe core as vendored at 721f5ed), relayed in the design seat's brief of 7 November 2026, RW1 X4). BEHAVIOUR: equal averages across series. The chart seat reported (a labelled expectation, matched by the capture): \"The series have the same average.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Two identical series",
+    "Alpha",
+    "Beta"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Two identical series\" showing \"Count\" over three months. The series have the same average.",
+  "shortHTML": "A line chart titled &quot;Two identical series&quot; showing &quot;Count&quot; over three months. The series have the same average.",
+  "expectedSubstrings": [
+    "<li><strong>The series have the same average.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The \"Alpha\" series shows the highest overall values.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1081,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

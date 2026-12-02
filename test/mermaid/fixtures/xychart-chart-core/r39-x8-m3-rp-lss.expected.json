@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 8 (14 November 2026; the chart-describe seat's round 8 (sync 0fb2db2, public 5f4ec5f), source r39-x8-m3-rp-lss in the CD-39m pre-run message of 13 November 2026 (section 7, item X8)). BEHAVIOUR: X8, the singular on a trend side with exactly one point or stretch (one raised point, two lowered stretches). On the library at 0fb2db2^ the detailed tier read \"The line series is mostly level, apart from raised points and lowered stretches.\" and now reads \"The line series is mostly level, apart from a raised point and lowered stretches.\". The source and the chart seat's before and after lines were taken from the message's bytes and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at 0fb2db2^. Bound by serving the pre-round-8 library file (record: docs/mermaid-chart-core-witnesses-round8-2026-11-14.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"t\" showing \"Y\" over 40 categories. The line series peaks at 11 during \"L9\", well above its average.",
+  "shortHTML": "A line chart titled &quot;t&quot; showing &quot;Y&quot; over 40 categories. The line series peaks at 11 during &quot;L9&quot;, well above its average.",
+  "expectedSubstrings": [
+    "<li>The line series is mostly level, apart from a raised point and lowered stretches.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The line series is mostly level, apart from raised points and lowered stretches.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2557,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

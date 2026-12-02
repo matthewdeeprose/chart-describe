@@ -1,0 +1,27 @@
+{
+  "note": "RULED EDGE 2 - boxes whose names draw nothing (tag-only names). Source, SHORT and DETAILED extracted from the frozen gold by script. Pins RQ9/RR6: positional 'Unlabelled requirement 1' and 'Unlabelled element 1', capitalised at the head of an item.",
+  "labels": [
+    "tag only name"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with one requirement, one element and no relationships.",
+  "shortHTML": "A requirement diagram with one requirement, one element and no relationships.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with one requirement, one element and no relationships.</p>",
+    "<h4>Requirements</h4>",
+    "<li>Unlabelled requirement 1, a requirement, id \"1\": \"tag only name\". Risk not stated, verification not stated.</li>",
+    "<h4>Elements</h4>",
+    "<li>Unlabelled element 1, type \"kind\".</li>",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one not stated</dd>",
+    "<dt>Verification</dt><dd>one not stated</dd>",
+    "<dt>Relationships</dt><dd>none</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 471,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 0
+  }
+}

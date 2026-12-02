@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source h-xy-category-13430 in the CD-27m message of 10 November 2026). BEHAVIOUR: ruling H: an xychart category labelled U+13430 is a name, not 'unlabelled category 2'. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A bar chart titled \"t\" showing \"Y\" for three categories. The highest value, 5 at \"\\ud80d\\udc30\", is 88% above the average. || The highest value, 5 at \"\\ud80d\\udc30\", is 88% above the average.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "t",
+    "A",
+    "\ud80d\udc30",
+    "C"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for three categories. The highest value, 5 at \"\ud80d\udc30\", is 88% above the average.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for three categories. The highest value, 5 at &quot;\ud80d\udc30&quot;, is 88% above the average.",
+  "expectedSubstrings": [
+    "<li><strong>The highest value, 5 at \"\ud80d\udc30\", is 88% above the average.</strong></li>",
+    "<li>Highest value: 5 (\"\ud80d\udc30\").</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The highest value, 5 at unlabelled category 2, is 88% above the average.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 720,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

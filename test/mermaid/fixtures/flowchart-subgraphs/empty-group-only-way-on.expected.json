@@ -1,0 +1,25 @@
+{
+  "note": "Item 187 round B3, FB6 (finding 5), 28 November 2026. CD-102q: 'ends at either \"Alpha\" or \"Finish\"' is wrong. Alpha links INTO the empty group, so it is connected and is not an end; the group, which has a link in and none out, is an end. The ends are Finish and Empty (FB6, option A). Authored at HEAD (B1, predicted needles, HEAD pins) and REPOINTED after the edit from scratch capture-FB-edited.md, which is the authority. The predicted needle held. The short's end clause moved from \"Alpha\" or \"Finish\" to \"Finish\" or \"Empty\" (Alpha is no longer an end); the detailed length is unchanged at 846 because \"Alpha\" and \"Empty\" are both five characters.",
+  "labels": [
+    "Start",
+    "Alpha",
+    "Beta",
+    "Finish",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Start\" to \"Finish\" or \"Empty\", with a two-way parallel split.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Start\" to \"Finish\" or \"Empty\", with a two-way parallel split.",
+  "expectedSubstrings": [
+    "ends at either \"Finish\" or \"Empty\""
+  ],
+  "forbiddenSubstrings": [
+    "ends at either \"Alpha\" or \"Finish\""
+  ],
+  "fingerprint": {
+    "detailedChars": 846,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

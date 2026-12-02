@@ -1,0 +1,29 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 2 (6 October 2026), ER surface, on Matthew's rulings of 5 and 6 October 2026 (see er-links/typed for the rule and the admission test). MENTION: a linked entity is named in several sentences. The Entities list carries the anchor once ('Do the work', the first narration of the alias); the relationship sentence names it twice and the overview roll-call of an unconnected entity names it once, and all three read the text. The short tier is count-only, so no short carries an anchor. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "BOSS",
+    "Do the work",
+    "Stand alone",
+    "manages"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 3 entities and 1 relationship.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 905,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Do <a href=\"https://example.org/work\">the work</a>: one attribute.",
+    "<li>Stand <a href=\"https://example.org/alone\">alone</a>: one attribute.",
+    "One entity, Stand alone, is not part of any relationship.",
+    "<li>The \"manages\" relationship links each BOSS to zero or more Do the work records; each Do the work is linked to exactly one BOSS record.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "One entity, Stand <a ",
+    "more Do <a ",
+    "each Do <a "
+  ]
+}

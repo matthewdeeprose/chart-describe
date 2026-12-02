@@ -1,0 +1,13 @@
+C4Context
+    title Banking Context With Boundaries
+    Person(customer, "Retail Customer", "Holds a current account.")
+    Person_Ext(auditor, "External Auditor", "Reviews bank records.")
+    Enterprise_Boundary(bank, "Big Bank plc") {
+        System_Boundary(core, "Core Banking") {
+            SystemDb(ledger, "Ledger Store", "Holds every posted transaction.")
+            SystemQueue(events, "Event Queue", "Carries settlement events.")
+        }
+    }
+    System_Ext(clearing, "Clearing House", "Settles interbank payments.")
+    BiRel(ledger, events, "Exchanges postings with", "AMQP")
+    Rel_Back(clearing, ledger, "Confirms settlement to", "SWIFT")

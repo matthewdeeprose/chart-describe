@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source x-fix1-five-near-1e-9 in the message of 9 November 2026). BEHAVIOUR: five values near 1e-9 print as positional digits with a full average, not '1e-9 ... with an average of 0'. The chart seat quoted (a labelled expectation, matched by the capture): \"Values range from 0.000000001 to 0.0000000010000004 with an average of 0.0000000010000002.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md).",
+  "labels": [
+    "fix 1 five",
+    "L1",
+    "L5"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"fix 1 five\" showing \"Y\" for five categories. Values range from 0.000000001 to 0.0000000010000004 with an average of 0.0000000010000002.",
+  "shortHTML": "A bar chart titled &quot;fix 1 five&quot; showing &quot;Y&quot; for five categories. Values range from 0.000000001 to 0.0000000010000004 with an average of 0.0000000010000002.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from 0.000000001 to 0.0000000010000004 with an average of 0.0000000010000002.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>Values range from 1e-9 to 1.0000004e-9 with an average of 0.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1133,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

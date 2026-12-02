@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source x26-f3-tiny-mixed in the CD-27m message of 10 November 2026). BEHAVIOUR: an average that used to round to 0 is printed at its own precision, 0.000000063. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"Average value: 0.000000063.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md). ROUND 8 (14 November 2026; the chart-describe seat's CD-40s sync, public 5f4ec5f): the short tiers read \"The highest value, about 0.00000025 at \"L2\", is 295% above the average.\" on the earlier library (public 8ac6c92) and now read \"The highest value, 0.00000025 at \"L2\", is 295% above the average.\". It changed because an end printed exactly as its typed digits no longer carries \"about\", in the two-significant-figure branch too (round 8, C1b). The detailed tier, the needles and the fingerprint do not move; short and shortHTML were re-recorded from the run on the synced copy, none retyped. 14 November 2026 (item 181): checked against the run; the round 8 sync (0fb2db2, public 5f4ec5f) moved short and shortHTML from \"The highest value, about 0.00000025 at \"L2\", is 295% above the average.\" to \"The highest value, 0.00000025 at \"L2\", is 295% above the average.\" because an end printed exactly as its typed digits no longer carries \"about\" (condition C1b, item X6 of the chart seat's CD-39m message of 13 November 2026).",
+  "labels": [
+    "F-3 average 0 beside 295 percent above",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"F-3 average 0 beside 295 percent above\" showing \"Y\" for three categories. The highest value, 0.00000025 at \"L2\", is 295% above the average.",
+  "shortHTML": "A bar chart titled &quot;F-3 average 0 beside 295 percent above&quot; showing &quot;Y&quot; for three categories. The highest value, 0.00000025 at &quot;L2&quot;, is 295% above the average.",
+  "expectedSubstrings": [
+    "<li>Average value: 0.000000063.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Average value: 0.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 863,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

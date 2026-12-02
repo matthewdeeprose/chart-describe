@@ -1,0 +1,28 @@
+{
+  "note": "Banks probe-sweep XP32 — rule XC13's orientation sentence coexisting with a numeric-range x-axis, XC6's suppressions and the unimodal sentence, a combination no rule was written against and no fixture carried. Four things are pinned together and each could break alone: XC13's sentence is exact text and lands at the END of the construction paragraph rather than in one of its own; the axis NAMES are not transposed, so the paragraph still reads `The x-axis, \"Mark awarded\", runs from 0 to 100` even though `horizontal` makes Mermaid draw it down the side (XC13 rules that XC2 speaks the author's declaration whichever way it is drawn); XC6 suppresses trend, cyclic and start-to-end; and the values rise strictly to index 4 and fall strictly after, so the unimodal predicate HOLDS and earns its one sentence — the positive counterpart to `plateau-refusal`'s negative, which is why the two sit in the same directory.",
+  "labels": [
+    "Mark awarded",
+    "Candidates"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Candidates by mark band\" showing \"Candidates\" across \"Mark awarded\" from 0 to 100. Values range from 2 to 31 with an average of 12.9.",
+  "shortHTML": "A line chart titled &quot;Candidates by mark band&quot; showing &quot;Candidates&quot; across &quot;Mark awarded&quot; from 0 to 100. Values range from 2 to 31 with an average of 12.9.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This line chart titled \"Candidates by mark band\" shows \"Candidates\" across \"Mark awarded\". The chart has one data series. The chart is drawn horizontally, so the x-axis runs along the side of the chart and the y-axis runs across it.</p>\n<p>The x-axis, \"Mark awarded\", runs from 0 to 100, and the y-axis, \"Candidates\", runs from 0 to 40.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 2 to 31 with an average of 12.9.</strong></li>\n<li>The line series peaks at 31 (the fifth point).</li>\n<li>The line series reaches its lowest point at 2 (the first point).</li>\n<li>Values rise to a single peak and fall away after it.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Candidates by mark band</caption>\n<thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Candidates</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">1</th><td>2</td></tr>\n<tr><th scope=\"row\">2</th><td>5</td></tr>\n<tr><th scope=\"row\">3</th><td>11</td></tr>\n<tr><th scope=\"row\">4</th><td>24</td></tr>\n<tr><th scope=\"row\">5</th><td>31</td></tr>\n<tr><th scope=\"row\">6</th><td>19</td></tr>\n<tr><th scope=\"row\">7</th><td>8</td></tr>\n<tr><th scope=\"row\">8</th><td>3</td></tr>\n</tbody>\n</table>",
+    "The chart is drawn horizontally, so the x-axis runs along the side of the chart and the y-axis runs across it.</p>",
+    "<p>The x-axis, \"Mark awarded\", runs from 0 to 100, and the y-axis, \"Candidates\", runs from 0 to 40.</p>",
+    "<li>Values rise to a single peak and fall away after it.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "trend",
+    "cyclic",
+    "Overall increase",
+    "y-axis, \"Mark awarded\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1208,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

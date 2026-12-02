@@ -1,0 +1,21 @@
+{
+  "note": "Empty-name fix, W-G1, 7 November 2026. Ruling M3 (Matthew): a blank branch name reads `an unlabelled branch`, as pie and architecture read their unnamed parts. `mainBranchName: ''` draws one branch label with no text and the db holds a branch named \"\"; before the fix every sentence left a hole where the name goes (`Commit \"c1\" on .`, `The branches are , dev, and idle.`). The source also has a branch with no commits (idle) so the overview's branch list and the empty-branch sentence are both reached. The holes are forbidden with their leading space. Needles verbatim from capture.mjs output; the short was authored at creation.",
+  "labels": ["c1", "d1", "d2"],
+  "detectedType": "gitGraph",
+  "short": "A git graph with 3 commits on 3 branches.",
+  "shortHTML": "A git graph with 3 commits on 3 branches.",
+  "fingerprint": {
+    "detailedChars": 430,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "The branches are an unlabelled branch, dev, and idle.",
+    "<li>Commit \"c1\" on an unlabelled branch.</li>"
+  ],
+  "forbiddenSubstrings": [
+    " on .",
+    "The branches are ,"
+  ]
+}

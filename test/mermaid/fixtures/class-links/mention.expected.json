@@ -1,0 +1,30 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 2 (6 October 2026), class surface, on Matthew's rulings of 5 and 6 October 2026 (see class-links/typed for the rule and the admission test). MENTION: a linked class is named in several sentences. The Classes list carries the anchor once ('Do the work', the first narration of the class); the relationship sentence, the note's target phrase and the overview roll-call of an unconnected class all read the text. The short tier is count-only, so no short carries an anchor. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Boss",
+    "Do the work",
+    "Stand alone",
+    "Seen on the board"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 3 classes and 1 relationship.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 905,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Do <a href=\"https://example.org/work\">the work</a>: no attributes or methods listed.</li>",
+    "<li>Stand <a href=\"https://example.org/alone\">alone</a>: no attributes or methods listed.</li>",
+    "<li>Boss is associated with Do the work.</li>",
+    "One class, Stand alone, is not part of any relationship.",
+    "<li>A note on Do the work reads: Seen on the <a href=\"https://example.org/note\">board</a>.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "associated with Do <a ",
+    "One class, Stand <a ",
+    "A note on Do <a "
+  ]
+}

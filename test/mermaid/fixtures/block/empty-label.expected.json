@@ -1,0 +1,25 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enactment 4 on the block surface: a label that draws nothing (only a break, or only spaces) is read as unlabelled, in the type's own words. Block qa carries a label that is only a typed break and qb a label of three spaces; the canvas draws a blank box for both and never draws the id. Both must read as the R14 LIFTED form, Unlabelled block \"ID\", capitalised at a sentence start and lower case as an arrow's target. Before enactment 4 the break-only label was delivered as the empty string, which the block module reads as no label written, so it narrated the bare id \"qa\" as though the author had written it. The decision is made in the parse adapter (decodeAuthorTextBreaksKeepingPresence): the module's empty string deliberately means an absent label, so the adapter has to say the label was present. The block short tiers carry no label. Authored as predictions from the step 1 draft; needles were then taken from capture.mjs --out output. The two needle sets are disjoint: the qa needles redden when the emptiness handling is removed, the qb needles do not, because a spaces-only label was already read as unlabelled.",
+  "labels": [
+    "Other"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with three blocks in one row across three columns, and two arrows.",
+  "shortHTML": "A block diagram with three blocks in one row across three columns, and two arrows.",
+  "fingerprint": {
+    "detailedChars": 461,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Unlabelled block \"qa\", with one arrow.</li>",
+    "<li>Unlabelled block \"qa\" points to \"Other\", to its right.</li>",
+    "<li>Unlabelled block \"qb\", with one arrow.</li>",
+    "<li>Unlabelled block \"qb\" points to \"Other\", to its right.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"qa\", with one arrow.</li>",
+    "<li>\"qa\" points to"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "Item 187 round A3, FA9b (CD-102d FC-A, second source), 28 November 2026. A group that holds only a layout link (~~~) beside a flow. The two steps in the group have no drawn link, so they are unconnected and not numbered; the numbered steps are the flow's, outside the group, and the list has no group heading. Before the fix the overview promised headings that do not appear. Now it names the group. With one group the outside clause says 'the group', by the module's existing singular rule. Authored from the captured output.",
+  "labels": [
+    "One",
+    "Two",
+    "Start",
+    "Finish",
+    "Layout"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Start\" to \"Finish\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Start\" to \"Finish\".",
+  "expectedSubstrings": [
+    "The steps fall into one group, \"Layout\"; steps one and two sit outside the group."
+  ],
+  "forbiddenSubstrings": [
+    "whose names appear as headings"
+  ],
+  "fingerprint": {
+    "detailedChars": 673,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

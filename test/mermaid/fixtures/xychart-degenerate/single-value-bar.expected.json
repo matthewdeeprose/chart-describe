@@ -1,0 +1,28 @@
+{
+  "note": "Rule XC17's single-value form on a BAR series — the same chart as `single-value-line` but for the series kind, because the two branches diverge and only the line one reaches the trend vocabulary. It pins the half XC17 shares with its sibling (the takeaway, XP6's `for one category`) and the half it does not: the extremes pair is DROPPED (XP10 — `Highest value: 42 (\"Total\"). Lowest value: 42 (\"Total\").` named one point as both extremes in consecutive sentences) while `Average value: 42.` SURVIVES, because XC17 leaves the statistics tier alone. Source is probe 3b verbatim. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Applications received\" shows \"Applications\" for one category. The chart has It now says: This bar chart titled \"Applications received\" shows \"Applications\" for one category, \"Total\". The chart has",
+  "labels": [
+    "Total",
+    "Applications"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Applications received\" showing \"Applications\" for one category. The chart has a single value, 42, at \"Total\".",
+  "shortHTML": "A bar chart titled &quot;Applications received&quot; showing &quot;Applications&quot; for one category. The chart has a single value, 42, at &quot;Total&quot;.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Applications received\" shows \"Applications\" for one category, \"Total\". The chart has one data series.</p>\n<p>Categories are plotted on the x-axis, and the y-axis, \"Applications\", runs from 0 to 100.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The chart has a single value, 42, at \"Total\".</strong></li>\n<li>Average value: 42.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Applications received</caption>\n<thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Applications</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Total</th><td>42</td></tr>\n</tbody>\n</table>",
+    "<p>This bar chart titled \"Applications received\" shows \"Applications\" for one category, \"Total\". The chart has one data series.</p>",
+    "<li><strong>The chart has a single value, 42, at \"Total\".</strong></li>",
+    "<li>Average value: 42.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Highest value: 42",
+    "Lowest value: 42",
+    "Values range from 42 to 42",
+    "one categories"
+  ],
+  "fingerprint": {
+    "detailedChars": 634,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 1
+  }
+}

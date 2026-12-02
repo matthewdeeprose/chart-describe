@@ -1,0 +1,23 @@
+{
+  "note": "Rule XC25 (ruling D7b, 30 Oct 2026) NEGATIVE witness. The y-axis has no title and both series are named, but there are TWO series, so no name stands in: the short reads no `showing`, Construction reads no `shows`. A range x-axis keeps XC24 out of it, so this fixture pins XC25 alone. Pair: one-named-series-untitled-y (the positive). Needles copied from the capture of the changed engine, not typed.",
+  "labels": [],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"Fixture chart\" with one bar series and one line series across \"Week\" from 1 to 5. The \"Sales\" series shows the highest overall values.",
+  "shortHTML": "A combined chart titled &quot;Fixture chart&quot; with one bar series and one line series across &quot;Week&quot; from 1 to 5. The &quot;Sales&quot; series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<p>This combined chart titled \"Fixture chart\" across \"Week\" has two data series: a bar series named \"Sales\" of five values and a line series named \"Target\" of five values.</p>",
+    "<p>The x-axis, \"Week\", runs from 1 to 5, and the y-axis runs from 0 to 30.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "showing \"Sales\"",
+    "showing \"Target\"",
+    "shows \"Sales\"",
+    "shows \"Target\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1143,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

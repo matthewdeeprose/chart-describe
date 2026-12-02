@@ -1,0 +1,26 @@
+{
+  "note": "RULE G7's enactment note, 30 August 2026 (sweep finding F10), on the sweep's own p17 verbatim. All three tasks carry `crit` and one of them is a milestone. The Status cell used to return `Milestone` alone and DISCARD the flags, so the short reported `three are on the critical path` while the table showed only two such rows, and a reader cross-checking the two could not reconcile them. The cell now composes — `Milestone, On the critical path` — with Milestone leading and the flags in done/active/crit order. `<td>Milestone</td>` is the forbiddenSubstring: it is exactly what the truncating cell emitted, it cannot occur under the composed form on this chart, and reverting the cell reproduces it. The chart also carries `excludes weekends`, so it is a second witness for G8's simple one-kind sentence, and it pins the multi-flag PROSE form (`and is complete and on the critical path`) beside the multi-flag CELL form in one fixture — the two use different vocabularies by rule G7 and nothing else in the corpus holds both.",
+  "labels": [
+    "Research",
+    "Build",
+    "Ship",
+    "Collide"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Flags and dependencies collide\" with three tasks in one section, one of them a milestone, running from 5 January 2026 to 16 January 2026. One task is complete, one is in progress and three are on the critical path.",
+  "shortHTML": "A Gantt chart titled &quot;Flags and dependencies collide&quot; with three tasks in one section, one of them a milestone, running from 5 January 2026 to 16 January 2026. One task is complete, one is in progress and three are on the critical path.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This Gantt chart titled \"Flags and dependencies collide\" shows three tasks in one section, one of them a milestone, running from 5 January 2026 to 16 January 2026. The chart excludes weekends.</p>\n<h4>Schedule</h4>\n<p>In the \"Collide\" section:</p>\n<ul>\n<li>\"Research\" runs from 5 January 2026 to 9 January 2026, lasting 5 days, and is complete and on the critical path.</li>\n<li>\"Build\" runs from 12 January 2026 to 15 January 2026, lasting 4 days, starting after \"Research\", and is in progress and on the critical path.</li>\n<li>\"Ship\" is a milestone on 16 January 2026, following \"Build\".</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>\"Research\", the longest task at 5 days, is on the critical path.</strong></p>\n<p>\"Ship\" is a milestone on 16 January 2026.</p>\n<p>One task is complete and one is in progress.</p>\n<p>The schedule spans 12 calendar days.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Flags and dependencies collide</caption>\n<thead>\n<tr><th scope=\"col\">Task</th><th scope=\"col\">Section</th><th scope=\"col\">Start</th><th scope=\"col\">End</th><th scope=\"col\">Duration</th><th scope=\"col\">Status</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Research</th><td>Collide</td><td>5 January 2026</td><td>9 January 2026</td><td>5 days</td><td>Complete, On the critical path</td></tr>\n<tr><th scope=\"row\">Build</th><td>Collide</td><td>12 January 2026</td><td>15 January 2026</td><td>4 days</td><td>In progress, On the critical path</td></tr>\n<tr><th scope=\"row\">Ship</th><td>Collide</td><td>16 January 2026</td><td>16 January 2026</td><td>0 days</td><td>Milestone, On the critical path</td></tr>\n</tbody>\n</table>",
+    "<tr><th scope=\"row\">Ship</th><td>Collide</td><td>16 January 2026</td><td>16 January 2026</td><td>0 days</td><td>Milestone, On the critical path</td></tr>",
+    "<li>\"Research\" runs from 5 January 2026 to 9 January 2026, lasting 5 days, and is complete and on the critical path.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<td>Milestone</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1660,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

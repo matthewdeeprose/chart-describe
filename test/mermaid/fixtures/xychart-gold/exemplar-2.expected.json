@@ -1,0 +1,35 @@
+{
+  "note": "GOLD EXEMPLAR 2 of 6 — library footfall. Source, short and detailed VERBATIM from the frozen targets document. The corpus's only single-series LINE chart on a band axis, and therefore the sole witness for every trend-flavoured sentence: the reordered trend clause (Chart.js would write 'shows a generally decreasing with fluctuations trend'), the cyclic sentence, and the start-to-end change that fires only past 50%. The cyclic needle also pins XC10's count words — 'three peaks and two troughs', where Chart.js writes digits. It is also the witness for MONTH detection and for a count of ten, which XC10 takes as digits ('over 10 months') where five is a word. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This line chart titled \"Hartley Library footfall across the academic year\" shows \"Entries (thousands)\" over 10 months. The chart has It now says: This line chart titled \"Hartley Library footfall across the academic year\" shows \"Entries (thousands)\" over 10 months, from \"Oct\" to \"Jul\". The chart has 7 November 2026 (CD-20s): the vendored description library moved to public 373298b (round 3); \"The data shows a cyclic pattern with three peaks and two troughs.\" became \"The data rises and falls repeatedly, with three peaks and two troughs.\" and the bullet \"The line series shows a generally decreasing trend, with fluctuations.\" is no longer printed (the opening says it), so detailedChars went 1453 to 1378 and listItems 6 to 5, and the two expectedSubstrings that pinned the old text were replaced verbatim from the run; the new forbidden needle \"The data shows a cyclic pattern\" keeps the old wording out (the Mermaid seat agreed this move and records the gold amendment on its side).",
+  "labels": [
+    "Oct",
+    "Nov",
+    "Dec",
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Entries (thousands)"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Hartley Library footfall across the academic year\" showing \"Entries (thousands)\" over 10 months. The line series is generally decreasing with fluctuations, with values between 14 and 58.",
+  "shortHTML": "A line chart titled &quot;Hartley Library footfall across the academic year&quot; showing &quot;Entries (thousands)&quot; over 10 months. The line series is generally decreasing with fluctuations, with values between 14 and 58.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This line chart titled \"Hartley Library footfall across the academic year\" shows \"Entries (thousands)\" over 10 months, from \"Oct\" to \"Jul\". The chart has one data series.</p>\n<p>Months are plotted on the x-axis, and the y-axis, \"Entries (thousands)\", runs from 0 to 60.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The line series is generally decreasing with fluctuations, with values between 14 and 58.</strong></li>\n<li>The line series peaks at 58 (\"May\").</li>\n<li>The line series reaches its lowest point at 14 (\"Jul\").</li>\n<li>The data rises and falls repeatedly, with three peaks and two troughs.</li>\n<li>Overall decrease of 65.9% from start to end.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Hartley Library footfall across the academic year</caption>\n<thead><tr><th scope=\"col\">Month</th><th scope=\"col\">Entries (thousands)</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Oct</th><td>41</td></tr>\n<tr><th scope=\"row\">Nov</th><td>46</td></tr>\n<tr><th scope=\"row\">Dec</th><td>33</td></tr>\n<tr><th scope=\"row\">Jan</th><td>52</td></tr>\n<tr><th scope=\"row\">Feb</th><td>44</td></tr>\n<tr><th scope=\"row\">Mar</th><td>39</td></tr>\n<tr><th scope=\"row\">Apr</th><td>55</td></tr>\n<tr><th scope=\"row\">May</th><td>58</td></tr>\n<tr><th scope=\"row\">Jun</th><td>27</td></tr>\n<tr><th scope=\"row\">Jul</th><td>14</td></tr>\n</tbody>\n</table>",
+    "<li><strong>The line series is generally decreasing with fluctuations, with values between 14 and 58.</strong></li>",
+    "<li>The data rises and falls repeatedly, with three peaks and two troughs.</li>",
+    "<caption>Data table for: Hartley Library footfall across the academic year</caption>",
+    "<tr><th scope=\"row\">Jul</th><td>14</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "The data shows a cyclic pattern"
+  ],
+  "fingerprint": {
+    "detailedChars": 1378,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

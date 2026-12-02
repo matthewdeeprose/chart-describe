@@ -1,0 +1,32 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026: a line break the picture draws is read as a space; a tag the picture prints as characters is read as written. Mermaid draws a typed `<br>` as a break and an author-escaped `&lt;br&gt;` or `#lt;br#gt;` as the characters (measured on 11.17.2, docs/mermaid-item-82-measure-2-2026-10-02.md section 3). The node `Receive<br>the application` and the edge label `Pass<br>forward` carry the typed form and must narrate with one space; the nodes `Check&lt;br&gt;the evidence` and `Record#lt;br#gt;the decision` carry the two escaped forms and must narrate as the characters, escaped once in the HTML (`Check&lt;br&gt;the evidence`). The two escaped nodes are deliberately neither first nor last: a plain short tier carrying `<br>` would trip contract clause C2 (short carries no HTML), a clash between the ruling and that clause that this fixture does not exercise. The decision is made in the parse adapter (decodeAuthorTextBreaks) on the raw string, because after decodeAuthorText the two forms are the same four characters. Authored as predictions before any capture; needles were then taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Receive the application",
+    "Check<br>the evidence",
+    "Record<br>the decision",
+    "File the papers"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Receive the application\" to \"File the papers\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Receive the application\" to \"File the papers\".",
+  "expectedSubstrings": [
+    "It begins at \"Receive the application\" and ends at \"File the papers\".",
+    "<span class=\"diagram-action\">Receive the application</span>.",
+    "<li>If Pass forward, go to step two,",
+    "<li><span class=\"diagram-action\">Check&lt;br&gt;the evidence</span>.</li>",
+    "<li><span class=\"diagram-action\">Record&lt;br&gt;the decision</span>.</li>",
+    "go to step two, \"Check&lt;br&gt;the evidence\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Receive&lt;br&gt;the application",
+    "Pass&lt;br&gt;forward",
+    "Check the evidence",
+    "Record the decision"
+  ],
+  "fingerprint": {
+    "detailedChars": 792,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

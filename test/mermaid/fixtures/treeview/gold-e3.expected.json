@@ -1,0 +1,38 @@
+{
+  "note": "ITEM 122 SESSION 5. EXTRACTED from docs/mermaid-treeview-gold-targets-2026-10-24.md (VERSION 1, FROZEN) by scratch/treeview-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold E3, no acc lines in the frozen source. A body title, icon(file) on a folder, icon(folder) on a file and an unknown icon drawn as a question mark; highlight and description on one item, read in the fixed order (TR7, TR8).",
+  "labels": [
+    "Icon examples",
+    "assets",
+    "logo.svg",
+    "launch.js",
+    "starts the app",
+    "notes.txt"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view titled \"Icon examples\" with four items in two levels.",
+  "shortHTML": "A tree view titled &quot;Icon examples&quot; with four items in two levels.",
+  "coreShort": "A tree view titled \"Icon examples\" with four items in two levels.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>The tree view is titled \"Icon examples\" (written in the code, not drawn in the picture). The tree view has four items in two levels: one folder and three files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code). One item is highlighted.</p>\n<h4>Tree</h4>\n<ol>\n<li>Folder \"assets\", icon \"file\". This folder contains three items, as follows.\n<ol>\n<li>File \"logo.svg\", icon \"folder\".</li>\n<li>File \"launch.js\", icon \"rocket\" (drawn as a question mark), highlighted, described as \"starts the app\".</li>\n<li>File \"notes.txt\".</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>four</dd>\n<dt>Folders</dt><dd>one</dd>\n<dt>Files</dt><dd>three</dd>\n<dt>Leaves</dt><dd>three</dd>\n<dt>Deepest level</dt><dd>two, with \"logo.svg\", \"launch.js\" and \"notes.txt\"</dd>\n<dt>Highlighted</dt><dd>\"launch.js\"</dd>\n<dt>Descriptions</dt><dd>one</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>The tree view is titled \"Icon examples\" (written in the code, not drawn in the picture). The tree view has four items in two levels: one folder and three files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code). One item is highlighted.</p>",
+    "<li>Folder \"assets\", icon \"file\". This folder contains three items, as follows.",
+    "<li>File \"logo.svg\", icon \"folder\".</li>",
+    "<li>File \"launch.js\", icon \"rocket\" (drawn as a question mark), highlighted, described as \"starts the app\".</li>",
+    "<li>File \"notes.txt\".</li>",
+    "<dt>Items</dt><dd>four</dd>",
+    "<dt>Folders</dt><dd>one</dd>",
+    "<dt>Files</dt><dd>three</dd>",
+    "<dt>Leaves</dt><dd>three</dd>",
+    "<dt>Deepest level</dt><dd>two, with \"logo.svg\", \"launch.js\" and \"notes.txt\"</dd>",
+    "<dt>Highlighted</dt><dd>\"launch.js\"</dd>",
+    "<dt>Descriptions</dt><dd>one</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>Folder \"assets\", icon \"file\". This folder contains three items, as follows.\n<ol>\n<li>File \"logo.svg\", icon \"folder\".</li>\n<li>File \"launch.js\", icon \"rocket\" (drawn as a question mark), highlighted, described as \"starts the app\".</li>\n<li>File \"notes.txt\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>four</dd>\n<dt>Folders</dt><dd>one</dd>\n<dt>Files</dt><dd>three</dd>\n<dt>Leaves</dt><dd>three</dd>\n<dt>Deepest level</dt><dd>two, with \"logo.svg\", \"launch.js\" and \"notes.txt\"</dd>\n<dt>Highlighted</dt><dd>\"launch.js\"</dd>\n<dt>Descriptions</dt><dd>one</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 900,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

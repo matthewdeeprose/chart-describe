@@ -1,0 +1,23 @@
+{
+  "note": "Stage 3 fixture: every arrow family - open link, thick, circle, cross, double arrow, fan-out - plus bare-id nodes. Pins the also-linked-to and connects-both-ways narration and that stroke styles are never narrated. Since 19 August 2026 (Session 5) it is also the corpus witness for R19's thread clause, and the only one that exercises its two scaling arms: the open link makes Begin and Store the main flow and everything else a seven-step thread, so the step run collapses to a range ('steps three to nine') and the thread's four endings are counted rather than named. Since 21 August 2026 it is also the corpus witness for R25 at TWO emission sites no other fixture reaches: 'Store' is a cylinder at the R23 two-way site, and 'Output' is a parallelogram at the R5 ending site - the +28 characters in the fingerprint are those two prefixes and nothing else.",
+  "labels": [
+    "Begin",
+    "Hub",
+    "Check",
+    "Output",
+    "Reject",
+    "Store",
+    "G",
+    "H",
+    "I"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 9 steps from \"Begin\", with no distinct end point, two parallel splits and a linked follow-on thread.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">9</span> steps from \"Begin\", with no distinct end point, two parallel splits and a linked follow-on thread.",
+  "fingerprint": {
+    "detailedChars": 1346,
+    "headings": 2,
+    "listItems": 9,
+    "tables": 0
+  }
+}

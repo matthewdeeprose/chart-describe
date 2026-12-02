@@ -1,0 +1,28 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 3 (6 October 2026), kanban surface, on Matthew's rulings of 5 and 6 October 2026 (see kanban-links/typed for the rule). BOTH LINKS: under a ticketBaseUrl, a card with a label link, a ticket and an assignee link carries THREE anchors in one list item, in K7's order: the label's, then the ticket's, then the assignee's. The ticket anchor is written by its own route (buildTicketPhrase, from the adapter's ticketUrl, which is built from the raw ticket) and the label and assignee anchors by Common.renderSegmentsHtml, so neither route can alter the other: a plain card with a ticket still carries its ticket anchor, and a linked card with no ticket carries only its label anchor. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Todo",
+    "Fix the bug",
+    "Plain card",
+    "Linked only"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and three cards.",
+  "shortHTML": "A Kanban board with one column and three cards.",
+  "fingerprint": {
+    "detailedChars": 576,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"Fix <a href=\"https://example.org/bug\">the bug</a>\", <a href=\"https://tracker.example/browse/T1\">ticket \"T1\"</a>, assigned to \"<a href=\"https://example.org/sam\">Sam</a>\", high priority.</li>",
+    "<li>\"Plain card\", <a href=\"https://tracker.example/browse/T2\">ticket \"T2\"</a>.</li>",
+    "<li>\"<a href=\"https://example.org/refused\">Linked</a> only\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Fix the bug\", ",
+    "assigned to \"Sam\"",
+    "<li>\"Linked only\"."
+  ]
+}

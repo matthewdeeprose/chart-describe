@@ -1,0 +1,30 @@
+{
+  "note": "GOLD EXEMPLAR 4 of 6 (register item 93) - no legend, the axis:value form written out of order, and a series with no quoted label. SOURCE AND EVERY EXPECTED TIER TAKEN from the FROZEN gold document (VERSION 2) and written by hand before the gate ran. WHAT IT PINS THAT NO OTHER RADAR FIXTURE DOES: RD5's no-legend clause, RD10's disclosure on every series label, the db's re-ordering of axis:value pairs into axis order, the id-as-label fallback ('after'), and RD14's COLLAPSE arm ('lower than ... on every axis'). Two forbidden needles, one per rule: the undisclosed series label a lost RD10 would leave, and the enumerated lower list a lost collapse would fall through to.",
+  "labels": [
+    "Site audit",
+    "Structure",
+    "Contrast",
+    "Keyboard",
+    "Before",
+    "after"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart titled \"Site audit\" with three axes and two series.",
+  "shortHTML": "A radar chart titled &quot;Site audit&quot; with three axes and two series.",
+  "expectedSubstrings": [
+    "<p>The grid has five circular rings, and there is no legend.</p>",
+    "<li>\"Before\" (named in the code, not in the picture), averaging 45. Highest on \"Structure\", lowest on \"Contrast\".",
+    "<li>\"after\" (named in the code, not in the picture), averaging 90.",
+    "<li>\"Before\" is lower than \"after\" on every axis.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Before\", averaging 45.",
+    "is lower than \"after\" on \"Structure\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1190,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 1
+  }
+}

@@ -1,0 +1,8 @@
+flowchart TD
+    A["<b>Open</b> the <B>file</B>"] -->|"<i>approved</i> <u>today</u>"| B["<s>Old</s> <strong><em>new</em></strong> form"]
+    B -- "<span style='color:red'>urgent</span> <code>code</code> <mark>review</mark>" --> C["<b><i>Nested</i></b> and <b>unclosed"]
+    subgraph sg ["<u>Review</u> <a href='https://example.org'>stage</a>"]
+        C --> D["Check <img src='x' alt='a picture'> here"]
+        D --> E["Image <img src='x'> gone"]
+    end
+    E --> F["Close *the* `file` now"]

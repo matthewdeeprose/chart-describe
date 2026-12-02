@@ -1,0 +1,22 @@
+{
+  "note": "Item 194 build 1, GR2. A chart whose dateFormat holds an hour token but whose tasks all start and end on local midnights reads exactly as a date-only chart: no clock time in any sentence or cell. A two-day task and a 24-hour task, both on midnights. The forbidden needles are the clock forms, which would mean the time rule keyed on the dateFormat instead of on the delivered dates.",
+  "labels": ["First", "Second"],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with two tasks, running from 5 January 2026 to 7 January 2026.",
+  "shortHTML": "A Gantt chart with two tasks, running from 5 January 2026 to 7 January 2026.",
+  "expectedSubstrings": [
+    "<li>\"First\" runs from 5 January 2026 to 6 January 2026, lasting 2 days.</li>",
+    "<li>\"Second\" runs on 7 January 2026, lasting 24 hours.</li>",
+    "<td>5 January 2026</td><td>6 January 2026</td><td>2 days</td>"
+  ],
+  "forbiddenSubstrings": [
+    "runs from 00:00",
+    ", 00:00</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 852,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

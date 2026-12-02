@@ -1,0 +1,32 @@
+{
+  "note": "Register item 82, markup slice, enactment 3 (5 October 2026), kanban surface: a label that draws nothing after the markup rule is an EMPTY label and reads unlabelled, in the type's own words (rule K10; the ruling of 2 October, carried to a tag-only label by Matthew's ruling of 4 October). Column col1 carries `<b></b>`, card a `<i></i>` with a tag-only ticket and a tag-only assigned, and card b a whitespace-only tag with a real ticket, so the ticket phrase survives on an unlabelled card; card c has a plain label and a whitespace-only tag as its ticket, which reads as no ticket. The module tests every field with trim(), so the adapter only has to deliver an empty string, and a whitespace-only tag is NOT bound by the collapse-and-trim bite on this fixture (kanban-markup/typed binds that rule through an image with no alt). A tag-only ticket under a base URL is not drawn as text by the canvas (an anchor of height 0) and is not narrated as a link either. The kanban short tier is count-only (rule K1) and carries no author label, so contract clause C2 is not reached.",
+  "labels": [
+    "Plain column",
+    "Plain card"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with two columns and three cards.",
+  "shortHTML": "A Kanban board with two columns and three cards.",
+  "fingerprint": {
+    "detailedChars": 408,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>An unlabelled column, two cards:",
+    "<li>An unlabelled card.</li>",
+    "<li>An unlabelled card, ticket \"T9\".</li>",
+    "<li>\"Plain card\".</li>",
+    "<li>\"Plain column\", one card:"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;b&gt;",
+    "&lt;i&gt;",
+    "&lt;u&gt;",
+    "&lt;s&gt;",
+    "assigned to",
+    "ticket \"&lt;",
+    "\"Plain card\", ticket"
+  ]
+}

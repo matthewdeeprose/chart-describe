@@ -1,0 +1,29 @@
+{
+  "note": "Item 187 round A, FA1 (CD-43a FC-1), 21 November 2026. An edge whose end is a group's id (A --> G, G --> D) is read as an edge into the group's entry step and out of its exit step, and the phantom vertex Mermaid's db creates for G is never counted or narrated as a step. Before the fix this read 5 steps, a step called G, and two separate flows, none of which the picture draws (the picture draws four boxes and one cluster, with an arrow ending at the cluster's border). Authored from the captured output of the module with resolveGroupEndpoints applied. The group has one entry step and one exit step, so no entry or exit is chosen between steps. Moved 28 November 2026 (item 187 round B, FB1 and FB2; reason CD-100a FF-1): the link into the group now reads Proceed to the group \"Group\" on Outside, and the link out of it is told once on its last listed step as From the group \"Group\", proceed to step four; before, both were narrated as links to individual steps (Proceed to step two; Proceed to step four). Changed from the gate's reported values (detailedChars 1039 to 1072). Moved 30 November 2026 (item 210 round D, RD3 and RD4): the exit from the group said \"From the group \"Group\", proceed to step four.\" and now names the step, \"From the group \"Group\", proceed to step four, \"After\".\" (RD4); the overview clause moved as in the other one-group fixtures (RD3).",
+  "labels": [
+    "Outside",
+    "Inside one",
+    "Inside two",
+    "After",
+    "Group"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Outside\" to \"After\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Outside\" to \"After\".",
+  "expectedSubstrings": [
+    "This flowchart flows from top to bottom through 4 steps. It begins at \"Outside\" and ends at \"After\".",
+    "<li><span class=\"diagram-action\">Outside</span>. Proceed to the group \"Group\".</li>",
+    "<li><span class=\"diagram-action\">Inside two</span>. From the group \"Group\", proceed to step four, \"After\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "through 5 steps",
+    "The diagram contains two separate flows",
+    "<span class=\"diagram-action\">G</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1082,
+    "headings": 5,
+    "listItems": 4,
+    "tables": 0
+  }
+}

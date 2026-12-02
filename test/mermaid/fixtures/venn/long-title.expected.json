@@ -1,0 +1,25 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold EDGE 12. A 200-odd character title narrated whole: author text is never cut.",
+  "labels": [],
+  "detectedType": "venn",
+  "short": "A Venn diagram titled \"overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing\" with two circles, no intersections and no items.",
+  "shortHTML": "A Venn diagram titled &quot;overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing&quot; with two circles, no intersections and no items.",
+  "shortMaxChars": 336,
+  "shortMaxCharsNote": "The title is the author's own and rule VN11 forbids cutting author text, so the plain short is the generator's sentence around a verbatim title (336 characters against the corpus cap of 250). The override is for this fixture only and equals the short's own length, so it cannot hide growth.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram titled \"overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing overflowing\" with two circles, no intersections and no items. The two circles are labelled \"A\" and \"B\".</p>",
+    "<li>\"A\". This circle contains no items.</li>",
+    "<li>\"B\". This circle contains no items.</li>",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>none</dd>",
+    "<dt>Items</dt><dd>none</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"A\". This circle contains no items.</li>\n<li>\"B\". This circle contains no items.</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 711,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

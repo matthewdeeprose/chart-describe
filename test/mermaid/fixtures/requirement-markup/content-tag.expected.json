@@ -1,0 +1,27 @@
+{
+  "note": "Register item 112, enact 1, iteration 7 (requirement, 23 October 2026): a tag outside the formatting list is read as the text it encloses. Measurement 1 (docs/mermaid-item-112-measure-1-2026-10-23.md): at all three requirement positions (text, name, element docref) the canvas draws the inner text of kbd, var, del and div, while the narration printed the tags. All three are group Q (the raw string reaches the adapter), so contentTags and deleteWholeElements are both true. Typed: `kbd` in a quoted name, `var` and `del` in its text, `div` in an element's document reference. Needles taken verbatim from capture.mjs --out output. Bound by replaceDrawnMarkup's contentTags option: forced false, the tags print again.",
+  "labels": [
+    "Press Ctrl start",
+    "Read x and old here",
+    "See guide now"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with two requirements, one element and one relationship.",
+  "shortHTML": "A requirement diagram with two requirements, one element and one relationship.",
+  "expectedSubstrings": [
+    "<li>\"Press Ctrl start\", a requirement, id \"1\": \"Read x and old here\". Risk low, verified by test.</li>",
+    "<li>\"e1\", type \"service\", document reference \"See guide now\"."
+  ],
+  "forbiddenSubstrings": [
+    "&lt;kbd&gt;",
+    "&lt;var&gt;",
+    "&lt;del&gt;",
+    "&lt;div&gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 670,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

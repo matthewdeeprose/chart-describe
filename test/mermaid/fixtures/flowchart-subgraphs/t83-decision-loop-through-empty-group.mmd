@@ -1,0 +1,7 @@
+flowchart TD
+  S[Start] --> D{Ready}
+  D -->|no| E
+  E --> D
+  D -->|yes| F[Finish]
+  subgraph E [Empty]
+  end

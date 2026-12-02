@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 7 (14 November 2026; the chart-describe seat's CD-35c round 7 (sync 9d74b72, public 8ac6c92), source p35-p1-near-third in the CD-35c message of 13 November 2026). BEHAVIOUR: a largest segment a hair above a third (33.3333333334 of 100) reads 'about a third of the total', not 'exactly a third'. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A pie chart showing the distribution of three categories. A is the largest segment at 33.3%, representing about a third of the total. || Key InsightsA is the largest segment at 33.3%, representing about a third of the total.Total: 100Largest segment: A (33.3333333334, 33.3%)Smallest segments: B and C (33.3333333333 each, 33.3% each)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 9d74b72. Bound by serving the pre-round-7 library file (record: docs/mermaid-chart-core-witnesses-round7-2026-11-14.md).",
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. A is the largest segment at 33.3%, representing about a third of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. A is the largest segment at 33.3%, representing about a third of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span> is the largest segment at <span class=\"diagram-percentage\">33.3%</span>, representing <span class=\"diagram-proportion\">about a third</span> of the total.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span> is the largest segment at <span class=\"diagram-percentage\">33.3%</span>, representing <span class=\"diagram-proportion\">exactly a third</span> of the total.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2144,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

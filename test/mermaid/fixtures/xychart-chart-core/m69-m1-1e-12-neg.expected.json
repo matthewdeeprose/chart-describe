@@ -1,0 +1,26 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 14 (24 November 2026; the chart-describe seat's round 14 (sync 0105378, public 9f0423c), source m69-m1-1e-12-neg in the chart seat's round 14 messages (CD-70m pre-run message and CD-71p wording message, 22 November 2026; CD-74s SYNC LANDED note) and CD-72m's sync note (.claude/measurements/cd-72m-round14-final/sync-note-lines.md)). BEHAVIOUR: moved by xychart, the short average (CD-69x: where the short average sits more than a twentieth of the printed range from the mean, the short sentence speaks the detailed tier's own average). On the library at 0105378^ (public a072c52) the short tier read \"Values range from about -0.000000000001013 to about -0.000000000001009 with an average of -0.00000000000101.\" and now reads \"Values range from about -0.000000000001013 to about -0.000000000001009 with an average of -0.00000000000101266.\". The before and after lines came from CD-72m's sync note, the whole .mmd from the chart seat's round 14 reach builder (make-reach72.mjs and its chain, by derived copies), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD. No forbidden needle is added (nothing the old library printed in the detailed tier differs from the new, so the exact short and shortHTML are the pins that go red under the old library). The detailed tier of this source does not move (CD-72m lists the short tier only), so its needles are unchanged lines. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round14-2026-11-24.md). 25 November 2026 (round 16, item mc: round 16's earlier five): the Median value line moved when the chart-describe seat's round 16 (xychart arm mc, CD-81x, public 384ef91) was synced as public 475075a in CD-84s, having been measured on the page in CD-82m2 and agreed by the Mermaid seat (reply of 24 November 2026, Q1 and Q3). Re-baselined: the line read \"Median value: -0.00000000000101.\" and now reads \"Median value: -0.0000000000010133.\", and fingerprint.detailedChars moved from 1216 to 1218 (+2). No other line, and neither short tier, moved. No needle pins that line; the character count is the only pin that moves. Both values came from the run on the synced copy, none retyped. 25 November 2026 (round 16 witnesses, docs/mermaid-chart-core-witnesses-round16-2026-11-25.md): added an expected needle for the new \"Median value:\" list item and a forbidden needle for the old one (each the whole list item: the new one verbatim from capture on a clean copy of HEAD, the old one from the library at ff49074^), so the line is pinned by its text and no longer only by the character count. Before the sync the line read \"Median value: -0.00000000000101.\" and it now reads \"Median value: -0.0000000000010133.\". Nothing else in this file changed.",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for six categories. Values range from about -0.000000000001013 to about -0.000000000001009 with an average of -0.00000000000101266.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for six categories. Values range from about -0.000000000001013 to about -0.000000000001009 with an average of -0.00000000000101266.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from -0.00000000000101331 to -0.00000000000100947 with an average of -0.00000000000101266.</strong></li>",
+    "<li>Average value: -0.00000000000101266.</li>",
+    "<li>Median value: -0.0000000000010133.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Median value: -0.00000000000101.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1218,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

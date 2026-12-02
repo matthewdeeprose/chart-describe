@@ -1,0 +1,21 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 8 (14 November 2026; the chart-describe seat's round 8 (sync 0fb2db2, public 5f4ec5f), source x35-u7-must-not-move-full-step in the CD-35c pre-run message of 13 November 2026, section 7, built by round 7's proof from the chart seat's make-reach35c.mjs). BEHAVIOUR: X5, trailing zeros dropped from a rounded end (about 4, never about 4.00); a round 7 control (CD-35c section 7, named \"must-not-move\" there because it did not move under round 7) that moves under round 8. CD-39m words that cover it: \"X5 trailing zeros dropped from a rounded end (`about 4`, never `about 4.00`)\" (section 1) and the heading \"X5, trailing zeros on a rounded end: 4 of 5 sources move\". On the library at 0fb2db2^ the short tier read \"Values range from about 1.00 to about 1.02 with an average of 1.01.\" and now reads \"Values range from about 1 to about 1.02 with an average of 1.01.\". The source and the chart seat's before and after lines were taken from the message's bytes and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD. The change is in the short tiers only, so this fixture carries no forbidden needle (forbiddenSubstrings reads the detailed HTML only) and its one needle is an unchanged line; the exact short and shortHTML are the pins that go red under the old library. Bound by serving the pre-round-8 library file (record: docs/mermaid-chart-core-witnesses-round8-2026-11-14.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for two categories. Values range from about 1 to about 1.02 with an average of 1.01.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for two categories. Values range from about 1 to about 1.02 with an average of 1.01.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from 1.0049999 to 1.0150001 with an average of 1.01.</strong></li>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 722,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

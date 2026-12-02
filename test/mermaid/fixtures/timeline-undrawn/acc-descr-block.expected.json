@@ -1,0 +1,25 @@
+{
+  "note": "Item 189 build 1 (21 November 2026), TL1, the `accDescr { ... }` block arm. Mermaid's lexer reads `accDescr {` and then everything up to the next `}` as the description, over as many lines as it takes. The block's text here holds a colon (`Block text: with a colon`) so that a reader that dropped only the opening line would match the next line as a period named `Block text`; HEAD did exactly that (`spanning from Block text to 2001 with 3 events`). The whole block is now dropped. `coreDetailed` pins the core override handing the reader the block's text. Needles verbatim from capture.mjs output.",
+  "labels": ["a", "b"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram spanning from 2000 to 2001 with 2 events.",
+  "shortHTML": "A timeline diagram spanning from <span class=\"timeline-start\">2000</span> to <span class=\"timeline-end\">2001</span> with <span class=\"timeline-events\">2</span> events.",
+  "coreShort": "A timeline diagram spanning from 2000 to 2001 with 2 events.",
+  "coreDetailed": "Block text: with a colon",
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">a</li>",
+    "<li class=\"timeline-event\">b</li>",
+    "<p>The timeline progresses chronologically from 2000 to 2001,"
+  ],
+  "forbiddenSubstrings": [
+    "Block text",
+    "with a colon",
+    "accDescr"
+  ],
+  "fingerprint": {
+    "detailedChars": 1358,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

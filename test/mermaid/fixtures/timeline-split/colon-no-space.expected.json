@@ -1,0 +1,22 @@
+{
+  "note": "Item 189 build 1 (21 November 2026), TL2, the NEGATIVE arm of the colon split. A colon with no whitespace after it stays in the event text: Mermaid's event rule is `:\\s(?:[^:\\n]|:(?!\\s))+`, so `Ratio 3:1 held` is ONE event and `Start : Ratio 3:1 held` is TWO. A split on every colon would read `Ratio 3` and `1 held`. Two periods in rising dates, so the span clause and the chronological sentence stay. Needles verbatim from capture.mjs output.",
+  "labels": ["Start", "Ratio 3:1 held", "End"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram spanning from 2020 to 2021 with 3 events.",
+  "shortHTML": "A timeline diagram spanning from <span class=\"timeline-start\">2020</span> to <span class=\"timeline-end\">2021</span> with <span class=\"timeline-events\">3</span> events.",
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">Start</li><li class=\"timeline-event\">Ratio 3:1 held</li>",
+    "<p>The timeline progresses chronologically from 2020 to 2021,"
+  ],
+  "forbiddenSubstrings": [
+    "Start : Ratio",
+    ">Ratio 3</li>",
+    ">1 held</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1410,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

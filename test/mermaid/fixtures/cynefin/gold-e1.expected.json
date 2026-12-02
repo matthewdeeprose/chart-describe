@@ -1,0 +1,51 @@
+{
+  "note": "ITEM 135 FIXTURES 1. EXTRACTED from docs/mermaid-cynefin-gold-targets-2026-10-30.md (VERSION 1, FROZEN) by scratch/cynefin-fixtures-1/build-fixtures.mjs, which types no pin from prose: Gold E1: a titled map, every domain holding an item, two labelled arrows (CN1 to CN7, CN13, item 2a with two single pairs). The core pair pins that the production path reaches the generator.",
+  "labels": [
+    "Responding to a timetabling failure",
+    "Model room capacity"
+  ],
+  "detectedType": "cynefin",
+  "short": "A Cynefin diagram titled \"Responding to a timetabling failure\" with six items and two arrows.",
+  "shortHTML": "A Cynefin diagram titled &quot;Responding to a timetabling failure&quot; with six items and two arrows.",
+  "coreShort": "A Cynefin diagram titled \"Responding to a timetabling failure\" with six items and two arrows.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This Cynefin diagram is titled \"Responding to a timetabling failure\".</p>\n<ul>\n<li>It has six items and two arrows.</li>\n<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>\n<li>The arrows run from Chaotic to Complex and from Complex to Complicated.</li>\n<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>\n</ul>\n<h4>Domains</h4>\n<h5>Complex, top left</h5>\n<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". One item:</p>\n<ul>\n<li>\"Trial a hybrid seminar format\"</li>\n</ul>\n<h5>Complicated, top right</h5>\n<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". Two items:</p>\n<ul>\n<li>\"Model room capacity\"</li>\n<li>\"Audit the booking rules\"</li>\n</ul>\n<h5>Chaotic, bottom left</h5>\n<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". One item:</p>\n<ul>\n<li>\"Move exams online today\"</li>\n</ul>\n<h5>Clear, bottom right</h5>\n<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". One item:</p>\n<ul>\n<li>\"Publish the room list\"</li>\n</ul>\n<h5>Confusion, centre</h5>\n<p>Labelled \"Disorder\". One item:</p>\n<ul>\n<li>\"Who owns the timetable?\"</li>\n</ul>\n<h4>Arrows</h4>\n<ol>\n<li>From Chaotic to Complex, labelled \"Stabilise, then probe\".</li>\n<li>From Complex to Complicated, labelled \"Patterns emerge\".</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>six</dd>\n<dt>Arrows</dt><dd>two</dd>\n<dt>Most items</dt><dd>Complicated, with two items</dd>\n<dt>Empty domains</dt><dd>none</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>This Cynefin diagram is titled \"Responding to a timetabling failure\".</p>",
+    "<li>It has six items and two arrows.</li>",
+    "<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>",
+    "<li>The arrows run from Chaotic to Complex and from Complex to Complicated.</li>",
+    "<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>",
+    "<h5>Complex, top left</h5>",
+    "<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". One item:</p>",
+    "<li>\"Trial a hybrid seminar format\"</li>",
+    "<h5>Complicated, top right</h5>",
+    "<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". Two items:</p>",
+    "<li>\"Model room capacity\"</li>",
+    "<li>\"Audit the booking rules\"</li>",
+    "<h5>Chaotic, bottom left</h5>",
+    "<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". One item:</p>",
+    "<li>\"Move exams online today\"</li>",
+    "<h5>Clear, bottom right</h5>",
+    "<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". One item:</p>",
+    "<li>\"Publish the room list\"</li>",
+    "<h5>Confusion, centre</h5>",
+    "<p>Labelled \"Disorder\". One item:</p>",
+    "<li>\"Who owns the timetable?\"</li>",
+    "<li>From Chaotic to Complex, labelled \"Stabilise, then probe\".</li>",
+    "<li>From Complex to Complicated, labelled \"Patterns emerge\".</li>",
+    "<dt>Items</dt><dd>six</dd>",
+    "<dt>Arrows</dt><dd>two</dd>",
+    "<dt>Most items</dt><dd>Complicated, with two items</dd>",
+    "<dt>Empty domains</dt><dd>none</dd>",
+    "<h4>Overview</h4>\n<p>This Cynefin diagram is titled \"Responding to a timetabling failure\".</p>\n<ul>\n<li>It has six items and two arrows.</li>\n<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>\n<li>The arrows run from Chaotic to Complex and from Complex to Complicated.</li>\n<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>\n</ul>",
+    "<h4>Domains</h4>\n<h5>Complex, top left</h5>\n<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". One item:</p>\n<ul>\n<li>\"Trial a hybrid seminar format\"</li>\n</ul>\n<h5>Complicated, top right</h5>\n<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". Two items:</p>\n<ul>\n<li>\"Model room capacity\"</li>\n<li>\"Audit the booking rules\"</li>\n</ul>\n<h5>Chaotic, bottom left</h5>\n<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". One item:</p>\n<ul>\n<li>\"Move exams online today\"</li>\n</ul>\n<h5>Clear, bottom right</h5>\n<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". One item:</p>\n<ul>\n<li>\"Publish the room list\"</li>\n</ul>\n<h5>Confusion, centre</h5>\n<p>Labelled \"Disorder\". One item:</p>\n<ul>\n<li>\"Who owns the timetable?\"</li>\n</ul>",
+    "<h4>Arrows</h4>\n<ol>\n<li>From Chaotic to Complex, labelled \"Stabilise, then probe\".</li>\n<li>From Complex to Complicated, labelled \"Patterns emerge\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>six</dd>\n<dt>Arrows</dt><dd>two</dd>\n<dt>Most items</dt><dd>Complicated, with two items</dd>\n<dt>Empty domains</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1965,
+    "headings": 9,
+    "listItems": 12,
+    "tables": 0
+  }
+}

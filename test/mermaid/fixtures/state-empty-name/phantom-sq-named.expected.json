@@ -1,0 +1,19 @@
+{
+  "note": "Empty-name fix, W-P1, 7 November 2026. Ruling M2 (Matthew): the words read only the states Mermaid holds. `state 'Zed'` (single quotes, a NAMED declaration, so this is not only an empty-name fault) is accepted by Mermaid and declares nothing: the db holds root_start, s2 and s3, and the canvas draws the same nodes as the source without the line. Before the fix the words said 3 states and listed Zed. Now 2. Needles verbatim from capture.mjs output; the short was authored at creation.",
+  "labels": ["s2", "s3"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the s2 state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1781,
+    "headings": 2,
+    "listItems": 1,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<dt><span class=\"diagram-state\">s3</span></dt>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-state\">Zed</span>"
+  ]
+}

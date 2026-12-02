@@ -1,0 +1,28 @@
+{
+  "note": "GOLD EXEMPLAR 3 of 6 — enrolments against forecast. Source, short and detailed VERBATIM from the frozen targets document. The corpus's ONLY multi-series chart, and it pins four things nothing else can: the 'combined' type word and its composition clause, the cross-series takeaway (means compared — line 275.0 against bar 274.8333, a margin of 0.06% the design seat ruled needs no closeness guard), the reduced multi-series insight wording ('Highest value in the bar series'), and the SUPPRESSION of the advanced statistics — no average, standard deviation, median or distribution for the bar series, and no cyclic or start-to-end sentence for the line series although its 65% rise would otherwise fire the latter. Its three-column table is also the only witness for series columns named by kind. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This combined chart titled \"Enrolments against forecast, BSc Computer Science\" shows \"Registered students\" for six shared years. The chart has It now says: This combined chart titled \"Enrolments against forecast, BSc Computer Science\" shows \"Registered students\" for six shared years, from \"2020-21\" to \"2025-26\". The chart has",
+  "labels": [
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26",
+    "Registered students"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"Enrolments against forecast, BSc Computer Science\" showing \"Registered students\" with one bar series and one line series over six shared years. The line series shows the highest overall values.",
+  "shortHTML": "A combined chart titled &quot;Enrolments against forecast, BSc Computer Science&quot; showing &quot;Registered students&quot; with one bar series and one line series over six shared years. The line series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This combined chart titled \"Enrolments against forecast, BSc Computer Science\" shows \"Registered students\" for six shared years, from \"2020-21\" to \"2025-26\". The chart has two data series: a bar series and a line series.</p>\n<p>Years are plotted on the x-axis, and the y-axis, \"Registered students\", runs from 0 to 400.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The line series shows the highest overall values.</strong></li>\n<li>The line series shows a consistently increasing trend.</li>\n<li>The line series peaks at 330 (\"2025-26\").</li>\n<li>The line series reaches its lowest point at 200 (\"2020-21\").</li>\n<li>Highest value in the bar series: 335 (\"2025-26\").</li>\n<li>Lowest value in the bar series: 212 (\"2020-21\").</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Enrolments against forecast, BSc Computer Science</caption>\n<thead><tr><th scope=\"col\">Year</th><th scope=\"col\">Bar series</th><th scope=\"col\">Line series</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">2020-21</th><td>212</td><td>200</td></tr>\n<tr><th scope=\"row\">2021-22</th><td>245</td><td>240</td></tr>\n<tr><th scope=\"row\">2022-23</th><td>268</td><td>275</td></tr>\n<tr><th scope=\"row\">2023-24</th><td>301</td><td>295</td></tr>\n<tr><th scope=\"row\">2024-25</th><td>288</td><td>310</td></tr>\n<tr><th scope=\"row\">2025-26</th><td>335</td><td>330</td></tr>\n</tbody>\n</table>",
+    "<li><strong>The line series shows the highest overall values.</strong></li>",
+    "<li>Highest value in the bar series: 335 (\"2025-26\").</li>",
+    "<caption>Data table for: Enrolments against forecast, BSc Computer Science</caption>",
+    "<tr><th scope=\"row\">2024-25</th><td>288</td><td>310</td></tr>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1389,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "Register item 112, enact 3 (24 October 2026), ruling R2d, on the mindmap node text (an HTML-label position, where the canvas draws a break for every attributed spelling, measured 24 October 2026). The module passes the ALL form of the shared break rule, which now admits attributes: `<br class='x'>`, `<br id=y>`, `<BR CLASS=x>`, `<br/ class=x>`, `<br class='x'/>` and `<br data-a='1' data-b='2'>` each read as one space, in a main branch and in five leaves. Needles taken verbatim from capture.mjs --out output. Bound by the attributed alternative in the break pattern: reverted, the words read `Leafone` and the like. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2697 to 2696. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Attributed breaks",
+    "Main branch",
+    "Plain control"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Attributed breaks\" containing 8 concepts organised into 3 levels. The main branches are: Main branch, Plain control.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Attributed breaks</span>\" containing <span class=\"diagram-node-count\">8</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Main branch</span>, <span class=\"diagram-branch-name\">Plain control</span></span>.",
+  "expectedSubstrings": [
+    "<span class=\"mindmap-topic\">Main branch</span> (contains 5 sub-topics)",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Leaf one</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Leaf two</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Leaf three</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Leaf four</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Leaf five</span>"
+  ],
+  "forbiddenSubstrings": [
+    "Mainbranch",
+    "Leafone",
+    "Leaftwo",
+    "Leafthree",
+    "Leaffour",
+    "Leaffive",
+    "&lt;br",
+    "&lt;BR"
+  ],
+  "fingerprint": {
+    "detailedChars": 2696,
+    "headings": 4,
+    "listItems": 13,
+    "tables": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "Register item 62, hole (a): the project SPAN across an `after` dependency chain — INTENT UNCHANGED by the item 68 rewrite, assertions re-derived because the whole voice changed. One task carries an explicit start date; the other five are reached only through `after`, and the last of them ends on 9 July 2026. Before item 62's fix, resolveDependencies reassigned the caller's projectStart/projectEnd on its own parameters and returned nothing, so the narrated end stayed at the single dated task's end and the chart was described as completing on 3 February 2026 — five months early — while its own section list ran on to July. Item 68 removes that arithmetic entirely: Mermaid resolves the chain and the parse adapter delivers it, so the span is now READ rather than derived. The expectedSubstrings pin the corrected span in both places it appears, the construction paragraph and rule G15's calendar-day count, plus the chain's last link with its dependency named. The forbiddenSubstring carries its SURROUNDING SENTENCE TEXT on purpose, exactly as the pre-rewrite note recorded: the date 3 February 2026 appears legitimately in the task list and the table as Ethics approval's own end date, so a bare-date forbid would be unfalsifiable. It is asserted absent from the capture at authoring time. 186 calendar days, 5 January to 9 July inclusive, matches the paper derivation the pre-rewrite fixture recorded.",
+  "labels": [
+    "Ethics approval",
+    "Recruit participants",
+    "Interviews",
+    "Transcription",
+    "Coding",
+    "Write up"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Research project timeline\" with six tasks in three sections, running from 5 January 2026 to 9 July 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Research project timeline&quot; with six tasks in three sections, running from 5 January 2026 to 9 July 2026.",
+  "expectedSubstrings": [
+    "<p>This Gantt chart titled \"Research project timeline\" shows six tasks in three sections, running from 5 January 2026 to 9 July 2026.</p>",
+    "<p>The schedule spans 186 calendar days.</p>",
+    "<li>\"Write up\" runs from 31 May 2026 to 9 July 2026, lasting 40 days, starting after \"Coding\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "running from 5 January 2026 to 3 February 2026"
+  ],
+  "fingerprint": {
+    "detailedChars": 2127,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 1
+  }
+}

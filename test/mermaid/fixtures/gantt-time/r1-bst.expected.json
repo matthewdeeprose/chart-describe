@@ -1,0 +1,23 @@
+{
+  "note": "Item 194 build 2, CD-100b R1 (ruling GR8), 27 November 2026. A task written with a date and no time, under a dateFormat that has a time, was narrated from 01:00 to 01:00 in British Summer Time. Measured in Part A (docs/mermaid-item-194-build-2-2026-11-27.md): Mermaid delivers the start as 2026-10-18T00:00:00.000Z in every zone, so the local getters read 01:00 in London; GR8 reads the start text as written (startDeclaration) and, for a whole-day start, reads the UTC fields. Before the fix the sentence read '\"Whole day\" runs from 01:00 on 18 October 2026 to 01:00 on 19 October 2026, lasting 1 day.' THIS FIXTURE BITES ONLY WHEN THE HARNESS PAGE'S TIME ZONE HAS A SUMMER OFFSET ON 18 OCTOBER 2026. On this machine run.mjs's page reads Europe/London (offset -60 minutes), measured 27 November 2026 (Part A, A3); on a UTC machine this row passes with or without the fix, so r1-gmt is the control. The 18 October date is the whole point: it is before the clock change on 25 October.",
+  "labels": ["Whole day"],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with one task, on 18 October 2026.",
+  "shortHTML": "A Gantt chart with one task, on 18 October 2026.",
+  "expectedSubstrings": [
+    "<li>\"Whole day\" runs on 18 October 2026, lasting 1 day.</li>",
+    "<tr><th scope=\"row\">Whole day</th><td>18 October 2026</td><td>18 October 2026</td><td>1 day</td></tr>",
+    "<p>The schedule spans one calendar day.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "01:00",
+    "runs from 01:00 on 18 October 2026",
+    "<p>The schedule spans two calendar days.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 653,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

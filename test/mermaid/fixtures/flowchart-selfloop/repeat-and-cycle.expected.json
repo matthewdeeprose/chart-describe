@@ -1,0 +1,28 @@
+{
+  "note": "R20 repeat clause (gold targets version 7, ruled 20 August 2026). One self-loop on step one and one ordinary three-node cycle (steps two, three, four) so BOTH clauses fire in one description and their order is pinned: loops first, then repeats. Authored as a target before any output was captured; no flowchart fixture carried a self-loop before this one, so nothing in the corpus could tell R20's implementation from a no-op. The self-loop must NOT reach R6's loop count — the overview says one loop, not two.",
+  "labels": [
+    "Triage the ticket",
+    "Assign an owner",
+    "Work the ticket",
+    "Review the fix",
+    "Close the ticket"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps from \"Triage the ticket\" to \"Close the ticket\", with one loop and one step that can repeat.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps from \"Triage the ticket\" to \"Close the ticket\", with one loop and one step that can repeat.",
+  "expectedSubstrings": [
+    "One loop returns the flow from step four to step two, and there is one step that can repeat.",
+    "<li><span class=\"diagram-action\">Triage the ticket</span>. This step can repeat itself.</li>",
+    "<li>Go back to step two, \"Assign an owner\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "two loops",
+    "Two loops"
+  ],
+  "fingerprint": {
+    "detailedChars": 962,
+    "headings": 2,
+    "listItems": 7,
+    "tables": 0
+  }
+}

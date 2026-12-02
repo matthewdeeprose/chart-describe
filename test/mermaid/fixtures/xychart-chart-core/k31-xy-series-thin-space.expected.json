@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source k31-xy-series-thin-space in the CD-31m message of 11 November 2026). BEHAVIOUR: the repeat key: a bar and a line series that differ only by a thin space are told apart as the line series and the bar series, and the table headings carry series numbers. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"The \"New York\" line series falls. || The \"New York\" line series peaks at 2 (\"x\").\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. The label [\"New\u2009York\"] is not in \"labels\" because the completeness clause reads white-space-collapsed text (or, for a mark that draws nothing, the library now says 'unlabelled'). Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "t",
+    "x",
+    "y",
+    "New York"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"t\" showing \"Y\" with one bar series and one line series over two shared categories. The series have the same average.",
+  "shortHTML": "A combined chart titled &quot;t&quot; showing &quot;Y&quot; with one bar series and one line series over two shared categories. The series have the same average.",
+  "expectedSubstrings": [
+    "<li>The \"New\u2009York\" line series falls.</li>",
+    "<li>The \"New\u2009York\" line series peaks at 2 (\"x\").</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The \"New\u2009York\" series falls.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1006,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 1
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "note": "ITEM 125 SESSION 5. New. IR11's NAMES arm at its boundary: five categories tied for most causes, so Most causes lists all five names (five or fewer). Disjoint from most-causes-count, which ties six.",
+  "labels": [
+    "Tied five",
+    "Alpha",
+    "Echo"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Tied five\" with five categories and 10 causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Tied five&quot; with five categories and 10 causes.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Tied five\" at the head of the fish. It has five categories and 10 causes, up to one level deep.</p>",
+    "<li>Category \"Alpha\". This category has two causes, as follows.",
+    "<li>Cause \"Alpha one\".</li>",
+    "<li>Cause \"Alpha two\".</li>",
+    "<li>Category \"Bravo\". This category has two causes, as follows.",
+    "<li>Cause \"Bravo one\".</li>",
+    "<li>Cause \"Bravo two\".</li>",
+    "<li>Category \"Charlie\". This category has two causes, as follows.",
+    "<li>Cause \"Charlie one\".</li>",
+    "<li>Cause \"Charlie two\".</li>",
+    "<li>Category \"Delta\". This category has two causes, as follows.",
+    "<li>Cause \"Delta one\".</li>",
+    "<li>Cause \"Delta two\".</li>",
+    "<li>Category \"Echo\". This category has two causes, as follows.",
+    "<li>Cause \"Echo one\".</li>",
+    "<li>Cause \"Echo two\".</li>",
+    "<dt>Categories</dt><dd>five</dd>",
+    "<dt>Causes</dt><dd>10</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>two, in \"Alpha\", \"Bravo\", \"Charlie\", \"Delta\" and \"Echo\"</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Alpha\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Alpha one\".</li>\n<li>Cause \"Alpha two\".</li>\n</ol>\n</li>\n<li>Category \"Bravo\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Bravo one\".</li>\n<li>Cause \"Bravo two\".</li>\n</ol>\n</li>\n<li>Category \"Charlie\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Charlie one\".</li>\n<li>Cause \"Charlie two\".</li>\n</ol>\n</li>\n<li>Category \"Delta\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Delta one\".</li>\n<li>Cause \"Delta two\".</li>\n</ol>\n</li>\n<li>Category \"Echo\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Echo one\".</li>\n<li>Cause \"Echo two\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>five</dd>\n<dt>Causes</dt><dd>10</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>two, in \"Alpha\", \"Bravo\", \"Charlie\", \"Delta\" and \"Echo\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "in five categories"
+  ],
+  "fingerprint": {
+    "detailedChars": 1153,
+    "headings": 3,
+    "listItems": 15,
+    "tables": 0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "note": "XC17 ADDENDUM (b): a degenerate series ALONGSIDE others collapses to ONE sentence — `Every value in the \"Forecast\" series is 300.` — replacing its extremes AND, on a line series, its trend line. FS2 § 7.4 registered this as un-ruled and left the extremes standing, because dropping them would have left the series with no insight at all; the sentence is what makes dropping them safe. THE DEFECT WAS WORSE THAN THAT SECTION PREDICTED, and this fixture is why it is worth a witness rather than a note: because the flat series' extremes are also TIED, rule XC18 fired as well, so the pre-addendum output read `The \"Forecast\" series peaks at 300, at \"2023\", \"2024\", and \"2025\".` immediately above `The \"Forecast\" series reaches its lowest point at 300, at \"2023\", \"2024\", and \"2025\".` — the same three positions named in full as both extremes, in adjacent sentences. Series identity is XC15/XC16's, so the named series reads by its name. THE OTHER SERIES' BLOCK IS UNTOUCHED and is pinned here as this fixture's own control: the bar series keeps both its extremes lines, so a bite collapsing every multi-series block would redden on those rather than on the sentence under test. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This combined chart titled \"Actual intake against forecast\" shows \"Students\" for three shared years. The chart has It now says: This combined chart titled \"Actual intake against forecast\" shows \"Students\" for three shared years, from \"2023\" to \"2025\". The chart has",
+  "labels": [
+    "2023",
+    "2024",
+    "2025",
+    "Students"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"Actual intake against forecast\" showing \"Students\" with one bar series and one line series over three shared years. The bar series shows the highest overall values.",
+  "shortHTML": "A combined chart titled &quot;Actual intake against forecast&quot; showing &quot;Students&quot; with one bar series and one line series over three shared years. The bar series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This combined chart titled \"Actual intake against forecast\" shows \"Students\" for three shared years, from \"2023\" to \"2025\". The chart has two data series: a bar series and a line series named \"Forecast\".</p>\n<p>Years are plotted on the x-axis, and the y-axis, \"Students\", runs from 0 to 500.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The bar series shows the highest overall values.</strong></li>\n<li>Every value in the \"Forecast\" series is 300.</li>\n<li>Highest value in the bar series: 450 (\"2025\").</li>\n<li>Lowest value in the bar series: 400 (\"2023\").</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Actual intake against forecast</caption>\n<thead><tr><th scope=\"col\">Year</th><th scope=\"col\">Bar series</th><th scope=\"col\">Forecast</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">2023</th><td>400</td><td>300</td></tr>\n<tr><th scope=\"row\">2024</th><td>420</td><td>300</td></tr>\n<tr><th scope=\"row\">2025</th><td>450</td><td>300</td></tr>\n</tbody>\n</table>",
+    "<li>Every value in the \"Forecast\" series is 300.</li>",
+    "<li>Highest value in the bar series: 450 (\"2025\").</li>",
+    "<li>Lowest value in the bar series: 400 (\"2023\").</li>",
+    "<li><strong>The bar series shows the highest overall values.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "The \"Forecast\" series peaks at 300",
+    "The \"Forecast\" series reaches its lowest point",
+    "The \"Forecast\" series shows a stable trend"
+  ],
+  "fingerprint": {
+    "detailedChars": 1006,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

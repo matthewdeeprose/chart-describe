@@ -1,0 +1,27 @@
+{
+  "note": "R14 LIFTED, ARM ONE — a label that TRIMS TO EMPTY. Added 14 September 2026, register item 80 session 6 (fix). ITS TWIN IS `bare-id`, WHICH PINS THE OTHER ARM, AND NEITHER BITE MAY REDDEN THE OTHER'S FILE — that disjointness is the whole reason there are two files rather than one. R14 deferred this case on 13 September 2026 because nobody had measured what the canvas draws, and it forbade any fixture from pinning it. THE MEASUREMENT WAS TAKEN AT HOSTILE SWEEP P03: for `a[\" \"]` the canvas draws ONE U+0020 inside a box of ORDINARY SIZE — 66.1px, the same width as the labelled sibling — and NO ID ANYWHERE, so the sighted reader sees a blank box. That refuted both of R14's fallback candidates as faithful readings, since narrating `\"b\"` would put on the page a string the canvas does not draw (B11); and R11's own objection to `, labelled \"\".` refutes leaving the verbatim `\" \"` in place, because an empty quoted pair tells a reader there is a label and then shows them nothing. R14 IS LIFTED and the reading is an UNLABELLED BLOCK naming the id in the GENERATOR'S OWN quotes. BOTH SENTENCE POSITIONS ARE PINNED IN ONE FILE and they are not the same string: the cell sentence OPENS with the phrase and capitalises it, and the arrow sentence carries it as a TARGET in lower case. The three forbidden strings are three distinct wrong answers — `<li>\" \", with one arrow.</li>` is the pre-lift verbatim reading, `<li>\"b\", with one arrow.</li>` is the OTHER ARM's reading applied to this one, and `points to \"b\"` is the same confusion inside the Arrows list. THE BITE: making `labelTrimsToEmpty` always return false reddens `coreDetailed`, every fingerprint row and all three forbiddens here, and reddens NOTHING in `bare-id`, whose label is ABSENT rather than whitespace and never reaches that predicate. `labels` declares `A` only: the whitespace label is not a label a reader can hear, and declaring it would make C7 pass on a space that any output contains.",
+  "labels": [
+    "A"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with two blocks in one row across two columns, and one arrow.",
+  "shortHTML": "A block diagram with two blocks in one row across two columns, and one arrow.",
+  "coreShort": "A block diagram with two blocks in one row across two columns, and one arrow.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows two blocks in one row across two columns, connected by one arrow.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"A\", with one arrow.</li>\n<li>Unlabelled block \"b\", with one arrow.</li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"A\" points to unlabelled block \"b\", to its right.</li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>Unlabelled block \"b\", with one arrow.</li>",
+    "<li>\"A\" points to unlabelled block \"b\", to its right.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\" \", with one arrow.</li>",
+    "<li>\"b\", with one arrow.</li>",
+    "points to \"b\"",
+    "points to Unlabelled block"
+  ],
+  "fingerprint": {
+    "detailedChars": 333,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

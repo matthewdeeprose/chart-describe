@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source r26-rb-6-tie in the CD-27m message of 10 November 2026). BEHAVIOUR: ruling B: a highest tie across six axes reads 'six axes'. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"\"S\", averaging 0.9. Highest on six axes, lowest on \"Axis1\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "Axis1",
+    "Axis2",
+    "Axis3",
+    "Axis4",
+    "S"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with seven axes and one series.",
+  "shortHTML": "A radar chart with seven axes and one series.",
+  "expectedSubstrings": [
+    "<li>\"S\", averaging 0.9. Highest on six axes, lowest on \"Axis1\"."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"S\", averaging 0.9. Highest on \"Axis2\", \"Axis3\", \"Axis4\", \"Axis5\", \"Axis6\" and \"Axis7\", lowest on \"Axis1\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 1068,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 1
+  }
+}

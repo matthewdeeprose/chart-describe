@@ -1,0 +1,31 @@
+{
+  "note": "ITEM 121 SESSION 7. The pins are taken verbatim from capture.mjs by scratch/venn-fix-7/build-fixtures-7.mjs, which types none, after each output was read against its rule. VR22 (sweep 6 F6). A frontmatter title written as a YAML block scalar over two lines: the canvas prints one line, so the line break reads as one space. A real newline in the title is FORBIDDEN.",
+  "labels": [
+    "A",
+    "B"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram titled \"First line Second line\" with two circles, one intersection and no items.",
+  "shortHTML": "A Venn diagram titled &quot;First line Second line&quot; with two circles, one intersection and no items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram titled \"First line Second line\" with two circles, one intersection and no items. The two circles are labelled \"A\" and \"B\".</p>",
+    "<li>\"A\". This circle contains no items.</li>",
+    "<li>\"B\". This circle contains no items.</li>",
+    "<li>\"A\" and \"B\". This intersection includes no items.</li>",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>none</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"A\". This circle contains no items.</li>\n<li>\"B\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"A\" and \"B\". This intersection includes no items.</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "First line\nSecond line"
+  ],
+  "fingerprint": {
+    "detailedChars": 562,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 0
+  }
+}

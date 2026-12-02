@@ -1,0 +1,22 @@
+{
+  "note": "Register item 208, 1 December 2026 (journey, the # comment). Mermaid's journey lexer starts a comment at # (with or without a space before it), so the picture draws only the text before it. The module now cuts a title, section or task line at its first # and trims trailing white space, in one place after the accTitle and accDescr checks. Here the actor list #2 leaves no actor name; the picture draws an actor with empty text, and the words read no actor (J9: no empty actor). The task reads as a task with no actors. Before the change the words kept the whole text; the old fragment is the forbidden needle. The short, shortHTML and coreShort below are the journey module's own output on a clean copy after the change. Measured in docs/mermaid-journey-title-fix-2026-11-30.md.",
+  "labels": [
+    "Make tea"
+  ],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"T\" showing 1 task across 1 section with a satisfaction score of 5.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">T</span>\" showing <span class=\"diagram-count\">1</span> task across <span class=\"diagram-count\">1</span> section<span class=\"diagram-scores\"> with a satisfaction score of 5</span>.",
+  "coreShort": "A user journey diagram titled \"T\" showing 1 task across 1 section with a satisfaction score of 5.",
+  "expectedSubstrings": [
+    "<span class=\"diagram-title\">T</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"actor-list\">#2</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2158,
+    "headings": 5,
+    "listItems": 5,
+    "tables": 0
+  }
+}

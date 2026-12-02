@@ -1,0 +1,11 @@
+stateDiagram-v2
+    state "Quote &quot;q&quot; and &lt;b&gt; tag" as s2
+    state "Hash #lt;br#gt; break and #amp; sign" as s3
+    state "Coded <a href='https://example.org/c'>x #lt; y</a> link" as s4
+    state "Hash #35;lt; once" as s5
+    [*] --> s1
+    s1 --> s2 : heart #9829; and #39;s
+    s2 --> s3 : coded <a href='https://example.org/t'>x #lt; y</a> link
+    s3 --> s4 : numeric #60; sign
+    s4 --> s5
+    s5 --> [*]

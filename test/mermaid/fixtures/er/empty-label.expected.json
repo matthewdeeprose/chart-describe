@@ -1,0 +1,26 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enactment 4 on the ER surface: a label that draws nothing (only a break, or only spaces) is read as unlabelled, in the type's own words. Two principles, two disjoint needle sets. P2 (a label that names a shape): entity qa carries an alias that is only a typed break; the canvas draws a blank box and never the name, and it must read as `Unlabelled entity \"qa\"` in the entity list and as `unlabelled entity \"qa\"` inside the relationship sentence; before enactment 4 it read `: one attribute.` and the bare name qa. P1 (an optional label): the role of three spaces on GAMMA to BETA must read as no role, in the neutral `is linked to` form, exactly as the break-only role on BETA to GAMMA already does, and not as `The \"   \" relationship`. An alias of only spaces is not fixtured: it parses and the render throws, so no description is ever read. The decision is made in the ER module on the delivered string: the display name is the alias, else the entity name, so an empty one can only mean an alias that draws nothing. The short tier carries counts only and publishes no HTML tier. Authored as predictions from the step 1 draft; needles were then taken from capture.mjs --out output. The BETA to GAMMA needle is a control that no bite reddens.",
+  "labels": [
+    "BETA",
+    "GAMMA"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 3 entities and 3 relationships.",
+  "fingerprint": {
+    "detailedChars": 914,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Unlabelled entity \"qa\": one attribute.",
+    "<li>The \"pays\" relationship links each unlabelled entity \"qa\" to zero or more BETA records; each BETA is linked to exactly one unlabelled entity \"qa\" record.</li>",
+    "<li>Each GAMMA is linked to zero or more BETA records; each BETA is linked to exactly one GAMMA record.</li>",
+    "<li>Each BETA is linked to zero or more GAMMA records; each GAMMA is linked to exactly one BETA record.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>: one attribute.",
+    "links each qa to",
+    "The \"   \" relationship"
+  ]
+}

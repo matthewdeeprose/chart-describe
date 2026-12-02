@@ -1,0 +1,27 @@
+{
+  "note": "ITEM 114 SESSION 5, PR12, THE SOURCE TEST. A body title with a bare & and <, then an accDescr BLOCK whose text starts with the word title. The surface reads the last body `title` statement from its own tokeniser, so a line inside the accDescr block is never mistaken for the title. In this grammar an accTitle does not write the title slot (it has its own), so the hazard the c4 resolver's accTitle test guards is here the block. The generator tier narrates the body title and never the acc pair (PK9). No core pair is pinned: the core's reading of an accDescr that carries a bare < is not this fixture's subject.",
+  "labels": [
+    "a"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Rate & burst <3\" with one field over 8 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;Rate &amp; burst &lt;3&quot; with one field over 8 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Rate &amp; burst &lt;3\" with one field over 8 bits in one row of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"a\"</td><td>bits 0 to 7</td><td>8 bits</td><td>row one</td></tr>",
+    "<li>Row one, bits 0 to 7: \"a\".</li>",
+    "<dt>Length</dt><dd>8 bits (1 byte)</dd>",
+    "<dt>Narrowest field</dt><dd>\"a\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "fake title",
+    "&amp;amp;"
+  ],
+  "fingerprint": {
+    "detailedChars": 639,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

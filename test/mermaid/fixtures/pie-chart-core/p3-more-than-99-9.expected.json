@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source p3-more-than-99-9 in the CD-26m message of 10 November 2026). BEHAVIOUR: a share of 99.999% reads 'more than 99.9%', not '100.0%', in the short and in every line that gives the percentage. The chart seat quoted (a labelled expectation, matched by the capture): \"Largest segment: A (100000, more than 99.9%)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "A",
+    "B"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of two categories. A is the largest segment at more than 99.9%, representing over half of the total.",
+  "shortHTML": "A pie chart showing the distribution of two categories. A is the largest segment at more than 99.9%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-largest\">Largest segment: <span class=\"diagram-segment\">A</span> (<span class=\"diagram-value\">100000</span>, <span class=\"diagram-percentage\">more than 99.9%</span>)</li>",
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">A</span>: <span class=\"diagram-value\">100000</span> (<span class=\"diagram-percentage\">more than 99.9%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-largest\">Largest segment: <span class=\"diagram-segment\">A</span> (<span class=\"diagram-value\">100000</span>, <span class=\"diagram-percentage\">100.0%</span>)</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1879,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-ties-past-labels in the CD-26m message of 10 November 2026). BEHAVIOUR: five bar values on two x-axis labels: the highest-value line counts the tied values past the labels as positions. THIS IS TODAY'S TEXT AND IS EXPECTED TO MOVE IN THE CHART SEAT'S ROUND 5 (ruling A: Mermaid draws nothing for values past the last label). The chart seat quoted (a labelled expectation, matched by the capture): \"Highest value: 9 (one of the categories and three positions past the labels).\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md). 11 November 2026 (CD-28s): the vendored description library moved to public 7e8533d (round 5); the figures are now read over the drawn values, so the highest value is \"9 (\"A\")\" in place of \"9 (one of the categories and three positions past the labels)\", the bullet count went 7 to 5, detailedChars went 1098 to 1198, and short and shortHTML were re-recorded from the run; the expectedSubstring that pinned the old bullet was replaced verbatim from the run. 12 November 2026 (CD-32s2): the vendored description library moved to public 22610a6 (round 6); the short description now says \"Three further values are written in the code and not drawn.\" after the category count, so short and shortHTML were re-recorded from the run.",
+  "labels": [
+    "Ties past the labels",
+    "A",
+    "B"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Ties past the labels\" showing \"Y\" for two categories. Three further values are written in the code and not drawn. The highest value, 9 at \"A\", is 80% above the average.",
+  "shortHTML": "A bar chart titled &quot;Ties past the labels&quot; showing &quot;Y&quot; for two categories. Three further values are written in the code and not drawn. The highest value, 9 at &quot;A&quot;, is 80% above the average.",
+  "expectedSubstrings": [
+    "<li>Highest value: 9 (\"A\").</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Highest value: 9 (four of the categories).</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1198,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

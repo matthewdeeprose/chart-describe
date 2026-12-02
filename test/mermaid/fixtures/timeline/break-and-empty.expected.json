@@ -1,0 +1,37 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enactment 5 on timeline, which reads the diagram SOURCE. ARM A, a line break the picture draws is read as a space: the canvas breaks on the lower-case `<br>` ALONE, so `Kick<br>off`, a leading break (`<br>Lead break`), a trailing break (`Trail break<br>`) and a run (`Run<br><br>break`) each read with one space and no stray space at either edge. ARM B, a break the picture prints is read as written: `<br/>`, `<br />` and `<BR>` are drawn as characters on this type (measured 2 October 2026, measurement 2 § 3), so `Plan<br/>ahead`, `Wrap<br />up` and `Shout<BR>out` keep the tag, escaped once for the HTML tier. THE EMPTY EVENT (rewritten 6 October 2026, held empties slice): the event `<br>` on its own draws an empty event card, and since the ruling of 2 October 2026 (a label that draws nothing is read as unlabelled, in each type's own words) and the seat's form of 6 October it reads `An empty event` in its place in the period's list, still counted in the short. Until then it was held as typed and read `<br>`; that held reading is now a forbidden substring. An author-escaped break on this type reaches the module as typed source bytes and is not matched; what the words then say of it is out of scope for this slice and is not pinned here. The title is not narrowed. Authored as predictions from the step 1 draft; needles were then taken from capture.mjs --out output.",
+  "labels": [
+    "Kick off"
+  ],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Item 82 timeline events\" spanning from 2024 to 2026 with 8 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Item 82 timeline events</span>\" spanning from <span class=\"timeline-start\">2024</span> to <span class=\"timeline-end\">2026</span> with <span class=\"timeline-events\">8</span> events.",
+  "fingerprint": {
+    "detailedChars": 1879,
+    "headings": 4,
+    "listItems": 11,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">Kick off</li>",
+    "<li class=\"timeline-event\">Lead break</li>",
+    "<li class=\"timeline-event\">Trail break</li>",
+    "<li class=\"timeline-event\">Run break</li>",
+    "<li class=\"timeline-event\">Plan&lt;br/&gt;ahead</li>",
+    "<li class=\"timeline-event\">Wrap&lt;br /&gt;up</li>",
+    "<li class=\"timeline-event\">Shout&lt;BR&gt;out</li>",
+    "<li class=\"timeline-event\">An empty event</li>",
+    "titled \"<span class=\"diagram-title\">Item 82 timeline events</span>\" spanning from"
+  ],
+  "forbiddenSubstrings": [
+    "Kick&lt;br&gt;off",
+    "&lt;br&gt;Lead break",
+    "Trail break&lt;br&gt;",
+    "Run&lt;br&gt;&lt;br&gt;break",
+    "Plan ahead",
+    "Wrap up",
+    "Shout out",
+    "<li class=\"timeline-event\"></li>",
+    "<li class=\"timeline-event\">&lt;br&gt;</li>"
+  ]
+}

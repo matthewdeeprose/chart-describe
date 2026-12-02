@@ -1,0 +1,28 @@
+{
+  "note": "EDGE FIXTURE for ruling CR19, and it carries the case that MADE the ruling. Added 18 September 2026, register item 84 session 7; every expected value DERIVED from the VERSION 2 rules, detailed fragment ASSEMBLED from the derived lines, --record-baseline not used. WHAT IT PINS THAT NO OTHER FIXTURE DOES: a COMMA INSIDE A TECHNOLOGY, on an element line and on a relationship line. Sweep finding F5 measured the relationship as `\"Alpha\", \"Calls\", \"Bravo\", using HTTP, with JSON.` - CR14 made the technology a comma clause after the last quoted run, so a comma inside it produced a SECOND comma clause a listener cannot tell from the first. The canvas has a delimiter the listener did not, because it brackets every technology it draws; CR19's quotation marks are that delimiter in speech. The two forbidden substrings are the OLD unquoted forms, so this fixture reddens if the quoting is ever removed rather than merely failing to notice. SECOND AND SEPARATE: Bravo's technology is declared `C#quot;sharp#quot; runtime`, which arrives DECODED as a real quotation mark in the delivery and is escaped EXACTLY ONCE at the HTML sink, giving `using \"C&quot;sharp&quot; runtime\"`. THAT IS THE FIRST TIME AN AUTHOR'S OWN QUOTATION MARK SITS INSIDE ONE OF THE NARRATION'S QUOTED RUNS, which is what the gold's `a character decodePlaceholders or escapeHtml touches` edge gap had been waiting for, and it is faithful rather than a defect: the canvas draws `C\"sharp\" runtime` and the CONVENTIONS rule escapes AUTHOR TEXT at its interpolation site while the marks this module writes stay literal. A double escape would show here as `&amp;quot;`.",
+  "labels": [
+    "Alpha",
+    "Bravo"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 container diagram titled \"Technology Punctuation\" with two elements and one relationship.",
+  "shortHTML": "A C4 container diagram titled &quot;Technology Punctuation&quot; with two elements and one relationship.",
+  "coreShort": "A C4 container diagram titled \"Technology Punctuation\" with two elements and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 container diagram titled \"Technology Punctuation\" with two elements and one relationship.</p>\n<p>The elements are two containers.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Alpha\", a container using \"Java, Spring Boot and Kafka\": Carries a comma in its technology.</li>\n<li>\"Bravo\", a container using \"C&quot;sharp&quot; runtime\": Carries a quotation mark in its technology.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Alpha\", \"Calls\", \"Bravo\", using \"HTTP, with JSON\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 container diagram titled \"Technology Punctuation\" with two elements and one relationship.</p>",
+    "<li>\"Alpha\", a container using \"Java, Spring Boot and Kafka\": Carries a comma in its technology.</li>",
+    "<li>\"Bravo\", a container using \"C&quot;sharp&quot; runtime\": Carries a quotation mark in its technology.</li>",
+    "<li>\"Alpha\", \"Calls\", \"Bravo\", using \"HTTP, with JSON\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    ", using HTTP, with JSON.",
+    "using Java, Spring Boot and Kafka:"
+  ],
+  "fingerprint": {
+    "detailedChars": 495,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

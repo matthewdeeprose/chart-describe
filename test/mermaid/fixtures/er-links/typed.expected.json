@@ -1,0 +1,45 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 2 (6 October 2026), ER surface, on Matthew's rulings of 5 and 6 October 2026: a link the picture draws is a working link in the words (L2), the anchor goes on the FIRST narration of the label in the detailed tier's own structure list (for ER the entity list heading for an alias; the attribute comment and the relationship role each have one site), and every other mention of that label reads the text. The parse adapter delivers segments (the plain text unchanged, plus [{ text }, { text, href }]) nested on the entity, the attribute or the relationship; the href is decoded once and must equal the href attribute the canvas draws, which was read from the rendered SVG for every anchor of the draft (39 of 39 cells). Admission is the kanban ticket link's test (http: or https: after resolving against document.baseURI). The anchor is written in one place, Common.renderSegmentsHtml, with no target, rel or title. No anchor ever reaches a short tier (the ER short is count-only). No bare double quote appears in an alias or a role (upstream #8054); every href is single-quoted, and the quote entity carries the one double quote an href holds. Needles taken verbatim from capture.mjs --out output. TYPED: two links in an alias, a nested bold link (reads 'Bold link'), a duplicated word in a comment (only the first 'dup' is the link), an href carrying & and a space, the quote entity (&quot;, decoding once to a double quote), a relative, a protocol-relative and an upper-case-scheme address, an attribute comment link, and two role links. The relationship sentences read each alias as text.",
+  "labels": [
+    "Read the guide and the form",
+    "Note link here",
+    "Bold link",
+    "See dup and dup",
+    "Query spaced",
+    "Entity quoted",
+    "relative, network and upper",
+    "approved",
+    "Query spaced role"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 4 entities and 2 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1687,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Read <a href=\"https://example.org/one\">the guide</a> and <a href=\"https://example.org/two\">the form</a>: one attribute.",
+    "<li>name: string. Comment: Note <a href=\"https://example.org/note\">link</a> here.</li>",
+    "<li><a href=\"https://example.org/bold\">Bold link</a>: one attribute.",
+    "<li>size: string. Comment: See <a href=\"https://example.org/dup\">dup</a> and dup.</li>",
+    "<li>Query <a href=\"https://example.org/a b?x=1&amp;y=2\">spaced</a>: one attribute.",
+    "<li>code: string. Comment: Entity <a href=\"https://example.org/a&quot;b\">quoted</a>.</li>",
+    "<li><a href=\"/relative\">relative</a>, <a href=\"//example.org/p\">network</a> and <a href=\"HTTPS://EXAMPLE.ORG/X\">upper</a>: one attribute.",
+    "<li>The \"<a href=\"https://example.org/go\">approved</a>\" relationship links each Read the guide and the form to zero or more Bold link records; each Bold link is linked to exactly one Read the guide and the form record.</li>",
+    "<li>The \"Query <a href=\"https://example.org/a b?x=1&amp;y=2\">spaced</a> role\" relationship links each Query spaced to zero or more relative, network and upper records;"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "&amp;quot;",
+    "<li>Read the guide and the form: one attribute.",
+    "<li>Bold link: one attribute.",
+    "Comment: Note link here.",
+    "Comment: See dup and dup.",
+    "The \"approved\" relationship",
+    "links each Read <a ",
+    "to zero or more <a "
+  ]
+}

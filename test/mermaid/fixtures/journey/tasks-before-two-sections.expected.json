@@ -1,0 +1,21 @@
+{
+  "note": "Journey stopgap 3, JY16, JY17 and JY18 (CD-102f JB19, 29 November 2026). Three tasks before the first section and two sections after it. Stopgap 2 (JY11) made the module count them, but nothing said so: the short read 'showing 5 tasks across 2 sections' as if every task sat in a section, and the Visual Representation sentence said each task is a step within its section. The module now says how many sit outside every section. Short: 'showing 5 tasks, 3 of them before the first section, across 2 sections'. Overview: 'with 5 tasks, 3 of them before the first section and the rest organised into 2 sections.' The Visual Representation section is left out, because its one sentence is true only when every task sits in a section. The 'most steps' insight counts the tasks before the first section as a group and, being the largest (3 against 1 and 1), names it: 'The tasks before the first section are the largest group, with 3 tasks.' The exact short and shortHTML are pinned. The forbidden needle is the Visual Representation sentence, which the old module wrote here and the new one cannot.",
+  "labels": ["O1", "O2", "O3", "A", "B", "Me", "You"],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"Trip\" showing 5 tasks, 3 of them before the first section, across 2 sections involving Me and You with satisfaction scores ranging from 1 to 5.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">Trip</span>\" showing <span class=\"diagram-count\">5</span> tasks, <span class=\"diagram-count\">3</span> of them before the first section, across <span class=\"diagram-count\">2</span> sections involving <span class=\"diagram-actors\">Me and You</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 1 to 5</span>.",
+  "expectedSubstrings": [
+    "with <span class=\"diagram-count\">5</span> tasks, <span class=\"diagram-count\">3</span> of them before the first section and the rest organised into <span class=\"diagram-count\">2</span> sections.",
+    "<h5 class=\"journey-section-name\">Before the first section:</h5>",
+    "The tasks before the first section are the largest group, with 3 tasks."
+  ],
+  "forbiddenSubstrings": [
+    "represented as a step within its section"
+  ],
+  "fingerprint": {
+    "detailedChars": 6182,
+    "headings": 6,
+    "listItems": 21,
+    "tables": 0
+  }
+}

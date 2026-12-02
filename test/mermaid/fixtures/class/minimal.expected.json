@@ -1,0 +1,13 @@
+{
+  "note": "The floor case (stage 2): one inheritance relation, no members. Pins the C2 marker-end reading — the marker sits at Animal, so Duck is the child. shortHTML is asserted null: the class module registers no generateShortHTML at all.",
+  "labels": ["Animal", "Duck"],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 2 classes and 1 relationship.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 475,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

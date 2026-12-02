@@ -1,0 +1,21 @@
+{
+  "note": "Item 189 build 2b (mindmap), 27 November 2026; finding R-M1 source B (CD-100c), byte for byte. An accDescr: line is ordinary node text to Mermaid's mindmap lexer, so the picture draws 3 boxes (Root, 'accDescr: some text', A). Build 2 (973197c, MM1) dropped it and read 2 concepts and the branch 'A'; MM1 is amended. MM6 (picture check) reading: 3 boxes, root 'Root', first-level children 'accDescr: some text', 'A'. The accDescr { ... } block form is a lexical error in Mermaid's own mindmap lexer (no picture), so it has no fixture. Needles and both shorts taken verbatim from capture.mjs output.",
+  "labels": ["Root", "accDescr: some text", "A"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Root\" containing 3 concepts organised into 2 levels. The main branches are: accDescr: some text, A.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Root</span>\" containing <span class=\"diagram-node-count\">3</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">accDescr: some text</span>, <span class=\"diagram-branch-name\">A</span></span>.",
+  "fingerprint": {
+    "detailedChars": 1997,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "and contains 3 total concepts organised into 2 levels.</p>",
+    "<span class=\"mindmap-topic\">accDescr: some text</span>"
+  ],
+  "forbiddenSubstrings": [
+    "contains 2 total concepts",
+    "<ul class=\"mindmap-main-topics\"><li><span class=\"mindmap-topic\">A</span></li></ul>"
+  ]
+}

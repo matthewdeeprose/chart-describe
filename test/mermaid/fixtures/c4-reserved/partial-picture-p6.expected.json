@@ -1,0 +1,23 @@
+{
+  "note": "Item 195 part 3, 29 November 2026, rule C14 (rulings C4P4 and C4P5; chart seat CD-102h finding 1, source P6). Two drawn elements with a relationship, and a reused-alias pair whose element S is not drawn. The picture draws Beside, Other system and the arrow. The old words said `with three elements in one boundary` and listed S. Now the counts and the list follow the picture; the relationship is unchanged. Values from the gate's own capture, never --record-baseline. Item 195 part 4, 29 November 2026 (ruling C4P8, CD-102 fourth c4 review V-1): the disclosure sentence said `One element and one boundary written in the code are not drawn in the picture: ...`; it now gives no boundary number, because Mermaid keeps one entry per alias and the delivery cannot count the boundary lines the code writes. Values from the gate's own reported value, never --record-baseline.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram with two elements and one relationship.",
+  "shortHTML": "A C4 system context diagram with two elements and one relationship.",
+  "coreShort": "A C4 system context diagram with two elements and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram with two elements and one relationship. One element written in the code is not drawn in the picture: a boundary reuses the alias \"e\" of the boundary that holds it.</p>\n<p>The elements are one person and one software system.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Beside\", a person.</li>\n<li>\"Other system\", a software system.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Beside\", \"uses\", \"Other system\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "One element written in the code is not drawn in the picture: a boundary reuses the alias \"e\" of the boundary that holds it.",
+    "<p>The elements are one person and one software system.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "three elements in one boundary",
+    "and one boundary written in the code"
+  ],
+  "fingerprint": {
+    "detailedChars": 455,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

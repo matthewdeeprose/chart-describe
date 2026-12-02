@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS X10 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 X10). BEHAVIOUR: from-start-to-end sentence where a percentage change is meaningless. The chart seat reported (a labelled expectation, matched by the capture): \"Overall, the values go from -10 at the start to 10 at the end.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Negative to positive",
+    "Change",
+    "Jan",
+    "May"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Negative to positive\" showing \"Change\" over five months. Values range from -10 to 10 with an average of 0.",
+  "shortHTML": "A line chart titled &quot;Negative to positive&quot; showing &quot;Change&quot; over five months. Values range from -10 to 10 with an average of 0.",
+  "expectedSubstrings": [
+    "<li>Overall, the values go from -10 at the start to 10 at the end.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Overall increase of 200.0% from start to end.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1022,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

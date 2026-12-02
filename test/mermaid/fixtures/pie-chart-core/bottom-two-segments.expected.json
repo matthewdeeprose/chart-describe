@@ -1,0 +1,21 @@
+{
+  "note": "CHART-CORE WITNESS P5 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 P5). BEHAVIOUR: the bottom-segments sentence counts the bottom half rounded down. The chart seat reported (a labelled expectation, matched by the capture): \"The bottom two segments collectively represent 20.0% of the total.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Five segments"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Five segments\" showing the distribution of five categories. A is the largest segment at 40.0%, representing over a third of the total.",
+  "shortHTML": "A pie chart titled &quot;Five segments&quot; showing the distribution of five categories. A is the largest segment at 40.0%, representing over a third of the total.",
+  "expectedSubstrings": [
+    "<p>The bottom <span class=\"diagram-count\">two</span> segments collectively represent <span class=\"diagram-percentage\">20.0%</span> of the total.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "The bottom <span class=\"diagram-count\">three</span> segments collectively"
+  ],
+  "fingerprint": {
+    "detailedChars": 2782,
+    "headings": 4,
+    "listItems": 14,
+    "tables": 0
+  }
+}

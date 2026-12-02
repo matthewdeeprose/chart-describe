@@ -1,0 +1,27 @@
+{
+  "note": "Register item 112, enact 1, iteration 7 (requirement, 23 October 2026): a label is cut at a lone < before a letter, keeping the text before it, as the canvas draws `a` for `a<b`. All three requirement positions are group Q, so the raw `Check first<b now`, `Text third<d trailing words` and `Doc second<c later` reach the adapter and the cut is the adapter's: contentTags forced false reddens every line here. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Check first",
+    "Text third",
+    "Doc second"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with two requirements, one element and one relationship.",
+  "shortHTML": "A requirement diagram with two requirements, one element and one relationship.",
+  "expectedSubstrings": [
+    "<li>\"Check first\", a requirement, id \"1\": \"Text third\". Risk low, verified by test.</li>",
+    "<li>\"e1\", type \"service\", document reference \"Doc second\"."
+  ],
+  "forbiddenSubstrings": [
+    "first&lt;b",
+    "second&lt;c",
+    "third&lt;d",
+    "trailing"
+  ],
+  "fingerprint": {
+    "detailedChars": 653,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

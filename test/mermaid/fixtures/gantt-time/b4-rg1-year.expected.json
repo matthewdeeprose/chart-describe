@@ -1,0 +1,26 @@
+{
+  "note": "Item 194 build 4, CD-102i RG1 (a regression from build 3: a year duration on a whole-day start), ruling GR15 and GR16, 28 November 2026. The words must not depend on the reader's time zone. Mermaid reads M as months and y as years (case-sensitive, measured in the bundle), and the wall clock is carried as numbers, so a clock-change gap cannot move a date (scratch/item194-build-4, Part A1). Before the fix, In Pacific/Auckland: \"Year\" runs from 00:00 on 1 January 2026 to 13:00 on 1 January 2027, lasting 366 calendar days, and the schedule spans 366 calendar days. Build 2 read \"1 January 2026 to 31 December 2026, lasting 365 calendar days\" in every zone. THIS FIXTURE BITES IN THE HARNESS PAGE'S OWN ZONE: run.mjs's page reads Europe/London on this machine (measured 28 November 2026 with scratch/item194-build-3/page-zone.mjs), and the wrong words below are what the module at HEAD read there. The seven-zone matrix (scratch/item194-build-4/zone-matrix.mjs) covers the other zones. In London the module at HEAD read \"lasting 365 calendar days\" for the duration (the year unit gave no duration words), so the duration needle bites; the Auckland and New York end times are covered by the matrix.",
+  "labels": [
+    "Year"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with one task, running from 1 January 2026 to 31 December 2026.",
+  "shortHTML": "A Gantt chart with one task, running from 1 January 2026 to 31 December 2026.",
+  "expectedSubstrings": [
+    "<li>\"Year\" runs from 1 January 2026 to 31 December 2026, lasting 1 year.</li>",
+    "<tr><th scope=\"row\">Year</th><td>1 January 2026</td><td>31 December 2026</td><td>1 year</td></tr>",
+    "<p>The schedule spans 365 calendar days.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "lasting 366 calendar days",
+    "lasting 365 calendar days",
+    "to 13:00 on 1 January 2027",
+    "spans 366 calendar days"
+  ],
+  "fingerprint": {
+    "detailedChars": 692,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

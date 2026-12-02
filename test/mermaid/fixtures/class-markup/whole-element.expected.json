@@ -1,0 +1,31 @@
+{
+  "note": "Register item 112, enact 1, iteration 3 (class, 23 October 2026): script, style and iframe carry nothing into the words. At the class label and the two relation labels (group P) Mermaid's own database step has already removed them before the adapter sees the string, so there this fixture pins only that the words carry nothing of them, and the deletion is Mermaid's, not the adapter's. At the class NOTE (group Q) the raw string reaches the adapter: `Note<script>alert(2)</script> text<style>p{}</style> end` would be read out with `alert(2)` and `p{}` before this change, and is read `Note text end` now by deleteWholeElements. That is the only position here the option binds. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Start here",
+    "Middle step",
+    "Labelled \"Link now\"",
+    "Note text end"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 2 classes and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>Start here: no attributes or methods listed.</li>",
+    "<li>Start here is associated with Middle step. Labelled \"Link now\".</li>",
+    "<li>A note on Start here reads: Note text end.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "alert(1)",
+    "alert(2)",
+    "p{}",
+    "&lt;script",
+    "&lt;style",
+    "&lt;iframe"
+  ],
+  "fingerprint": {
+    "detailedChars": 703,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

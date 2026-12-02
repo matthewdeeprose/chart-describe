@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 7 (14 November 2026; the chart-describe seat's CD-35c round 7 (sync 9d74b72, public 8ac6c92), source x35-m3-both-points in the CD-35c message of 13 November 2026). BEHAVIOUR: a line level apart from a one-point rise and a one-point drop reads 'apart from raised and lowered points', not 'stretches'. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"The line series is mostly level, apart from raised and lowered points. || Chart Construction This line chart titled \"t\" shows \"Y\" over 12 categories, from \"L1\" to \"L12\". The chart has one data series. Categories are plotted on the x-axis, and the y-axis is titled \"Y\". Key Insights The line series peaks at 10 during \"L5\", well above ...\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 9d74b72. Bound by serving the pre-round-7 library file (record: docs/mermaid-chart-core-witnesses-round7-2026-11-14.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"t\" showing \"Y\" over 12 categories. The line series peaks at 10 during \"L5\", well above its average.",
+  "shortHTML": "A line chart titled &quot;t&quot; showing &quot;Y&quot; over 12 categories. The line series peaks at 10 during &quot;L5&quot;, well above its average.",
+  "expectedSubstrings": [
+    "<li>The line series is mostly level, apart from raised and lowered points.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The line series is mostly level, apart from raised and lowered stretches.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1216,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

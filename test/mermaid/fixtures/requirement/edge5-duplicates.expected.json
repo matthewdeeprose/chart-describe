@@ -1,0 +1,29 @@
+{
+  "note": "RULED EDGE 5 - a duplicate relationship and a duplicate requirement declaration. Source and tiers extracted from the frozen gold by script. Pins M10/RR11: the second declaration is dropped by Mermaid (one requirement) and the two identical relationships are narrated each time they are drawn, under both ends. This is the duplicate-relationship fixture.",
+  "labels": [
+    "dup",
+    "e1"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with one requirement, one element and two relationships.",
+  "shortHTML": "A requirement diagram with one requirement, one element and two relationships.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with one requirement, one element and two relationships.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"dup\", a requirement, id \"1\": \"first\". Risk low, verification not stated.",
+    "<li>\"e1\" satisfies \"dup\".</li>",
+    "<h4>Elements</h4>",
+    "<li>\"e1\", type \"t\".",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one low</dd>",
+    "<dt>Verification</dt><dd>one not stated</dd>",
+    "<dt>Relationships</dt><dd>two satisfies</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 569,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

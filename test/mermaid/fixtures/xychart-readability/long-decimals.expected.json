@@ -1,0 +1,30 @@
+{
+  "note": "Rule XC23(b), and it pins the TIER SPLIT rather than a rounding. Probe 8's author values carry ten and eleven significant figures. The short tier is the SVG `aria-label` and the visible figcaption, and a screen reader announces `2.7857142857` digit by digit — eleven spoken digits on one endpoint of a caption (XP26, and quality contract clause S2's rationale that more than one number turns a caption into a data dump). So the short reads `from about 2.79 to 4.8`: rounded, and prefixed, because a rounded value stated bare would be a DIFFERENT number presented as the author's. THE DETAILED TIER AND THE TABLE ARE VERBATIM, and this fixture pins both sides at once — `2.7857142857` is forbidden in the short and REQUIRED in the detailed takeaway and in the table cell, so a fix that rounded everywhere would redden on the same fixture that a fix rounding nowhere reddens. Rule XC8 is untouched wherever the reader can actually read the number. Note 4.8 is spoken verbatim in both tiers: only values past four decimal places are reached. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Mean feedback score by module\" shows \"Mean score\" for five categories. The chart has It now says: This bar chart titled \"Mean feedback score by module\" shows \"Mean score\" for five categories, from \"PHYS1001\" to \"PHYS1005\". The chart has",
+  "labels": [
+    "PHYS1001",
+    "PHYS1002",
+    "PHYS1003",
+    "PHYS1004",
+    "PHYS1005",
+    "Mean score"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Mean feedback score by module\" showing \"Mean score\" for five categories. Values range from about 2.79 to 4.8 with an average of 3.98.",
+  "shortHTML": "A bar chart titled &quot;Mean feedback score by module&quot; showing &quot;Mean score&quot; for five categories. Values range from about 2.79 to 4.8 with an average of 3.98.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Mean feedback score by module\" shows \"Mean score\" for five categories, from \"PHYS1001\" to \"PHYS1005\". The chart has one data series.</p>\n<p>Categories are plotted on the x-axis, and the y-axis, \"Mean score\", runs from 0 to 5.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 2.7857142857 to 4.8 with an average of 3.98.</strong></li>\n<li>Highest value: 4.8 (\"PHYS1005\").</li>\n<li>Lowest value: 2.7857142857 (\"PHYS1004\").</li>\n<li>Average value: 3.98.</li>\n<li>Standard deviation: 0.67.</li>\n<li>Median value: 4.05.</li>\n<li>Distribution is approximately symmetric.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Mean feedback score by module</caption>\n<thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Mean score</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">PHYS1001</th><td>4.333333333</td></tr>\n<tr><th scope=\"row\">PHYS1002</th><td>3.9166666667</td></tr>\n<tr><th scope=\"row\">PHYS1003</th><td>4.05</td></tr>\n<tr><th scope=\"row\">PHYS1004</th><td>2.7857142857</td></tr>\n<tr><th scope=\"row\">PHYS1005</th><td>4.8</td></tr>\n</tbody>\n</table>",
+    "<li><strong>Values range from 2.7857142857 to 4.8 with an average of 3.98.</strong></li>",
+    "<tr><th scope=\"row\">PHYS1004</th><td>2.7857142857</td></tr>",
+    "<li>Lowest value: 2.7857142857 (\"PHYS1004\").</li>"
+  ],
+  "forbiddenSubstrings": [
+    "about 2.79",
+    "about 4.8"
+  ],
+  "fingerprint": {
+    "detailedChars": 1127,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

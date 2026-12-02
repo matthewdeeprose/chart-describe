@@ -1,0 +1,24 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR20 on RO-2, witness p12c taken verbatim (sweep F3). The renderer clamps a value below min to min, radius zero, so every vertex sits at the centre; before RR20 the words said nothing about it. WHAT IT PINS: RD4's below-minimum sentence in its PLURAL form, counted in words and capitalised. Disjoint from above-and-below: dropping the capitalisation of a plural clamped count reddens this fixture alone, and swapping above and below reddens that one alone. The forbidden needle is the pre-RR20 reading, which deleting the below sentence restores.",
+  "labels": [
+    "Attack",
+    "Defence",
+    "Speed",
+    "Team A"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<p>The scale runs from 50 to 100. Three values are below 50 and are drawn at the centre.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<p>The scale runs from 50 to 100.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 824,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "note": "The zero-commit case (stage 2): a bare gitGraph opener parses with main present and a null head (git stage 0 G8). Pins the 'no commits' short form, the omitted History section, and that the empty-branch sentence stays silent when 'contains no commits' already says it all. Matched byte for byte against the authored acceptance target.",
+  "labels": ["no commits"],
+  "detectedType": "gitGraph",
+  "short": "A git graph with no commits.",
+  "shortHTML": "A git graph with no commits.",
+  "fingerprint": {
+    "detailedChars": 137,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

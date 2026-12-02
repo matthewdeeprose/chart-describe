@@ -1,0 +1,10 @@
+kanban
+  work[Work]
+    a[Assigned only]@{ assigned: 'Sam' }
+    b[Ticket only]@{ ticket: ABC-12 }
+    c[All three]@{ ticket: ABC-13, assigned: 'Kim', priority: 'Very High' }
+    d[High card]@{ priority: 'High' }
+    e[Low card]@{ priority: 'Low' }
+    f[Very low card]@{ priority: 'Very Low' }
+    g[Default card]@{ priority: 'Default' }
+    h[Unknown value card]@{ priority: 'Urgent' }

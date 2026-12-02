@@ -1,0 +1,24 @@
+{
+  "note": "RULES G4/G11's DURATION-STYLE WITNESS, minted 30 August 2026 — the sweep's p11 NEGATIVE-DURATION line (docs/mermaid-gantt-probe-sweep-2026-08-30.md finding F11), with a plainly-declared task beside it so the Duration column carries both styles in one table. `-3d` does not match the module's duration pattern, so the documented derived-span fallback fires; the fallback is working as designed and it was its OUTPUT STYLE that clashed, giving a column reading \"5 days\" then \"one calendar day\" — two number styles and two nouns, in a column a reader scans vertically and has to normalise before they can compare two lengths. The split is now explicit: the TABLE takes digits with noun agreement, PROSE keeps rule G4's spoken count. Both come from ONE derivation in `taskDuration`, rendered twice, so the two can never disagree about the span itself. The sweep's own p11 also carries a fat milestone and a zero-duration task; those belong to fix A's `fat-milestone` fixture and are deliberately not repeated here, so this fixture cannot flip on a change it is not about. A single-task chart was rejected for the same reason: it would also satisfy finding F13's single-day predicate and pin two rulings in one row.",
+  "labels": [
+    "Steady",
+    "Negative"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Unparseable duration\" with two tasks, running from 5 January 2026 to 19 January 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Unparseable duration&quot; with two tasks, running from 5 January 2026 to 19 January 2026.",
+  "expectedSubstrings": [
+    "<li>\"Negative\" runs on 19 January 2026, lasting one calendar day.</li>",
+    "<td>1 calendar day</td>",
+    "<td>5 days</td>"
+  ],
+  "forbiddenSubstrings": [
+    "<td>one calendar day</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 909,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "Item 187 round B, FB1 to FB3, 28 November 2026. A group entered from one step and left from its last step: the entry is told on the start (Proceed to the group \"Mid\"), and the exit is told once after the group's last listed step (From the group \"Mid\", proceed to step four). Authored from the predicted text; the capture after the edit is the authority. Moved 30 November 2026 (item 210 round D, RD3 and RD4): the exit from the group said \"From the group \"Mid\", proceed to step four.\" and now names the step, \"From the group \"Mid\", proceed to step four, \"End\".\" (RD4); the overview clause moved as in the other one-group fixtures (RD3).",
+  "labels": [
+    "Start",
+    "One",
+    "Two",
+    "End",
+    "Mid"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Start\" to \"End\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Start\" to \"End\".",
+  "expectedSubstrings": [
+    "<span class=\"diagram-action\">Start</span>. Proceed to the group \"Mid\".",
+    "From the group \"Mid\", proceed to step four, \"End\"."
+  ],
+  "forbiddenSubstrings": [
+    "Proceed to step two."
+  ],
+  "fingerprint": {
+    "detailedChars": 1052,
+    "headings": 5,
+    "listItems": 4,
+    "tables": 0
+  }
+}

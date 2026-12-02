@@ -1,0 +1,23 @@
+{
+  "note": "R25 SHAPE VOCABULARY, witness 1 of 2 (21 August 2026). A datastore reached by an ALIAS spelling - @{ shape: db } - mid-flow, so it exercises the adapter's SHAPE_SYNONYMS collapse (db -> cylinder) and not merely the canonical. The prefix is pinned in RAW-HTML shape, because the assertion is about where the prefix sits relative to the span, which textContent cannot see. The SHORT tier is pinned UNCHANGED: R25 is detailed-tier only, so a shape clause appearing in the short string would redden this baseline. forbiddenSubstrings pins the UN-prefixed form, which is exactly what emptying the cylinder rows of SHAPE_SYNONYMS produces - demonstrated to redden by a counted bite.",
+  "labels": [
+    "Receive the order",
+    "Order record",
+    "Confirm the order with the customer"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Receive the order\" to \"Confirm the order with the customer\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Receive the order\" to \"Confirm the order with the customer\".",
+  "expectedSubstrings": [
+    "<li>Datastore: <span class=\"diagram-action\">Order record</span>.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><span class=\"diagram-action\">Order record</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 633,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

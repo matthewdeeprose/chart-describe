@@ -1,0 +1,26 @@
+{
+  "note": "ITEM 114 FIX 6B, R3. A directive whose values Mermaid DISCARDS, `{\"bitsPerRow\": [8], \"showBits\": null}`, over a frontmatter width 16 and showBits false. Mermaid draws the DEFAULT, one row of 32 with the numbers shown, not the frontmatter's values (canvas, 16 October 2026: a discarded value at the higher tier gives the default, not the tier below). The surface used to STOP. Bound by the null/array/object branch of applyPacketWidth and applyPacketShowBits.",
+  "labels": [
+    "Type",
+    "Code",
+    "Checksum"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Discarded directive\" with three fields over 32 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;Discarded directive&quot; with three fields over 32 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Discarded directive\" with three fields over 32 bits in one row of 32 bits. Bit numbers are shown.</p>",
+    "<li>Row one, bits 0 to 31: \"Type\", \"Code\", \"Checksum\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "two rows of 16 bits",
+    "Bit numbers are not shown",
+    "could not be generated"
+  ],
+  "fingerprint": {
+    "detailedChars": 851,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

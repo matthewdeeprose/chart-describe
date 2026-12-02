@@ -1,0 +1,13 @@
+{
+  "note": "The no-relationships case (stage 2): a single entity with attributes. Pins the 'and no relationships' short form, the omitted Relationships section, and that the isolated-entity sentence stays silent when there is nothing to be isolated from. shortHTML is asserted null: the ER module registers no generateShortHTML at all.",
+  "labels": ["TERM", "word", "definition"],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 1 entity and no relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 385,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

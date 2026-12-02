@@ -1,0 +1,27 @@
+{
+  "note": "Item 187 round B, FB1 and FB2, 28 November 2026. An arrow into a group of two unconnected steps is one arrow to the group, not a three-way parallel split (CD-100a FF-1 family). The start's way-on lists the group and the end as two ways on, in the module's own nested form. Authored from the predicted text; the capture after the edit is the authority. Moved 30 November 2026 (item 210 round D, RD3): the overview said \"whose names appear as headings in the list below\" for its one group; it now says \"whose name appears as a heading in the list below\". Changed from the gate's reported values (detailedChars 1151 to 1152).",
+  "labels": [
+    "Start",
+    "One",
+    "Two",
+    "End",
+    "Pair"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Start\" to one of three outcomes.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Start\" to one of three outcomes.",
+  "expectedSubstrings": [
+    "Go to the group \"Pair\".",
+    "every path ends at one of three outcomes"
+  ],
+  "forbiddenSubstrings": [
+    "three-way parallel split",
+    "splits into three parallel paths"
+  ],
+  "fingerprint": {
+    "detailedChars": 1152,
+    "headings": 5,
+    "listItems": 6,
+    "tables": 0
+  }
+}

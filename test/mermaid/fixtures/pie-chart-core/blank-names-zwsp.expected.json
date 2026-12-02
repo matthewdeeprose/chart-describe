@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS P7 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 P7). BEHAVIOUR: blank names read 'Unlabelled segment N' by declaration position. The chart seat reported (a labelled expectation, matched by the capture): \"Unlabelled segment 1 and Smallest segment: unlabelled segment 2 (20, 20.0%)\" SOURCE ADOPTED UNDER RW7: the brief's source was pie \"\" : 30, \" \" : 20, \"Real\" : 50; it missed because the empty-string row is held by the pie db and drawn on the canvas but never reaches the description (total 70, positions shifted); a zero-width-space name in its place reaches it. See the record, section RW8. Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Blank names",
+    "Real"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Blank names\" showing the distribution of three categories. Real is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart titled &quot;Blank names&quot; showing the distribution of three categories. Real is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<span class=\"diagram-segment\">Unlabelled segment 1</span>",
+    "Smallest segment: <span class=\"diagram-segment\">unlabelled segment 2</span> (<span class=\"diagram-value\">20</span>, <span class=\"diagram-percentage\">20.0%</span>)"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-segment\">\u200b</span>: <span class=\"diagram-value\">30</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2197,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

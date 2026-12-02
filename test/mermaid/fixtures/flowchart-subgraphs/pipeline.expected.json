@@ -1,0 +1,21 @@
+{
+  "note": "Stage 3 fixture: two sibling subgraphs plus a node outside both. UPDATED 19 August 2026 (Session 5, R8): it pinned the trailing Groups section, which headed segments retired. It now pins the segment structure that replaced it - a subheading and its own <ol start> per group, an 'Ungrouped steps' segment for the node outside both, and the R8 connective on steps two and four, whose successors sit under a different heading and which were silent under R3 while the whole component was one list.",
+  "labels": [
+    "Gather data",
+    "Clean data",
+    "Train",
+    "Evaluate",
+    "Publish report",
+    "Preparation",
+    "Modelling"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps in two groups, from \"Gather data\" to \"Publish report\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps in two groups, from \"Gather data\" to \"Publish report\".",
+  "fingerprint": {
+    "detailedChars": 1105,
+    "headings": 5,
+    "listItems": 5,
+    "tables": 0
+  }
+}

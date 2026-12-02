@@ -1,0 +1,33 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), E3, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. bitsPerRow 16 by FRONTMATTER, a field crossing two rows, a field filling a row exactly and a short last row (Row four ends at bit 55). Pins the width in force in the SHORT, the (continues)/(continued) marks and the short final row's own last bit.",
+  "labels": [
+    "Sync",
+    "Length",
+    "Flags",
+    "Payload",
+    "CRC"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Sensor frame\" with five fields over 56 bits in four rows of 16 bits.",
+  "shortHTML": "A packet diagram titled &quot;Sensor frame&quot; with five fields over 56 bits in four rows of 16 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Sensor frame\" with five fields over 56 bits in four rows of 16 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"Sync\"</td><td>bits 0 to 7</td><td>8 bits</td><td>row one</td></tr>",
+    "<li>Row four, bits 48 to 55: \"CRC\".</li>",
+    "<li>Row one, bits 0 to 15: \"Sync\", \"Length\" (continues).</li>",
+    "<li>Row two, bits 16 to 31: \"Length\" (continued), \"Flags\".</li>",
+    "<dt>Length</dt><dd>56 bits (7 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>\"Sync\", \"Flags\" and \"CRC\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>",
+    "\"Sync\" and \"Flags\" and \"CRC\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1187,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

@@ -1,0 +1,38 @@
+---
+title: 'The "audit" trail'
+---
+requirementDiagram
+  requirement "#quot;Safe#quot; start" {
+    id: 1
+    text: "must show #quot;ready#quot; first"
+    risk: high
+    verifymethod: test
+  }
+  requirement "<b>Bold</b> name" {
+    id: 2
+    text: "line one<br>line two"
+    risk: low
+    verifymethod: inspection
+  }
+  requirement long_req {
+    id: 3
+    text: "a deliberately long statement that keeps going so that the wrapping on the canvas is exercised and a reader can see that the full text is carried in the words and never cut short anywhere"
+    risk: medium
+    verifymethod: analysis
+  }
+  requirement linked_req {
+    id: 4
+    text: "see <a href='https://example.org/spec'>the spec</a> for detail"
+    risk: low
+    verifymethod: analysis
+  }
+  requirement Shared {
+    id: 5
+    text: "shares its name"
+    risk: low
+    verifymethod: test
+  }
+  element Shared {
+    type: tool
+  }
+  Shared - satisfies -> long_req

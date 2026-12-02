@@ -1,0 +1,47 @@
+{
+  "note": "Register item 82, markup slice, enactment 3 (5 October 2026), block surface: markup the picture DRAWS is read as the plain text it formats (Matthew's ruling of 4 and 5 October 2026), at the two positions block has, the block label and the edge label. Typed tags are read as their text (b, i, u, s, strong, em, code, mark, span; an anchor as its text; an image as its alt, or nothing when it has none, so `and <img src='x'> done` collapses to `and done`). Block PRINTS markdown emphasis and backticks at both positions (measurement 3 section 3.2), so `**Strong** and _slanted_ and `tick` and a*b*c` is read AS WRITTEN: the two expected substrings that carry it are what the emphasis-on and codespan-on bites redden. The disjoint pair with block-markup/escaped holds: an author-escaped tag is a different string from a typed one and is read as written there. A tag the author left unclosed (`<b>unclosed`) reads as its text with no closing tag invented. The block short tier is count-only and carries no author label (measurement 2 section 3(c)), so contract clause C2 is not reached. REPOINTED 6 October 2026 (item 82, L2 enactment 3): this fixture pinned the interim reading in which a link read as plain text. The link the picture draws on block c and on the edge into it is now a working link at the block's row-list cell and at the edge's labelled clause, so those two needles carry the anchor; the arrow sentence that names block c reads the text. The link rules themselves are bound by fixtures/block-links.",
+  "labels": [
+    "Bold and italic with under and struck",
+    "Red then mono then marked",
+    "A link and a picture and done",
+    "**Strong** and _slanted_ and `tick` and a*b*c",
+    "Strong and Emphasis",
+    "Nested and unclosed"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with six blocks in two rows across three columns, and three arrows.",
+  "shortHTML": "A block diagram with six blocks in two rows across three columns, and three arrows.",
+  "fingerprint": {
+    "detailedChars": 1041,
+    "headings": 3,
+    "listItems": 11,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"Bold and italic with under and struck\", with one arrow.</li>",
+    "<li>\"Red then mono then marked\", with two arrows.</li>",
+    "<li>\"A <a href=\"https://example.org\">link</a> and a picture and done\", with one arrow.</li>",
+    "<li>\"**Strong** and _slanted_ and `tick` and a*b*c\", with one arrow.</li>",
+    "<li>\"Strong and Emphasis\", with one arrow.</li>",
+    "<li>\"Nested and unclosed\".</li>",
+    "labelled \"Bold and slanted\".</li>",
+    "labelled \"A <a href=\"https://example.org\">link</a> and a picture done\".</li>",
+    "labelled \"**Strong** and `tick` and red\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;b&gt;",
+    "&lt;i&gt;",
+    "&lt;u&gt;",
+    "&lt;s&gt;",
+    "&lt;span",
+    "&lt;code&gt;",
+    "&lt;mark&gt;",
+    "&lt;strong&gt;",
+    "&lt;em&gt;",
+    "&lt;a ",
+    "&lt;img",
+    "points to \"A <a ",
+    "and  done",
+    "unclosed&lt;/b&gt;"
+  ]
+}

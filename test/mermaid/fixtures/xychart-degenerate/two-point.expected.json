@@ -1,0 +1,27 @@
+{
+  "note": "XC17 ADDENDUM (a): `Both values are 12.` English says \"Both\", not \"All two\". FS2 § 7.3 measured `All two values are 42.` on a two-point flat series, declined to invent a carve-out beyond its own dispatch, and referred it to the design seat; this is the ruling enacted. The forbidden needle `All two values` is the exact pre-addendum shape and cannot occur in correct output. THE THREE-AND-UP FORM IS NOT WEAKENED — `xychart-degenerate/all-equal-bar` and `all-equal-line` both carry `All five values are 12.` and are the guard on that, so a bite generalising \"Both\" past two reddens them and not this one. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Rooms available\" shows \"Rooms\" for two days. The chart has It now says: This bar chart titled \"Rooms available\" shows \"Rooms\" for two days, from \"Mon\" to \"Tue\". The chart has",
+  "labels": [
+    "Mon",
+    "Tue",
+    "Rooms"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Rooms available\" showing \"Rooms\" for two days. Both values are 12.",
+  "shortHTML": "A bar chart titled &quot;Rooms available&quot; showing &quot;Rooms&quot; for two days. Both values are 12.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Rooms available\" shows \"Rooms\" for two days, from \"Mon\" to \"Tue\". The chart has one data series.</p>\n<p>Days are plotted on the x-axis, and the y-axis, \"Rooms\", runs from 0 to 20.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Both values are 12.</strong></li>\n<li>Average value: 12.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Rooms available</caption>\n<thead><tr><th scope=\"col\">Day</th><th scope=\"col\">Rooms</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Mon</th><td>12</td></tr>\n<tr><th scope=\"row\">Tue</th><td>12</td></tr>\n</tbody>\n</table>",
+    "<li><strong>Both values are 12.</strong></li>",
+    "<li><strong>Both values are 12.</strong></li>\n<li>Average value: 12.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "All two values",
+    "Highest value: 12",
+    "Lowest value: 12"
+  ],
+  "fingerprint": {
+    "detailedChars": 614,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 1
+  }
+}

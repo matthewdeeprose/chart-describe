@@ -1,0 +1,13 @@
+{
+  "note": "The primary regression case (stage 2): a body title (the only measured type where getDiagramTitle is populated, git stage 0 G10a), custom ids, commit and merge tags, and a merge whose parent order drives 'Merge of develop into main'. This fixture caught the 'branchs' plural defect at capture time. Matched byte for byte against the authored acceptance target.",
+  "labels": ["Release history", "main", "develop", "Init", "Core", "Feature work", "Hotfix", "v0.1", "v1.0"],
+  "detectedType": "gitGraph",
+  "short": "A git graph titled \"Release history\" with 5 commits on 2 branches.",
+  "shortHTML": "A git graph titled \"Release history\" with 5 commits on 2 branches.",
+  "fingerprint": {
+    "detailedChars": 497,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

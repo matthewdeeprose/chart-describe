@@ -1,0 +1,28 @@
+{
+  "note": "Item 187 round A3, FA9b (CD-102d FC-A), 28 November 2026. A flow beside two groups whose steps have no drawn link: steps one and two are numbered and sit outside both groups, so the list has no group heading. Before the fix the overview said the groups' names 'appear as headings in the list below' and never said Tools or Materials. Now the group clause names them, in FA9's form, and keeps the outside-the-groups clause. Authored from the captured output.",
+  "labels": [
+    "Start",
+    "Finish",
+    "Hammer",
+    "Saw",
+    "Wood",
+    "Nails",
+    "Tools",
+    "Materials"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 6 steps in two groups, from \"Start\" to \"Finish\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">6</span> steps in two groups, from \"Start\" to \"Finish\".",
+  "expectedSubstrings": [
+    "The steps fall into two groups: \"Tools\" and \"Materials\"; steps one and two sit outside the groups."
+  ],
+  "forbiddenSubstrings": [
+    "whose names appear as headings"
+  ],
+  "fingerprint": {
+    "detailedChars": 709,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

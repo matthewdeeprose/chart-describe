@@ -1,0 +1,36 @@
+{
+  "note": "ITEM 122 SESSION 5. New. TR13a and MQ3: showIcons true draws a default icon on every row and none is read, and no icons sentence is written.",
+  "labels": [
+    "site",
+    "index.html",
+    "style.css"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with three items in two levels.",
+  "shortHTML": "A tree view with three items in two levels.",
+  "expectedSubstrings": [
+    "<p>The tree view has three items in two levels: one folder and two files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>Folder \"site\". This folder contains two items, as follows.",
+    "<li>File \"index.html\".</li>",
+    "<li>File \"style.css\".</li>",
+    "<dt>Items</dt><dd>three</dd>",
+    "<dt>Folders</dt><dd>one</dd>",
+    "<dt>Files</dt><dd>two</dd>",
+    "<dt>Leaves</dt><dd>two</dd>",
+    "<dt>Deepest level</dt><dd>two, with \"index.html\" and \"style.css\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>Folder \"site\". This folder contains two items, as follows.\n<ol>\n<li>File \"index.html\".</li>\n<li>File \"style.css\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>three</dd>\n<dt>Folders</dt><dd>one</dd>\n<dt>Files</dt><dd>two</dd>\n<dt>Leaves</dt><dd>two</dd>\n<dt>Deepest level</dt><dd>two, with \"index.html\" and \"style.css\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    ", icon \"",
+    "Icons are"
+  ],
+  "fingerprint": {
+    "detailedChars": 622,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

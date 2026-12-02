@@ -1,0 +1,26 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 12 (20 November 2026; the chart-describe seat's round 12 (sync 4e31687, public 2a9b2c6), source q-seat-neg in the chart seat's round 12 pre-run message (16 November 2026, section \"REACH SOURCES\"), its addendum of 17 November (section 4, the \"Average value:\" lines read whole) and its SYNC LANDED note of 20 November). BEHAVIOUR: moved by X4 (an average written beside two typed ends, or beside an end printed \"about\", gets the more precise end's decimals where the magnitude rule misplaces it, in both tiers, and the detailed \"Average value:\" bullet follows the range sentence's average). On the library at 4e31687^ the short tier read \"Values range from -0.105 to -0.095 with an average of -0.1.\" and now reads \"Values range from -0.105 to -0.095 with an average of -0.098.\"; and the detailed range sentence read \"Values range from -0.105 to -0.095 with an average of -0.1.\" and now reads \"Values range from -0.105 to -0.095 with an average of -0.098.\"; and the \"Average value:\" bullet read \"Average value: -0.1.\" and now reads \"Average value: -0.098.\". The before and after sentences came from those messages' bytes (the bullet lines from the addendum, read whole, which replace the pre-run message's), the whole .mmd from the chart seat's reach builder make-reach55.mjs, and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at 4e31687^, checked not to be a prefix of any part of the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round12-2026-11-20.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for four categories. Values range from -0.105 to -0.095 with an average of -0.098.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for four categories. Values range from -0.105 to -0.095 with an average of -0.098.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from -0.105 to -0.095 with an average of -0.098.</strong></li>",
+    "<li>Average value: -0.098.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>Values range from -0.105 to -0.095 with an average of -0.1.</strong></li>",
+    "<li>Average value: -0.1.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 821,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

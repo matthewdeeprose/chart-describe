@@ -1,0 +1,27 @@
+{
+  "note": "Register item 112, enact 1, iteration 6 (er, 23 October 2026), R2c: an input tag reads as its value attribute's text, and as nothing when it has none. Measurement 1 section 5: Mermaid keeps the input and the canvas draws a text box at every ER position, so the words read the value it carries (the drawn control is item 107's). `<input value=Ann>` in an alias, `<input>` with no value in another, `<input value=Cy>` and a bare `<input>` in an attribute comment, `<input value=Bob>` in the relationship label. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Name Ann here",
+    "Blank field",
+    "Note Cy text end",
+    "Via Bob relay"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 2 entities and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>Name Ann here: one attribute.",
+    "<li>name: string. Comment: Note Cy text end.</li>",
+    "<li>Blank field: one attribute.",
+    "<li>The \"Via Bob relay\" relationship links each Name Ann here to zero or more Blank field records; each Blank field is linked to exactly one Name Ann here record.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;input"
+  ],
+  "fingerprint": {
+    "detailedChars": 761,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

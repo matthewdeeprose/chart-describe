@@ -1,0 +1,24 @@
+{
+  "note": "RADAR AVERAGING WITNESS W2 (6 November 2026; ruling RA1 on the CD-15e change to RD7). Source taken verbatim from the ruling. Values 0.01, 0.02 and 0.03: the mean is 0.02, and neither the whole number 0 nor the one-decimal 0.0 lies at or above the lowest value 0.01. WHAT IT PINS: the two-decimal arm of RD7 as amended 5 November 2026, the search going past one decimal place and stopping at the series' own precision. The series line is taken verbatim from capture.mjs output. The forbidden needle is the old false text, 'averaging 0.', which the old rule printed for this source. Bites: B1 (whole number only), B2 (search capped at one decimal place) and B0 (the pre-CD-15e radar file) redden it.",
+  "labels": [
+    "Speed",
+    "Power",
+    "Skill",
+    "S"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<li>\"S\", averaging 0.02. Highest on \"Skill\", lowest on \"Speed\"."
+  ],
+  "forbiddenSubstrings": [
+    "averaging 0. Highest"
+  ],
+  "fingerprint": {
+    "detailedChars": 789,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

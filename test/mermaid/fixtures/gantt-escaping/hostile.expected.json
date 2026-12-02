@@ -1,0 +1,28 @@
+{
+  "note": "Escaping-adoption fixture for the gantt module — INTENT UNCHANGED by the item 68 rewrite, assertions re-derived because the whole voice changed. The title, section name and task names carry an ampersand and HTML tag characters, so any regression that stops escaping diagram-source text drops an expectedSubstring and admits the forbidden raw <b>. The needles now cover all four sinks the new module writes author text into: the construction paragraph, the section-introducing paragraph, a task sentence, a DEPENDENCY name inside another task's sentence, the table caption, the row header and a body cell — each escaped exactly once, at the point it enters the HTML. The labels array carries the RAW labels deliberately: the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again, so raw labels are what a correctly escaped output must yield. The short string is the PLAIN tier, which is deliberately unescaped because it feeds the SVG aria-label and the textContent fallback; shortHTML is the same sentence escaped exactly once and is the guard for that tier.",
+  "labels": [
+    "Tom & Jerry",
+    "<b>bold</b>",
+    "Plain task"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Tom & Jerry\" with two tasks in one section, running from 5 January 2026 to 13 January 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Tom &amp; Jerry&quot; with two tasks in one section, running from 5 January 2026 to 13 January 2026.",
+  "expectedSubstrings": [
+    "<p>This Gantt chart titled \"Tom &amp; Jerry\" shows two tasks in one section, running from 5 January 2026 to 13 January 2026.</p>",
+    "<p>In the \"&lt;b&gt;bold&lt;/b&gt;\" section:</p>",
+    "<li>\"Tom &amp; Jerry\" runs from 5 January 2026 to 9 January 2026, lasting 5 days.</li>",
+    "starting after \"Tom &amp; Jerry\"",
+    "<caption>Data table for: Tom &amp; Jerry</caption>",
+    "<tr><th scope=\"row\">Tom &amp; Jerry</th><td>&lt;b&gt;bold&lt;/b&gt;</td><td>5 January 2026</td><td>9 January 2026</td><td>5 days</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "<b>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1125,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

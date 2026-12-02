@@ -1,0 +1,33 @@
+{
+  "note": "ITEM 125 SESSION 5. EXTRACTED from docs/mermaid-ishikawa-gold-targets-2026-10-26.md (VERSION 1, FROZEN) by scratch/ishikawa-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold EDGE 7. The singular on every count (one category, one cause, one level): IK1 and IK2 agreement with one, C8.",
+  "labels": [
+    "One of each",
+    "Only category",
+    "Only cause"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"One of each\" with one category and one cause.",
+  "shortHTML": "An Ishikawa diagram of &quot;One of each&quot; with one category and one cause.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"One of each\" at the head of the fish. It has one category and one cause, up to one level deep.</p>",
+    "<li>Category \"Only category\". This category has one cause, as follows.",
+    "<li>Cause \"Only cause\".</li>",
+    "<dt>Categories</dt><dd>one</dd>",
+    "<dt>Causes</dt><dd>one</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>one, in \"Only category\"</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Only category\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Only cause\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>one</dd>\n<dt>Causes</dt><dd>one</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>one, in \"Only category\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "one categories",
+    "one causes"
+  ],
+  "fingerprint": {
+    "detailedChars": 549,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

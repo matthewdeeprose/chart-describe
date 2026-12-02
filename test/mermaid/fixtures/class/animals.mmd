@@ -1,0 +1,13 @@
+classDiagram
+    Animal <|-- Duck
+    Animal <|-- Fish
+    class Animal {
+        +int age
+        +String gender
+        +isMammal() bool
+    }
+    class Duck {
+        +String beakColour
+        +swim() void
+        +quack()* void
+    }

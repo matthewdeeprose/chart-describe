@@ -1,0 +1,27 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR21 on RO-3, witness p06b from the sweep (docs/mermaid-item-93-sweep-5-2026-09-29.md, F4), source taken verbatim. A series on ONE axis is drawn as a zero-length path, pixel-identical to no curve, so the surface's `drawn` is RS7b (values.length === axes.length && axes.length >= 2) and both series take RD8's 'only one axis' reason. WHAT IT PINS: the RD8 reason on a single-axis chart, the withdrawal of RD7's one-axis form (no averaging, no highest/lowest), no Comparison section for two unplotted series, and RD3's one-axis sentence kept because the spoke and its label ARE drawn. The scale sentence carries RR29's clause, because the 8 is in a series that is not plotted (here, no series is). It was pinned by its prefix when this fixture was authored at iteration 1, before RR29 landed at iteration 2g; at 2g the fingerprint flipped 572 to 614 as predicted and named, and the whole sentence was pinned. Expected values written from the gold's RD8 before the capture, then compared with it.",
+  "labels": [
+    "Only",
+    "Team A",
+    "Team B"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with one axis and two series.",
+  "shortHTML": "A radar chart with one axis and two series.",
+  "expectedSubstrings": [
+    "<p>The one axis is at the top and is \"Only\".</p>",
+    "<p>The scale runs from 0 to 8, set by the highest value, which is in a series that is not plotted.</p>",
+    "<li>\"Team A\": only one axis, so it is not plotted, though the legend names it. Its one value, in the order written:",
+    "<li>\"Team B\": only one axis, so it is not plotted, though the legend names it. Its one value, in the order written:"
+  ],
+  "forbiddenSubstrings": [
+    "averaging",
+    "<h4>Comparison</h4>"
+  ],
+  "fingerprint": {
+    "detailedChars": 614,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

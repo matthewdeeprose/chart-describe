@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source x30-item3-mesa in the CD-31m message of 11 November 2026). BEHAVIOUR: a line level apart from a one-point drop at each end reads 'lowered points', not 'lowered stretches', in the short and the first insight. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A line chart titled \"t\" showing \"Y\" over 10 categories. The line series is mostly level, apart from lowered points, with values between 1 and 9. || The line series is mostly level, apart from lowered points, with values between 1 and 9.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"t\" showing \"Y\" over 10 categories. The line series is mostly level, apart from lowered points, with values between 1 and 9.",
+  "shortHTML": "A line chart titled &quot;t&quot; showing &quot;Y&quot; over 10 categories. The line series is mostly level, apart from lowered points, with values between 1 and 9.",
+  "expectedSubstrings": [
+    "<li><strong>The line series is mostly level, apart from lowered points, with values between 1 and 9.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The line series is mostly level, apart from lowered stretches, with values between 1 and 9.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1103,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 1
+  }
+}

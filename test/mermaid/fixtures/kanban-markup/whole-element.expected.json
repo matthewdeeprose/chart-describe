@@ -1,0 +1,31 @@
+{
+  "note": "Register item 112, enact 1, iteration 5 (kanban, 23 October 2026): script, style and iframe carry nothing into the words. At the column and the card labels (group P) Mermaid's own database step has already removed them, so there this fixture pins only that the words carry nothing of them. At the TICKET text and `assigned` (group Q) the raw string reaches the adapter: `T<script>alert(2)</script>1` would be read with `alert(2)`, `Sam<style>q{}</style> Kim` with `q{}`, and `Lee<iframe src=y></iframe> Pat` with its tag, before this change; they now read `T1`, `Sam Kim` and `Lee Pat` by deleteWholeElements, which binds only at those positions. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Start here",
+    "Middle step",
+    "End now"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and two cards.",
+  "shortHTML": "A Kanban board with one column and two cards.",
+  "expectedSubstrings": [
+    "<p>The column is \"Start here\" with two cards.</p>",
+    "<li>\"Middle step\", ticket \"T1\", assigned to \"Sam Kim\".</li>",
+    "<li>\"End now\", assigned to \"Lee Pat\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "alert(1)",
+    "alert(2)",
+    "p{}",
+    "q{}",
+    "&lt;script",
+    "&lt;style",
+    "&lt;iframe"
+  ],
+  "fingerprint": {
+    "detailedChars": 298,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

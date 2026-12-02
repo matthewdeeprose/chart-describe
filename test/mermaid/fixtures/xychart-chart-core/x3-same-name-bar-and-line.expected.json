@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-same-name-bar-and-line in the CD-26m message of 10 November 2026). BEHAVIOUR: a bar series and a line series with the same name are told apart by kind ('the \"Total\" line series') in the insights, not by 'second'. The chart seat quoted (a labelled expectation, matched by the capture): \"The \"Total\" line series shows the highest overall values.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Same names, two kinds",
+    "Total"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"Same names, two kinds\" showing \"Y\" with one bar series and one line series over three shared categories. The \"Total\" line series shows the highest overall values.",
+  "shortHTML": "A combined chart titled &quot;Same names, two kinds&quot; showing &quot;Y&quot; with one bar series and one line series over three shared categories. The &quot;Total&quot; line series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<li><strong>The \"Total\" line series shows the highest overall values.</strong></li>",
+    "<li>Highest value in the \"Total\" bar series: 3 (\"L3\").</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The second \"Total\" series shows the highest overall values.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1106,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "note": "RULES G5/G11's DUPLICATE-NAME WITNESS, minted 30 August 2026 — the sweep's own p10 (docs/mermaid-gantt-probe-sweep-2026-08-30.md finding F9), verbatim. Two tasks are both named \"Review\", and the third declares `after r1` — the FIRST of them. G5 narrates a predecessor BY NAME on purpose, because an id is parser text the author never meant to be read out, so the sentence said `starting after \"Review\"` and identified neither task; the reader had two Reviews in front of them and no way to resolve it. The table had the same fault structurally, as two rows whose <th scope=\"row\"> was the identical string — a row-header uniqueness problem in its own right, since a screen-reader user moving through the table hears the same header twice. The qualifier is GENERATOR-OWNED and the author's name is never altered: it sits outside the quotation marks in prose and outside the escaped name in the header, and both surfaces use the same word for the same task, computed once in `narrateTasks`. UNIQUE NAMES ARE UNTOUCHED, which the \"Sign off\" row pins. WHAT THIS FIXTURE DOES NOT PIN, deliberately: the Key Insights takeaway reads `The longest task is \"Review\"` unqualified, and the two Schedule sentences name \"Review\" unqualified too. The ruling addresses the predecessor clause and the row headers, which are the two places the ambiguity is ACTIONABLE — a reader following a dependency, and a reader locating a row. Extending it further would be inventing a rule; recorded in docs/mermaid-item-68-fix-b-2026-08-30.md as an observation for the design seat.",
+  "labels": [
+    "Review",
+    "Sign off"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Duplicate names\" with three tasks, running from 5 January 2026 to 13 January 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Duplicate names&quot; with three tasks, running from 5 January 2026 to 13 January 2026.",
+  "expectedSubstrings": [
+    "<li>\"Sign off\" runs on 8 January 2026, lasting 1 day, starting after the first \"Review\".</li>",
+    "<tr><th scope=\"row\">Review (first)</th>",
+    "<tr><th scope=\"row\">Review (second)</th>",
+    "<tr><th scope=\"row\">Sign off</th>"
+  ],
+  "forbiddenSubstrings": [
+    "starting after \"Review\"",
+    "<tr><th scope=\"row\">Review</th>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1112,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

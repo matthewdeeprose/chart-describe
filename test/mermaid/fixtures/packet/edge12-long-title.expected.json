@@ -1,0 +1,28 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), EDGE12, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. A title long enough to overflow the 250-character short cap (PK10): never truncated, so the cap is a per-fixture override with a mandatory note.",
+  "labels": [
+    "a"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title\" with one field over 8 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title&quot; with one field over 8 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title Very long title\" with one field over 8 bits in one row of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"a\"</td><td>bits 0 to 7</td><td>8 bits</td><td>row one</td></tr>",
+    "<li>Row one, bits 0 to 7: \"a\".</li>",
+    "<dt>Length</dt><dd>8 bits (1 byte)</dd>",
+    "<dt>Narrowest field</dt><dd>\"a\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 872,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  },
+  "shortMaxChars": 331,
+  "shortMaxCharsNote": "The title is the author's own 255 characters and rule XC8 forbids cutting author text, so the plain short is the generator's sentence around a verbatim title (331 characters against the corpus cap of 250). The override is for this fixture only and equals the short's own length, so it cannot hide growth."
+}

@@ -1,0 +1,19 @@
+{
+  "note": "Item 188 round A2, SA8 and SA9 (27 November 2026; finding SS-1 of the CD-100a second review). A composite declared with the alias form `state \"Running mode\" as Run {` was not seen as a composite, so the depth counter never rose and Fast, the composite's own start, was narrated as a start of the whole diagram: 'starting from the Running mode and Fast states and ending at the Running mode state'. Rendered on 27 November 2026 in the page's own Mermaid, the picture draws a cluster for this form. The composite pattern now also matches it (the alias handler counts the `{` and marks the composite), so Fast is an inner start and the composite note lands on Running mode. The same source has one start and one end that are both Running mode, so SA9 also drops the ending clause: 'starting from the Running mode state.' The forbidden needle is the old start clause verbatim from the capture at HEAD 37af70b; it is not a prefix of the correct text, which has one start. The `state Id as \"Name\" {` order is a Mermaid parse error and is not matched. shortHTML is null, pinning the state module's deliberate absence of that tier. Round A3, SA12 (28 November 2026; finding S3-3 of the CD-102c third review): the short said 'starting from the Running mode state.' (the SA9 form, ending dropped). SA12 amends SA9, so it now reads 'starting from and ending at the Running mode state.' The forbidden start-list needle is unchanged and still correct.",
+  "labels": ["Running mode", "Fast", "Slow"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from and ending at the Running mode state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<p><strong>Composite state</strong> containing nested states.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "starting from the Running mode and Fast states"
+  ],
+  "fingerprint": {
+    "detailedChars": 2306,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

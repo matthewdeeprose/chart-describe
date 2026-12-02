@@ -1,0 +1,13 @@
+{
+  "note": "Fault-injection fixture: the pie generator is stubbed to throw so the core's generation-failed fallback (contract clause X2) is the output under test. The generation-failed message deliberately makes no content claims, so labels is empty.",
+  "inject": "generator-throw",
+  "labels": [],
+  "detectedType": "pieChart",
+  "short": "A pie chart. A description could not be generated for this diagram.",
+  "fingerprint": {
+    "detailedChars": 453,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

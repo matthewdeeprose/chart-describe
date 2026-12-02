@@ -1,0 +1,6 @@
+flowchart TD
+  subgraph G [Review]
+    A[Alpha] --> B[Beta]
+  end
+  G -->|approved| T[Publish]
+  G -->|rejected| U[Rework]

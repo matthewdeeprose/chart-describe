@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source p-neartie-middle-value in the message of 9 November 2026). BEHAVIOUR: a three-way near tie in the middle value: the largest pair is named with each value, and the smallest is the single segment C. The chart seat quoted (a labelled expectation, matched by the capture): \"Largest segments: A and B (1.0000000000015 and 1.00000000000075, 33.3% each)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md). 12 November 2026 (CD-32s2): the vendored description library moved to public 22610a6 (round 6); two near-equal largest segments are now read \"the largest segments, about equal, at\" their share in place of \"the joint largest segments, at\", so short, shortHTML and detailedChars (2167 to 2174) were re-recorded from the run.",
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. A and B are the largest segments, about equal, at 33.3% each.",
+  "shortHTML": "A pie chart showing the distribution of three categories. A and B are the largest segments, about equal, at 33.3% each.",
+  "expectedSubstrings": [
+    "Largest segments: <span class=\"diagram-segment\">A</span> and <span class=\"diagram-segment\">B</span> (<span class=\"diagram-value\">1.0000000000015</span> and <span class=\"diagram-value\">1.00000000000075</span>, <span class=\"diagram-percentage\">33.3%</span> each)",
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segment: <span class=\"diagram-segment\">C</span> (<span class=\"diagram-value\">1</span>, <span class=\"diagram-percentage\">33.3%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-value\">1.0000000000015</span> each"
+  ],
+  "fingerprint": {
+    "detailedChars": 2174,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

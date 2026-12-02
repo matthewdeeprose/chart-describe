@@ -1,0 +1,23 @@
+{
+  "note": "Item 194 build 5, CD-102i M1 and M2 (Matthew's ruling, 28 November 2026: \"Follow the picture\"), ruling GR20 (an hour, minute, second or millisecond duration adds real elapsed time on a rebuilt start) and GR21 (the target words, in Europe/London). This fixture bites only in a zone whose clock changes inside the task's interval: Europe/London (the harness page's own zone, measured on this machine) and Asia/Beirut for these dates. Before the fix the module read the wall-clock sum, one hour short of the picture across the change. Whole: 24 October 2026, 36 hours, crosses the London change on 25 October 2026 at 01:00 GMT (02:00 BST back to 01:00). The explicit twin, b5-explicit-36h-october, reads 11:00 at HEAD and after; before the fix this one read 12:00, one hour past the picture.",
+  "labels": [
+    "Whole"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with one task, running from 24 October 2026 to 25 October 2026.",
+  "shortHTML": "A Gantt chart with one task, running from 24 October 2026 to 25 October 2026.",
+  "expectedSubstrings": [
+    "<li>\"Whole\" runs from 00:00 on 24 October 2026 to 11:00 on 25 October 2026, lasting 36 hours.</li>",
+    "<tr><th scope=\"row\">Whole</th><td>24 October 2026, 00:00</td><td>25 October 2026, 11:00</td><td>36 hours</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "to 12:00 on 25 October 2026",
+    "25 October 2026, 12:00"
+  ],
+  "fingerprint": {
+    "detailedChars": 733,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

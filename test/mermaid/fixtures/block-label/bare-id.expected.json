@@ -1,0 +1,26 @@
+{
+  "note": "THE BARE-ID FORM, AND THE NEGATIVE CONTROL FOR R14 LIFTED. Added 14 September 2026, register item 80 session 6 (fix). ITS TWIN IS `whitespace`, AND THE PAIR EXISTS SO THE TWO CASES CANNOT BE COLLAPSED: the canvas DRAWS THE ID for a bare `a` (hostile sweep P14) and draws a BLANK BOX for `a[\" \"]` (P03), so the two are narrated differently because the reader is shown different things, and for no other reason. A CORRECTION THIS FILE EXISTS TO CARRY, MEASURED 14 SEPTEMBER 2026 RATHER THAN INFERRED. A first draft of this note said a bare id reaches B9's ABSENT-LABEL fallback — the `nameOf` branch that returns the id when the label is empty. IT DOES NOT. Read straight off `MermaidParseAdapter.parseBlock`, a bare `a` is delivered with `label: \"a\"` — the id AS the label, length 1 — and `shape: \"na\"`. The empty-string label is a COMPOSITE's, measured in the same probe: `block:grp` delivers `label: \"\"`, length 0. So `nameOf`'s id fallback fires for GROUPS ONLY, gold exemplar E4 is what pins it, and this file pins something different: that a bare id is an ORDINARY LABELLED BLOCK all the way through, narrated `\"a\"` with no invention anywhere. The error was caught by a bite reddening three other fixtures and not this one — an assumption refuted by a side effect, which is worth more than the note it corrected. `shape: \"na\"` IS A FOURTEENTH-PLUS-ONE DB STRING THE B6 TABLE DOES NOT LIST, and the module is right to be silent about it: `SHAPE_NOUNS` has no `na` row, the lookup misses, and no qualifier fires — which is the same answer the default `square` gets and the correct one, since the canvas draws an ordinary box. The gold's B6 coverage note says TWO db strings are deliberately outside the table, `space` and `composite`; `na` is a third and is recorded there as an observation. THE FORBIDDEN STRINGS ARE THE OTHER ARM'S READING IN BOTH CASINGS, because a plausible wrong implementation of R14 is `label === id means unlabelled` — which is exactly the confusion the two files exist to prevent, and which reddens this file and leaves `whitespace` green. Both casings are forbidden because the cell position capitalises and the arrow position does not, so a one-casing entry would catch the defect in one sentence and miss it in the other.",
+  "labels": [
+    "B"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with two blocks in one row across two columns, and one arrow.",
+  "shortHTML": "A block diagram with two blocks in one row across two columns, and one arrow.",
+  "coreShort": "A block diagram with two blocks in one row across two columns, and one arrow.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows two blocks in one row across two columns, connected by one arrow.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"a\", with one arrow.</li>\n<li>\"B\", with one arrow.</li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"a\" points to \"B\", to its right.</li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>\"a\", with one arrow.</li>",
+    "<li>\"a\" points to \"B\", to its right.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Unlabelled block",
+    "unlabelled block",
+    "\"a\", shown as"
+  ],
+  "fingerprint": {
+    "detailedChars": 299,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

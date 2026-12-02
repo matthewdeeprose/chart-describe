@@ -1,0 +1,33 @@
+{
+  "note": "The `mean === 0` guard, banking probe-sweep XP29 — a confirmed-good behaviour nothing in the corpus would have noticed breaking. The values sum to zero, so `max/mean` is Infinity and `min/mean` is -Infinity, and the guard returns the range sentence before either ratio is computed. The forbidden `Infinity` and `NaN` needles are what make this a witness rather than a decoration: they are the exact artefacts a removed guard produces, and they cannot occur in any correct output. It also pins sorted-median discipline against a case that discriminates — the source-order middle pair is 0 and 14, giving 7, while the sorted median is 0 and 0 is what the description says — and confirms XC17 does NOT reach a chart merely because it contains repeated values: 0 appears twice and is neither extreme, so max 26 and min -32 keep the ordinary sentences. Source is probe 5a verbatim. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Net change in registrations by month\" shows \"Net change\" for six months. The chart has It now says: This bar chart titled \"Net change in registrations by month\" shows \"Net change\" for six months, from \"Jan\" to \"Jun\". The chart has",
+  "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Net change"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Net change in registrations by month\" showing \"Net change\" for six months. Values range from -32 to 26 with an average of 0.",
+  "shortHTML": "A bar chart titled &quot;Net change in registrations by month&quot; showing &quot;Net change&quot; for six months. Values range from -32 to 26 with an average of 0.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Net change in registrations by month\" shows \"Net change\" for six months, from \"Jan\" to \"Jun\". The chart has one data series.</p>\n<p>Months are plotted on the x-axis, and the y-axis, \"Net change\", runs from -50 to 50.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from -32 to 26 with an average of 0.</strong></li>\n<li>Highest value: 26 (\"May\").</li>\n<li>Lowest value: -32 (\"Jan\").</li>\n<li>Average value: 0.</li>\n<li>Standard deviation: 18.1.</li>\n<li>Median value: 0.</li>\n<li>Distribution is approximately symmetric.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Net change in registrations by month</caption>\n<thead><tr><th scope=\"col\">Month</th><th scope=\"col\">Net change</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Jan</th><td>-32</td></tr>\n<tr><th scope=\"row\">Feb</th><td>-8</td></tr>\n<tr><th scope=\"row\">Mar</th><td>0</td></tr>\n<tr><th scope=\"row\">Apr</th><td>14</td></tr>\n<tr><th scope=\"row\">May</th><td>26</td></tr>\n<tr><th scope=\"row\">Jun</th><td>0</td></tr>\n</tbody>\n</table>",
+    "<li><strong>Values range from -32 to 26 with an average of 0.</strong></li>",
+    "<li>Average value: 0.</li>",
+    "<li>Median value: 0.</li>",
+    "<li>Highest value: 26 (\"May\").</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Infinity",
+    "NaN",
+    "All six values are"
+  ],
+  "fingerprint": {
+    "detailedChars": 1070,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

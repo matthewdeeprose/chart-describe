@@ -1,0 +1,26 @@
+{
+  "note": "EDGE FIXTURE — RULING CR12, BOTH ARMS. Added 17 September 2026, register item 84 session 5. WHAT IT PINS THAT E4 DOES NOT. E4 carries a LABELLED self-relationship and is the gold's witness for `\"X\" to itself, \"LABEL\"`; C6 also gives an UNLABELLED self its own reading — `\"SOURCE\" to itself, unlabelled` — and NO EXEMPLAR CARRIES ONE. This fixture carries both in one diagram, so the two compose rather than being asserted apart: the label slot resolves to `unlabelled` and the self frame is chosen on `rel.from === rel.to`, which is tested BEFORE the birel branch precisely so a self-birel reaches it too. The ordering matters and a fixture is what holds it: `\"in both directions\"` would say nothing whatever about a loop, so a module that tested the type before the endpoints would emit it here and redden the second needle.",
+  "labels": [
+    "Scheduler",
+    "Cache"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 component diagram titled \"Two Loops\" with two elements and two relationships.",
+  "shortHTML": "A C4 component diagram titled &quot;Two Loops&quot; with two elements and two relationships.",
+  "coreShort": "A C4 component diagram titled \"Two Loops\" with two elements and two relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 component diagram titled \"Two Loops\" with two elements and two relationships.</p>\n<p>The elements are two components.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Scheduler\", a component using \"Quartz\": Triggers jobs on a timetable.</li>\n<li>\"Cache\", a component using \"Redis\": Holds computed results.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Scheduler\" to itself, \"Re-queues failed jobs against itself\", using \"In-process\".</li>\n<li>\"Cache\" to itself, unlabelled.</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 component diagram titled \"Two Loops\" with two elements and two relationships.</p>",
+    "<p>The elements are two components.</p>",
+    "<li>\"Scheduler\", a component using \"Quartz\": Triggers jobs on a timetable.</li>",
+    "<li>\"Cache\", a component using \"Redis\": Holds computed results.</li>",
+    "<li>\"Scheduler\" to itself, \"Re-queues failed jobs against itself\", using \"In-process\".</li>",
+    "<li>\"Cache\" to itself, unlabelled.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 491,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS, ROUNDS 9 AND 10 (15 November 2026; the chart-describe seat's rounds 9 and 10 with S-5 and S-6 (sync ee58cc2, public 2093432), source r41-tie-2-2.000005-3 in the CD-46m pre-run message of 14 November 2026 (section 8; moved by: S-5)). BEHAVIOUR: S-5 (CD-46m section 2, half-step ties): a range exactly half a step wide at the decimals its ends are written to prints the half-step end as typed, with no \"about\". On the library at ee58cc2^ the short tier read \"Values range from 2 to about 2.00001 with an average of 2.000003.\" and now reads \"Values range from 2 to 2.000005 with an average of 2.000003.\". The source and the chart seat's before and after lines were taken from the message's bytes and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD. The change is in the short tiers only, so this fixture carries no forbidden needle (forbiddenSubstrings reads the detailed HTML only) and its one needle is an unchanged line; the exact short and shortHTML are the pins that go red under the old library. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round9-10-2026-11-15.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for three categories. Values range from 2 to 2.000005 with an average of 2.000003.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for three categories. Values range from 2 to 2.000005 with an average of 2.000003.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from 2 to 2.000005 with an average of 2.000003.</strong></li>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 756,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

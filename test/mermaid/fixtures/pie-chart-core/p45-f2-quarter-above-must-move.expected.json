@@ -1,0 +1,30 @@
+{
+  "note": "CHART-CORE WITNESS, ROUNDS 9 AND 10 (15 November 2026; the chart-describe seat's rounds 9 and 10 with S-5 and S-6 (sync ee58cc2, public 2093432), source p45-f2-quarter-above-must-move in the CD-45p round 10 pie message (moves: sentence and Total)). BEHAVIOUR: round 10 (CD-45p, findings 1 and 2): every pie is tested on the exact sum of its written digits, whole or decimal, so a share reads \"exactly\" a half, a third or a quarter only when it is exactly that, and \"about\" when it is one last-place unit over; and round 10 (CD-45p, finding 3, the owner's pick A as CD-46m section 4 states it): for a whole-number pie in which every value is a whole number a double holds exactly (up to 9007199254740991) the Total prints the exact sum of the written digits, not the nearest double. On the library at ee58cc2^ the short tier read \"A is the largest segment at 25.0%, representing exactly a quarter of the total.\" and now reads \"A is the largest segment at 25.0%, representing about a quarter of the total.\"; and the detailed tier read \"A is the largest segment at 25.0%, representing exactly a quarter of the total.\" and now reads \"A is the largest segment at 25.0%, representing about a quarter of the total.\"; and the detailed tier read \"Total: 16000000000000000\" and now reads \"Total: 16000000000000001\". The source and the chart seat's before and after lines were taken from the message's bytes and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at ee58cc2^. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round9-10-2026-11-15.md). ROUND 11 (16 November 2026; re-baselined, the chart-describe seat's CD-54s sync, public 183cdea): on the earlier library (public 2093432) the detailed tier read \"Smallest segments: B, C, D, and E (3000000000000000 each, 18.8% each)\" and now reads \"Smallest segments: B, C, D, and E (3000000000000000 each, 18.7% each)\". It changed by F1 (round 11): every share of a whole-number pie above 2^53 is worked out from its exact sum. Every moved value was re-recorded from the run on the synced copy, none retyped.",
+  "labels": [
+    "Share test",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of five categories. A is the largest segment at 25.0%, representing about a quarter of the total.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of five categories. A is the largest segment at 25.0%, representing about a quarter of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span> is the largest segment at <span class=\"diagram-percentage\">25.0%</span>, representing <span class=\"diagram-proportion\">about a quarter</span> of the total.</strong></li>",
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">16000000000000001</span></li>",
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segments: <span class=\"diagram-segment\">B</span>, <span class=\"diagram-segment\">C</span>, <span class=\"diagram-segment\">D</span>, and <span class=\"diagram-segment\">E</span> (<span class=\"diagram-value\">3000000000000000</span> each, <span class=\"diagram-percentage\">18.7%</span> each)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span> is the largest segment at <span class=\"diagram-percentage\">25.0%</span>, representing <span class=\"diagram-proportion\">exactly a quarter</span> of the total.</strong></li>",
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">16000000000000000</span></li>",
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segments: <span class=\"diagram-segment\">B</span>, <span class=\"diagram-segment\">C</span>, <span class=\"diagram-segment\">D</span>, and <span class=\"diagram-segment\">E</span> (<span class=\"diagram-value\">3000000000000000</span> each, <span class=\"diagram-percentage\">18.8%</span> each)</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 3033,
+    "headings": 4,
+    "listItems": 14,
+    "tables": 0
+  }
+}

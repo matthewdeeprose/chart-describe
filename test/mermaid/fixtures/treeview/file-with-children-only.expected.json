@@ -1,0 +1,35 @@
+{
+  "note": "ITEM 122 SESSION 5. New. The FILE-WITH-CHILDREN arm of MQ2 alone: a name with no slash that holds two items reads as a file with its count, and no empty folder appears anywhere. Disjoint from empty-folder-only.",
+  "labels": [
+    "manual",
+    "chapter-1",
+    "chapter-2"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with three items in two levels.",
+  "shortHTML": "A tree view with three items in two levels.",
+  "expectedSubstrings": [
+    "<p>The tree view has three items in two levels: three files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>File \"manual\". This file contains two items, as follows.",
+    "<li>File \"chapter-1\".</li>",
+    "<li>File \"chapter-2\".</li>",
+    "<dt>Items</dt><dd>three</dd>",
+    "<dt>Folders</dt><dd>none</dd>",
+    "<dt>Files</dt><dd>three</dd>",
+    "<dt>Leaves</dt><dd>two</dd>",
+    "<dt>Deepest level</dt><dd>two, with \"chapter-1\" and \"chapter-2\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>File \"manual\". This file contains two items, as follows.\n<ol>\n<li>File \"chapter-1\".</li>\n<li>File \"chapter-2\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>three</dd>\n<dt>Folders</dt><dd>none</dd>\n<dt>Files</dt><dd>three</dd>\n<dt>Leaves</dt><dd>two</dd>\n<dt>Deepest level</dt><dd>two, with \"chapter-1\" and \"chapter-2\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "Folder \"manual\""
+  ],
+  "fingerprint": {
+    "detailedChars": 608,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

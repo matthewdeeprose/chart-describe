@@ -1,0 +1,36 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR24 on RO-6 (sweep F7). AUTHORED from the two witness constructs, p15a's whitespace-only label and p15b's empty one, combined on axes AND series in one source as the dispatch asked (one fixture with both), with a second series so the Comparison and two table columns carry the phrase too. Mermaid keeps an empty label rather than falling back to the id, so the canvas draws nothing there. WHAT IT PINS: 'unlabelled axis N' / 'unlabelled series N', unquoted, N the declaration position in digits, in the axes sentence, the highest/lowest sentence, the nested items, the series items, the pair sentence and BOTH table header positions, so no header cell is empty. Two bites: disabling the unlabelled test reddens every position; reverting only the table cells reddens the empty-header needles. RE-AUTHORED 28 September 2026 by the item 93 close (session 8) for ruling RR34: the phrase is capitalised where it opens a sentence, so the pair needle now reads 'Unlabelled series 1 is higher than unlabelled series 2', subject capitalised and object lower case. That needle is the only byte that moved; detailedChars is unchanged at 1317. The companion fixture radar-sweep/unlabelled-series-first pins the capitalised subject against a quoted object and the lower-case object form. RE-AUTHORED AGAIN 29 September 2026 (housekeeping, the seat's ruling on RR34's reach): the phrase is also capitalised where it opens a list item (both series items and all four nested unlabelled axis items) and in every table header cell (two column, two row); ten characters moved, all u to U, detailedChars unchanged at 1317. The label 'unlabelled series 1' became 'Unlabelled series 1', because series 1 now appears only in opening positions. The lower-case phrase survives mid-sentence only: the axes sentence, the highest/lowest clauses, and the pair sentence's object and axis lists. Three forbidden needles were added so that no list item and no header cell may open lower case. Derived by hand first, then taken from the capture.",
+  "labels": [
+    "Defence",
+    "unlabelled axis 1",
+    "unlabelled axis 3",
+    "Unlabelled series 1",
+    "unlabelled series 2"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and two series.",
+  "shortHTML": "A radar chart with three axes and two series.",
+  "expectedSubstrings": [
+    "<p>The axes, clockwise from the top, are unlabelled axis 1, \"Defence\" and unlabelled axis 3.</p>",
+    "<li>Unlabelled series 1, averaging 55. Highest on \"Defence\", lowest on unlabelled axis 1.",
+    "<li>Unlabelled axis 3: 20</li>",
+    "<li>Unlabelled series 1 is higher than unlabelled series 2 on \"Defence\" and unlabelled axis 3, and lower on unlabelled axis 1.</li>",
+    "<thead><tr><th scope=\"col\">Axis</th><th scope=\"col\">Unlabelled series 1</th><th scope=\"col\">Unlabelled series 2</th></tr></thead>",
+    "<tr><th scope=\"row\">Unlabelled axis 1</th><td>40</td><td>50</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "\"\"",
+    "\"   \"",
+    "<th scope=\"col\"></th>",
+    "<th scope=\"row\"></th>",
+    "<li>unlabelled",
+    "<th scope=\"col\">unlabelled",
+    "<th scope=\"row\">unlabelled"
+  ],
+  "fingerprint": {
+    "detailedChars": 1317,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 1
+  }
+}

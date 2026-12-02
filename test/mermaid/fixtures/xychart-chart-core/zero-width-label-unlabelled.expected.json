@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS X16 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 X16). BEHAVIOUR: a label of only a zero-width space reads as unlabelled. The chart seat reported (a labelled expectation, matched by the capture): \"unlabelled category 2\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "A zero-width label",
+    "Count",
+    "A",
+    "D"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"A zero-width label\" showing \"Count\" for four categories. The highest value, 9 at unlabelled category 2, is 140% above the average.",
+  "shortHTML": "A bar chart titled &quot;A zero-width label&quot; showing &quot;Count&quot; for four categories. The highest value, 9 at unlabelled category 2, is 140% above the average.",
+  "expectedSubstrings": [
+    "<li>Highest value: 9 (unlabelled category 2).</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Highest value: 9 (\"\u200b\").</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 871,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

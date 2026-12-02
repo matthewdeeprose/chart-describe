@@ -1,0 +1,47 @@
+{
+  "note": "ITEM 122 SESSION 5. New. Fifteen folders in one level: positional digits from 10 (TR10) and the OPPOSITE zero kind to gold-e6 (no files, so the files kind is left out of the count sentence, TR13b).",
+  "labels": [
+    "week-01",
+    "week-10",
+    "week-15"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with 15 items in one level.",
+  "shortHTML": "A tree view with 15 items in one level.",
+  "expectedSubstrings": [
+    "<p>The tree view has 15 items in one level: 15 folders. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>Empty folder \"week-01\".</li>",
+    "<li>Empty folder \"week-02\".</li>",
+    "<li>Empty folder \"week-03\".</li>",
+    "<li>Empty folder \"week-04\".</li>",
+    "<li>Empty folder \"week-05\".</li>",
+    "<li>Empty folder \"week-06\".</li>",
+    "<li>Empty folder \"week-07\".</li>",
+    "<li>Empty folder \"week-08\".</li>",
+    "<li>Empty folder \"week-09\".</li>",
+    "<li>Empty folder \"week-10\".</li>",
+    "<li>Empty folder \"week-11\".</li>",
+    "<li>Empty folder \"week-12\".</li>",
+    "<li>Empty folder \"week-13\".</li>",
+    "<li>Empty folder \"week-14\".</li>",
+    "<li>Empty folder \"week-15\".</li>",
+    "<dt>Items</dt><dd>15</dd>",
+    "<dt>Folders</dt><dd>15</dd>",
+    "<dt>Files</dt><dd>none</dd>",
+    "<dt>Leaves</dt><dd>15</dd>",
+    "<dt>Deepest level</dt><dd>one, with 15 items</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>Empty folder \"week-01\".</li>\n<li>Empty folder \"week-02\".</li>\n<li>Empty folder \"week-03\".</li>\n<li>Empty folder \"week-04\".</li>\n<li>Empty folder \"week-05\".</li>\n<li>Empty folder \"week-06\".</li>\n<li>Empty folder \"week-07\".</li>\n<li>Empty folder \"week-08\".</li>\n<li>Empty folder \"week-09\".</li>\n<li>Empty folder \"week-10\".</li>\n<li>Empty folder \"week-11\".</li>\n<li>Empty folder \"week-12\".</li>\n<li>Empty folder \"week-13\".</li>\n<li>Empty folder \"week-14\".</li>\n<li>Empty folder \"week-15\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>15</dd>\n<dt>Folders</dt><dd>15</dd>\n<dt>Files</dt><dd>none</dd>\n<dt>Leaves</dt><dd>15</dd>\n<dt>Deepest level</dt><dd>one, with 15 items</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "no files"
+  ],
+  "fingerprint": {
+    "detailedChars": 940,
+    "headings": 3,
+    "listItems": 15,
+    "tables": 0
+  }
+}

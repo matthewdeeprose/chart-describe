@@ -1,0 +1,27 @@
+{
+  "note": "Register item 116, part 2 (20 October 2026): the OFF half of the htmlLabels pair. A global `htmlLabels: false` by frontmatter makes the canvas draw every label as SVG text, which PRINTS tags, markdown emphasis, backticks and anchors as characters (measurement 2, flowchart-hloff row), so every form is read as written and no anchor is a link. Needles taken verbatim from capture.mjs --out output. Positions: the pipe edge (`<i>`, `*yes*`, backticks), node B (`<b>`, emphasis, backticks, an `<a href>`) and the subgraph title (`<u>`, emphasis). Node C carries the escaped break `Keep&lt;br&gt;this`, whose reading is unchanged by the switch (the on half reads it the same). The first and last labels are plain on purpose, so the short tier carries no tag and the contract clauses on it hold. The detailed HTML escapes each printed tag once, so `&lt;b&gt;` is the correct spelling here, the opposite of flowchart-markup/typed. Pair: html-labels-on is the same source without the config. Moved 30 November 2026 (item 210 round D, RD3): the overview said \"whose names appear as headings in the list below\" for its one group; it now says \"whose name appears as a heading in the list below\". Changed from the gate's reported values (detailedChars 1085 to 1086).",
+  "labels": [
+    "Open the file",
+    "Close the file"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Open the file\" to \"Close the file\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Open the file\" to \"Close the file\".",
+  "expectedSubstrings": [
+    "<h5 class=\"flow-heading group-heading\">&lt;u&gt;Review&lt;/u&gt; *stage*</h5>",
+    "<li>If &lt;i&gt;ok&lt;/i&gt; *yes* `go`, go to step two, \"&lt;b&gt;Check&lt;/b&gt; *now* `c` &lt;a href=&quot;https://example.org&quot;&gt;link&lt;/a&gt;\".</li>",
+    "<li><span class=\"diagram-action\">&lt;b&gt;Check&lt;/b&gt; *now* `c` &lt;a href=&quot;https://example.org&quot;&gt;link&lt;/a&gt;</span>.</li>",
+    "<li><span class=\"diagram-action\">Keep&lt;br&gt;this</span>.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<a href=\"https://example.org\">link</a>",
+    "go to step two, \"Check *now* `c` link\"",
+    "group-heading\">Review *stage*</h5>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1086,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

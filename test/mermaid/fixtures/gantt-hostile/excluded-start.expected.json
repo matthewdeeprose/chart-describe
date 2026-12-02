@@ -1,0 +1,23 @@
+{
+  "note": "RULE G8's REMOVED SCHEDULING CLAIM, 30 August 2026 (sweep finding F5), on the sweep's own p20 verbatim. 10 January 2026 is a SATURDAY, and Mermaid honours an explicit start date even on an excluded day — so this chart's construction paragraph used to assert `Weekends are excluded, so no task is scheduled on a Saturday or Sunday` and the very next section immediately narrated a task running from that Saturday. A description that contradicts itself in adjacent sections is worse than one that says less, which is why the amended sentence reports only what the source DECLARES and claims nothing about what is scheduled. This is the fixture that makes the amendment necessary rather than merely tidier, and it is the reason gold exemplar 4 was amended: a frozen target asserted something a one-task diagram falsifies. `no task is scheduled` is the forbiddenSubstring and it is reddenable by reverting the sentence. The short never mentions exclusions at all (G8), and that silence is guarded by the exact-match `short` key rather than by a forbidden needle, forbiddenSubstrings searching the detailed tier only.",
+  "labels": [
+    "Weekend work"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Weekend-only span\" with one task, running from 10 January 2026 to 12 January 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Weekend-only span&quot; with one task, running from 10 January 2026 to 12 January 2026.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This Gantt chart titled \"Weekend-only span\" shows one task, running from 10 January 2026 to 12 January 2026. The chart excludes weekends.</p>\n<h4>Schedule</h4>\n<ul>\n<li>\"Weekend work\" runs from 10 January 2026 to 12 January 2026, lasting 2 days.</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>The longest task is \"Weekend work\", lasting 2 days.</strong></p>\n<p>\"Weekend work\" spans three calendar days because excluded days fall within it.</p>\n<p>The schedule spans three calendar days.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Weekend-only span</caption>\n<thead>\n<tr><th scope=\"col\">Task</th><th scope=\"col\">Start</th><th scope=\"col\">End</th><th scope=\"col\">Duration</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Weekend work</th><td>10 January 2026</td><td>12 January 2026</td><td>2 days</td></tr>\n</tbody>\n</table>",
+    "<p>This Gantt chart titled \"Weekend-only span\" shows one task, running from 10 January 2026 to 12 January 2026. The chart excludes weekends.</p>",
+    "<li>\"Weekend work\" runs from 10 January 2026 to 12 January 2026, lasting 2 days.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "no task is scheduled"
+  ],
+  "fingerprint": {
+    "detailedChars": 862,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

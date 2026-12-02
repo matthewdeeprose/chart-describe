@@ -1,0 +1,29 @@
+{
+  "note": "Banks probe-sweep XP30 — the WHOLE escaping chain on one chart, and the corpus had no xychart witness for any of it. Three separate hazards in one label list plus Mermaid's own `#quot;` escape: the adapter decodes `#quot;` to a real quotation mark BEFORE anything escapes it, and each label then meets `escapeHtml` exactly once at its HTML sink, giving `&quot;`, `&amp;` and `&lt;`. The forbidden `#quot;` needle proves the decode happened; the forbidden `&amp;amp;` and `&amp;lt;` needles prove the escape happened ONCE and not twice, which is the failure this chain exists to prevent and the one a reader meets as literal entity text. It also honours rule XC9 by construction: Mermaid 11.6.0 double-escapes and draws `Marks &lt; 40` on screen, and the description speaks the author's intent instead — a measured, ruled divergence between the description and the render. PROBE DESIGN NOTE, carried from the sweep: the values were chosen so BOTH outlier branches stay shut and no label reaches the short tier at all, because contract clause C2 cannot tell the author's markup from the generator's. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Marks and grades\" shows \"Candidates\" for four categories. The chart has It now says: This bar chart titled \"Marks and grades\" shows \"Candidates\" for four categories, from \"Marks &quot;capped&quot;\" to \"Distinction\". The chart has",
+  "labels": [
+    "Pass & merit",
+    "Marks < 40",
+    "Distinction"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Marks and grades\" showing \"Candidates\" for four categories. Values range from 18 to 42 with an average of 28.8.",
+  "shortHTML": "A bar chart titled &quot;Marks and grades&quot; showing &quot;Candidates&quot; for four categories. Values range from 18 to 42 with an average of 28.8.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Marks and grades\" shows \"Candidates\" for four categories, from \"Marks &quot;capped&quot;\" to \"Distinction\". The chart has one data series.</p>\n<p>Categories are plotted on the x-axis, and the y-axis, \"Candidates\", runs from 0 to 60.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 18 to 42 with an average of 28.8.</strong></li>\n<li>Highest value: 42 (\"Pass &amp; merit\").</li>\n<li>Lowest value: 18 (\"Marks &lt; 40\").</li>\n<li>Average value: 28.8.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Marks and grades</caption>\n<thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Candidates</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Marks &quot;capped&quot;</th><td>30</td></tr>\n<tr><th scope=\"row\">Pass &amp; merit</th><td>42</td></tr>\n<tr><th scope=\"row\">Marks &lt; 40</th><td>18</td></tr>\n<tr><th scope=\"row\">Distinction</th><td>25</td></tr>\n</tbody>\n</table>",
+    "<tr><th scope=\"row\">Marks &quot;capped&quot;</th><td>30</td></tr>",
+    "<tr><th scope=\"row\">Pass &amp; merit</th><td>42</td></tr>",
+    "<tr><th scope=\"row\">Marks &lt; 40</th><td>18</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "#quot;",
+    "&amp;amp;",
+    "&amp;lt;",
+    "&amp;quot;"
+  ],
+  "fingerprint": {
+    "detailedChars": 948,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

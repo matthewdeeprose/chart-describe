@@ -1,0 +1,25 @@
+{
+  "note": "Item 187 round B, FB1 and FB2, 28 November 2026. A link into a group of one step is one link to the group: the step before it reads Proceed to the group \"Solo\", and the step leaving the group is told once as From the group \"Solo\", proceed to step three. Before this the arrow into the group was narrated as a step-to-step link. Authored from the predicted text; the capture after the edit is the authority. Corrected 28 November 2026 (item 187 round B): the link out of the one-step group leaves from its member step One (X --> B), not from the group, so no group line is due there. The predicted From the group \"Solo\" line was my authoring error, not a module fault; One reads Proceed to step three, and the fixture now pins that. Expectations set from the gate's reported values. Moved 30 November 2026 (item 210 round D, RD3): the overview said \"whose names appear as headings in the list below\" for its one group; it now says \"whose name appears as a heading in the list below\". Changed from the gate's reported values (detailedChars 976 to 977).",
+  "labels": [
+    "Start",
+    "One",
+    "End",
+    "Solo"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps in one group, from \"Start\" to \"End\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps in one group, from \"Start\" to \"End\".",
+  "expectedSubstrings": [
+    "<span class=\"diagram-action\">Start</span>. Proceed to the group \"Solo\".",
+    "<span class=\"diagram-action\">One</span>. Proceed to step three."
+  ],
+  "forbiddenSubstrings": [
+    "Proceed to step two."
+  ],
+  "fingerprint": {
+    "detailedChars": 977,
+    "headings": 5,
+    "listItems": 3,
+    "tables": 0
+  }
+}

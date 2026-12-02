@@ -1,0 +1,22 @@
+{
+  "note": "ITEM 110, SESSION 7b (F2, R3): a `|-` literal block scalar frontmatter title, matched to the canvas (titles-canvas.mjs, fixture-block-literal: the drawn title is the two lines joined by one line feed). Before this the title was narrated as the single character `|-`. The line feed inside the quotation marks is the YAML value, and it draws as one space; the forbidden needle is the indicator at the start of the title (with the block reader off the indented lines fold onto it).",
+  "labels": [
+    "r",
+    "e"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram titled \"line one\nline two\" with one requirement, one element and one relationship.",
+  "shortHTML": "A requirement diagram titled &quot;line one\nline two&quot; with one requirement, one element and one relationship.",
+  "expectedSubstrings": [
+    "<p>A requirement diagram titled \"line one\nline two\" with one requirement, one element and one relationship.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "titled \"|"
+  ],
+  "fingerprint": {
+    "detailedChars": 512,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

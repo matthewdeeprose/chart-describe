@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS R5 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 R5). BEHAVIOUR: the three-part Comparison sentence puts 'and' before the last part only. The chart seat reported (a labelled expectation, matched by the capture): \"is higher than \"Team B\" on \"Planning\", lower on \"Quality\", and equal on \"Reach\" and \"Speed\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Team A",
+    "Team B",
+    "Planning",
+    "Speed"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with four axes and two series.",
+  "shortHTML": "A radar chart with four axes and two series.",
+  "expectedSubstrings": [
+    "<li>\"Team A\" is higher than \"Team B\" on \"Planning\", lower on \"Quality\", and equal on \"Reach\" and \"Speed\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Team A\" is higher than \"Team B\" on \"Planning\", and lower on \"Quality\", and equal on \"Reach\" and \"Speed\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1251,
+    "headings": 4,
+    "listItems": 11,
+    "tables": 1
+  }
+}

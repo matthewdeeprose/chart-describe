@@ -1,0 +1,36 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enactment 5 on the sequence surface, block labels (loop, alt, else, opt, par, and, critical, option, break). Two ruling arms and one control per bite. ARM A, a line break the picture draws is read as a space: `Check<br>twice` on a loop, `Good<br/>path` on an alt, `Bad<br />path` on an else branch and `Lead<BR>and trail<br>` on a critical section (an interior break and a trailing one) each read with one space and no trailing space; the adapter delivers the label through decodePlaceholdersBreaks. ARM B, a label that draws nothing is read as unlabelled in the type's own words (P1, an optional label): `opt <br>` and `and <br>` are break-only labels the transform empties, and `break` followed by four spaces is spaces-only (the source line carries trailing spaces, so keep them if the file is edited), so each reads in the module's existing no-label form, `Optional section begins.`, `In parallel, another section begins.` and `Break begins.`, never an empty pair of quotation marks. The break-only needles also depend on the transform, so a bite that switches the transform off reddens them as well as ARM A; the spaces-only `break` needle is the control for that bite, and the typed-break needles are the control for the emptiness-test bite. CONTROLS: `par Left#lt;br#gt;side` is an author-escaped break, which the canvas prints as characters, so it must stay `Left<br>side` (escaped once for the HTML tier); and `option Done` is an ordinary label no bite should touch. The adapter is the only file changed; the sequence module is not, because its existing label test already reads an empty label as no label. Authored as predictions from the step 1 draft; needles were then taken from capture.mjs --out output.",
+  "labels": [
+    "A",
+    "B"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram titled \"Item 82 block labels\" with nine messages between \"A\" and \"B\", including one loop, one alternative, one optional section, one parallel section, one critical section and one break.",
+  "shortHTML": "A sequence diagram titled &quot;Item 82 block labels&quot; with nine messages between &quot;A&quot; and &quot;B&quot;, including one loop, one alternative, one optional section, one parallel section, one critical section and one break.",
+  "fingerprint": {
+    "detailedChars": 1101,
+    "headings": 3,
+    "listItems": 11,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "Loop \"Check twice\" begins.",
+    "Branch \"Good path\" begins, the first of two alternatives.",
+    "Otherwise, branch \"Bad path\" begins.",
+    "Critical section \"Lead and trail\" begins.",
+    "<li>Optional section begins. \"A\" sends \"Maybe\" to \"B\". The optional section ends.</li>",
+    "<li>In parallel, another section begins.",
+    "<li>Break begins. \"A\" sends \"Halt\" to \"B\". The break ends.</li>",
+    "Parallel section \"Left&lt;br&gt;side\" begins, the first of two.",
+    "If needed, option \"Done\" begins."
+  ],
+  "forbiddenSubstrings": [
+    "Check&lt;br&gt;twice",
+    "Good&lt;br/&gt;path",
+    "Bad&lt;br /&gt;path",
+    "Lead&lt;BR&gt;and trail",
+    "Optional section \"&lt;br&gt;\" begins",
+    "Optional section \"\" begins",
+    "Break \"\" begins"
+  ]
+}

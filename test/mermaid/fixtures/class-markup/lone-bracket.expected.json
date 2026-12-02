@@ -1,0 +1,29 @@
+{
+  "note": "Register item 112, enact 1, iteration 3 (class, 23 October 2026): a label is cut at a lone < before a letter, keeping the text before it, as the canvas draws `a` for `a<b`. At the class label and the relation label (group P) Mermaid's database step makes the same cut before the adapter sees the string, so there this fixture pins the delivered reading; at the class NOTE (group Q) the raw `a<d trailing words` reaches the adapter and the cut is the adapter's, so contentTags forced false reddens the note line alone. The relation is unquoted on purpose: Mermaid's cut takes a quoted label's closing quote with it and the words would carry a stray quotation mark, which is the database's reading and not this item's. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Check first",
+    "Plain beta",
+    "Labelled \"Then second\"",
+    "Note third."
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 2 classes and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>Check first: no attributes or methods listed.</li>",
+    "<li>Check first is associated with Plain beta. Labelled \"Then second\".</li>",
+    "<li>A note on Check first reads: Note third.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "first&lt;b",
+    "second&lt;c",
+    "third&lt;d",
+    "trailing words"
+  ],
+  "fingerprint": {
+    "detailedChars": 704,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

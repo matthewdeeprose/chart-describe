@@ -1,0 +1,6 @@
+graph TB
+    fetch[Fetch record] --> validate{Valid?}
+    validate -->|Yes| publish[Publish record]
+    validate -->|No| reject[Reject with error]
+    publish --> notify[Notify subscribers]
+    reject --> notify

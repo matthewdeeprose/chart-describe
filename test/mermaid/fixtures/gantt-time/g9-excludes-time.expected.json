@@ -1,0 +1,20 @@
+{
+  "note": "Item 194 build 2, CD-100b G9 (ruling GR9), 27 November 2026. Under a dateFormat with a time, an excluded date was read in its ISO form ('The chart excludes 2026-01-06.') because parseByPattern could not match a date-only entry against 'YYYY-MM-DD HH:mm' and the text fell through as author text. An excluded date is now read in British form from the date as written, whatever the dateFormat. Measured before the fix: under dateFormat YYYY-MM-DD the same entry read '6 January 2026', NOT the '7 January 2026' CD-100b reports; 7 January is this task's end day, so there is no second fault. The excluded day is still not honoured by the end-day walk-back under a time dateFormat (isExcludedDay compares against the dateFormat string); recorded as a residual, and no fixture here depends on it.",
+  "labels": ["Long"],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with one task, running from 5 January 2026 to 7 January 2026.",
+  "shortHTML": "A Gantt chart with one task, running from 5 January 2026 to 7 January 2026.",
+  "expectedSubstrings": [
+    "<p>This Gantt chart shows one task, running from 5 January 2026 to 7 January 2026. The chart excludes 6 January 2026.</p>",
+    "<li>\"Long\" runs from 00:00 on 5 January 2026 to 12:00 on 7 January 2026, lasting 36 hours.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "The chart excludes 2026-01-06"
+  ],
+  "fingerprint": {
+    "detailedChars": 839,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

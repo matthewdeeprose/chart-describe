@@ -1,0 +1,25 @@
+{
+  "note": "The item 82 markdown forms in a requirement text: emphasis and strong read as their text, a code span prints its backticks, and a MARKDOWN link [text](url) is plain characters (M8: the canvas does not convert it). Untitled and with no frontmatter, so the short has no title clause. Pins the narrated-as-written rule for a link form the picture does not draw as one.",
+  "labels": [
+    "md_req"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with one requirement, no elements and no relationships.",
+  "shortHTML": "A requirement diagram with one requirement, no elements and no relationships.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with one requirement, no elements and no relationships.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"md_req\", a requirement, id \"1\": \"emphasis, strong, `code` and [a link](https://example.org/x)\". Risk low, verified by inspection.</li>",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one low</dd>",
+    "<dt>Verification</dt><dd>one by inspection</dd>",
+    "<dt>Relationships</dt><dd>none</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 417,
+    "headings": 3,
+    "listItems": 1,
+    "tables": 0
+  }
+}

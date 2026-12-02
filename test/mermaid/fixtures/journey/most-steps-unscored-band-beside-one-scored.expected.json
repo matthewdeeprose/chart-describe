@@ -1,0 +1,25 @@
+{
+  "note": "1 December 2026 (journey round 3, CD-102ab JB34 and JB35). Here a band of three tasks the words cannot score has a step count of 0 in the largest-section line, so it can never be named there: the line names Arrive with 1 task although the picture draws three tasks in Wait (known; the other reading would name a band the list below shows empty). The old fragment is the forbidden needle where the words changed. The short, shortHTML and coreShort below are the journey module's own output on a clean copy after the change. Measured in docs/mermaid-journey-round3-2026-12-01.md.",
+  "labels": [
+    "Park",
+    "Sam"
+  ],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"T\" showing 1 task across 2 sections involving Sam with a satisfaction score of 2.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">T</span>\" showing <span class=\"diagram-count\">1</span> task across <span class=\"diagram-count\">2</span> sections involving <span class=\"diagram-actors\">Sam</span><span class=\"diagram-scores\"> with a satisfaction score of 2</span>.",
+  "coreShort": "A user journey diagram titled \"T\" showing 1 task across 2 sections involving Sam with a satisfaction score of 2.",
+  "expectedSubstrings": [
+    "organised into <span class=\"diagram-count\">2</span> sections",
+    "<h5 class=\"journey-section-name\">Section 2: Wait</h5>",
+    "The \"<span class=\"stage-name\">Arrive</span>\" section has the most steps with 1 task."
+  ],
+  "forbiddenSubstrings": [
+    "organised into <span class=\"diagram-count\">1</span> section"
+  ],
+  "fingerprint": {
+    "detailedChars": 2538,
+    "headings": 6,
+    "listItems": 6,
+    "tables": 0
+  }
+}

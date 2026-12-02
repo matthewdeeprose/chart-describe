@@ -1,0 +1,24 @@
+{
+  "note": "EDGE FIXTURE for RULED EDGE 5 — an UNDRAWN priority with no drawn one beside it, which is P zero and U one. Its SOURCE, SHORT and DETAILED are the gold's own RULED EDGES text, confirmed against the capture byte for byte. Ruling KR9 added this edge for the one arm of the restated K8 that no exemplar reaches. WHAT IT BINDS, AND THERE ARE THREE THINGS: K5's second sentence WITHOUT the word `more`, the arm `kanban/e3-metadata-matrix` cannot reach because P is not zero there — the two fixtures redden under DISJOINT inversions, a more-always inversion reddening this one alone and a more-never inversion reddening e3 alone, which is what makes the branch measurable rather than asserted. K8's EXACT-STRING match: the author wrote `high` in lower case, the canvas draws NOTHING for it, and a case-insensitive comparison would promote it to a drawn priority — so the forbidden `high priority` is the defect a case-insensitive inversion emits, and it is the only fixture in the set that can see it. And the undrawn disclosure itself, `priority \"high\" (written in the code, not drawn in the picture)`, which enacts Matthew's review ruling MR1: silence would withhold a fact the author put in the code, so the words read it out AND say it is not in the picture.",
+  "labels": [
+    "Work",
+    "First task"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and one card.",
+  "shortHTML": "A Kanban board with one column and one card.",
+  "expectedSubstrings": [
+    "<p>One card has a priority in the code that the picture does not draw.</p>",
+    "<li>\"First task\", priority \"high\" (written in the code, not drawn in the picture).</li>"
+  ],
+  "forbiddenSubstrings": [
+    "One more card",
+    "high priority"
+  ],
+  "fingerprint": {
+    "detailedChars": 343,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

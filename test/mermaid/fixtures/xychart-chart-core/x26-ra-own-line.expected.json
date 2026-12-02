@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source x26-ra-own-line in the CD-27m message of 10 November 2026). BEHAVIOUR: ruling A, one line series: the peak and lowest point are the drawn ones, one sentence names the two undrawn values with the disclosure, and their table cells carry it. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A line chart titled \"Ruling A one line series with values past the labels\" showing \"Y\" over three categories. The line series rises to a peak at \"B\", then falls, with values between 10 and 20. || The line series rises to a peak at \"B\", then falls, with values between 10 and 20.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md). 12 November 2026 (CD-32s2): the vendored description library moved to public 22610a6 (round 6); the short description now says \"Two further values are written in the code and not drawn.\" after the category count, so short and shortHTML were re-recorded from the run.",
+  "labels": [
+    "Ruling A one line series with values past the labels",
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Ruling A one line series with values past the labels\" showing \"Y\" over three categories. Two further values are written in the code and not drawn. The line series rises to a peak at \"B\", then falls, with values between 10 and 20.",
+  "shortHTML": "A line chart titled &quot;Ruling A one line series with values past the labels&quot; showing &quot;Y&quot; over three categories. Two further values are written in the code and not drawn. The line series rises to a peak at &quot;B&quot;, then falls, with values between 10 and 20.",
+  "expectedSubstrings": [
+    "<li><strong>The line series rises to a peak at \"B\", then falls, with values between 10 and 20.</strong></li>",
+    "<li>The line series also holds two values past the last label: 30 and 5 (written in the code, not drawn in the picture).</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The line series peaks at 30 during the fourth position, well above its average.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1266,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

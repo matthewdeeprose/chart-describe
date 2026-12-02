@@ -1,0 +1,35 @@
+{
+  "note": "Register item 112, enact 1, iteration 3 (class, 23 October 2026): a tag outside the formatting list is read as the text it encloses. Measurement 1 (docs/mermaid-item-112-measure-1-2026-10-23.md): at all four class positions the canvas draws the inner text of kbd, var, del, q, p, div and abbr, while the narration printed the tags. Group P (class label, relation, quoted relation: Mermaid's database step has run before the adapter) takes contentTags true and deleteWholeElements false; group Q (the note: its raw string reaches the adapter) takes both true. Typed: `kbd` on Alpha, `var` and `del` on Beta, `div` on the relation, `q` on the quoted-style relation, `p` and `abbr` in the note. Needles taken verbatim from capture.mjs --out output. Bound by replaceDrawnMarkup's contentTags option: forced false at either option object, the tags print again and the forbidden strings appear.",
+  "labels": [
+    "Press Ctrl to start",
+    "Read x and old here",
+    "Labelled \"go now\"",
+    "Labelled \"quoted step\"",
+    "Note with abbr text"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 3 classes and 2 relationships.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>Press Ctrl to start: no attributes or methods listed.</li>",
+    "<li>Read x and old here: no attributes or methods listed.</li>",
+    "<li>Press Ctrl to start is associated with Read x and old here. Labelled \"go now\".</li>",
+    "<li>Read x and old here is associated with Gamma. Labelled \"quoted step\".</li>",
+    "<li>A note on Press Ctrl to start reads: Note with abbr text.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;kbd&gt;",
+    "&lt;var&gt;",
+    "&lt;del&gt;",
+    "&lt;div&gt;",
+    "&lt;q&gt;",
+    "&lt;p&gt;",
+    "&lt;abbr&gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 879,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

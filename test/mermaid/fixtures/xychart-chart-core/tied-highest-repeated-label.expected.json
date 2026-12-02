@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS X12 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 X12). BEHAVIOUR: a tie for the highest value on a repeated label. The chart seat reported (a labelled expectation, matched by the capture): \"Highest value: 5, at \"X\" (the second position) and \"X\" (the third position).\" SOURCE ADOPTED UNDER RW7: the brief's source was labels \"X\", \"X\", \"Y\" tied for the highest; it missed because the brief's labels cannot make the tie a repeated-label tie at positions two and three; adapted to labels Y, X, X with bar [1, 5, 5] (the design seat's own instruction to adapt the source). Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Tied highest on a repeated label",
+    "Count",
+    "Y"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Tied highest on a repeated label\" showing \"Count\" for three categories. The lowest value, 1 at \"Y\", is 73% below the average.",
+  "shortHTML": "A bar chart titled &quot;Tied highest on a repeated label&quot; showing &quot;Count&quot; for three categories. The lowest value, 1 at &quot;Y&quot;, is 73% below the average.",
+  "expectedSubstrings": [
+    "<li>Highest value: 5, at \"X\" (the second position) and \"X\" (the third position).</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Highest value: 5 (\"X\" (the second position) and \"X\" (the third position)).</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 900,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

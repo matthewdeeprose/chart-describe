@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source p-rg2-2p53 in the message of 9 November 2026). BEHAVIOUR: a total of exactly 2 to the power 53 prints in full, not rounded to 15 significant figures. The chart seat quoted (a labelled expectation, matched by the capture): \"Total: 9007199254740992\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md).",
+  "labels": [
+    "A",
+    "B"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of two categories. A is the largest segment at more than 99.9%, representing over half of the total.",
+  "shortHTML": "A pie chart showing the distribution of two categories. A is the largest segment at more than 99.9%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">9007199254740992</span></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-value\">9007199254740990</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1909,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

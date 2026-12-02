@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 7 (14 November 2026; the chart-describe seat's CD-35c round 7 (sync 9d74b72, public 8ac6c92), source x35-wd-decimal-beside-big-whole-2e16 in the CD-35c message of 13 November 2026). BEHAVIOUR: two series whose averages differ only by a decimal beside 2e16 are no longer called 'the same average': the bar series shows the highest overall values. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A combined chart titled \"t\" showing \"Y\" with one bar series and one line series over two shared categories. The bar series shows the highest overall values. || The bar series shows the highest overall values.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 9d74b72. Bound by serving the pre-round-7 library file (record: docs/mermaid-chart-core-witnesses-round7-2026-11-14.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"t\" showing \"Y\" with one bar series and one line series over two shared categories. The bar series shows the highest overall values.",
+  "shortHTML": "A combined chart titled &quot;t&quot; showing &quot;Y&quot; with one bar series and one line series over two shared categories. The bar series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<li><strong>The bar series shows the highest overall values.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The series have the same average.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 997,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 1
+  }
+}

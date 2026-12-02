@@ -1,0 +1,4 @@
+flowchart TD
+    A[Start] --> B@{ shape: decision, label: "Approved?" }
+    B -->|Yes| C[Publish]
+    B -->|No| D[Reject]

@@ -1,0 +1,27 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD4 (FC4d) and RD3, CD-102t source t53. Two unlabelled exits from the group Review used to read \"From the group \"Review\", proceed to steps three and four.\" (step numbers only, the names lost); they now read as the way-on list that names each step: \"From the group \"Review\": Go to step three, \"Publish\". Go to step four, \"Rework\".\" RD3: the overview clause for one headed group reads \"whose name appears as a heading in the list below\" (it read \"whose names appear as headings in the list below\"). Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Review",
+    "Alpha",
+    "Beta",
+    "Publish",
+    "Rework"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Alpha\" to \"Publish\" or \"Rework\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Alpha\" to \"Publish\" or \"Rework\".",
+  "expectedSubstrings": [
+    "From the group \"Review\": Go to step three, \"Publish\". Go to step four, \"Rework\".",
+    "whose name appears as a heading in the list below"
+  ],
+  "forbiddenSubstrings": [
+    "proceed to steps three and four",
+    "whose names appear as headings in the list below"
+  ],
+  "fingerprint": {
+    "detailedChars": 987,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

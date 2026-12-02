@@ -1,0 +1,26 @@
+{
+  "note": "EDGE FIXTURE for ruling KS10 of 21 September 2026, which settled the hostile sweep's finding F2 and amends KS4. SOURCE WRITTEN THIS SESSION from the sweep's own `ctl-numeric-keys` control, EXPECTED TIERS DERIVED BY HAND and only then compared with the capture. WHAT IT PINS: a priority the author wrote WITHOUT QUOTES used to be SILENTLY DROPPED. The canvas recorded that they had declared one — the mark is drawn, with `stroke: none`, and a card declaring no priority at all draws no line element whatever — and the words said nothing, so a fact in the code was lost. The two cards of the sweep's control differed only in the author's quote marks and one was read out while the other was not. THE GENERATOR COULD NOT CATCH IT AND THAT IS THE SHARP PART: its `requireStringOrNull` exists to refuse a delivery it does not understand, and by the time the field reached that guard it was already `null`, which the guard is required to accept. The guard sat off the path the drop happened on. THE ASYMMETRY IS UPSTREAM, measured on all three metadata keys against `true`, `false`, `0`, `1`, `null` and `''`: Mermaid drops every FALSY value on all three, coerces a truthy non-string to a string itself on `ticket` and `assigned`, and does NOT coerce on `priority` — so `priority` is the only key on which KS10's arm has ever fired, and this fixture is the only place in the corpus that reaches it. Both cards are UNDRAWN, so K5's second sentence fires with the word `more` DROPPED, P being zero — the disjoint arm `kanban/undrawn-only` also pins, reached here by a different route.",
+  "labels": [
+    "Work",
+    "Priority one",
+    "Priority true"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and two cards.",
+  "shortHTML": "A Kanban board with one column and two cards.",
+  "expectedSubstrings": [
+    "<p>Two cards have a priority in the code that the picture does not draw.</p>",
+    "<li>\"Priority one\", priority \"1\" (written in the code, not drawn in the picture).</li>",
+    "<li>\"Priority true\", priority \"true\" (written in the code, not drawn in the picture).</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Priority one\".</li>",
+    "<li>\"Priority true\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 438,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "note": "Item 67, 28 August 2026; RETRO-FITTED WITH A CORE-PATH GATE 30 August 2026. The both-authored case, and the sharpest expression of the conflation item 67 removed: this source carries a real frontmatter title AND an accTitle, and until the fix the module narrated the accTitle — because Mermaid writes an accTitle into the rendered SVG's <title> element, which is what the module read — and DISCARDED the author's actual caption. The short below narrates the caption, 'Accessibility issue lifecycle', and not the accessible name, 'Issue lifecycle, six stages'; the two strings differ on purpose so the baseline can only be satisfied by the right one. It also pins the QUOTED frontmatter form in the same string: the source writes title: \"Accessibility issue lifecycle\" and YAML strips one layer of matching quotes, which the drawing follows (measured 28 August 2026), so a reader that failed to strip would emit titled \"\"Accessibility issue lifecycle\"\" and redden here. `forbiddenSubstrings` searches the RAW DETAILED HTML only and the state module narrates the title in the short tier alone, so a forbidden entry here would be green whatever the module did; the exact-match `short` key is the guard. Body byte-identical to state/acctitle-only and state/frontmatter-title, so all three share one detailed fingerprint (3104 chars, 2 headings, 5 list items) and the trio differs only in how the title is authored. shortHTML is an explicit null, pinning the state module's deliberate absence of an HTML short tier. THE NOTE'S CLOSING PARAGRAPH USED TO READ, and is kept here because the repoint is the point (the pie-escaping precedent): 'NOT gated, and stated so nobody reads the gate as covering it: capture.mjs's core production pair shows the accTitle still winning the production short, which is clause X3's raw-source override working as written and is a separate path from the tier this fixture pins.' THAT IS NO LONGER TRUE. The design seat ruled on 29 August 2026 that run.mjs should read the core tiers it had always captured, and `coreShort` below now GATES the accTitle winning the production short — the positive half this fixture disclaimed for two days. `coreDetailed` is deliberately NOT pinned, and the reason is a rule rather than an omission: this source carries NO accDescr, so the core detailed is simply the generator's detailed, which the fingerprint and the contract clauses already pin, and copying 3KB of generated HTML into this file would create a second place to update on every state-module change. Pin `coreDetailed` where an accDescr makes it AUTHOR text, as the two gantt and git X3 fixtures do; do not pin it where it would be a second copy of generated markup.",
+  "labels": [
+    "Reported",
+    "Triaged",
+    "InProgress",
+    "Closed"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram titled \"Accessibility issue lifecycle\" showing a lifecycle with 4 states, starting from the Reported state and ending at the Closed state.",
+  "shortHTML": null,
+  "coreShort": "Issue lifecycle, six stages",
+  "fingerprint": {
+    "detailedChars": 3104,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "note": "Item 188 round A follow-up, SA3c (22 November 2026; sources e1 to e3 of the follow-up measurement). A diagram with a depth-0 start marker whose ONLY end marker sits inside a composite: Idle goes to Busy, and Busy draws a start-less a to b chain ending in the end marker. Round A's SA3 took end markers at depth 0 only, with no fallback, so this diagram lost its final states: before round A the short read 'ending at the b state' and the detailed text carried 'The process can end from the b state' and a Final States group; on 77d5e56 all of that vanished although the picture still draws the end marker. SA3c gives end markers the same fallback as start markers (SA3b): when no end marker sits at depth 0, the inner ends are the diagram's finals. Round A's other changes to this source (the SA1 trailing-space capture, 5 states becoming 4) are not what is pinned here; the states count is the as-built reading. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Idle", "Busy", "a", "b"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the Idle state and ending at the b state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "The process can end from the <span class=\"diagram-state\">b</span> state."
+  ],
+  "fingerprint": {
+    "detailedChars": 2555,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

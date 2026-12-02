@@ -1,0 +1,25 @@
+{
+  "note": "EDGE FIXTURE — CR9, SECOND ARM: ZERO RELATIONSHIPS WITH ELEMENTS PRESENT. Added 17 September 2026, register item 84 session 5. Reaches a case NO GOLD EXEMPLAR CARRIES — all six carry at least one relationship — so the capture was PROBED and read against CR9 by hand before this file was written. WHAT IT PINS, and the two arms are SEPARATE assertions. C1's `and no relationships` clause fires in the short. And CR9's ruling on the point C1 does not reach: where R is 0 AND N IS NOT, the Relationships HEADING STAYS and the section reads `<p>None.</p>` — the section is NOT dropped, because a diagram with elements and no relationships is a fact about the diagram rather than an absence of one. That is what separates this fixture from `c4/empty`, where the heading DOES go: the two CR9 arms differ precisely on whether the heading survives, and one fixture cannot pin both. `headings: 3` is the canary — a module that dropped the section would read 2 and the `<p>None.</p>` needle would go with it.",
+  "labels": [
+    "Web Front End",
+    "Batch Worker"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 container diagram titled \"Containers With No Links\" with two elements and no relationships.",
+  "shortHTML": "A C4 container diagram titled &quot;Containers With No Links&quot; with two elements and no relationships.",
+  "coreShort": "A C4 container diagram titled \"Containers With No Links\" with two elements and no relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 container diagram titled \"Containers With No Links\" with two elements and no relationships.</p>\n<p>The elements are two containers.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Web Front End\", a container using \"React\": Serves the browser application.</li>\n<li>\"Batch Worker\", a container using \"Python\": Runs overnight reconciliation.</li>\n</ul>\n<h4>Relationships</h4>\n<p>None.</p>",
+  "expectedSubstrings": [
+    "<p>A C4 container diagram titled \"Containers With No Links\" with two elements and no relationships.</p>",
+    "<p>The elements are two containers.</p>",
+    "<li>\"Web Front End\", a container using \"React\": Serves the browser application.</li>",
+    "<li>\"Batch Worker\", a container using \"Python\": Runs overnight reconciliation.</li>",
+    "<p>None.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 395,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "note": "CHART-CORE WITNESS P6 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 P6). BEHAVIOUR: an empty pie says it has no categories. The chart seat reported (a labelled expectation, matched by the capture): \"A pie chart titled \"Nothing\" with no categories.\" The pinned line is the short tier, held exactly by the short and shortHTML keys; the substring is a detailed-tier line from the same capture. Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md). 7 November 2026 (CD-20s): the vendored description library moved to public 373298b (round 3); an empty pie now says \"has no categories.\" in place of \"shows the distribution of categories.\" and the circular-layout sentence, and drops its empty Complete Data Points section, so detailedChars went 815 to 494 and headings 3 to 2.",
+  "labels": [
+    "Nothing"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Nothing\" with no categories.",
+  "shortHTML": "A pie chart titled &quot;Nothing&quot; with no categories.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">0</span></li>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 494,
+    "headings": 2,
+    "listItems": 1,
+    "tables": 0
+  }
+}

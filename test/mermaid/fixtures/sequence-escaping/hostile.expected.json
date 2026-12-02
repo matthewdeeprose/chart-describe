@@ -1,0 +1,30 @@
+{
+  "note": "REPOINTED 3 September 2026, item 70 step 5, at the gold-first rebuild of the sequence module. WHAT IT USED TO PIN: the batch-3 escaping-adoption baseline of 4 August 2026, whose six expectedSubstrings were derived from the pre-adoption capture by the fixed entity transformation and covered the two content sinks (message, note) plus the three block sinks (alt condition, else condition, loop label) and a flow-description transform. WHY EVERY ONE OF THE SIX HAD TO GO - AND IT WAS SIX, NOT FOUR: all six named the OLD MODULE'S DOM, and the rebuilt module emits none of it. Three carried generated ids (branch-2-0-condition, branch-2-1-condition, step-3-context), which are DOM structure rather than escaping and would have re-pinned a numbering scheme the gold does not have; two more named the wrapper classes message-content and note-content, which no longer exist because rule S3 replaced eight headings of nested divs with three headings of plain prose; and the sixth pinned the FABRICATED flow description 'This flow illustrates the tom &amp; jerry process involving Tom &amp; Jerry and Server. It primarily shows requests or commands.' That sentence was also FALSE about this diagram, which carries two replies, and rule S14 deletes it outright. The old short and shortHTML additionally pinned the arrow degradation this arc removed (grounding A4.5): the old module read arrows with a regex over the diagram source and decided 'response' by whether the author typed a space, so four of the ten forms were degraded to two; the rebuilt module reads the LINETYPE integer off Mermaid's own db. THE ESCAPING CLAIM SURVIVES INTACT AND IS WHAT THIS FIXTURE STILL EXISTS FOR. The six replacement needles are RULE-BEARING rather than DOM-bearing: one per author-text sink, each verbatim from a capture.mjs run against the rebuilt module. They cover the title in the detailed opener, the participant name, the message text, the alt condition, the else condition, the loop label and the note text - every position rule S16's decode ruling R10 names, each escaped exactly once at the HTML sink (S13). forbiddenSubstrings still carries the raw '<b>', which is the assertion the whole fixture turns on and which passed unchanged through the rebuild. The labels array carries the RAW labels deliberately: contract clause C7 compares against the detailed output's textContent, in which correctly escaped entities are decoded again. The PLAIN short is verbatim and unescaped by rule S13, so the ampersand in it is bare and the shortHTML is escapeHtml of that same string - the two-tier invariant gold-compare asserts.",
+  "labels": [
+    "Tom & Jerry",
+    "Server",
+    "<b>bold</b>",
+    "Plain reply",
+    "Other reply",
+    "Poll"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram titled \"Tom & Jerry\" with four messages between \"Tom & Jerry\" and \"Server\", including one loop and one alternative.",
+  "shortHTML": "A sequence diagram titled &quot;Tom &amp; Jerry&quot; with four messages between &quot;Tom &amp; Jerry&quot; and &quot;Server&quot;, including one loop and one alternative.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram titled \"Tom &amp; Jerry\" shows four messages between two participants. It includes one loop and one alternative.</p>",
+    "<li>\"Tom &amp; Jerry\".</li>",
+    "<li>\"Tom &amp; Jerry\" sends \"&lt;b&gt;bold&lt;/b&gt;\" to \"Server\".</li>",
+    "Branch \"&lt;b&gt;bold&lt;/b&gt;\" begins, the first of two alternatives.",
+    "Otherwise, branch \"Tom &amp; Jerry\" begins.",
+    "Loop \"Tom &amp; Jerry\" begins.",
+    "Note over \"Tom &amp; Jerry\" and \"Server\": \"&lt;b&gt;bold&lt;/b&gt;\"."
+  ],
+  "forbiddenSubstrings": ["<b>"],
+  "fingerprint": {
+    "detailedChars": 780,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

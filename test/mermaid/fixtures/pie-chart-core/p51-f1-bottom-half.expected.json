@@ -1,0 +1,27 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 11 (16 November 2026; the chart-describe seat's round 11 (sync 85fc83d, public 183cdea), source p51-f1-bottom-half in the chart seat's round 11 combined pre-run message (15 November 2026, with its cover note of 16 November), section \"THE SENTENCES THAT MOVE, WHOLE\", tagged there \"F1\"). BEHAVIOUR: moved by F1 (\"the share from the exact whole sum\", section 3). On the library at 85fc83d^ the detailed tier read \"The bottom three segments collectively represent 23.2% of the total.\" and now reads \"The bottom three segments collectively represent 23.1% of the total.\". The source data line and the chart seat's before and \"becomes\" lines were taken from the message's bytes (the whole .mmd from the chart seat's CD-52m reach builder, proved against the message), and each \"becomes\" line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at 85fc83d^, checked not to be a prefix of any part of the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round11-2026-11-16.md).",
+  "labels": [
+    "Share test",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of six categories. A is the largest segment at 28.0%, representing over a quarter of the total.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of six categories. A is the largest segment at 28.0%, representing over a quarter of the total.",
+  "expectedSubstrings": [
+    "<p>The bottom <span class=\"diagram-count\">three</span> segments collectively represent <span class=\"diagram-percentage\">23.1%</span> of the total.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<p>The bottom <span class=\"diagram-count\">three</span> segments collectively represent <span class=\"diagram-percentage\">23.2%</span> of the total.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 3109,
+    "headings": 4,
+    "listItems": 16,
+    "tables": 0
+  }
+}

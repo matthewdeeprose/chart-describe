@@ -1,0 +1,27 @@
+{
+  "note": "Register item 112, enact 2 (state, 23 October 2026): a label is cut at a lone < before a letter, keeping the text before it, as the canvas draws `a` for `a<b`. Both state positions are group Q, so the raw `Check first<b now`, `Then second<c later` and the transition label `Note third<d trailing words` reach the adapter and the cut is the adapter's: contentTags forced false reddens every line here. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Check first",
+    "Then second",
+    "Note third",
+    "Plain end"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the Check first state and ending at the Plain end state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<span class=\"diagram-state\">Check first</span> state, proceeds to the <span class=\"diagram-state\">Then second</span> state, labelled \"<span class=\"diagram-label\">Note third</span>\""
+  ],
+  "forbiddenSubstrings": [
+    "first&lt;b",
+    "second&lt;c",
+    "third&lt;d",
+    "trailing"
+  ],
+  "fingerprint": {
+    "detailedChars": 2671,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "note": "Item 9 rider, 8 August 2026: this fixture exists because the ER decode call was adopted and then pinned by NOTHING — disabling it reddened the whole corpus not at all, which is exactly the state the escaping era's disable-and-remeasure discipline exists to prevent. It closes that gap. ER's measured verdict is C-FULL: its labels are drawn inside an HTML label subtree (foreignObject > div > span > p, 3 measured), so the browser resolves the author's own character references on the canvas and the description must resolve them too. Both author routes to a quote are exercised: the entity name uses Mermaid's own #quot; escape, which reaches the adapter as private delimiter bytes, and the relationship label uses a raw HTML character reference, which reaches it untouched. Verdict table in docs/mermaid-quot-adoption-2026-08-08.md section 1; mechanism and the quoted Mermaid source in docs/mermaid-quot-placeholder-capture-2026-08-08.md section 3. THIS FIXTURE ALSO PINS THE LOOKUP-CONSISTENCY DESIGN, which is the subtlest part of the ER adoption: entities[0].name is delivered RAW, still carrying the delimiter bytes, because it is the Map key that relationships[0].from resolves against, while entities[0].displayName carries the decoded characters. The module narrates displayName and joins on name, so both stay correct; if a future editor 'tidied' the adapter by decoding name as well, the join would still work but the two fields would disagree, and if they decoded name INSTEAD of displayName this fixture's expectedSubstrings would redden. No bare double quote appears anywhere: ER silently truncates a name at one, delivering only the text before it, which is register item 18 and is data loss no decode can repair — a fixture using one would pin the truncation as correct. No numeric character reference either: an author-typed &#nn; stays banned corpus-wide because Mermaid's own drawing is wrong for it, and #quot; covers the class. The forbiddenSubstrings pin the failure in BOTH directions and each was demonstrated to redden by a counted bite: the delimiter prefix catches an under-decode of the entity name leaking Mermaid internals into the description, and '&amp;quot;' catches the un-decoded relationship label, whose raw entity Common.escapeHtml would double-escape so a reader hears the characters 'a &quot; b' where the canvas shows a real quote. The labels array carries the DECODED character forms, following flowchart-quotes: the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again, and #quot; is Mermaid's escape syntax for a quote exactly as &quot; is HTML's. It lists entity display names only, matching er-escaping, which omits the relationship label. shortHTML is asserted null: the ER module registers no generateShortHTML, so null asserts the tier's ABSENCE rather than the value of that field.",
+  "labels": [
+    "say \"stop\" now",
+    "ORDERS"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 2 entities and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "say &quot;stop&quot; now",
+    "a &quot; b"
+  ],
+  "forbiddenSubstrings": ["\uFB02\u00B0", "&amp;quot;"],
+  "fingerprint": {
+    "detailedChars": 628,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

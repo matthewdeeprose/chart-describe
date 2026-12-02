@@ -1,0 +1,31 @@
+{
+  "note": "Register item 112, enact 2 (mindmap, 23 October 2026): script, style and iframe carry nothing into the words. The node text is group Q, so the raw `Note<style>p{}</style> text<script>alert(2)</script> end` reaches the adapter, where `p{}` and `alert(2)` would be read before this change and now read `Note text end` by deleteWholeElements. The main branch (`Start<script>alert(1)</script> here`) and the iframe leaf are bound the same way. Needles taken verbatim from capture.mjs --out output. Bound by deleteWholeElements: forced false, the forbidden strings appear. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2351 to 2350. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Start here",
+    "Middle step",
+    "Note text end",
+    "Plain control"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Whole elements\" containing 5 concepts organised into 3 levels. The main branches are: Start here, Plain control.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Whole elements</span>\" containing <span class=\"diagram-node-count\">5</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Start here</span>, <span class=\"diagram-branch-name\">Plain control</span></span>.",
+  "expectedSubstrings": [
+    "<span class=\"mindmap-topic\">Start here</span> (contains 2 sub-topics)",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Middle step</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Note text end</span>"
+  ],
+  "forbiddenSubstrings": [
+    "alert(1)",
+    "alert(2)",
+    "p{}",
+    "&lt;script",
+    "&lt;style",
+    "&lt;iframe"
+  ],
+  "fingerprint": {
+    "detailedChars": 2350,
+    "headings": 4,
+    "listItems": 10,
+    "tables": 0
+  }
+}

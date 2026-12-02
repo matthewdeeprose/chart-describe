@@ -1,0 +1,9 @@
+---
+config:
+  kanban:
+    ticketBaseUrl: 'https://example.org/b"q/?a=1&t=#TICKET#'
+---
+kanban
+  col[Work]
+    a[Plain ticket]@{ ticket: ABC-1 }
+    b[Escapable ticket]@{ ticket: 'A&amp;B-1' }

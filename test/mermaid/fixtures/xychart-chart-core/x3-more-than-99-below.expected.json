@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-more-than-99-below in the CD-26m message of 10 November 2026). BEHAVIOUR: a lowest value 99.87% below the average reads 'more than 99% below', not '100% below'. The chart seat quoted (a labelled expectation, matched by the capture): \"The lowest value, 1 at \"L1\", is more than 99% below the average.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Near whole below",
+    "L1",
+    "L4"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Near whole below\" showing \"Y\" for four categories. The lowest value, 1 at \"L1\", is more than 99% below the average.",
+  "shortHTML": "A bar chart titled &quot;Near whole below&quot; showing &quot;Y&quot; for four categories. The lowest value, 1 at &quot;L1&quot;, is more than 99% below the average.",
+  "expectedSubstrings": [
+    "<li><strong>The lowest value, 1 at \"L1\", is more than 99% below the average.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The lowest value, 1 at \"L1\", is 100% below the average.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 833,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

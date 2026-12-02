@@ -1,0 +1,31 @@
+{
+  "note": "Register item 82, held empties slice, 6 October 2026. Ruling (Matthew, 2 October 2026): a label that draws nothing is read as unlabelled, in each type's own words; the seat's state form (6 October 2026, by delegation): an alias whose name draws nothing is not a name, so the state is named by its id in every sentence, and the state list carries one disclosure sentence, `State \"s1\" has an empty name.` Two aliases draw an empty state on 11.17.2: a break-only `state \"<br>\" as s1` (the initial state, so the short, the overview's opening, the Initial State sentence, the either-or branch and the main flow name it) and a tag-only `state \"<b></b>\" as s2` (the state the overview proceeds to, the target of a transition and the source of the cycle back to the initial state). The canvas draws an empty state for both, not the id; the disclosure sentence says what the picture shows. The short carries the id and no tag, so contract clause C2 is green. A labelled alias, `Zq review`, is the control. Every site that names a state was shown by capture to write the id, across this fixture, state-empty/spaces and four throwaway probes (docs/mermaid-item-82-held-empties-2026-10-06.md). Authored as predictions from the step 0 draft; needles then taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Zq review"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the s1 state and ending at the Zq review state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 3378,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "This diagram shows a process that begins in the <span class=\"diagram-state\">s1</span> state, proceeds to the <span class=\"diagram-state\">s2</span> state",
+    "or to the <span class=\"diagram-state\">s1</span> state, labelled",
+    "<strong>Main flow:</strong> <span class=\"diagram-state\">s1</span> → <span class=\"diagram-state\">s2</span> →",
+    "The <span class=\"diagram-state\">s2</span> state can return to the initial state",
+    "The process starts in the <strong><span class=\"diagram-state\">s1</span></strong> state.",
+    "<dt><span class=\"diagram-state\">s1</span></dt>\n        <dd>\n          <p>State \"s1\" has an empty name.</p>",
+    "<dt><span class=\"diagram-state\">s2</span></dt>\n        <dd>\n          <p>State \"s2\" has an empty name.</p>",
+    "Transitions to the <strong><span class=\"diagram-state\">s2</span></strong> state, labelled",
+    "<dt><span class=\"diagram-state\">Zq review</span></dt>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;br&gt;",
+    "&lt;b&gt;&lt;/b&gt;",
+    "<span class=\"diagram-state\"></span>"
+  ]
+}

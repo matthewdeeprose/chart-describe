@@ -1,0 +1,16 @@
+classDiagram
+    namespace Storage {
+        class Shelf
+        class Box
+    }
+    class Catalogue {
+        +findBook(String title) Book
+    }
+    <<interface>> Catalogue
+    class Rack~Item~ {
+        +List~int~ positions
+        +capacity() int
+    }
+    Shelf <|-- Box
+    note "Shelving follows aisle order"
+    note for Box "Boxes are stackable"

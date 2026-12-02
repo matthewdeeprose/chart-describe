@@ -1,0 +1,39 @@
+{
+  "note": "ITEM 135 FIX 1. F2 control. A QUOTED null is the string null, which the canvas draws as a title, so it stays a title: the short reads titled \"null\". Keeps the null rule from swallowing real titles.",
+  "labels": [
+    "Routine"
+  ],
+  "detectedType": "cynefin",
+  "short": "A Cynefin diagram titled \"null\" with one item.",
+  "shortHTML": "A Cynefin diagram titled &quot;null&quot; with one item.",
+  "expectedSubstrings": [
+    "<p>This Cynefin diagram is titled \"null\".</p>",
+    "<li>It has one item.</li>",
+    "<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>",
+    "<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>",
+    "<h5>Complex, top left</h5>",
+    "<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". No items.</p>",
+    "<h5>Complicated, top right</h5>",
+    "<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". No items.</p>",
+    "<h5>Chaotic, bottom left</h5>",
+    "<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". No items.</p>",
+    "<h5>Clear, bottom right</h5>",
+    "<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". One item:</p>",
+    "<li>\"Routine\"</li>",
+    "<h5>Confusion, centre</h5>",
+    "<p>Labelled \"Disorder\". No items.</p>",
+    "<dt>Items</dt><dd>one</dd>",
+    "<dt>Arrows</dt><dd>none</dd>",
+    "<dt>Most items</dt><dd>Clear, with one item</dd>",
+    "<dt>Empty domains</dt><dd>Complex, Complicated, Chaotic and Confusion</dd>",
+    "<h4>Overview</h4>\n<p>This Cynefin diagram is titled \"null\".</p>\n<ul>\n<li>It has one item.</li>\n<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>\n<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>\n</ul>",
+    "<h4>Domains</h4>\n<h5>Complex, top left</h5>\n<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". No items.</p>\n<h5>Complicated, top right</h5>\n<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". No items.</p>\n<h5>Chaotic, bottom left</h5>\n<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". No items.</p>\n<h5>Clear, bottom right</h5>\n<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". One item:</p>\n<ul>\n<li>\"Routine\"</li>\n</ul>\n<h5>Confusion, centre</h5>\n<p>Labelled \"Disorder\". No items.</p>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>one</dd>\n<dt>Arrows</dt><dd>none</dd>\n<dt>Most items</dt><dd>Clear, with one item</dd>\n<dt>Empty domains</dt><dd>Complex, Complicated, Chaotic and Confusion</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1473,
+    "headings": 8,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "note": "ITEM 135 FIXTURES 1. EXTRACTED from docs/mermaid-cynefin-gold-targets-2026-10-30.md (VERSION 1, FROZEN) by scratch/cynefin-fixtures-1/build-fixtures.mjs, which types no pin from prose: Gold EDGE 3: an arrow into a domain the author never wrote. Complicated reads No items and the arrow is read normally, in the Overview and in the Arrows list.",
+  "labels": [
+    "Pilot",
+    "Learn"
+  ],
+  "detectedType": "cynefin",
+  "short": "A Cynefin diagram with one item and one arrow.",
+  "shortHTML": "A Cynefin diagram with one item and one arrow.",
+  "expectedSubstrings": [
+    "<li>This Cynefin diagram has one item and one arrow.</li>",
+    "<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>",
+    "<li>The arrow runs from Complex to Complicated.</li>",
+    "<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>",
+    "<h5>Complex, top left</h5>",
+    "<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". One item:</p>",
+    "<li>\"Pilot\"</li>",
+    "<h5>Complicated, top right</h5>",
+    "<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". No items.</p>",
+    "<h5>Chaotic, bottom left</h5>",
+    "<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". No items.</p>",
+    "<h5>Clear, bottom right</h5>",
+    "<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". No items.</p>",
+    "<h5>Confusion, centre</h5>",
+    "<p>Labelled \"Disorder\". No items.</p>",
+    "<li>From Complex to Complicated, labelled \"Learn\".</li>",
+    "<dt>Items</dt><dd>one</dd>",
+    "<dt>Arrows</dt><dd>one</dd>",
+    "<dt>Most items</dt><dd>Complex, with one item</dd>",
+    "<dt>Empty domains</dt><dd>Complicated, Chaotic, Clear and Confusion</dd>",
+    "<h4>Overview</h4>\n<ul>\n<li>This Cynefin diagram has one item and one arrow.</li>\n<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>\n<li>The arrow runs from Complex to Complicated.</li>\n<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>\n</ul>",
+    "<h4>Domains</h4>\n<h5>Complex, top left</h5>\n<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". One item:</p>\n<ul>\n<li>\"Pilot\"</li>\n</ul>\n<h5>Complicated, top right</h5>\n<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". No items.</p>\n<h5>Chaotic, bottom left</h5>\n<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". No items.</p>\n<h5>Clear, bottom right</h5>\n<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". No items.</p>\n<h5>Confusion, centre</h5>\n<p>Labelled \"Disorder\". No items.</p>",
+    "<h4>Arrows</h4>\n<ol>\n<li>From Complex to Complicated, labelled \"Learn\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>one</dd>\n<dt>Arrows</dt><dd>one</dd>\n<dt>Most items</dt><dd>Complex, with one item</dd>\n<dt>Empty domains</dt><dd>Complicated, Chaotic, Clear and Confusion</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1592,
+    "headings": 9,
+    "listItems": 6,
+    "tables": 0
+  }
+}

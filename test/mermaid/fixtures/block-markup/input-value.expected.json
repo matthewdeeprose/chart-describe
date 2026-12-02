@@ -1,0 +1,25 @@
+{
+  "note": "Register item 112, enact 1, iteration 4 (block, 23 October 2026), R2c: an input tag reads as its value attribute's text, and as nothing when it has none. Measurement 1 section 5: Mermaid keeps the input and the canvas draws a text box at both block positions, so the words read the value it carries (the drawn control is item 107's). `<input value=Ann>` on block a, `<input>` with no value on b, `<input value=Bob>` on the edge. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Name Ann here",
+    "Blank field",
+    "labelled \"Via Bob relay\""
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with two blocks in one row across two columns, and one arrow.",
+  "shortHTML": "A block diagram with two blocks in one row across two columns, and one arrow.",
+  "expectedSubstrings": [
+    "<li>\"Name Ann here\", with one arrow.</li>",
+    "<li>\"Blank field\", with one arrow.</li>",
+    "<li>\"Name Ann here\" points to \"Blank field\", to its right, labelled \"Via Bob relay\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;input"
+  ],
+  "fingerprint": {
+    "detailedChars": 369,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

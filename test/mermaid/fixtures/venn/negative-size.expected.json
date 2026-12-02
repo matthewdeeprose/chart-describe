@@ -1,0 +1,30 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold EDGE 5 (VR10). A negative size: the Overview says every circle, intersection and item is written and not drawn, and the sizes are narrated as declared.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "In A",
+    "In both"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with two circles, one intersection and two items.",
+  "shortHTML": "A Venn diagram with two circles, one intersection and two items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with two circles, one intersection and two items. The two circles are labelled \"Alpha\" and \"Beta\". Every circle, intersection and item is written in the code and not drawn in the picture.</p>",
+    "<li>\"Alpha\", size -5. This circle contains one item, as follows.",
+    "<li>\"Beta\", size 10. This circle contains no items.</li>",
+    "<li>\"Alpha\" and \"Beta\". This intersection includes one item, as follows.",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>two</dd>",
+    "<dt>Largest circle</dt><dd>\"Beta\", size 10</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Alpha\", size -5. This circle contains one item, as follows.\n<ol>\n<li>\"In A\".</li>\n</ol>\n</li>\n<li>\"Beta\", size 10. This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Alpha\" and \"Beta\". This intersection includes one item, as follows.\n<ol>\n<li>\"In both\".</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 722,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

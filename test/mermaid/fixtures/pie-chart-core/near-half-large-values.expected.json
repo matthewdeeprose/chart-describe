@@ -1,0 +1,21 @@
+{
+  "note": "CHART-CORE WITNESS P3 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 P3). BEHAVIOUR: exactness: a share that prints as 50.0% reads 'about half', not 'exactly half'. The chart seat reported (a labelled expectation, matched by the capture): \"representing about half of the total\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Near half, large values"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Near half, large values\" showing the distribution of two categories. A is the largest segment at 50.0%, representing about half of the total.",
+  "shortHTML": "A pie chart titled &quot;Near half, large values&quot; showing the distribution of two categories. A is the largest segment at 50.0%, representing about half of the total.",
+  "expectedSubstrings": [
+    "representing <span class=\"diagram-proportion\">about half</span> of the total."
+  ],
+  "forbiddenSubstrings": [
+    "representing <span class=\"diagram-proportion\">exactly half</span> of the total"
+  ],
+  "fingerprint": {
+    "detailedChars": 1930,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "ITEM 121 SESSION 7. The pins are taken verbatim from capture.mjs by scratch/venn-fix-7/build-fixtures-7.mjs, which types none, after each output was read against its rule. VR23 (sweep 6 F7, gold EDGE 15). A frontmatter width of wide: Mermaid accepts it, writes viewBox='0 0 wide 450' and the canvas is blank. The Overview carries the sentence the negative-size case carries, after the labelled sentence, and EVERY OTHER LINE is as it is: no per-item disclosure and no not-drawn count. Those are FORBIDDEN, so a bite that spreads the disclosure reddens this fixture.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Shared"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with two circles, one intersection and one item.",
+  "shortHTML": "A Venn diagram with two circles, one intersection and one item.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with two circles, one intersection and one item. The two circles are labelled \"Alpha\" and \"Beta\". Every circle, intersection and item is written in the code and not drawn in the picture.</p>",
+    "<li>\"Alpha\". This circle contains no items.</li>",
+    "<li>\"Beta\". This circle contains no items.</li>",
+    "<li>\"Alpha\" and \"Beta\". This intersection includes one item, as follows.",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>one</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Alpha\". This circle contains no items.</li>\n<li>\"Beta\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Alpha\" and \"Beta\". This intersection includes one item, as follows.\n<ol>\n<li>\"Shared\".</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "(written in the code, not drawn in the picture)",
+    "One item is written",
+    "Two items are written"
+  ],
+  "fingerprint": {
+    "detailedChars": 682,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

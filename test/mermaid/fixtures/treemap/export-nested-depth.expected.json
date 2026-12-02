@@ -1,0 +1,30 @@
+{
+  "note": "ITEMS 115/120 ENACT 1. A copy of treemap/e3-three-levels (three list levels). Its labels cross a level boundary: a child on its own line indented two spaces, a grandchild four. Pins ruling X7 (24 October 2026): the harness text reader shows a cell boundary and a list level. run.mjs reaches only its own text reader and the detailed HTML, not the export buttons, so the export paths themselves are bound by render-guard rows E1 to E4.",
+  "labels": [
+    "four items in one group.\n  \"Laboratories\"",
+    "three items.\n    \"Chemistry\"",
+    "of \"Laboratories\").\n  \"Lecture halls\"",
+    "one item.\n  \"Offices\""
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap titled \"Campus energy use\" with seven items in four groups, totalling 1300.",
+  "shortHTML": "A treemap titled &quot;Campus energy use&quot; with seven items in four groups, totalling 1300.",
+  "expectedSubstrings": [
+    "<p>A treemap titled \"Campus energy use\" with seven items in four groups, totalling 1300. Groups nest to two levels.</p>",
+    "<li>\"Laboratories\", total 500 (38 per cent of the whole), three items.",
+    "<li>\"Lecture halls\", 150 (23 per cent of \"Teaching\").</li>",
+    "<dt>Total</dt><dd>1300</dd>",
+    "<dt>Largest item</dt><dd>\"Halls A to C\" in \"Residences\", 23 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"Offices\" in \"Administration\", 7 per cent of the whole</dd>",
+    "<h4>Contents</h4>\n<ol>\n<li>\"Teaching\", total 650 (50 per cent of the whole), four items in one group.\n<ol>\n<li>\"Laboratories\", total 500 (38 per cent of the whole), three items.\n<ol>\n<li>\"Chemistry\", 220 (44 per cent of \"Laboratories\").</li>\n<li>\"Physics\", 180 (36 per cent of \"Laboratories\").</li>\n<li>\"Biology\", 100 (20 per cent of \"Laboratories\").</li>\n</ol>\n</li>\n<li>\"Lecture halls\", 150 (23 per cent of \"Teaching\").</li>\n</ol>\n</li>\n<li>\"Residences\", total 560 (43 per cent of the whole), two items.\n<ol>\n<li>\"Halls A to C\", 300 (54 per cent of \"Residences\").</li>\n<li>\"Halls D to F\", 260 (46 per cent of \"Residences\").</li>\n</ol>\n</li>\n<li>\"Administration\", total 90 (7 per cent of the whole), one item.\n<ol>\n<li>\"Offices\", 90 (100 per cent of \"Administration\").</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 1214,
+    "headings": 3,
+    "listItems": 11,
+    "tables": 0
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "Register item 82, entity slice, enactment 3 (6 October 2026). Ruling (Matthew, 6 October 2026): the words read the characters the picture prints, decoded once and escaped once. Bare characters at a git graph's branch, commit id, tag and title, as the PICTURE prints them. Canvas read on 11.17.2 for this file, svg <text> nodes verbatim: `Rock & Roll`, `Fish & Chips`, `x &equals; y`, `p & q &equals; r`, `Tom &amp; Jerry = \"a\" &lt; b`. So a bare & prints as & in a branch, id or tag, and a bare = prints as the entity text &equals; there; the TITLE is different, because Mermaid's title sanitiser runs when the title carries a bare <, and then prints & as &amp; and < as &lt; while = and a quote stay. The words read all of that as printed. THE PICTURE PRINTS AN ENTITY CODE FOR A CHARACTER THE AUTHOR TYPED PLAINLY at `x &equals; y` and in the title (a bare = , & and <), and the carve-out would read the author's character there. It is not applied on this surface, because git's delivery collapses an author's plain < with a typed &lt; into the same four bytes (measured for < and >; for = it was not measured whether a typed &equals; collides), so a reader cannot tell the two apart; the picture's text is read instead, as the measurement ruled. Both are recorded as an UPSTREAM WATCH in the enactment 3 record: if Mermaid's git canvas ever prints these as the characters, this file's `&equals;` and title needles redden by design. The commit message `Salt & pepper = c` is not drawn (measured undrawn). The forbiddenSubstrings pin the old partial escape on the title, which let &amp; and &lt; through as markup: `titled \"Tom &amp; Jerry =` is the bytes it produced.",
+  "labels": [
+    "Tom &amp; Jerry = \"a\" &lt; b",
+    "Fish & Chips",
+    "Salt & pepper &equals; c",
+    "Rock & Roll",
+    "x &equals; y",
+    "p & q &equals; r",
+    "main"
+  ],
+  "detectedType": "gitGraph",
+  "short": "A git graph titled \"Tom &amp; Jerry = \"a\" &lt; b\" with 3 commits on 2 branches.",
+  "shortHTML": "A git graph titled \"Tom &amp;amp; Jerry = \"a\" &amp;lt; b\" with 3 commits on 2 branches.",
+  "expectedSubstrings": [
+    "titled \"Tom &amp;amp; Jerry = \"a\" &amp;lt; b\"",
+    "The branches are main and Rock &amp; Roll.",
+    "<li>Commit \"Fish &amp; Chips\" on main.</li>",
+    "<li>Commit \"Salt &amp; pepper &amp;equals; c\" on main.</li>",
+    "<li>Commit \"x &amp;equals; y\" on Rock &amp; Roll. Tagged \"p &amp; q &amp;equals; r\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<b>",
+    "titled \"Tom &amp; Jerry =",
+    "&amp;amp;amp;",
+    "Rock &amp;amp;"
+  ],
+  "fingerprint": {
+    "detailedChars": 512,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

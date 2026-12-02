@@ -1,0 +1,31 @@
+{
+  "note": "THE R19 WITNESS FOR THE ROOT GRID, AND THE ONE THAT NEEDS NO OVER-WIDE CELL. Added 15 September 2026, register item 80 session 7, under ruling R19 (docs/mermaid-block-gold-targets-2026-09-05.md VERSION 4) on the measurement in docs/mermaid-item-80-rows-2026-09-15.md, where this source is S1 and is called the deciding case. WHY IT EXISTS AT ALL: before it the corpus was SILENT on the question R19 settles. All 19 block fixtures land every cell in the same place under all three candidate accounts — measured, a flip set of ZERO — because every wrap in the corpus lands exactly on a row boundary, which is the one case the three agree about. So `run.mjs` exit 0 was never evidence that `layoutGrid` was right, and the defect survived not because a gate missed it but because it was outside every gate's reach. WHAT IT PINS, and the three accounts give three different texts here, which is what makes it the deciding case. At `columns 3` with `a:2 b:2 c`: R19 puts \"B\" on ROW ONE at COLUMN THREE, overflowing into a fourth column the grid does not have and which the canvas widens to draw (the fitted unit is 27.17px and the drawn content 100.68px, which is 4 x 27.17 - 8), and puts \"C\" on ROW TWO at COLUMN ONE, because the columns an overflowing cell spilled into are not charged to whatever follows it. NO CELL HERE IS WIDER THAN THE WHOLE GRID, so R16 cannot fire and this source refutes the frozen wrap clause on its own account — which is the finding that widened F2 from an over-wide-cell question into a placement question. The frozen clause says \"B\" starts row two and \"C\" follows it at column three; the sweep's cells-spill account agrees with R19 about \"B\" and puts \"C\" at column two. THE TWO ARROWS ARE WHAT PIN THE COLUMNS. The row list narrates rows and cell order and says nothing about a column, so a column-only difference is invisible in it; B8's spatial relations read the columns directly, and the two edges separate all three accounts: R19 gives `, to its right` and `, directly below`, the frozen clause gives `, directly below` and `, in the row below, to the right`, and cells-spill gives `, to its right` and `, in the row below, to the right`. BITE, run 15 September 2026: temporarily restoring the frozen wrap clause in `layoutGrid` reddens this fixture and `block-rows/empty-rows` and nothing else in the 218-fixture corpus. It does NOT redden `block-rows/group-spill`, whose group the frozen clause happens to lay out the same way — and that disjointness is the point of having three fixtures rather than one. `coreShort` and `coreDetailed` are hand-authored, equal to the generator's own tiers: block has no author-override route at all (B10), so the core path can only return the generator's text, and the pair pins that the core REACHES the module rather than the honest-unsupported fallback.",
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with three blocks in two rows across three columns, and two arrows.",
+  "shortHTML": "A block diagram with three blocks in two rows across three columns, and two arrows.",
+  "coreShort": "A block diagram with three blocks in two rows across three columns, and two arrows.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows three blocks in two rows across three columns, connected by two arrows.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"A\", spanning two columns, with two arrows.</li>\n<li>\"B\", spanning two columns, with one arrow.</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"C\", with one arrow.</li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"A\" points to \"B\", to its right.</li>\n<li>\"A\" points to \"C\", directly below.</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This block diagram shows three blocks in two rows across three columns, connected by two arrows.</p>",
+    "<li>Row one:<ul>\n<li>\"A\", spanning two columns, with two arrows.</li>\n<li>\"B\", spanning two columns, with one arrow.</li>\n</ul></li>",
+    "<li>Row two:<ul>\n<li>\"C\", with one arrow.</li>\n</ul></li>",
+    "<li>\"A\" points to \"B\", to its right.</li>",
+    "<li>\"A\" points to \"C\", directly below.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"A\" points to \"B\", directly below.</li>",
+    "<li>\"A\" points to \"C\", in the row below, to the right.</li>",
+    "in three rows across three columns"
+  ],
+  "fingerprint": {
+    "detailedChars": 452,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 0
+  }
+}

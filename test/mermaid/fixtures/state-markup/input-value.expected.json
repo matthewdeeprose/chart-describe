@@ -1,0 +1,25 @@
+{
+  "note": "Register item 112, enact 2 (state, 23 October 2026), R2c: an input tag reads as its value attribute's text, and as nothing when it has none. The canvas draws a text box holding the value (the drawn control is item 107's), so the words read the value it carries. `<input value=Ann>` in an alias, `<input>` with no value in another, `<input value=Cy>` and a bare `<input>` in a third, `<input value=Bob>` in the transition label. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Name Ann here",
+    "Blank field",
+    "Note Cy text end",
+    "Via Bob relay"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the Name Ann here state and ending at the Note Cy text end state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<span class=\"diagram-state\">Name Ann here</span> state, proceeds to the <span class=\"diagram-state\">Blank field</span> state, labelled \"<span class=\"diagram-label\">Via Bob relay</span>\"",
+    "<span class=\"diagram-state\">Note Cy text end</span>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;input"
+  ],
+  "fingerprint": {
+    "detailedChars": 2727,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

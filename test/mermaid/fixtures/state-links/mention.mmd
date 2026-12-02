@@ -1,0 +1,14 @@
+stateDiagram-v2
+    state "Plain start" as s1
+    state "<a href='https://example.org/b'>Linked state</a>" as s2
+    state "Third" as s3
+    state "Fourth" as s4
+    state "Plain end" as s5
+    [*] --> s1
+    s1 --> s2
+    s2 --> s3
+    s3 --> s2
+    s2 --> s4
+    s4 --> s2 : back
+    s4 --> s5
+    s5 --> [*]

@@ -1,0 +1,17 @@
+{
+  "note": "State two-faults follow-up FU3, 7 November 2026. A body line `direction: LR` (with a colon; `direction LR` without one is the real direction statement) is read by Mermaid as a description line, so it holds a state named direction (db and getData: direction, root_start, s2, s3) and draws 4 nodes against 3 for the source without the line, with the text LR in one of them. The words now count 3 states and list direction, agreeing with the picture. Measured on 11.17.2 at securityLevel strict (fu-after.json, with the control c_base). Needles verbatim from capture.mjs output; the short was authored at creation.",
+  "labels": ["direction", "s2", "s3"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the s2 state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1929,
+    "headings": 2,
+    "listItems": 1,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<dt><span class=\"diagram-state\">direction</span></dt>"
+  ],
+  "forbiddenSubstrings": []
+}

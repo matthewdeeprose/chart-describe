@@ -1,0 +1,29 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), EDGE11, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. A directive and a frontmatter both set bitsPerRow (8 against 16): the directive wins, so the words state the width in force, 8, and never both.",
+  "labels": [
+    "a",
+    "b"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram with two fields over 24 bits in three rows of 8 bits.",
+  "shortHTML": "A packet diagram with two fields over 24 bits in three rows of 8 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram with two fields over 24 bits in three rows of 8 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"a\"</td><td>bits 0 to 15</td><td>16 bits</td><td>rows one to two</td></tr>",
+    "<li>Row three, bits 16 to 23: \"b\".</li>",
+    "<li>Row one, bits 0 to 7: \"a\" (continues).</li>",
+    "<li>Row two, bits 8 to 15: \"a\" (continued).</li>",
+    "<dt>Length</dt><dd>24 bits (3 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>\"b\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 802,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

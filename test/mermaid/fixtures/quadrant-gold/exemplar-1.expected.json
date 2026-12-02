@@ -1,0 +1,31 @@
+{
+  "note": "GOLD EXEMPLAR 1 of 6 — minimal: untitled, no quadrant labels, two points. Source and short VERBATIM from the FROZEN targets document (docs/mermaid-quadrant-gold-targets-2026-09-01.md); the short was compared with the document programmatically, not by eye. WHAT IT PINS: rule Q1's untitled opening, which drops the title clause entirely — the module this replaces emitted an empty quoted title or the generic \"Quadrant Chart\", and both are gone; rule Q5's \"The quadrants are not labelled.\" for a chart with no labels; rule Q7 form 3 (\"No quadrant holds more than one point.\"); and rule R7, that the Quadrants list carries all four positions including the two empty ones. THE THREE forbiddenSubstrings ARE THE LEGACY VOCABULARY, one per defect the rebuild removed, and each was proved to bite by making the module emit it: \"Unlabelled\" (rule Q5 forbids the word anywhere), \"Quadrant Chart\" (the fabricated fallback title), \"very low\" (the old module's polarity qualifier prepended to an author's axis label, which rule Q12 forbids). This is the ONLY fixture carrying forbidden needles of that family; the others would duplicate them without adding coverage. The short tiers are guarded by the `short` and `shortHTML` keys, never by a substring — a substring assertion searches the detailed tier only. REPOINTED 1 September 2026 (session 3a): the module's HTML short tier is now the plain tier escaped exactly once — `escapeText(text)` over a single composed string — rather than a second composition escaped field by field, so the two short tiers cannot disagree about what the chart says. The furniture quotation marks this module puts around author text are escaped with it, which is harmless (the figcaption sink is `innerHTML`, which decodes `&quot;` back) and is what gantt and xychart already do. gold-compare.mjs asserts the invariant `shortHTML === escapeHtml(short)` as its third column.",
+  "labels": [
+    "Low cost",
+    "High cost",
+    "Low benefit",
+    "High benefit",
+    "Quick win",
+    "Long haul"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart with two points, plotting \"Low cost\" to \"High cost\" against \"Low benefit\" to \"High benefit\".",
+  "shortHTML": "A quadrant chart with two points, plotting &quot;Low cost&quot; to &quot;High cost&quot; against &quot;Low benefit&quot; to &quot;High benefit&quot;.",
+  "expectedSubstrings": [
+    "<p><strong>No quadrant holds more than one point.</strong></p>",
+    "<caption>Data table for this quadrant chart</caption>",
+    "The quadrants are not labelled.",
+    "<li>The top right quadrant holds no points.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1157,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  },
+  "forbiddenSubstrings": [
+    "Unlabelled",
+    "Quadrant Chart",
+    "very low"
+  ]
+}

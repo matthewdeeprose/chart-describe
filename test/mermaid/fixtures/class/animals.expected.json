@@ -1,0 +1,23 @@
+{
+  "note": "The members case (stage 2): attributes and methods on two classes, a return type, and an abstract method — the classifier field is the only place the abstract marker appears (stage 0 C5). shortHTML is asserted null: the class module registers no generateShortHTML at all.",
+  "labels": [
+    "Animal",
+    "Duck",
+    "Fish",
+    "int age",
+    "String gender",
+    "isMammal",
+    "String beakColour",
+    "swim",
+    "quack"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 3 classes and 2 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 840,
+    "headings": 3,
+    "listItems": 11,
+    "tables": 0
+  }
+}

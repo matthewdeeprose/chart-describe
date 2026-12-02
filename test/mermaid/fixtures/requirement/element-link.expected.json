@@ -1,0 +1,25 @@
+{
+  "note": "ITEM 110, SESSION 7b (F0): an element NAME the canvas draws as a link (sweep p04o). The head of the element's own item writes the anchor through renderSegmentsHtml (RQ10), the relationship lines read the name as plain text (L2, the first narration only), and a plain element beside it carries no anchor. The forbidden needle is the anchorless head, the exact string the module wrote before the adapter delivered nameSegments on elements; it is reddened by the module bite (boxHead's element branch put back to escapeText) and by the adapter bite (the nameSegments line removed).",
+  "labels": [
+    "elname",
+    "plain_el"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with one requirement, two elements and two relationships.",
+  "shortHTML": "A requirement diagram with one requirement, two elements and two relationships.",
+  "expectedSubstrings": [
+    "<h4>Elements</h4>",
+    "<li>\"<a href=\"https://example.org/elname\">elname</a>\", type \"t\".",
+    "<li>\"elname\" satisfies \"r\".</li>",
+    "<li>\"plain_el\", type \"t\"."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"elname\", type \"t\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 656,
+    "headings": 4,
+    "listItems": 7,
+    "tables": 0
+  }
+}

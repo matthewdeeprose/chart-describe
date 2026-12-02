@@ -1,0 +1,18 @@
+requirementDiagram
+  requirement "Check first<b now" {
+    id: 1
+    text: "Text third<d trailing words"
+    risk: low
+    verifymethod: test
+  }
+  requirement plain_req {
+    id: 2
+    text: "plain statement"
+    risk: low
+    verifymethod: test
+  }
+  element e1 {
+    type: service
+    docref: "Doc second<c later"
+  }
+  e1 - satisfies -> plain_req

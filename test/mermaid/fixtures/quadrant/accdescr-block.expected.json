@@ -1,0 +1,25 @@
+{
+  "note": "THE accDescr BLOCK FORM ON A QUADRANT CHART, 1 September 2026 — the second half of this type's X3 coverage. WHAT IT PINS, and why it is not a duplicate of quadrant/acctitle-accdescr: register item 47 records that the `accDescr { ... }` brace form HANGS Mermaid 11.6.0's xychart parser, and parseXychart carries a hang guard that refuses such a source before it is ever queued. THAT BLAST RADIUS DOES NOT REACH THIS TYPE — the grounding measured the block form parsing cleanly on a quadrant chart in about a second, the surface session re-confirmed it as grammar case G25, and parseQuadrant deliberately carries NO hang guard. This fixture is what makes that measured absence a gated property rather than a note in a document: if a future release moves quadrant into item 47's blast radius, or if anyone adds a guard by analogy with xychart, this fixture reddens. `coreDetailed` pins the author's block text, which is where the override lands. IT IS PINNED VERBATIM INCLUDING THE SOURCE'S OWN INDENTATION on the continuation line: the override's multi-line branch is `/accDescr\\s*\\{([^}]*)\\}/s` and it does not strip leading whitespace, so the author's eight spaces reach the reader. That is an observation about mermaid-accessibility-utils.js, not about this module, and it is recorded rather than worked around — see the Contradictions section of docs/mermaid-item-69-quadrant-fixtures-2026-09-01.md. `coreShort` is pinned too, and deliberately equals the GENERATOR's short: the block form supplies no accTitle, so this asserts the core falls through rather than inventing one. The chart is gold exemplar 1's, byte-identical, so `short`, `shortHTML` and the detailed fragment are exemplar-1's — rule Q13 again. The short tiers are guarded by `short` and `shortHTML`, never by a substring. REPOINTED 1 September 2026 (session 3a): the module's HTML short tier is now the plain tier escaped exactly once — `escapeText(text)` over a single composed string — rather than a second composition escaped field by field, so the two short tiers cannot disagree about what the chart says. The furniture quotation marks this module puts around author text are escaped with it, which is harmless (the figcaption sink is `innerHTML`, which decodes `&quot;` back) and is what gantt and xychart already do. gold-compare.mjs asserts the invariant `shortHTML === escapeHtml(short)` as its third column.",
+  "labels": [
+    "Low cost",
+    "High cost",
+    "Low benefit",
+    "High benefit",
+    "Quick win",
+    "Long haul"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart with two points, plotting \"Low cost\" to \"High cost\" against \"Low benefit\" to \"High benefit\".",
+  "shortHTML": "A quadrant chart with two points, plotting &quot;Low cost&quot; to &quot;High cost&quot; against &quot;Low benefit&quot; to &quot;High benefit&quot;.",
+  "coreShort": "A quadrant chart with two points, plotting \"Low cost\" to \"High cost\" against \"Low benefit\" to \"High benefit\".",
+  "coreDetailed": "Quick win sits low on cost and high on benefit.\n        Long haul sits high on cost and low on benefit.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This quadrant chart plots two points on two axes. The x-axis runs from \"Low cost\" on the left to \"High cost\" on the right, and the y-axis runs from \"Low benefit\" at the bottom to \"High benefit\" at the top. The quadrants are not labelled.</p>\n<h4>Quadrants</h4>\n<ul>\n<li>The top left quadrant holds one point: \"Quick win\".</li>\n<li>The top right quadrant holds no points.</li>\n<li>The bottom left quadrant holds no points.</li>\n<li>The bottom right quadrant holds one point: \"Long haul\".</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>No quadrant holds more than one point.</strong></p>\n<p>Two quadrants hold no points: the top right quadrant and the bottom left quadrant.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for this quadrant chart</caption>\n<thead>\n<tr><th scope=\"col\">Point</th><th scope=\"col\">X (Low cost to High cost)</th><th scope=\"col\">Y (Low benefit to High benefit)</th><th scope=\"col\">Quadrant</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Quick win</th><td>0.2</td><td>0.8</td><td>Top left</td></tr>\n<tr><th scope=\"row\">Long haul</th><td>0.8</td><td>0.3</td><td>Bottom right</td></tr>\n</tbody>\n</table>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1157,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

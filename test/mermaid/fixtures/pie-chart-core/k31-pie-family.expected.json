@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source k31-pie-family in the CD-31m message of 11 November 2026). BEHAVIOUR: the repeat key: a family of three people joined by zero-width joiners and three people side by side are TWO names, so neither is numbered. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A pie chart showing the distribution of three categories. \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 is the largest segment at 50.0%, representing exactly half of the total. || This pie chart shows the distribution of categories.The chart shows three categories:\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\ud83d\udc68\ud83d\udc69\ud83d\udc67Other\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67",
+    "\ud83d\udc68\ud83d\udc69\ud83d\udc67",
+    "Other"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67</span> is the largest segment at <span class=\"diagram-percentage\">50.0%</span>, representing <span class=\"diagram-proportion\">exactly half</span> of the total.</strong></li>",
+    "<li class=\"diagram-insight diagram-insight-largest\">Largest segment: <span class=\"diagram-segment\">\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67</span> (<span class=\"diagram-value\">30</span>, <span class=\"diagram-percentage\">50.0%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 (segment 1)</span> is the largest segment at <span class=\"diagram-percentage\">50.0%</span>, representing <span class=\"diagram-proportion\">exactly half</span> of the total.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2083,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-minus-zero in the CD-26m message of 10 November 2026). BEHAVIOUR: a mean of exactly zero (0.7 + 0.2 - 0.9, carried as float) prints '0', never '-0'. The chart seat quoted (a labelled expectation, matched by the capture): \"Average value: 0.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Minus zero",
+    "A",
+    "C"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Minus zero\" showing \"Y\" for three categories. Values range from -0.9 to 0.7 with an average of 0.",
+  "shortHTML": "A bar chart titled &quot;Minus zero&quot; showing &quot;Y&quot; for three categories. Values range from -0.9 to 0.7 with an average of 0.",
+  "expectedSubstrings": [
+    "<li>Average value: 0.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Average value: -0.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 741,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

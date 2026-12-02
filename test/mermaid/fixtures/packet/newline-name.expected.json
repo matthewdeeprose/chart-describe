@@ -1,0 +1,26 @@
+{
+  "note": "ITEM 114 FIX 6B, R7. A line break inside a field name (`\"Source\\nport\"`, which the lexer turns into a real newline) and inside a title (a `|` block scalar, `Line one` / `line two`). The canvas draws each on ONE line, the white-space run collapsed to a single space (measured 16 October 2026: the label and title boxes are as wide and as tall as `Source port` and `Line one line two`), so the words read one space where the newline is and the Rows list keeps its one-line-per-row layout. Sweep 6, observation 1. Bound by collapsePacketLineBreaks, at the field name and at the title.",
+  "labels": [
+    "Source port",
+    "Destination"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Line one line two\" with two fields over 32 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;Line one line two&quot; with two fields over 32 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Line one line two\" with two fields over 32 bits in one row of 32 bits. Bit numbers are shown.</p>",
+    "<tr><td>\"Source port\"</td><td>bits 0 to 15</td><td>16 bits</td><td>row one</td></tr>",
+    "<li>Row one, bits 0 to 31: \"Source port\", \"Destination\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Source\nport\"",
+    "Line one\nline two",
+    "\"Line one line two\n"
+  ],
+  "fingerprint": {
+    "detailedChars": 820,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source r30-r1-mean-a in the CD-31m message of 11 November 2026). BEHAVIOUR: the average is the exact decimal mean, 72603.3773, not 72603.3772. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"\"S\", averaging 72603.3773. Highest on \"D\", lowest on \"A\", \"B\" and \"C\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "S"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with four axes and one series.",
+  "shortHTML": "A radar chart with four axes and one series.",
+  "expectedSubstrings": [
+    "<li>\"S\", averaging 72603.3773. Highest on \"D\", lowest on \"A\", \"B\" and \"C\"."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"S\", averaging 72603.3772. Highest on \"D\", lowest on \"A\", \"B\" and \"C\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 877,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

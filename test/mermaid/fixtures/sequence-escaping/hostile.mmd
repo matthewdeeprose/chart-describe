@@ -1,0 +1,14 @@
+sequenceDiagram
+    title Tom & Jerry
+    participant U as Tom & Jerry
+    participant S as Server
+    U->>S: <b>bold</b>
+    alt <b>bold</b>
+        S-->>U: Plain reply
+    else Tom & Jerry
+        S-->>U: Other reply
+    end
+    loop Tom & Jerry
+        U->>S: Poll
+    end
+    Note over U,S: <b>bold</b>

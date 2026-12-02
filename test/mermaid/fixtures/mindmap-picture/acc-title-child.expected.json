@@ -1,0 +1,21 @@
+{
+  "note": "Item 189 build 2b (mindmap), 27 November 2026; finding R-M1 source A (CD-100c), byte for byte. Mermaid's mindmap lexer has no accTitle rule, so the line is ordinary node text and the picture draws it as a box: 4 boxes (Root, 'accTitle: Author title', A, B). Build 2 (973197c, MM1) dropped it and read 3 concepts and branches 'A, B'; MM1 is amended and the line is a node again. MM6 (picture check) reading: 4 boxes, root 'Root', first-level children 'accTitle: Author title', 'A', 'B'. The needles for the drawn count and the branch are the short's 'containing 4 concepts' and 'accTitle: Author title' (pinned by the exact short and shortHTML) and the raw-HTML needles below. In production the core's override reads an accTitle: line from the raw source and uses it as the short ('Author title'); that is item 81's family and is recorded, not changed. Needles and both shorts taken verbatim from capture.mjs output.",
+  "labels": ["Root", "accTitle: Author title", "A", "B"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Root\" containing 4 concepts organised into 2 levels. The main branches are: accTitle: Author title, A, B.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Root</span>\" containing <span class=\"diagram-node-count\">4</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">accTitle: Author title</span>, <span class=\"diagram-branch-name\">A</span>, <span class=\"diagram-branch-name\">B</span></span>.",
+  "fingerprint": {
+    "detailedChars": 2158,
+    "headings": 4,
+    "listItems": 10,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "and contains 4 total concepts organised into 2 levels.</p>",
+    "<span class=\"mindmap-topic\">accTitle: Author title</span>"
+  ],
+  "forbiddenSubstrings": [
+    "contains 3 total concepts",
+    "<ul class=\"mindmap-main-topics\"><li><span class=\"mindmap-topic\">A</span></li><li><span class=\"mindmap-topic\">B</span></li></ul>"
+  ]
+}

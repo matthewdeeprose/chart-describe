@@ -1,0 +1,11 @@
+C4Container
+    title Internet Banking Containers
+    Person(customer, "Retail Customer", "Holds a current account.")
+    Container(spa, "Single Page Application", "JavaScript and Angular", "Provides all the banking functionality in the browser.")
+    Container(api, "API Application", "Java and Spring MVC")
+    ContainerDb(database, "Database", "Oracle Database Schema", "Stores user registration information and hashed credentials.")
+    ContainerQueue(queue, "Event Bus", "Apache Kafka", "Carries domain events between containers.")
+    Rel(customer, spa, "Uses", "HTTPS")
+    Rel(spa, api, "", "JSON over HTTPS")
+    Rel(api, database, "Reads from and writes to", "JDBC")
+    Rel(api, queue, "Publishes to", "Kafka protocol")

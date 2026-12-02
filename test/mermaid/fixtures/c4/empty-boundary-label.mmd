@@ -1,0 +1,15 @@
+C4Deployment
+    title Empty boundary labels
+    Enterprise_Boundary(qb, "<br>") {
+        Container(web, "Web", "JS")
+    }
+    System_Boundary(qs, "   ") {
+        Container(api, "Api", "Go")
+    }
+    Deployment_Node(qn, "<br>", "Linux") {
+        Container(db, "Store", "SQL")
+    }
+    Deployment_Node(qm, "   ", "Windows") {
+        Container(cache, "Cache", "Redis")
+    }
+    Rel(web, api, "Calls")

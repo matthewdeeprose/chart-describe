@@ -1,0 +1,27 @@
+{
+  "note": "GOLD EXEMPLAR 1 of 6 — submissions by weekday. Source, short and detailed extracted VERBATIM from docs/mermaid-xychart-gold-targets-2026-08-23.md, the frozen design of record; the module was measured byte-identical to all three before this file was written, and no baseline here was recorded from output. The corpus's witness for rule XC12's DAY detection (the noun 'days'/'Day' is earned, not authored), for the above-average takeaway branch (872 / 561.4 = 1.553, past the 1.5 threshold) and for the full XC5 statistics tier on a five-point bar series. The `Standard deviation: 178.` needle pins the rounding the design seat flagged as borderline: 177.6396 takes no decimals under XC10 because the magnitude is past 100. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Assignment submissions by weekday, semester one\" shows \"Submissions received\" for five days. The chart has It now says: This bar chart titled \"Assignment submissions by weekday, semester one\" shows \"Submissions received\" for five days, from \"Monday\" to \"Friday\". The chart has",
+  "labels": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Submissions received"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Assignment submissions by weekday, semester one\" showing \"Submissions received\" for five days. The highest value, 872 at \"Friday\", is 55% above the average.",
+  "shortHTML": "A bar chart titled &quot;Assignment submissions by weekday, semester one&quot; showing &quot;Submissions received&quot; for five days. The highest value, 872 at &quot;Friday&quot;, is 55% above the average.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Assignment submissions by weekday, semester one\" shows \"Submissions received\" for five days, from \"Monday\" to \"Friday\". The chart has one data series.</p>\n<p>Days are plotted on the x-axis, and the y-axis, \"Submissions received\", runs from 0 to 900.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The highest value, 872 at \"Friday\", is 55% above the average.</strong></li>\n<li>Highest value: 872 (\"Friday\").</li>\n<li>Lowest value: 388 (\"Tuesday\").</li>\n<li>Average value: 561.</li>\n<li>Standard deviation: 178.</li>\n<li>Median value: 501.</li>\n<li>Distribution is positively skewed (right-tailed).</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Assignment submissions by weekday, semester one</caption>\n<thead><tr><th scope=\"col\">Day</th><th scope=\"col\">Submissions received</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Monday</th><td>412</td></tr>\n<tr><th scope=\"row\">Tuesday</th><td>388</td></tr>\n<tr><th scope=\"row\">Wednesday</th><td>501</td></tr>\n<tr><th scope=\"row\">Thursday</th><td>634</td></tr>\n<tr><th scope=\"row\">Friday</th><td>872</td></tr>\n</tbody>\n</table>",
+    "<li><strong>The highest value, 872 at \"Friday\", is 55% above the average.</strong></li>",
+    "<li>Standard deviation: 178.</li>",
+    "<caption>Data table for: Assignment submissions by weekday, semester one</caption>",
+    "<tr><th scope=\"row\">Friday</th><td>872</td></tr>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1136,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

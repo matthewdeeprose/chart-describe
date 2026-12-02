@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source k31-pie-flags in the CD-31m message of 11 November 2026). BEHAVIOUR: the repeat key: the flags of England and Scotland (a flag followed by tag characters) are TWO names, so neither is numbered. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A pie chart showing the distribution of three categories. \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f is the largest segment at 50.0%, representing exactly half of the total. || This pie chart shows the distribution of categories.The chart shows three categories:\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7fOther\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
+    "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f",
+    "Other"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f</span> is the largest segment at <span class=\"diagram-percentage\">50.0%</span>, representing <span class=\"diagram-proportion\">exactly half</span> of the total.</strong></li>",
+    "<li class=\"diagram-insight diagram-insight-largest\">Largest segment: <span class=\"diagram-segment\">\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f</span> (<span class=\"diagram-value\">30</span>, <span class=\"diagram-percentage\">50.0%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f (segment 1)</span> is the largest segment at <span class=\"diagram-percentage\">50.0%</span>, representing <span class=\"diagram-proportion\">exactly half</span> of the total.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2123,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

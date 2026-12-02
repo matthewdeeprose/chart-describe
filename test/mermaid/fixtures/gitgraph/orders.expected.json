@@ -1,0 +1,13 @@
+{
+  "note": "The display-order and empty-branch case (stage 2): branch order: options re-sort the narrated branch list to main, alpha, beta (git stage 0 G4 — getBranchesAsObjArray honours order:, declaration order does not), and beta — created, auto-checked-out, abandoned without commits — earns the 'One branch, beta, has no commits of its own.' sentence (G7). Matched byte for byte against the authored acceptance target.",
+  "labels": ["main", "alpha", "beta", "C0", "C1", "A1"],
+  "detectedType": "gitGraph",
+  "short": "A git graph with 3 commits on 3 branches.",
+  "shortHTML": "A git graph with 3 commits on 3 branches.",
+  "fingerprint": {
+    "detailedChars": 403,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

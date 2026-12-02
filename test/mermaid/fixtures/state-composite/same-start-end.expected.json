@@ -1,0 +1,16 @@
+{
+  "note": "Item 188 round A2, SA9 (27 November 2026; finding SS-4 of the CD-100a second review). A composite entered by a start marker and left by an end marker has the same state as its only start and its only end, and the short read 'starting from the Active state and ending at the Active state', which sounds like a loop. When the only start and the only end are the same state the ending clause is dropped: 'starting from the Active state.' With several starts or ends the clause is unchanged (state/first-edge-to-end and the other pinned fixtures do not move). The forbidden needle is the old ending clause verbatim from the capture at HEAD 37af70b; it is not a prefix of the correct text, which stops after 'Active state'. shortHTML is null, pinning the state module's deliberate absence of that tier. Round A3, SA12 (28 November 2026; finding S3-3 of the CD-102c third review): this fixture said 'starting from the Active state.' and forbade 'and ending at the Active state'. SA12 amends SA9, so the short now reads 'starting from and ending at the Active state.' The forbidden needle would now match words the short is meant to carry (and it only ever read the detailed HTML, where those words never appear), so it is removed; the exact short is the guard.",
+  "labels": ["Active", "Idle", "Busy"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from and ending at the Active state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<p><strong>Composite state</strong> containing nested states.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2270,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "note": "A GROUP CARRYING A SPAN, AND AN EDGE CROSSING TWO GRIDS, in one diagram. Added 14 September 2026, register item 80 session 6 (fix), pinning hostile sweep P07a and P08a. Both were UNREACHED EDGE GAPS in the gold and both were measured correct. THE SPAN HALF pins B7's qualifier order — SPAN, THEN ARROWS, THEN the group clause — which R6 fixed once at B8 and which no exemplar carries, so `\"grp\", spanning two columns, a group containing:` is the first thing in the corpus that can tell that order from its reverse. The canvas agrees: the sweep measured a spanning group drawn 129.5px wide against a 60.7px single-column sibling, which is two columns plus the gap. THE CROSS-GRID HALF pins the ONE case R6 rules narrates NO RELATION: `a --> c` reaches a MEMBER of the group, so the two endpoints are numbered in DIFFERENT GRIDS and a row or column difference between them would be arithmetic on incommensurable numbers; the sentence is B8's bare form, and the forbidden `\"Beside\" points to \"Also\",` is the needle, because a trailing comma is the only thing separating the bare sentence from every relation form. THE GROUP HAS TWO MEMBERS AND THE EDGE TARGETS THE SECOND, AND THAT IS THE WHOLE REASON THE FIXTURE IS SHAPED THIS WAY. The first version of this file had ONE member, `a --> b`, and its cross-grid half WAS UNBINDABLE: `Beside` sits at root 1,1 and a lone member sits at 1,1 inside the group, so deleting the different-grids guard outright produced NO relation anyway — same row, same column, the relation function's own no-op branch — and the forbidden string stayed green through a bite that removed the very guard it names. Measured 14 September 2026, and it is the reason the bite proof is run per fixture rather than assumed: a needle can be correct, be about the right rule, and still be held by nothing. With the target at 1,2 inside the group the guard-removed module emits `, to its right` and the needle reddens. THREE MORE THINGS FALL OUT AND ARE PINNED BY NEEDLE: both endpoints still take the arrow qualifier even though the relation drops out, which is the specific thing that could plausibly have gone with it; the GROUP takes NO count, because R6 counts edges touching the group's OWN id and this edge touches a member; and `\"Inside\"`, which no edge touches, takes none either, so the absent-when-zero clause and the present-when-one clause are both live in the same list.",
+  "labels": [
+    "Beside",
+    "Inside",
+    "Also"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with four blocks in one row across three columns, and one arrow.",
+  "shortHTML": "A block diagram with four blocks in one row across three columns, and one arrow.",
+  "coreShort": "A block diagram with four blocks in one row across three columns, and one arrow.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows four blocks in one row across three columns, connected by one arrow.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Beside\", with one arrow.</li>\n<li>\"grp\", spanning two columns, a group containing:<ol>\n<li>Row one:<ul>\n<li>\"Inside\".</li>\n<li>\"Also\", with one arrow.</li>\n</ul></li>\n</ol></li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"Beside\" points to \"Also\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>\"grp\", spanning two columns, a group containing:<ol>",
+    "<li>\"Beside\", with one arrow.</li>",
+    "<li>\"Inside\".</li>",
+    "<li>\"Also\", with one arrow.</li>",
+    "<li>\"Beside\" points to \"Also\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Beside\" points to \"Also\",",
+    "\"grp\", a group containing:, spanning",
+    "\"grp\", with one arrow"
+  ],
+  "fingerprint": {
+    "detailedChars": 419,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "Item 189 build 1 (21 November 2026), TL2, finding T1 of docs/mermaid-item-189-measure-1-2026-11-17.md. Source taken byte for byte from the measurement (T1a). Mermaid splits a period line at every colon FOLLOWED BY WHITESPACE (its timeline lexer: an event is `:\\s` then text up to the next such colon), so `2020 : One : Two : Three` is ONE period with THREE events. The reader used to split at the first colon only and read `One : Two : Three` as one event, counting 1. The source has one period, so TL6 also applies: no `spanning from 2020 to 2020`, and the single-period wording in the detailed tier. Needles verbatim from capture.mjs output. The forbidden strings are the old false text; none is a prefix of the correct output.",
+  "labels": ["One", "Two", "Three"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram with 3 events.",
+  "shortHTML": "A timeline diagram with <span class=\"timeline-events\">3</span> events.",
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">One</li><li class=\"timeline-event\">Two</li><li class=\"timeline-event\">Three</li>",
+    "with <span class=\"timeline-events\">3</span> total events.",
+    "<p>The timeline presents a single period, 2020.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "One : Two : Three",
+    "<span class=\"timeline-events\">1</span> total event",
+    "from 2020 to 2020",
+    "progresses chronologically"
+  ],
+  "fingerprint": {
+    "detailedChars": 1073,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

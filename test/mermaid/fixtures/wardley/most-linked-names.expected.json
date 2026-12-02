@@ -1,0 +1,51 @@
+{
+  "note": "ITEM 130 SESSION 5. New. O10's NAMES arm at its boundary: a ring of five components, every one with two drawn links, so Most linked lists all five names. Disjoint from most-linked-count.",
+  "labels": [
+    "Five tied",
+    "Alpha",
+    "Echo"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map titled \"Five tied\" with five components and five links.",
+  "shortHTML": "A Wardley map titled &quot;Five tied&quot; with five components and five links.",
+  "expectedSubstrings": [
+    "<p>This Wardley map is titled \"Five tied\".</p>",
+    "<li>It has five components and five links.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Genesis\", from 0 up to 25.</li>",
+    "<li>\"Custom Built\", from 25 up to 50.</li>",
+    "<li>\"Product\", from 50 up to 75.</li>",
+    "<li>\"Commodity\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<tr><td>\"Alpha\"</td><td>component</td><td>Genesis</td><td>10</td><td>85</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Bravo\"</td><td>component</td><td>Genesis</td><td>22</td><td>75</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Charlie\"</td><td>component</td><td>Custom Built</td><td>34</td><td>65</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Delta\"</td><td>component</td><td>Custom Built</td><td>46</td><td>55</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Echo\"</td><td>component</td><td>Product</td><td>58</td><td>45</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<li>\"Alpha\" is joined to \"Bravo\".</li>",
+    "<li>\"Bravo\" is joined to \"Charlie\".</li>",
+    "<li>\"Charlie\" is joined to \"Delta\".</li>",
+    "<li>\"Delta\" is joined to \"Echo\".</li>",
+    "<li>\"Echo\" is joined to \"Alpha\".</li>",
+    "<dt>Anchors</dt><dd>none</dd>",
+    "<dt>Components</dt><dd>five</dd>",
+    "<dt>Links</dt><dd>five</dd>",
+    "<dt>Pipelines</dt><dd>none</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>\"Alpha\", \"Bravo\", \"Charlie\", \"Delta\" and \"Echo\", with two links each</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Alpha\"</td><td>component</td><td>Genesis</td><td>10</td><td>85</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Bravo\"</td><td>component</td><td>Genesis</td><td>22</td><td>75</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Charlie\"</td><td>component</td><td>Custom Built</td><td>34</td><td>65</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Delta\"</td><td>component</td><td>Custom Built</td><td>46</td><td>55</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Echo\"</td><td>component</td><td>Product</td><td>58</td><td>45</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Links</h4>\n<ol>\n<li>\"Alpha\" is joined to \"Bravo\".</li>\n<li>\"Bravo\" is joined to \"Charlie\".</li>\n<li>\"Charlie\" is joined to \"Delta\".</li>\n<li>\"Delta\" is joined to \"Echo\".</li>\n<li>\"Echo\" is joined to \"Alpha\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>none</dd>\n<dt>Components</dt><dd>five</dd>\n<dt>Links</dt><dd>five</dd>\n<dt>Pipelines</dt><dd>none</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>\"Alpha\", \"Bravo\", \"Charlie\", \"Delta\" and \"Echo\", with two links each</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "five, with"
+  ],
+  "fingerprint": {
+    "detailedChars": 2101,
+    "headings": 4,
+    "listItems": 13,
+    "tables": 1
+  }
+}

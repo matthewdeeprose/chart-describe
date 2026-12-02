@@ -1,0 +1,28 @@
+{
+  "note": "GOLD EXEMPLAR 5 of 6 (register item 93) - author text: Mermaid quote placeholders in the title, an axis label and a series label; a decimal value; a tie for highest. SOURCE AND EVERY EXPECTED TIER TAKEN from the FROZEN gold document at VERSION 2, the amendment that restated this target's DETAILED with RAW generator quotes round escaped author text (RD11), and written by hand before the gate ran. WHAT IT PINS THAT NO OTHER RADAR FIXTURE DOES: RD2's decodePlaceholders, RD11's escaping of an author quote in the title, an axis label, a series label and the caption, with the furniture quotes left raw; RD1's SHORT HTML differing from SHORT; RD7's tie ('and' between tied axes); RD12's 72.5 verbatim. The needles are asserted against the RAW detailed HTML, so the expected half carries &quot; and the forbidden half is the unescaped series label an identity escaper would emit. The labels array carries DECODED strings, as the completeness clause reads decoded text.",
+  "labels": [
+    "Skills \"audit\" 2026",
+    "Writing",
+    "\"Soft\" skills",
+    "Numeracy",
+    "Team \"A\""
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart titled \"Skills \"audit\" 2026\" with three axes and one series.",
+  "shortHTML": "A radar chart titled &quot;Skills &quot;audit&quot; 2026&quot; with three axes and one series.",
+  "expectedSubstrings": [
+    "<p>This radar chart titled \"Skills &quot;audit&quot; 2026\" plots one series across three axes.</p>",
+    "<li>\"Team &quot;A&quot;\", averaging 84. Highest on \"&quot;Soft&quot; skills\" and \"Numeracy\", lowest on \"Writing\".",
+    "<li>\"Writing\": 72.5</li>",
+    "<caption>Data table for: Skills &quot;audit&quot; 2026</caption>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Team \"A\"\""
+  ],
+  "fingerprint": {
+    "detailedChars": 968,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

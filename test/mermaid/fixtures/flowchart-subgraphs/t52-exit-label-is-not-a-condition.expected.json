@@ -1,0 +1,25 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD3: the overview clause for one headed group reads \"whose name appears as a heading in the list below\" (it read \"whose names appear as headings in the list below\"). CD-102t source t52 (labels go on and then out of the group Review). The F6 wording in this source (a label that starts with a conditional word, read as If if ...) is a known open item (register item 202) and is NOT asserted here; only the round D sentences are. Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Review",
+    "Alpha",
+    "Beta",
+    "Publish",
+    "Rework"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Alpha\" to \"Publish\" or \"Rework\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Alpha\" to \"Publish\" or \"Rework\".",
+  "expectedSubstrings": [
+    "whose name appears as a heading in the list below"
+  ],
+  "forbiddenSubstrings": [
+    "whose names appear as headings in the list below"
+  ],
+  "fingerprint": {
+    "detailedChars": 1006,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

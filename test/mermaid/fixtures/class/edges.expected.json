@@ -1,0 +1,13 @@
+{
+  "note": "The awkward-edges case (stage 2): a self-relation, a two-headed association, a lollipop, a duplicate pair narrated separately, and an isolated empty class. Reader is deliberately absent from the class list — the lollipop consumes it (stage 0 C3) — so the count of 5 is honest, and the labels array still demands the name appear, which it only can via the getData() name recovery. shortHTML is asserted null: the class module registers no generateShortHTML at all.",
+  "labels": ["Node", "Cache", "Store", "Parser", "Empty", "Reader"],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 5 classes and 5 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 904,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

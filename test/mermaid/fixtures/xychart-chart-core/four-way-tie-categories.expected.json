@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS X13 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 X13). BEHAVIOUR: a four-way tie for the highest value on a labelled axis. The chart seat reported (a labelled expectation, matched by the capture): \"four of the categories\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Four-way tie",
+    "Region",
+    "North",
+    "Centre"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Four-way tie\" showing \"Count\" for five categories. The lowest value, 2 at \"Centre\", is 74% below the average.",
+  "shortHTML": "A bar chart titled &quot;Four-way tie&quot; showing &quot;Count&quot; for five categories. The lowest value, 2 at &quot;Centre&quot;, is 74% below the average.",
+  "expectedSubstrings": [
+    "<li>Highest value: 9 (four of the categories).</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Highest value: 9 (four points).</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1022,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

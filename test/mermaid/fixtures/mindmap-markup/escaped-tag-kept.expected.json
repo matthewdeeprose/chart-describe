@@ -1,0 +1,29 @@
+{
+  "note": "Register item 112, enact 2 (mindmap, 23 October 2026): the negative arm. A tag the author ESCAPED (`&lt;kbd&gt;`, and `#lt;div#gt;` as Mermaid's entity form) is characters, not a tag, and is kept as written: the rule runs on the raw string before the decode, where a typed tag and an escaped one are different bytes. Pins only that contentTags and deleteWholeElements did not touch the escaped forms; the entity reading itself is item 82 point 2's. Needles taken verbatim from capture.mjs --out output. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2571 to 2570. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Plain branch",
+    "Keep <kbd>x</kbd> as typed",
+    "Keep <div>y</div> too",
+    "Pass <script>w</script> on",
+    "Plain control"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Escaped kept\" containing 6 concepts organised into 3 levels. The main branches are: Plain branch, Plain control.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Escaped kept</span>\" containing <span class=\"diagram-node-count\">6</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Plain branch</span>, <span class=\"diagram-branch-name\">Plain control</span></span>.",
+  "expectedSubstrings": [
+    "<span class=\"mindmap-node-text mindmap-level-3\">Keep &lt;kbd&gt;x&lt;/kbd&gt; as typed</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Keep &lt;div&gt;y&lt;/div&gt; too</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Pass &lt;script&gt;w&lt;/script&gt; on</span>"
+  ],
+  "forbiddenSubstrings": [
+    "Keep x as typed",
+    "Keep y too",
+    "Pass w on"
+  ],
+  "fingerprint": {
+    "detailedChars": 2570,
+    "headings": 4,
+    "listItems": 11,
+    "tables": 0
+  }
+}

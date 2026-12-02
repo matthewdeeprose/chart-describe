@@ -1,0 +1,28 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enactment 4 on the sequence surface: a label that draws nothing (only a break, or only spaces) is read as unlabelled, in the type's own words. Two principles, two disjoint needle sets. P2 (a label that names a shape): participant qa is declared `as <br>` and participant qc is declared `as` followed by three spaces (the source line carries trailing spaces, so keep them if the file is edited); the canvas draws a blank actor box for both and never the id, and each must read as `unlabelled participant \"ID\"` in the short tier, the participants list, a message and a note, capitalised where it opens a sentence. Before enactment 4 each read as a pair of empty quotation marks. P3 (a note): a note that draws nothing must read `Note over \"Beta\" is empty.` in the note sentence's own words, never `: \"\"`. The note on qa, which combines both principles, is in the source but in neither needle set, so that the two sets stay disjoint. The decision is made in the sequence module on the delivered name and text: a participant declared without an `as` text is delivered with its id as the name, so an empty one can only be a name that draws nothing. The adapter is unchanged. Authored as predictions from the step 1 draft; needles were then taken from capture.mjs --out output.",
+  "labels": [
+    "Beta"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between unlabelled participant \"qa\", \"Beta\" and unlabelled participant \"qc\".",
+  "shortHTML": "A sequence diagram with two messages between unlabelled participant &quot;qa&quot;, &quot;Beta&quot; and unlabelled participant &quot;qc&quot;.",
+  "fingerprint": {
+    "detailedChars": 494,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Unlabelled participant \"qa\".</li>",
+    "<li>Unlabelled participant \"qc\".</li>",
+    "<li>Unlabelled participant \"qa\" sends \"hello\" to \"Beta\".</li>",
+    "\"Beta\" sends \"back\" to unlabelled participant \"qc\".",
+    "Note over \"Beta\" is empty.",
+    "Note to the left of \"Beta\" is empty."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"\".</li>",
+    "to \"\".",
+    "\"Beta\": \"\""
+  ]
+}

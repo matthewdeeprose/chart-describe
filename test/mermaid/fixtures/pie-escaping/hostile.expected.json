@@ -1,0 +1,20 @@
+{
+  "note": "REPOINTED 29 October 2026 (pie fix session): the short tiers said \"2 categories\" and now say \"two categories\" (count ruling PC), which moved detailedChars from 1986 to 1988; the escaping properties below are untouched. Escaping-adoption fixture for the pie module. The title and a segment label carry an ampersand and HTML tag characters. The tag-bearing label is deliberately the SMALLEST segment: pie's PLAIN short tier names only the title and the LARGEST segment, so this keeps the raw tag out of the short and contract clause C2 (short-no-html) green, while the detailed tier still pins tag escaping at two sites. The plain tier's raw-label behaviour is NOT pinned here — it is a known defect for the scheduled plain-tier design round, and a fixture must not pin a defect. The third expectedSubstring pins the Chart Construction list rendering the author's name AS WRITTEN (\"Plain slice\"). It read the other way until item 66 (28 August 2026), pinning a LOWER-CASING transform as though it were correct behaviour and reasoning from it that escaping ran after the transform — but the transform was a defect, forbidden by ledger entry 9, and the list disagreed with Key Insights and Complete Data Points in the same description. The escaping property that clause rested on is now carried by the SECOND expectedSubstring alone, which is the tag-bearing label and needs no transform to prove escaping happened. Item 66 also moved detailedChars by 10, being five value renderings each losing a trailing \".0\". TWO segments deliberately: three or more would additionally fire the Distribution Pattern section, which pie/browser-share already exercises. The labels array carries the RAW labels deliberately: the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes.",
+  "labels": ["Tom & Jerry", "<b>bold</b>", "Plain slice"],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Tom & Jerry\" showing the distribution of two categories. Plain slice is the largest segment at 60.0%, representing over half of the total.",
+  "shortHTML": "A pie chart titled &quot;Tom &amp; Jerry&quot; showing the distribution of two categories. Plain slice is the largest segment at 60.0%, representing over half of the total.",
+  "expectedSubstrings": [
+    "titled \"<span class=\"diagram-title\">Tom &amp; Jerry</span>\"",
+    "<li><span class=\"diagram-segment\">&lt;b&gt;bold&lt;/b&gt;</span></li>",
+    "<li><span class=\"diagram-segment\">Plain slice</span></li>",
+    "Smallest segment: <span class=\"diagram-segment\">&lt;b&gt;bold&lt;/b&gt;</span>"
+  ],
+  "forbiddenSubstrings": ["<b>"],
+  "fingerprint": {
+    "detailedChars": 1988,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

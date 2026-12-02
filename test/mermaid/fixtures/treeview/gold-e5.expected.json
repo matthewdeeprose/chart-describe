@@ -1,0 +1,44 @@
+{
+  "note": "ITEM 122 SESSION 5. EXTRACTED from docs/mermaid-treeview-gold-targets-2026-10-24.md (VERSION 1, FROZEN) by scratch/treeview-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold E5, no acc lines in the frozen source. An empty label, a blank label and a lone slash read as unlabelled (TR5); a duplicate name read twice in place (TR6); a link and a typed tag read as written and an entity placeholder decoded, each escaped once (TR9).",
+  "labels": [
+    "docs",
+    "notes.txt",
+    "[link](https://example.org) and <b>bold</b>",
+    "archive",
+    "a&b;c"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with nine items in two levels.",
+  "shortHTML": "A tree view with nine items in two levels.",
+  "coreShort": "A tree view with nine items in two levels.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>The tree view has nine items in two levels: three folders and six files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>\n<h4>Tree</h4>\n<ol>\n<li>An unlabelled file.</li>\n<li>An unlabelled file.</li>\n<li>An unlabelled empty folder.</li>\n<li>Folder \"docs\". This folder contains two items, as follows.\n<ol>\n<li>File \"notes.txt\".</li>\n<li>File \"[link](https://example.org) and &lt;b&gt;bold&lt;/b&gt;\".</li>\n</ol>\n</li>\n<li>Folder \"archive\". This folder contains two items, as follows.\n<ol>\n<li>File \"notes.txt\".</li>\n<li>File \"a&amp;b;c\".</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>nine</dd>\n<dt>Folders</dt><dd>three</dd>\n<dt>Files</dt><dd>six</dd>\n<dt>Leaves</dt><dd>seven</dd>\n<dt>Deepest level</dt><dd>two, with \"notes.txt\", \"[link](https://example.org) and &lt;b&gt;bold&lt;/b&gt;\", \"notes.txt\" and \"a&amp;b;c\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>The tree view has nine items in two levels: three folders and six files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>An unlabelled file.</li>",
+    "<li>An unlabelled empty folder.</li>",
+    "<li>Folder \"docs\". This folder contains two items, as follows.",
+    "<li>File \"notes.txt\".</li>",
+    "<li>File \"[link](https://example.org) and &lt;b&gt;bold&lt;/b&gt;\".</li>",
+    "<li>Folder \"archive\". This folder contains two items, as follows.",
+    "<li>File \"a&amp;b;c\".</li>",
+    "<dt>Items</dt><dd>nine</dd>",
+    "<dt>Folders</dt><dd>three</dd>",
+    "<dt>Files</dt><dd>six</dd>",
+    "<dt>Leaves</dt><dd>seven</dd>",
+    "<dt>Deepest level</dt><dd>two, with \"notes.txt\", \"[link](https://example.org) and &lt;b&gt;bold&lt;/b&gt;\", \"notes.txt\" and \"a&amp;b;c\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>An unlabelled file.</li>\n<li>An unlabelled file.</li>\n<li>An unlabelled empty folder.</li>\n<li>Folder \"docs\". This folder contains two items, as follows.\n<ol>\n<li>File \"notes.txt\".</li>\n<li>File \"[link](https://example.org) and &lt;b&gt;bold&lt;/b&gt;\".</li>\n</ol>\n</li>\n<li>Folder \"archive\". This folder contains two items, as follows.\n<ol>\n<li>File \"notes.txt\".</li>\n<li>File \"a&amp;b;c\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>nine</dd>\n<dt>Folders</dt><dd>three</dd>\n<dt>Files</dt><dd>six</dd>\n<dt>Leaves</dt><dd>seven</dd>\n<dt>Deepest level</dt><dd>two, with \"notes.txt\", \"[link](https://example.org) and &lt;b&gt;bold&lt;/b&gt;\", \"notes.txt\" and \"a&amp;b;c\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "&amp;lt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 975,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  }
+}

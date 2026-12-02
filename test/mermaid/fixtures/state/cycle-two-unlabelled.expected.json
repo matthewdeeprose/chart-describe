@@ -1,0 +1,20 @@
+{
+  "note": "Item 11 ledger entry 12 (docs/mermaid-entry12-fix-2026-08-15.md). This fixture pins PRESERVED behaviour, not new behaviour: the two-state branch with NEITHER cycle labelled keeps the merged \"Both the X and Y states…\" sentence BYTE-IDENTICALLY, which is a deliberate design decision of entry 12 rather than an accident of the implementation. Both cycles reach arm (a) of cycleLabelPhrase, both phrases come back empty, and the branch returns early on that condition. Measured on this source: detailedChars 3084 before the edit and 3084 after it, with the cycles sentence identical character for character — so the guarded arm is proven preserved rather than merely believed to be. Its expectedSubstring is therefore the OLD sentence, and a future change that unified the two arms — narrating an unlabelled pair through the per-state template as \"The Active state can return to the initial state, and the Sleeping state can return to the initial state, …\" — would redden here even though it broke nothing about labels. That is the point of the fixture. The source carries no transition labels at all, which is why the labels array holds state names only. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": [
+    "Idle",
+    "Active",
+    "Sleeping"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the Idle state and ending at the Sleeping state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "Both the <span class=\"diagram-state\">Active</span> and <span class=\"diagram-state\">Sleeping</span> states can return to the initial state, creating cycles that allow the process to restart."
+  ],
+  "fingerprint": {
+    "detailedChars": 3084,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "RULE G5's enactment note, 30 August 2026 (sweep findings F1 and F1b): an `after` target naming no task is SIGNALLED, never dropped. `Second :f2, after f1 nosuchid, 2d` names one target that resolves and one that does not, and the sentence composes both — `starting after \"First\" and a task not found in the chart`. Before the enactment `predecessorNames` filtered unresolvable ids away, so a task carrying a non-empty dependsOn was narrated with NO dependency clause at all and the reader got no hint that anything had failed to resolve. THE MIXED FORM IS USED DELIBERATELY AND THE SWEEP'S OWN p06 IS NOT, for a measured reason: p06 names no resolvable target at all, and Mermaid's fallback for that is TODAY — captured as 30 and 31 August on the day of the fix session — so its dates move every day and it cannot be a fixture at any date. The mixed form anchors on the resolvable target, so the dates are stable, AND it exercises the richer branch. The pure not-found branch (`starting after a task not found in the chart`, no resolved names) is therefore witnessed by capture in the fix report and by no fixture; that gap is stated rather than papered over. `nosuchid` is a forbiddenSubstring because the rule's other half is that NO parser text is ever narrated — an id is the parser's, not the author's — and a change narrating the raw id would redden it.",
+  "labels": [
+    "First",
+    "Second"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Partly missing predecessor\" with two tasks, running from 5 January 2026 to 9 January 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Partly missing predecessor&quot; with two tasks, running from 5 January 2026 to 9 January 2026.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This Gantt chart titled \"Partly missing predecessor\" shows two tasks, running from 5 January 2026 to 9 January 2026.</p>\n<h4>Schedule</h4>\n<ul>\n<li>\"First\" runs from 5 January 2026 to 7 January 2026, lasting 3 days.</li>\n<li>\"Second\" runs from 8 January 2026 to 9 January 2026, lasting 2 days, starting after \"First\" and a task not found in the chart.</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>The longest task is \"First\", lasting 3 days.</strong></p>\n<p>The schedule spans five calendar days.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Partly missing predecessor</caption>\n<thead>\n<tr><th scope=\"col\">Task</th><th scope=\"col\">Start</th><th scope=\"col\">End</th><th scope=\"col\">Duration</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">First</th><td>5 January 2026</td><td>7 January 2026</td><td>3 days</td></tr>\n<tr><th scope=\"row\">Second</th><td>8 January 2026</td><td>9 January 2026</td><td>2 days</td></tr>\n</tbody>\n</table>",
+    "<li>\"Second\" runs from 8 January 2026 to 9 January 2026, lasting 2 days, starting after \"First\" and a task not found in the chart.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "nosuchid"
+  ],
+  "fingerprint": {
+    "detailedChars": 972,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

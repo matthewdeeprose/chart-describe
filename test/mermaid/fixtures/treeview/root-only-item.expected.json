@@ -1,0 +1,28 @@
+{
+  "note": "ITEM 122 SESSION 5. EXTRACTED from docs/mermaid-treeview-gold-targets-2026-10-24.md (VERSION 1, FROZEN) by scratch/treeview-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold EDGE 2. One file: the singular on every count (one item, one level, one file), the empty kind left out, and the root sentence (MQ1) beside a single item.",
+  "labels": [
+    "solo.txt"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with one item in one level.",
+  "shortHTML": "A tree view with one item in one level.",
+  "expectedSubstrings": [
+    "<p>The tree view has one item in one level: one file. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>File \"solo.txt\".</li>",
+    "<dt>Items</dt><dd>one</dd>",
+    "<dt>Folders</dt><dd>none</dd>",
+    "<dt>Files</dt><dd>one</dd>",
+    "<dt>Leaves</dt><dd>one</dd>",
+    "<dt>Deepest level</dt><dd>one, with \"solo.txt\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>File \"solo.txt\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>one</dd>\n<dt>Folders</dt><dd>none</dd>\n<dt>Files</dt><dd>one</dd>\n<dt>Leaves</dt><dd>one</dd>\n<dt>Deepest level</dt><dd>one, with \"solo.txt\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 474,
+    "headings": 3,
+    "listItems": 1,
+    "tables": 0
+  }
+}

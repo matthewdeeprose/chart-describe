@@ -1,0 +1,25 @@
+{
+  "note": "GOLD EXEMPLAR 4 of 6 — `excludes weekends`. Source, short and detailed VERBATIM from the frozen targets document; the .mmd was EXTRACTED from it programmatically. Sole witness for three exclusion rules and for the arithmetic the rebuild deleted rather than fixed. Rule G8's construction sentence, appended to the opener in the same <p>, naming the two days derived from the chart's own `weekday` rather than hard-coded. Rule G16's insight, on the FIRST task the exclusion stretched past its declared duration — 'Typesetting' is declared 4d and occupies six calendar days, while 'Proofreading' is declared 3d and occupies three, so the fixture also pins that the insight fires once and on the right task. And CONVENTION C's walk-back, which is the hardest thing in the module and is invisible in the needles unless you know where to look: Mermaid delivers Proofreading's EXCLUSIVE end as Monday 15 June, and the narrated end is Friday 12 June, because the two days before the delivered end are both excluded. Nothing in the output says 'walk-back'; the date 12 June IS the assertion. The short deliberately never mentions the exclusion (G8) — the dates it quotes already reflect it — and that silence is guarded by the exact-match `short` key rather than by a forbidden needle, forbiddenSubstrings searching the detailed tier only.",
+  "labels": [
+    "Typesetting",
+    "Proofreading"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Print production\" with two tasks, running from 4 June 2026 to 12 June 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Print production&quot; with two tasks, running from 4 June 2026 to 12 June 2026.",
+  "expectedSubstrings": [
+    "<p>This Gantt chart titled \"Print production\" shows two tasks, running from 4 June 2026 to 12 June 2026. The chart excludes weekends.</p>",
+    "<p>This Gantt chart titled \"Print production\" shows two tasks, running from 4 June 2026 to 12 June 2026. The chart excludes weekends.</p>",
+    "<li>\"Typesetting\" runs from 4 June 2026 to 9 June 2026, lasting 4 days.</li>",
+    "<li>\"Proofreading\" runs from 10 June 2026 to 12 June 2026, lasting 3 days, starting after \"Typesetting\".</li>",
+    "<p>\"Typesetting\" spans six calendar days because excluded days fall within it.</p>",
+    "<p>The schedule spans nine calendar days.</p>",
+    "<tr><th scope=\"row\">Proofreading</th><td>10 June 2026</td><td>12 June 2026</td><td>3 days</td></tr>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1041,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

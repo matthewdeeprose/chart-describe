@@ -1,0 +1,18 @@
+{
+  "note": "Item 189 build 2 (mindmap), 21 November 2026, ruling MM1; finding M3 (CD-44b), source M3e of the measurement (byte for byte): a `%%` comment line with Child indented BENEATH it, so the comment would have been Child's parent. A comment is not drawn and is not a node. Before the ruling the words said '3 concepts organised into 3 levels. The main branches are: %% a comment.' (the comment a concept, Child its child); Mermaid draws 2 nodes (Root, Child). Needles and both shorts taken verbatim from capture.mjs output.",
+  "labels": ["Root", "Child"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Root\" containing 2 concepts organised into 2 levels. The main branches are: Child.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Root</span>\" containing <span class=\"diagram-node-count\">2</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Child</span></span>.",
+  "fingerprint": {
+    "detailedChars": 1803,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "and contains 2 total concepts organised into 2 levels.</p>",
+    "<ul class=\"mindmap-main-topics\"><li><span class=\"mindmap-topic\">Child</span></li></ul>"
+  ],
+  "forbiddenSubstrings": ["a comment", "%%", "contains 3 total concepts"]
+}

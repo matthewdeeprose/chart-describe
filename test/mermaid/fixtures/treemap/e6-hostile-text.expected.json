@@ -1,0 +1,48 @@
+{
+  "note": "ITEM 119 SESSION 5. EXTRACTED from docs/mermaid-treemap-gold-targets-2026-10-21.md (VERSION 1, FROZEN, amendment 5 applied), E6, by a script that types nothing; the module's capture agreed with those bytes on short, detailed and HTML short exactly, which is the two routes to one number this fixture rests on. Hostile text: quote placeholders, a typed tag in a name, a long name, a repeated name, a value typed 1_000, ten groups (digits from 10) and a title holding quotation marks and an ampersand. A per-fixture note on the shortened name: the canvas omits names and values for size and the words omit nothing (M4).",
+  "labels": [
+    "Group \"one\"",
+    "x<b>bold</b>y",
+    "Same",
+    "Group two",
+    "Same",
+    "A very long leaf name that runs well past the edge of its box and keeps going",
+    "Section 3",
+    "Leaf 3",
+    "Section 4",
+    "Leaf 4",
+    "Section 5",
+    "Leaf 5",
+    "Section 6",
+    "Leaf 6",
+    "Section 7",
+    "Leaf 7",
+    "Section 8",
+    "Leaf 8",
+    "Section 9",
+    "Leaf 9",
+    "Section 10",
+    "Leaf 10"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap titled \"Costs \"audited\" & co\" with 12 items in 10 groups, totalling 105.",
+  "shortHTML": "A treemap titled &quot;Costs &quot;audited&quot; &amp; co&quot; with 12 items in 10 groups, totalling 105.",
+  "expectedSubstrings": [
+    "<p>A treemap titled \"Costs &quot;audited&quot; &amp; co\" with 12 items in 10 groups, totalling 105. Groups do not nest.</p>",
+    "<li>\"x&lt;b&gt;bold&lt;/b&gt;y\", 1 (3 per cent of \"Group &quot;one&quot;\"; written as \"1_000\" in the code).</li>",
+    "<li>\"Group &quot;one&quot;\", total 31 (30 per cent of the whole), two items.",
+    "<dt>Total</dt><dd>105</dd>",
+    "<dt>Largest item</dt><dd>\"Same\" in \"Group &quot;one&quot;\", 29 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"x&lt;b&gt;bold&lt;/b&gt;y\" in \"Group &quot;one&quot;\", 1 per cent of the whole</dd>",
+    "<h4>Contents</h4>\n<ol>\n<li>\"Group &quot;one&quot;\", total 31 (30 per cent of the whole), two items.\n<ol>\n<li>\"Same\", 30 (97 per cent of \"Group &quot;one&quot;\").</li>\n<li>\"x&lt;b&gt;bold&lt;/b&gt;y\", 1 (3 per cent of \"Group &quot;one&quot;\"; written as \"1_000\" in the code).</li>\n</ol>\n</li>\n<li>\"Group two\", total 30 (29 per cent of the whole), two items.\n<ol>\n<li>\"Same\", 20 (67 per cent of \"Group two\").</li>\n<li>\"A very long leaf name that runs well past the edge of its box and keeps going\", 10 (33 per cent of \"Group two\").</li>\n</ol>\n</li>\n<li>\"Section 3\", total 9 (9 per cent of the whole), one item.\n<ol>\n<li>\"Leaf 3\", 9 (100 per cent of \"Section 3\").</li>\n</ol>\n</li>\n<li>\"Section 4\", total 8 (8 per cent of the whole), one item.\n<ol>\n<li>\"Leaf 4\", 8 (100 per cent of \"Section 4\").</li>\n</ol>\n</li>\n<li>\"Section 5\", total 7 (7 per cent of the whole), one item.\n<ol>\n<li>\"Leaf 5\", 7 (100 per cent of \"Section 5\").</li>\n</ol>\n</li>\n<li>\"Section 6\", total 6 (6 per cent of the whole), one item.\n<ol>\n<li>\"Leaf 6\", 6 (100 per cent of \"Section 6\").</li>\n</ol>\n</li>\n<li>\"Section 7\", total 5 (5 per cent of the whole), one item.\n<ol>\n<li>\"Leaf 7\", 5 (100 per cent of \"Section 7\").</li>\n</ol>\n</li>\n<li>\"Section 8\", total 4 (4 per cent of the whole), one item.\n<ol>\n<li>\"Leaf 8\", 4 (100 per cent of \"Section 8\").</li>\n</ol>\n</li>\n<li>\"Section 9\", total 3 (3 per cent of the whole), one item.\n<ol>\n<li>\"Leaf 9\", 3 (100 per cent of \"Section 9\").</li>\n</ol>\n</li>\n<li>\"Section 10\", total 2 (2 per cent of the whole), one item.\n<ol>\n<li>\"Leaf 10\", 2 (100 per cent of \"Section 10\").</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 2069,
+    "headings": 3,
+    "listItems": 22,
+    "tables": 0
+  }
+}

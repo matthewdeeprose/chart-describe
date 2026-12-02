@@ -1,0 +1,8 @@
+C4Context
+    title Unlabelled Both Ways
+    System(alpha, "Alpha Service", "Publishes reference data.")
+    System(beta, "Beta Service", "Consumes reference data.")
+    System(gamma, "Gamma Service", "Mirrors reference data.")
+    BiRel(alpha, beta, "", "gRPC")
+    BiRel(beta, gamma, "")
+    BiRel(gamma, alpha, "Reconciles with", "AMQP")

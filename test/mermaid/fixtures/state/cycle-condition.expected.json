@@ -1,0 +1,21 @@
+{
+  "note": "Item 11 ledger entry 7 (docs/mermaid-entry7-fix-2026-08-14.md). The condition arm of cycleLabelPhrase — arm (b), which shares CONDITION_WORD_PATTERN with transitionLabelPhrase's arm (a). A label already reading as a clause must not be wrapped in \"via the … transition\", so the phrase is the bare label with its first character lowered, which is safe by construction: the first word is one of the six function words the pattern names. Before the fix this read \"via the <span class=\"diagram-label\">if reopened</span> action\" — measured. The expectedSubstring starts at \"can return to the initial state\" and runs through the trailing clause on purpose: it is the join either side of the label that this arm decides, so a substring naming only the label would pass under the old wording too. The label is deliberately grammar-safe (no ampersand, tag, quote or numeral) — escaping is state-escaping/hostile's job and the case-preservation pin is state/cycle-propernoun's. \"resolve\" is declared in labels because it reaches the per-state transition list through transitionLabelPhrase arm (d) as ', labelled \"resolve\"', which is a real appearance rather than an incidental substring match. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": [
+    "Open",
+    "Closed",
+    "resolve",
+    "if reopened"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the Open state and ending at the Closed state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "can return to the initial state <span class=\"diagram-label\">if reopened</span>, allowing the process to restart."
+  ],
+  "fingerprint": {
+    "detailedChars": 2838,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

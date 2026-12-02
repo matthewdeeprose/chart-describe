@@ -1,0 +1,9 @@
+C4Context
+    title Two Boundary Spellings
+    Boundary(bare, "Bare One") {
+        System(s1, "System One", "Inside the bare boundary.")
+    }
+    Boundary(cust, "Custom One", "regulatory perimeter") {
+        System(s2, "System Two", "Inside the custom boundary.")
+    }
+    Rel(s1, s2, "Reports to", "HTTPS")

@@ -1,0 +1,8 @@
+classDiagram
+    Node --> Node : links to
+    Cache <--> Store
+    Reader ()-- Parser
+    Parser --> Cache
+    Parser --> Cache : refreshes
+    class Empty {
+    }

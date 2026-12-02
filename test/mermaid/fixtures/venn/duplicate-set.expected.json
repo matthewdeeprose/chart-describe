@@ -1,0 +1,29 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold EDGE 3 (VR14, M6). Set A is declared twice, so two circles are drawn at one place, both labelled with the LATER label (Second; First is never written). An item on A sits inside both, so it is listed under both circles.",
+  "labels": [
+    "Second",
+    "A x",
+    "Shared"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with three circles, one intersection and two items.",
+  "shortHTML": "A Venn diagram with three circles, one intersection and two items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with three circles, one intersection and two items. The three circles are labelled \"Second\", \"Second\" and \"B\".</p>",
+    "<li>\"Second\". This circle contains one item, as follows.",
+    "<li>\"B\". This circle contains no items.</li>",
+    "<li>\"Second\" and \"B\". This intersection includes one item, as follows.",
+    "<dt>Circles</dt><dd>three</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>two</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Second\". This circle contains one item, as follows.\n<ol>\n<li>\"A x\".</li>\n</ol>\n</li>\n<li>\"Second\". This circle contains one item, as follows.\n<ol>\n<li>\"A x\".</li>\n</ol>\n</li>\n<li>\"B\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Second\" and \"B\". This intersection includes one item, as follows.\n<ol>\n<li>\"Shared\".</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 734,
+    "headings": 4,
+    "listItems": 7,
+    "tables": 0
+  }
+}

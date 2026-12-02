@@ -1,0 +1,24 @@
+{
+  "note": "EDGE FIXTURE for RULED EDGE 4 — two priorities in ONE family. Its SOURCE, SHORT and DETAILED are the gold's own RULED EDGES text, confirmed against the capture byte for byte. WHAT IT BINDS: K5's SINGLE-FAMILY form as ruling KR3 settled it — the family word alone and NO count, because the count is already the sentence's subject, so `Two cards carry a priority: high.` and never `: two high`. THE BRANCH IS ON THE NUMBER OF NON-ZERO FAMILIES AND NOT ON P, which is why this fixture is needed beside `kanban/e6-digits-linked`: that one reaches the same branch at P of ONE, where the singular form contains it and a module branching on P instead would read correctly. Here P is two and only a family-count branch gets it right. The forbidden needle is the exact string the P-branch defect emits.",
+  "labels": [
+    "Work",
+    "First task",
+    "Second task"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and two cards.",
+  "shortHTML": "A Kanban board with one column and two cards.",
+  "expectedSubstrings": [
+    "<p>Two cards carry a priority: high.</p>",
+    "<li>\"First task\", high priority.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "priority: two high"
+  ],
+  "fingerprint": {
+    "detailedChars": 301,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

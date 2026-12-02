@@ -1,0 +1,33 @@
+{
+  "note": "GOLD EXEMPLAR 2 of 6 — the representative chart: six points, all four quadrants labelled, a unique maximum. Source and short VERBATIM from the FROZEN targets document, short compared programmatically. WHAT IT PINS: rule Q2's short distribution sentence, which fires only on a unique maximum of at least two (ruling R8) and is the ONLY fixture in the corpus where it fires at all; rule Q6's three-name list joined with commas and a final \"and\" and NO OXFORD COMMA, which `MermaidAccessibilityCommon.formatList` would have got wrong (it writes one, measured 1 September 2026, which is why the module builds the join locally); and rule Q7 form 1, the unique-maximum takeaway. The \"Do first\" li is the needle that carries the join. Short tiers guarded by `short` and `shortHTML`, not by substrings. REPOINTED 1 September 2026 (session 3a): the module's HTML short tier is now the plain tier escaped exactly once — `escapeText(text)` over a single composed string — rather than a second composition escaped field by field, so the two short tiers cannot disagree about what the chart says. The furniture quotation marks this module puts around author text are escaped with it, which is harmless (the figcaption sink is `innerHTML`, which decodes `&quot;` back) and is what gantt and xychart already do. gold-compare.mjs asserts the invariant `shortHTML === escapeHtml(short)` as its third column.",
+  "labels": [
+    "Low effort",
+    "High effort",
+    "Low impact",
+    "High impact",
+    "Plan carefully",
+    "Do first",
+    "Fill in",
+    "Reconsider",
+    "Alt text sweep",
+    "Colour contrast pass",
+    "Caption backlog",
+    "PDF remediation",
+    "Heading structure",
+    "Link text review"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"Accessibility fixes by effort and impact\" with six points, plotting \"Low effort\" to \"High effort\" against \"Low impact\" to \"High impact\". Three of the six fall in \"Do first\".",
+  "shortHTML": "A quadrant chart titled &quot;Accessibility fixes by effort and impact&quot; with six points, plotting &quot;Low effort&quot; to &quot;High effort&quot; against &quot;Low impact&quot; to &quot;High impact&quot;. Three of the six fall in &quot;Do first&quot;.",
+  "expectedSubstrings": [
+    "<p><strong>\"Do first\" (top left) holds the most points, three of the six.</strong></p>",
+    "<caption>Data table for: Accessibility fixes by effort and impact</caption>",
+    "<li>\"Do first\" (top left) holds three points: \"Alt text sweep\", \"Colour contrast pass\" and \"Heading structure\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1884,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

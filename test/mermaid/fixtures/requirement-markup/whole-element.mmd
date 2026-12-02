@@ -1,0 +1,18 @@
+requirementDiagram
+  requirement "Start<script>alert(1)</script> here" {
+    id: 1
+    text: "Middle<style>p{}</style> step<iframe src=x></iframe> end"
+    risk: low
+    verifymethod: test
+  }
+  requirement plain_req {
+    id: 2
+    text: "plain statement"
+    risk: low
+    verifymethod: test
+  }
+  element e1 {
+    type: service
+    docref: "Doc<script>alert(2)</script> now"
+  }
+  e1 - satisfies -> plain_req

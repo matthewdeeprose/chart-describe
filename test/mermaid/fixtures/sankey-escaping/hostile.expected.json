@@ -1,0 +1,20 @@
+{
+  "note": "Escaping-adoption fixture for the sankey module, adapter-backed batch (6 August 2026). Node names are the module's ONLY author-controlled field — values are numbers behind Number.isFinite guards — and every one of them reaches the HTML through the single spokenName() choke point, which is why this module has exactly one escaping site where ER has nine and class fifteen. The adapter delivers both hostile names completely raw (adapter-four capture report § 5.1). The tag form is deliberate and load-bearing: a BARE '<' does not survive Mermaid's sanitiser at all — '\"A<B\"' becomes the node 'A' and '\"<script>...\"' becomes a node whose id is the EMPTY STRING (stage 0 § K10a, re-confirmed in capture report § 5.5) — so a hostile sankey name must use a recognised tag pattern or the fixture would silently pin a truncation rather than escaping. Both quoted names start at column one and are ASCII-only, per the same measurements. The four expectedSubstrings were DERIVED from the pre-adoption capture (capture report § 5.3) by the fixed entity transformation (& to &amp;, < to &lt;, > to &gt;), stated in the batch brief before the adoption was written, and never edited afterwards. They pin the furniture boundary in both directions: the quotation marks spokenName wraps around every name stay UNESCAPED while the name inside is escaped, and the flow items and node items are covered separately because they are two different string builders reading the same names. Common.capitalize is applied on top of spokenName at both sites, so it operates on the opening quote character rather than on the first letter — a no-op for any non-empty name, and unchanged by this adoption. The PLAIN short is count-only from a single unconditional template (sankey.js:423-441) with no branch at all, so contract clause C2 passes structurally rather than by fixture design, and the short below is the pre-adoption capture verbatim. shortHTML is asserted null: the sankey module registers no generateShortHTML at all. The labels array carries the RAW labels deliberately — the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again.",
+  "labels": ["Tom & Jerry", "Beta", "<b>bold</b>"],
+  "detectedType": "sankey",
+  "short": "A sankey diagram with 3 nodes and 2 flows.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>\"Tom &amp; Jerry\" to \"Beta\": 10.</li>",
+    "<li>\"Beta\" to \"&lt;b&gt;bold&lt;/b&gt;\": 5.</li>",
+    "<li>\"Tom &amp; Jerry\": sends 10.</li>",
+    "<li>\"&lt;b&gt;bold&lt;/b&gt;\": receives 5.</li>"
+  ],
+  "forbiddenSubstrings": ["<b>"],
+  "fingerprint": {
+    "detailedChars": 525,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

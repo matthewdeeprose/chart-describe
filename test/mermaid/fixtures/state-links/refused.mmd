@@ -1,0 +1,14 @@
+stateDiagram-v2
+    state "Zq <a href='javascript:alert(1)'>j</a>" as s1
+    state "Zq <a href='mailto:a@example.org'>m</a>" as s2
+    state "Zq <a>no href</a>" as s3
+    state "Zq <a href='https://example.org'></a>" as s4
+    state "Zq <a href='ftp://example.org/f'>ftp</a>" as s5
+    state "Zq <a href='https://example.org/ok'>ok</a>" as s6
+    [*] --> s1
+    s1 --> s2 : Zq <a href='javascript:alert(1)'>j</a>
+    s2 --> s3 : Zq <a href='mailto:a@example.org'>m</a>
+    s3 --> s4 : Zq <a>no href</a>
+    s4 --> s5 : Zq <a href='ftp://example.org/f'>ftp</a>
+    s5 --> s6 : Zq <a href='https://example.org/ok'>ok</a>
+    s6 --> [*]

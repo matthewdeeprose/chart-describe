@@ -1,0 +1,25 @@
+{
+  "note": "R18's WITNESS — a diagram whose cells are ALL SPACES. Added 14 September 2026, register item 80 session 6 (fix). ITS SIBLING `bare` CANNOT SEE THIS CASE AND THAT IS THE POINT: one has NO CELLS and this one has FOUR, so the two exercise different code. The hostile sweep reported the conflict at F7 — a space is a cell and never a block (B2), so N is zero AND `renderRows` produces a non-empty row list, and R10's omit-the-Blocks-section clause and B5's empty-space sentence pointed in opposite directions. The module narrated `A block diagram with zero blocks in one row across two columns.` over a Blocks section reading `An empty space.` — an Overview saying there is nothing, above a list of somethings. THE SEAT RULED AT R18, AGAINST THE SWEEP'S OWN RECOMMENDATION: the sweep's RB5 proposed KEEPING the Blocks section and the grid clause, on the reasoning that the canvas draws a gap and a gap is something; the seat ruled such a diagram reads under R15, with the empty grid not narrated at all. THE FORBIDDEN `An empty space` IS THE WHOLE POINT OF THIS FILE and is what makes the guard's placement matter: the module gates the Blocks section on N rather than on the row list being empty, and a guard on the row list would leave this source with its empty-space sentences intact. FOUR SPACE CELLS IN TWO SPELLINGS, `space space` and `space:2`, because R7 narrates a run once per row and a guard that only suppressed one spelling would read clean on the other. THE BITE: gating the Blocks section on the row list rather than on N reddens `coreDetailed`, every fingerprint row and the `An empty space` forbidden here, and reddens NOTHING in `bare`, whose row list is already empty. NOTHING IS KEYED ON A SPACE ID: they are generated and non-deterministic between parses (census Q3), and no needle contains one. `labels` is empty because a space has no author label — its db label is its generated parent id, which is machine text B5 never speaks.",
+  "labels": [],
+  "detectedType": "block",
+  "short": "A block diagram with no blocks.",
+  "shortHTML": "A block diagram with no blocks.",
+  "coreShort": "A block diagram with no blocks.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows no blocks.</p>",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>\n<p>This block diagram shows no blocks.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "An empty space",
+    "zero blocks",
+    "in two rows",
+    "across two columns",
+    "<h4>Blocks</h4>"
+  ],
+  "fingerprint": {
+    "detailedChars": 60,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

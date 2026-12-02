@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source r3-repeated-series in the CD-26m message of 10 November 2026). BEHAVIOUR: two radar series with the same name are told apart by series number in the series list, the comparison and the table header. The chart seat quoted (a labelled expectation, matched by the capture): \"\"Team\" (series 1) is higher than \"Team\" (series 2) on \"Skill\", lower on \"Speed\", and equal on \"Power\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Skill",
+    "Speed",
+    "Power",
+    "Team"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and two series.",
+  "shortHTML": "A radar chart with three axes and two series.",
+  "expectedSubstrings": [
+    "<li>\"Team\" (series 1) is higher than \"Team\" (series 2) on \"Skill\", lower on \"Speed\", and equal on \"Power\".</li>",
+    "<tr><th scope=\"col\">Axis</th><th scope=\"col\">Team (series 1)</th><th scope=\"col\">Team (series 2)</th></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "<th scope=\"col\">Team</th><th scope=\"col\">Team</th>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1145,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 1
+  }
+}

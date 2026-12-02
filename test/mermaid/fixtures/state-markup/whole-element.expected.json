@@ -1,0 +1,31 @@
+{
+  "note": "Register item 112, enact 2 (state, 23 October 2026): script, style and iframe carry nothing into the words. Both state positions are group Q, so the raw `Note<style>hidden</style> text<script>alert(2)</script> end` reaches the adapter, where `hidden` and `alert(2)` would be read before this change and now read `Note text end` by deleteWholeElements. The other alias (`Start<script>alert(1)</script> here`, `Middle<iframe src=x></iframe> step`) and the transition label (`Link<script>alert(3)</script> now`) are bound the same way. The style content carries no brace on purpose: the state alias is cut at a `{` (register item 108, line 11, measurement 1), which is not fixed here and is not pinned. Needles taken verbatim from capture.mjs --out output. Bound by deleteWholeElements: forced false, the forbidden strings appear.",
+  "labels": [
+    "Start here",
+    "Middle step",
+    "Note text end",
+    "Link now"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the Start here state and ending at the Note text end state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<span class=\"diagram-state\">Start here</span> state, proceeds to the <span class=\"diagram-state\">Middle step</span> state, labelled \"<span class=\"diagram-label\">Link now</span>\"",
+    "<span class=\"diagram-state\">Note text end</span>"
+  ],
+  "forbiddenSubstrings": [
+    "alert(1)",
+    "alert(2)",
+    "alert(3)",
+    "hidden",
+    "&lt;script",
+    "&lt;style",
+    "&lt;iframe"
+  ],
+  "fingerprint": {
+    "detailedChars": 2687,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

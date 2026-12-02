@@ -1,0 +1,18 @@
+{
+  "note": "THE CORE-OVERRIDE PAIR for info - contract clause X3, which no assertion on a GENERATOR tier can see (register item 96). The source is the census's own both-directives source (docs/mermaid-item-96-census-1-2026-09-30.md § Q5), and `coreShort`/`coreDetailed` are the strings that census measured the core lifting: `Both directives title` and `Both directives description`, taken from the author's raw source by the core's regex route, after the generator block and without consulting Mermaid. Mermaid itself keeps neither directive (the parser discards its syntax tree, census Q2) and draws neither (census Q3). The GENERATOR tiers are gold E1's bytes, because the picture is byte-identical to a bare `info`, and by rule IN4 no author text reaches the generator's narration. Written by hand before the gate ran. Its sibling `info/bare` pins the no-override arm. MOVED 1 October 2026 at the pin flip to mermaid@11.17.2: the generator tiers carry the drawn version text, which moves with the Mermaid version by construction (`v11.17.2`, one character longer, so detailedChars 124 to 125); replaced by hand and checked against the gate's own value, never recorded. The first sentences of this note describe the 11.6.0 state it was written on.",
+  "labels": [],
+  "detectedType": "info",
+  "short": "A Mermaid information panel showing Mermaid version 11.17.2.",
+  "shortHTML": "A Mermaid information panel showing Mermaid version 11.17.2.",
+  "coreShort": "Both directives title",
+  "coreDetailed": "Both directives description",
+  "expectedSubstrings": [
+    "<p>This Mermaid information panel draws one line of text, the Mermaid version 11.17.2, and nothing else.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 125,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

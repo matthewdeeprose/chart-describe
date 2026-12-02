@@ -1,0 +1,33 @@
+{
+  "note": "Register item 82, entity slice, enactment 2 (6 October 2026). Ruling (Matthew, 6 October 2026): the words read the characters the picture prints, decoded once and escaped once. The c4 ELEMENT canvas (label, description, technology) draws an author's `&lt;` `&gt;` `&amp;` as the characters and Mermaid's `#name;` codes as their characters. Canvas read on 11.17.2 for this file: `Reader < one`, `Reads > two and & three.`, `App & four`, `Java < five`, `Holds > six.`, `Store &lt; seven`, `SQL &lt; eight`, `Keeps <b>bold</b> nine.`. The adapter resolves the three references first (resolveC4CanvasEntities) and runs decodePlaceholders after, and the module escapes once. EVERY THREE-REFERENCE FORM SITS AT ALL THREE POSITIONS: label (`Reader &lt; one`, `App &amp; four`), technology (`Java &lt; five`) and description (`Reads &gt; two and &amp; three`). THE ONCE NEEDLES are the last element: `#amp;lt;` is `&lt;` once the code is mapped, so the label reads `Store &lt; seven` as text, and `&amp;lt;` reads `&lt;` too. The forbidden `Store &lt; seven` is the double decode, which would print a less-than sign. The c4 short names no author label (only the title, which is plain), so contract C2 is not reached by a decoded tag in the description of the last element, which stays in the detailed tier only.",
+  "labels": [
+    "Reader < one",
+    "App & four",
+    "Store &lt; seven",
+    "Java < five",
+    "SQL &lt; eight"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 container diagram titled \"Entity forms\" with three elements and one relationship.",
+  "shortHTML": "A C4 container diagram titled &quot;Entity forms&quot; with three elements and one relationship.",
+  "coreShort": "A C4 container diagram titled \"Entity forms\" with three elements and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 container diagram titled \"Entity forms\" with three elements and one relationship.</p>\n<p>The elements are one person and two containers.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Reader &lt; one\", a person: Reads &gt; two and &amp; three.</li>\n<li>\"App &amp; four\", a container using \"Java &lt; five\": Holds &gt; six.</li>\n<li>\"Store &amp;lt; seven\", a container using \"SQL &amp;lt; eight\": Keeps &lt;b&gt;bold&lt;/b&gt; nine.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Reader &lt; one\", \"Uses\", \"App &amp; four\", using \"HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>\"Reader &lt; one\", a person: Reads &gt; two and &amp; three.</li>",
+    "<li>\"App &amp; four\", a container using \"Java &lt; five\": Holds &gt; six.</li>",
+    "<li>\"Store &amp;lt; seven\", a container using \"SQL &amp;lt; eight\": Keeps &lt;b&gt;bold&lt;/b&gt; nine.</li>",
+    "<li>\"Reader &lt; one\", \"Uses\", \"App &amp; four\", using \"HTTPS\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Store &lt; seven",
+    "using \"SQL &lt; eight\"",
+    "\"Reader &amp;lt; one\"",
+    "Keeps &amp;lt;b&amp;gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 556,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

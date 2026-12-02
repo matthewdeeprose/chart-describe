@@ -1,0 +1,23 @@
+{
+  "note": "Item 189 build 1b (21 November 2026), TL1b. A line starting with a single `%` and holding a colon, between two dated periods. Mermaid 11.17.2's lexer reads `%(?!\\{)[^\\n]*` as a comment, and its db delivers two periods (2020, 2021) with one event each; the line draws nothing. Build 1 dropped only lines starting `%%`, so this line was read as a period named `% note` with the event `x` (3 events, and the list not read as chronological). Needles verbatim from capture.mjs output; none of the forbidden ones is a prefix of correct output.",
+  "labels": ["A", "B"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram spanning from 2020 to 2021 with 2 events.",
+  "shortHTML": "A timeline diagram spanning from <span class=\"timeline-start\">2020</span> to <span class=\"timeline-end\">2021</span> with <span class=\"timeline-events\">2</span> events.",
+  "expectedSubstrings": [
+    "with <span class=\"timeline-events\">2</span> total events.",
+    "progresses chronologically from 2020 to 2021"
+  ],
+  "forbiddenSubstrings": [
+    "% note",
+    "<li class=\"timeline-event\">x</li>",
+    "<span class=\"timeline-events\">3</span>",
+    "presents 3 periods"
+  ],
+  "fingerprint": {
+    "detailedChars": 1358,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

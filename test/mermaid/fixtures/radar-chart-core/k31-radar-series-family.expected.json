@@ -1,0 +1,26 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source k31-radar-series-family in the CD-31m message of 11 November 2026). BEHAVIOUR: the repeat key: two radar series named a family of three people joined by zero-width joiners and three people side by side are two names, so neither carries a series number. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"\"\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\", averaging 2. Highest on \"C\", lowest on \"A\". || \"\ud83d\udc68\ud83d\udc69\ud83d\udc67\", averaging 2. Highest on \"A\", lowest on \"C\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67",
+    "\ud83d\udc68\ud83d\udc69\ud83d\udc67"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and two series.",
+  "shortHTML": "A radar chart with three axes and two series.",
+  "expectedSubstrings": [
+    "<li>\"\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\", averaging 2. Highest on \"C\", lowest on \"A\".",
+    "<li>\"\ud83d\udc68\ud83d\udc69\ud83d\udc67\", averaging 2. Highest on \"A\", lowest on \"C\"."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\" (series 1), averaging 2. Highest on \"C\", lowest on \"A\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 1030,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 1
+  }
+}

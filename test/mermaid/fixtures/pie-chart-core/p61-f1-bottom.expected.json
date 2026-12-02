@@ -1,0 +1,26 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 13 (21 November 2026; the chart-describe seat's round 13 (sync 486f750, public a072c52), source p61-f1-bottom in the chart seat's round 13 pre-run message (CD-64m, 21 November 2026, section A) and its SYNC LANDED note (CD-67s)). BEHAVIOUR: moved by pie F1 (a whole-number pie with values above 2^53 reads each share from the digits the values print as). On the library at 486f750^ (public 2a9b2c6) the detailed list item read \"The bottom two segments collectively represent 35.3% of the total.\" and now reads \"The bottom two segments collectively represent 35.2% of the total.\". The before and after lines came from those messages' bytes, the whole .mmd from the chart seat's reach builders (make-reach61p.mjs, make-reach64.mjs's x64 sources), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at 486f750^, checked not to be a prefix of any part of the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round13-2026-11-21.md).",
+  "labels": [
+    "Share test",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of five categories. C is the largest segment at 21.6%.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of five categories. C is the largest segment at 21.6%.",
+  "expectedSubstrings": [
+    "<p>The bottom <span class=\"diagram-count\">two</span> segments collectively represent <span class=\"diagram-percentage\">35.2%</span> of the total.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<p>The bottom <span class=\"diagram-count\">two</span> segments collectively represent <span class=\"diagram-percentage\">35.3%</span> of the total.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2831,
+    "headings": 4,
+    "listItems": 14,
+    "tables": 0
+  }
+}

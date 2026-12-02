@@ -1,0 +1,25 @@
+{
+  "note": "Added 29 November 2026 (CD-101a S2-1, SQA1). The grid in Part A showed the same defect for the STEP: `autonumber 3 0` delivers `{ start: 3, step: 0 }` and the module read the step as delivered, so it said `from three in steps of zero.` The picture draws 3, 4, because the renderer runs `P = message.step || P` and a step of 0 is falsy, so the step stays 1 (measured on mermaid@11.17.2). The chart seat listed this shape among the far-fetched sequence cases (CD-101a far-fetched block, a), and the same one-line cause fixes it, so it is pinned here. With the drawn step 1 the `in steps of` clause is dropped (R18) and the start of three stands: `Messages are numbered in the diagram from three.` THE FORBIDDEN SUBSTRING `in steps of zero` is the old wording and is not a prefix of the correct sentence. Short tiers guarded by `short` and `shortHTML`; needles verbatim from a capture.mjs run.",
+  "labels": [
+    "A",
+    "B",
+    "a",
+    "b"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between \"A\" and \"B\".",
+  "shortHTML": "A sequence diagram with two messages between &quot;A&quot; and &quot;B&quot;.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows two messages between two participants. Messages are numbered in the diagram from three.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "in steps of zero",
+    "Only some messages are numbered"
+  ],
+  "fingerprint": {
+    "detailedChars": 292,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

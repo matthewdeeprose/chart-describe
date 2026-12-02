@@ -1,0 +1,30 @@
+{
+  "note": "EDGE FIXTURE for ruling CR18, and for the CR18/CR20 INTERACTION, which is the part worth reading. Added 18 September 2026, register item 84 session 7; every expected value DERIVED from the VERSION 2 rules, detailed fragment ASSEMBLED from the derived lines, --record-baseline not used. WHAT IT PINS THAT NO OTHER FIXTURE DOES: an empty shape label, which sweep P04 measured narrating as a bare `\"\"` - usable on an element line, because each carries its own description, and USELESS on a relationship line, where both endpoints came back `\"\"` and nothing in the sentence said which element was at which end. It now reads `unlabelled element \"ALIAS\"`. TWO SPELLINGS, ONE READING, AND NOT BY CHOICE: `blank` declares `\"\"` and `spaces` declares `\" \"`, and P04 measured THE DELIVERY FLATTENING BOTH to the same empty string, so they are indistinguishable at the surface exactly as `techn` null and `\"\"` are canvas-identical under C13. `named` is the IN-FIXTURE POSITIVE CANARY: an ordinary label must still read as a quoted label, so a module that had started prefixing every element would redden here rather than reading clean. THE INTERACTION: `blank` and `spaces` DO share a label - the empty string - so a CR20 that did not exclude it would render `unlabelled element \"blank\" (alias blank)`, the alias twice, disambiguating nothing. The gold settles that construction and the two forbidden `(alias …)` substrings are what hold it. `\"\"` is forbidden outright, which is the defect itself. ONE NOTE ON THE SOURCE TEXT, because the next author of a c4 fixture will meet it: `named`'s description first read \"This one has a label.\" and reddened contract clause C8, `no-singular-plural`, which reads the word after a spelled-out count and took \"has\" for a plural noun. The clause is CORRECT to be that broad - AGENTS.md records it being widened to the word form precisely because a module spelling its counts hid a real defect from the digit-only branch - and `is` is already in its pluralExceptions list for this exact shape, a verb read as a plural. THE SOURCE WAS REWORDED RATHER THAN THE EXCEPTION LIST WIDENED: that list exists for text a MODULE emits, and widening it corpus-wide to accommodate one fixture's own author prose would buy nothing and cost real coverage.",
+  "labels": [
+    "Named Person"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Empty Labels\" with three elements and two relationships.",
+  "shortHTML": "A C4 system context diagram titled &quot;Empty Labels&quot; with three elements and two relationships.",
+  "coreShort": "A C4 system context diagram titled \"Empty Labels\" with three elements and two relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram titled \"Empty Labels\" with three elements and two relationships.</p>\n<p>The elements are three people.</p>\n<h4>Elements</h4>\n<ul>\n<li>unlabelled element \"blank\", a person: The label is the empty string.</li>\n<li>unlabelled element \"spaces\", a person: The label is one space.</li>\n<li>\"Named Person\", a person: A label the author actually wrote.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>unlabelled element \"blank\", \"Talks to\", unlabelled element \"spaces\", using \"HTTPS\".</li>\n<li>\"Named Person\", \"Watches\", unlabelled element \"blank\", using \"HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 system context diagram titled \"Empty Labels\" with three elements and two relationships.</p>",
+    "<li>unlabelled element \"blank\", a person: The label is the empty string.</li>",
+    "<li>unlabelled element \"spaces\", a person: The label is one space.</li>",
+    "<li>\"Named Person\", a person: A label the author actually wrote.</li>",
+    "<li>unlabelled element \"blank\", \"Talks to\", unlabelled element \"spaces\", using \"HTTPS\".</li>",
+    "<li>\"Named Person\", \"Watches\", unlabelled element \"blank\", using \"HTTPS\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"\"",
+    "(alias blank)",
+    "(alias spaces)"
+  ],
+  "fingerprint": {
+    "detailedChars": 610,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

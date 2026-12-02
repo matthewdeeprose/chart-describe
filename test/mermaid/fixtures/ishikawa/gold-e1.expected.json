@@ -1,0 +1,46 @@
+{
+  "note": "ITEM 125 SESSION 5. EXTRACTED from docs/mermaid-ishikawa-gold-targets-2026-10-26.md (VERSION 1, FROZEN) by scratch/ishikawa-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold E1, no acc lines in the source (the ishikawa grammar has none). Six categories, one to three causes each, one level: IK1 digits for 11, IK2 up to one level deep, IK3 leaf causes and the plural and singular cause counts, IK10 one name under Most causes. The core pair pins that the production path reaches the generator.",
+  "labels": [
+    "Defective parts",
+    "People",
+    "Tool wear"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Defective parts\" with six categories and 11 causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Defective parts&quot; with six categories and 11 causes.",
+  "coreShort": "An Ishikawa diagram of \"Defective parts\" with six categories and 11 causes.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Defective parts\" at the head of the fish. It has six categories and 11 causes, up to one level deep.</p>\n<h4>Categories</h4>\n<ol>\n<li>Category \"People\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Operators not trained\".</li>\n<li>Cause \"Shift handovers rushed\".</li>\n</ol>\n</li>\n<li>Category \"Methods\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Work instructions out of date\".</li>\n</ol>\n</li>\n<li>Category \"Machines\". This category has three causes, as follows.\n<ol>\n<li>Cause \"Tool wear\".</li>\n<li>Cause \"Calibration drift\".</li>\n<li>Cause \"Unplanned stoppages\".</li>\n</ol>\n</li>\n<li>Category \"Materials\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Supplier variation\".</li>\n<li>Cause \"Wrong grade delivered\".</li>\n</ol>\n</li>\n<li>Category \"Measurement\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Gauges not calibrated\".</li>\n</ol>\n</li>\n<li>Category \"Environment\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Temperature swings\".</li>\n<li>Cause \"Dust in the workshop\".</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>six</dd>\n<dt>Causes</dt><dd>11</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>three, in \"Machines\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Defective parts\" at the head of the fish. It has six categories and 11 causes, up to one level deep.</p>",
+    "<li>Category \"People\". This category has two causes, as follows.",
+    "<li>Cause \"Operators not trained\".</li>",
+    "<li>Cause \"Shift handovers rushed\".</li>",
+    "<li>Category \"Methods\". This category has one cause, as follows.",
+    "<li>Cause \"Work instructions out of date\".</li>",
+    "<li>Category \"Machines\". This category has three causes, as follows.",
+    "<li>Cause \"Tool wear\".</li>",
+    "<li>Cause \"Calibration drift\".</li>",
+    "<li>Cause \"Unplanned stoppages\".</li>",
+    "<li>Category \"Materials\". This category has two causes, as follows.",
+    "<li>Cause \"Supplier variation\".</li>",
+    "<li>Cause \"Wrong grade delivered\".</li>",
+    "<li>Category \"Measurement\". This category has one cause, as follows.",
+    "<li>Cause \"Gauges not calibrated\".</li>",
+    "<li>Category \"Environment\". This category has two causes, as follows.",
+    "<li>Cause \"Temperature swings\".</li>",
+    "<li>Cause \"Dust in the workshop\".</li>",
+    "<dt>Categories</dt><dd>six</dd>",
+    "<dt>Causes</dt><dd>11</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>three, in \"Machines\"</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"People\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Operators not trained\".</li>\n<li>Cause \"Shift handovers rushed\".</li>\n</ol>\n</li>\n<li>Category \"Methods\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Work instructions out of date\".</li>\n</ol>\n</li>\n<li>Category \"Machines\". This category has three causes, as follows.\n<ol>\n<li>Cause \"Tool wear\".</li>\n<li>Cause \"Calibration drift\".</li>\n<li>Cause \"Unplanned stoppages\".</li>\n</ol>\n</li>\n<li>Category \"Materials\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Supplier variation\".</li>\n<li>Cause \"Wrong grade delivered\".</li>\n</ol>\n</li>\n<li>Category \"Measurement\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Gauges not calibrated\".</li>\n</ol>\n</li>\n<li>Category \"Environment\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Temperature swings\".</li>\n<li>Cause \"Dust in the workshop\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>six</dd>\n<dt>Causes</dt><dd>11</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>three, in \"Machines\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1366,
+    "headings": 3,
+    "listItems": 17,
+    "tables": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "note": "Item 189 build 4 (architecture), rule AR3, finding A4 (21 November 2026). The source is byte for byte `A4.mmd` from the item 189 measurement 1 scratch folder: an edge written `a:R -[label]- L:b`. The old edge pattern needed plain dashes, so it read no edge: the words said `containing 2 services.` and the Connections section said `does not show any connections between services.` Mermaid's db holds one edge with the title `label`, and the picture draws that text. The new sentence is the unlabelled one with `, labelled \"label\"` added at its end. The sentence has no closing full stop; it ends at the closing bracket of the direction note. THE FORBIDDEN NEEDLE is the old no-connections sentence.",
+  "labels": [
+    "Hello",
+    "World"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram containing 2 services with 1 connection.",
+  "shortHTML": "An architecture diagram containing <span class=\"diagram-count\">2</span> services with <span class=\"diagram-count\">1</span> connection.",
+  "expectedSubstrings": [
+    "<span class=\"architecture-source\">Hello</span> connects with <span class=\"architecture-target\">World</span> (from the right side to the left side), labelled \"label\"</li>"
+  ],
+  "forbiddenSubstrings": [
+    "does not show any connections"
+  ],
+  "fingerprint": {
+    "detailedChars": 2226,
+    "headings": 5,
+    "listItems": 3,
+    "tables": 0
+  }
+}

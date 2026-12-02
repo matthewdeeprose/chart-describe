@@ -1,0 +1,41 @@
+requirementDiagram
+  requirement r_top {
+    id: 1
+    text: "top-level need"
+    risk: high
+    verifymethod: test
+  }
+  functionalRequirement r_mid {
+    id: 2
+    text: "middle need"
+    risk: medium
+    verifymethod: analysis
+  }
+  performanceRequirement r_low {
+    id: 3
+    text: "lowest need"
+    risk: low
+    verifymethod: inspection
+  }
+  designConstraint r_con {
+    id: 4
+    text: "a constraint"
+    risk: low
+    verifymethod: demonstration
+  }
+  element sys {
+    type: system
+    docref: "spec/sys-1"
+  }
+  element sim {
+    type: simulation
+  }
+  r_top - contains -> r_con
+  r_con - copies -> r_mid
+  r_top <- derives - r_mid
+  r_mid <- derives - r_low
+  sys - satisfies -> r_top
+  r_low <- verifies - sim
+  sim - refines -> r_mid
+  sim - traces -> r_low
+  r_con - refines -> r_con

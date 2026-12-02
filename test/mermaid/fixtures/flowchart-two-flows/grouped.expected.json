@@ -1,0 +1,25 @@
+{
+  "note": "HEADING ALLOCATION witness, added 19 August 2026 (Session 6). The targets document pinned at version 4 that group subheadings take h5 in a single-component diagram - the frozen exemplar 4 fragment is that witness - and h6 in a MULTI-component one, so a group stays nested under the flow it belongs to rather than competing with it. That second case had no gold witness and no fixture; this is it. Two components, one group in each, one ungrouped step in the first. The first needle pins the allocation and the nesting in one string: an h5 flow heading immediately followed by an h6 group heading. The second pins that an ungrouped run inside a multi-component diagram also drops to h6 and still carries its own ol start, so global numbering survives both kinds of heading break. This fixture also sits on the h5/h6 CSS gap recorded for a styling parcel: group-heading has no rule of its own and h6.flow-heading matches nothing, so the h6 headings ship unstyled.",
+  "labels": [
+    "Log the enquiry",
+    "Assign an owner",
+    "Reply to the enquirer",
+    "Collect the monthly cases",
+    "Publish the summary",
+    "Intake",
+    "Monthly review"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps in two groups, from \"Log the enquiry\" or \"Collect the monthly cases\" to \"Reply to the enquirer\" or \"Publish the summary\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps in two groups, from \"Log the enquiry\" or \"Collect the monthly cases\" to \"Reply to the enquirer\" or \"Publish the summary\".",
+  "expectedSubstrings": [
+    "<h5 class=\"flow-heading\">Flow two</h5>\n<h6 class=\"flow-heading group-heading\">Monthly review</h6>",
+    "<h6 class=\"flow-heading group-heading\">Ungrouped steps</h6>\n<ol class=\"flowchart-steps\" start=\"3\">"
+  ],
+  "fingerprint": {
+    "detailedChars": 1339,
+    "headings": 7,
+    "listItems": 5,
+    "tables": 0
+  }
+}

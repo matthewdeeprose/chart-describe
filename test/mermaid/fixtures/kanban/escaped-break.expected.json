@@ -1,0 +1,41 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enacted on the kanban surface: a line break the picture draws is read as a space; a tag the picture prints as characters is read as written. Mermaid draws a typed `<br>` as a break and an author-escaped `&lt;br&gt;` or `#lt;br#gt;` as the characters (measured on 11.17.2, docs/mermaid-item-82-measure-2-2026-10-02.md section 3). The column `Receive<br>the form`, the card `Check<br>the evidence` with its assigned `Sam<br>Jones`, and the card `<br>Lead and trail<br>` with its assigned `<br>Pat<br>` carry the typed form and must narrate with one space, the edge-of-string breaks being removed with no space left. The card `File&lt;br&gt;the papers` with its assigned `Kim&lt;br&gt;Lee`, the columns `Escaped&lt;br&gt;column` and `Escaped#lt;br#gt;too` and the card `Another#lt;br#gt;card` carry the escaped forms and must narrate as the characters, escaped once in the HTML. The kanban short tiers carry no author label, so the short-tier clash with contract clause C2 does not arise. The ticket, the priority, the ticket address and the drawn-priority test are not break positions and are not exercised here. The decision is made in the parse adapter (decodeAuthorTextBreaks) on the raw string, because after decodeAuthorText the two forms are the same four characters. Authored as predictions before any capture; needles were then taken verbatim from capture.mjs --out output. The needle sets are disjoint by design: the typed set reddens when the transform is off, the escaped set reddens when the transform also collapses the decoded form.",
+  "labels": [
+    "Receive the form",
+    "Check the evidence",
+    "File<br>the papers",
+    "Lead and trail",
+    "Escaped<br>column",
+    "Plain card",
+    "Escaped<br>too",
+    "Another<br>card"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with three columns and five cards.",
+  "shortHTML": "A Kanban board with three columns and five cards.",
+  "fingerprint": {
+    "detailedChars": 656,
+    "headings": 2,
+    "listItems": 8,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"Receive the form\", three cards:<ol>",
+    "<li>\"Check the evidence\", assigned to \"Sam Jones\".</li>",
+    "<li>\"Lead and trail\", assigned to \"Pat\".</li>",
+    "<li>\"File&lt;br&gt;the papers\", assigned to \"Kim&lt;br&gt;Lee\".</li>",
+    "<li>\"Escaped&lt;br&gt;column\", one card:<ol>",
+    "<li>\"Escaped&lt;br&gt;too\", one card:<ol>",
+    "<li>\"Another&lt;br&gt;card\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Receive&lt;br&gt;the form",
+    "Check&lt;br&gt;the evidence",
+    "Sam&lt;br&gt;Jones",
+    "File the papers",
+    "Kim Lee",
+    "Escaped column",
+    "Escaped too",
+    "Another card"
+  ]
+}

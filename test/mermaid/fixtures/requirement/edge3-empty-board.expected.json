@@ -1,0 +1,22 @@
+{
+  "note": "RULED EDGE 3 - an empty board. Source and tiers extracted from the frozen gold by script. Pins that the Overview and a Summary with ONLY the Relationships row (reading none) are written, the Requirements and Elements sections omitted, and Risk and Verification rows dropped when no requirement is drawn (forbidden needle <dt>Risk</dt>, reddened by the risk-row bite).",
+  "labels": [],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with no requirements, no elements and no relationships.",
+  "shortHTML": "A requirement diagram with no requirements, no elements and no relationships.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with no requirements, no elements and no relationships.</p>",
+    "<h4>Summary</h4>",
+    "<dt>Relationships</dt><dd>none</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<dt>Risk</dt>"
+  ],
+  "fingerprint": {
+    "detailedChars": 166,
+    "headings": 2,
+    "listItems": 0,
+    "tables": 0
+  }
+}

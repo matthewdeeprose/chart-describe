@@ -1,0 +1,25 @@
+{
+  "note": "RADAR AVERAGING WITNESS W5 (6 November 2026; ruling RA1 on the CD-15e change to RD7). Source taken verbatim from the ruling. Values 0.2, 0.3 and 0.25: the mean is 0.25, and its whole number 0 lies below the lowest value 0.2. WHAT IT PINS: the one-decimal arm with a half at that place, halves away from zero giving 0.3, which lies inside 0.2 to 0.4 (the same half rule as W4, one decimal place down). The series line is taken verbatim from capture.mjs output. The forbidden needle is the old false text, which read 'averaging 0. Highest' for this source. Bites: B1 (whole number only), B3 (halves to even, which gives 0.2) and B0 (the pre-CD-15e radar file) redden it. 7 November 2026 (CD-20s): the vendored description library moved to public 373298b (round 3); a series average of 0.25 is now printed in full (\"averaging 0.25\") in place of \"averaging 0.3\", so detailedChars went 783 to 784 and the expectedSubstring that pinned the old line was replaced verbatim from the run; the new forbidden needle \"averaging 0.3. Highest on \"Power\"\" keeps the old line out.",
+  "labels": [
+    "Speed",
+    "Power",
+    "Skill",
+    "S"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<li>\"S\", averaging 0.25. Highest on \"Power\", lowest on \"Speed\"."
+  ],
+  "forbiddenSubstrings": [
+    "averaging 0. Highest",
+    "averaging 0.3. Highest on \"Power\""
+  ],
+  "fingerprint": {
+    "detailedChars": 784,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

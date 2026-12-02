@@ -1,0 +1,30 @@
+{
+  "note": "RULED EDGE 4 - bare bodies: a requirement with no fields, one with only an id, an element with none. Source and tiers extracted from the frozen gold by script. Pins RQ4's dropped id and text clauses and RR4's 'not stated' wording.",
+  "labels": [
+    "bare",
+    "only_id",
+    "e_empty"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with two requirements, one element and no relationships.",
+  "shortHTML": "A requirement diagram with two requirements, one element and no relationships.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with two requirements, one element and no relationships.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"bare\", a requirement. Risk not stated, verification not stated.</li>",
+    "<li>\"only_id\", a requirement, id \"7\". Risk not stated, verification not stated.</li>",
+    "<h4>Elements</h4>",
+    "<li>\"e_empty\", type not stated.</li>",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>two not stated</dd>",
+    "<dt>Verification</dt><dd>two not stated</dd>",
+    "<dt>Relationships</dt><dd>none</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 507,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 0
+  }
+}

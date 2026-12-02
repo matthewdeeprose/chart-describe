@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS X1 (7 November 2026; the chart-describe seat's CD-15 (the chart-describe core as vendored at 721f5ed), relayed in the design seat's brief of 7 November 2026, RW1 X1). BEHAVIOUR: trend wording for an inconsistent series: the last value decides the sign. The chart seat reported (a labelled expectation, matched by the capture): \"shows a generally increasing trend, with fluctuations.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Outlier at the end",
+    "Count",
+    "Jan",
+    "Oct"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Outlier at the end\" showing \"Count\" over 10 months. The line series peaks at 1000 during \"Oct\", well above its average.",
+  "shortHTML": "A line chart titled &quot;Outlier at the end&quot; showing &quot;Count&quot; over 10 months. The line series peaks at 1000 during &quot;Oct&quot;, well above its average.",
+  "expectedSubstrings": [
+    "<li>The line series shows a generally increasing trend, with fluctuations.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The line series shows a consistently decreasing trend.</li>",
+    "<li><strong>The line series peaks significantly at 1000 during \"Oct\".</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1251,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

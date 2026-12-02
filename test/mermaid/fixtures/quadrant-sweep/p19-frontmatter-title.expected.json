@@ -1,0 +1,23 @@
+{
+  "note": "SWEEP FINDING F8 (probe P19), RULED as R16 — a chart whose ONLY title is in frontmatter narrates as UNTITLED. WHAT IT PINS: the untitled caption, and (via `short`) the untitled short. THE MODULE IS NOT WRONG AND NOTHING IN IT CHANGED: Mermaid's quadrant db does not deliver a frontmatter title to `getDiagramTitle`, so the adapter delivers `\"\"` and Q1's untitled path is correct behaviour on the input it receives. THE GAP IS UPSTREAM and is registered as REGISTER ITEM 77, an upstream watch; this fixture is its witness. Reading the frontmatter out of the source was REJECTED as the SVG-read hazard in a different coat — a second parse of text Mermaid has already parsed, which would disagree with the db by construction the day upstream fixes it. WHAT THIS FIXTURE WILL DO WHEN UPSTREAM FIXES IT: redden, on both the caption and the short. That is the watch working, not a regression, and whoever meets it should read item 77 before repointing anything. Authored 1 September 2026 by the item 69 FIX SESSION 1, which enacted the seven hostile-sweep rulings as gold VERSION 2. `short` and `shortHTML` are the gate's own reported values; the needle was extracted from the capture and asserted to occur exactly once. See docs/mermaid-item-69-quadrant-fix1-2026-09-01.md.",
+  "labels": [
+    "Low",
+    "High",
+    "Down",
+    "Up",
+    "Alpha",
+    "Bravo"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart with two points, plotting \"Low\" to \"High\" against \"Down\" to \"Up\".",
+  "shortHTML": "A quadrant chart with two points, plotting &quot;Low&quot; to &quot;High&quot; against &quot;Down&quot; to &quot;Up&quot;.",
+  "expectedSubstrings": [
+    "<caption>Data table for this quadrant chart</caption>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1087,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

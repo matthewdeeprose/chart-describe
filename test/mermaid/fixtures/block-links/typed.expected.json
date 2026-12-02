@@ -1,0 +1,43 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 3 (6 October 2026), block surface, on Matthew's rulings of 5 and 6 October 2026: a link the picture draws is a working link in the words (L2), the anchor goes on the FIRST narration of the label in the detailed tier's own structure list (for block the row list's cell sentence, group openers included, and the edge's labelled clause), and every other mention of that label reads the text. The parse adapter delivers segments (the plain text unchanged, plus [{ text }, { text, href }]) nested on the block or the edge; the href is decoded once and must equal the href attribute the canvas draws, which was read from the rendered SVG for every anchor of the draft (26 of 26 cells). Admission is the kanban ticket link's test (http: or https: after resolving against document.baseURI). The anchor is written in one place, Common.renderSegmentsHtml, with no target, rel or title. No anchor ever reaches a short tier (the block short is count-only). TYPED: two links in one block, a nested bold link (reads 'Bold link'), a duplicated word (only the first 'dup' is the link), an href carrying & and a space, the quote entity (&quot;, decoding once to a double quote), a relative, a protocol-relative and an upper-case-scheme address, a group whose label is a link, and two edge labels with links. The arrow sentences name the blocks and read the text. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Read the guide and the form",
+    "Bold link",
+    "See dup and dup",
+    "Query spaced",
+    "Entity quoted",
+    "relative, network and upper",
+    "Group link",
+    "Inside"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with eight blocks in three rows across three columns, and two arrows.",
+  "shortHTML": "A block diagram with eight blocks in three rows across three columns, and two arrows.",
+  "fingerprint": {
+    "detailedChars": 1263,
+    "headings": 3,
+    "listItems": 14,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"Read <a href=\"https://example.org/one\">the guide</a> and <a href=\"https://example.org/two\">the form</a>\", with one arrow.</li>",
+    "<li>\"<a href=\"https://example.org/bold\">Bold link</a>\", with one arrow.</li>",
+    "<li>\"See <a href=\"https://example.org/dup\">dup</a> and dup\".</li>",
+    "<li>\"Query <a href=\"https://example.org/a b?x=1&amp;y=2\">spaced</a>\", with one arrow.</li>",
+    "<li>\"Entity <a href=\"https://example.org/a&quot;b\">quoted</a>\", with one arrow.</li>",
+    "<li>\"<a href=\"/relative\">relative</a>, <a href=\"//example.org/p\">network</a> and <a href=\"HTTPS://EXAMPLE.ORG/X\">upper</a>\".</li>",
+    "<li>\"Group <a href=\"https://example.org/group\">link</a>\", a group containing:<ol>",
+    "<li>\"Read the guide and the form\" points to \"Bold link\", to its right, labelled \"Edge <a href=\"https://example.org/edge\">link</a> here\".</li>",
+    "<li>\"Query spaced\" points to \"Entity quoted\", to its right, labelled \"<a href=\"https://example.org/q?x=1&amp;y=2\">spaced edge</a>\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "&amp;quot;",
+    "<li>\"Read the guide and the form\", with one arrow.</li>",
+    "<li>\"Group link\", a group containing:",
+    "labelled \"Edge link here\"",
+    "labelled \"spaced edge\"",
+    "points to \"<a href",
+    "<li>\"Read <a href=\"https://example.org/one\">the guide</a> and <a href=\"https://example.org/two\">the form</a>\" points"
+  ]
+}

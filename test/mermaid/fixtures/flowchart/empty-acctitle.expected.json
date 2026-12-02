@@ -1,0 +1,29 @@
+{
+  "note": "ITEM 130 SESSION 7, WF1 (sweep 6 F1). The author override in mermaid-accessibility-utils.js read an empty directive line with a gap that ran across the newline, so the NEXT source line became the aria-label (accTitle) or the detailed panel (accDescr). The gap is now spaces and tabs only and a value that trims to nothing is no override: the generated tier stands. coreShort and coreDetailed pin the GENERATED tiers. An empty accTitle: line, then the first edge line, on flowchart. MERMAID'S OWN lexer takes that next line as the accessibility title as well, so the drawn diagram (and the generated description, which reads it) has lost that edge: the labels pinned are the ones still drawn. The core's aria-label must not be that line.",
+  "labels": [
+    "Publish record",
+    "Reject with error"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"validate\" to \"Publish record\" or \"Reject with error\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"validate\" to \"Publish record\" or \"Reject with error\".",
+  "coreShort": "A flowchart of 3 steps from \"validate\" to \"Publish record\" or \"Reject with error\".",
+  "coreDetailed": "<section class=\"mermaid-section\">\n<h4 class=\"mermaid-details-heading\">Overview</h4>\n<p>This flowchart flows from top to bottom through 3 steps. It begins at \"validate\" and ends at either \"Publish record\" or \"Reject with error\". Steps follow in numbered order unless a step states otherwise.</p>\n<h4 class=\"mermaid-details-heading\">Steps</h4>\n<ol class=\"flowchart-steps\">\n<li><span class=\"diagram-action\">validate</span>.\n<ul class=\"decision-paths\">\n<li>If Yes, go to step two, \"Publish record\".</li>\n<li>If No, go to step three, \"Reject with error\".</li>\n</ul>\n</li>\n<li><span class=\"diagram-node\">Publish record</span>. This path ends here.</li>\n<li><span class=\"diagram-node\">Reject with error</span>. This path ends here.</li>\n</ol>\n</section>",
+  "expectedSubstrings": [
+    "<p>This flowchart flows from top to bottom through 3 steps. It begins at \"validate\" and ends at either \"Publish record\" or \"Reject with error\". Steps follow in numbered order unless a step states otherwise.</p>",
+    "<li><span class=\"diagram-action\">validate</span>.",
+    "<li>If Yes, go to step two, \"Publish record\".</li>",
+    "<li>If No, go to step three, \"Reject with error\".</li>",
+    "<li><span class=\"diagram-node\">Publish record</span>. This path ends here.</li>",
+    "<li><span class=\"diagram-node\">Reject with error</span>. This path ends here.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "fetch[Fetch record]"
+  ],
+  "fingerprint": {
+    "detailedChars": 746,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

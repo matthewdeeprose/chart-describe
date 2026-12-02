@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 17 (26 November 2026; the chart-describe seat's round 17, arm m3a (CD-86x, public 08cc282), synced as 84ee6dc (CD-89s, public f8b3ef4), source r41-f2-highest-0.0050001 in the chart seat's round 17 messages (CD-87m pre-run message, 25 November 2026, and the CD-89s SYNC LANDED note, 26 November 2026)). BEHAVIOUR: an xychart bar chart whose short sentence is not the range sentence, so the detailed \"Average value:\" bullet is the only place the average is printed. Round 17, arm m3a (CD-86x, public 08cc282): the bullet now takes the same test as the range sentence's average, with the typed ends as the ends, so it gains the decimals the mean needs. This is an earlier round's source (the chart seat's F4: it moves on its \"Average value:\" bullet only, caused by arm m3a and by nothing else). On the library at 84ee6dc^ the average line read \"Average value: 0.003.\" and now reads \"Average value: 0.0025001.\". Neither short tier moved. The whole .mmd, the before and after lines and the quoted source all came from the CD-87m message and equal the chart seat's own builders (make-reach87.mjs run unchanged, and make-reach72.mjs run from a mirror of the earlier parcels' folders), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD and is a whole list item, and each forbidden needle is the whole list item the library printed at 84ee6dc^ (closing tag included), checked by script not to occur in, or be a prefix of any list item of, the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round17-2026-11-26.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for two categories. The highest value, about 0.005 at \"L2\", is 100% above the average.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for two categories. The highest value, about 0.005 at &quot;L2&quot;, is 100% above the average.",
+  "expectedSubstrings": [
+    "<li>Average value: 0.0025001.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Average value: 0.003.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 726,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "note": "Stage 3.1 fixture: a pure two-node loop. Pins the zero-end-point clause ('no distinct end point') and the inline return template on a non-diamond node with a single unlabelled cycle edge.",
+  "labels": [
+    "Watch",
+    "Wait"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Watch\", with no distinct end point and one loop.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Watch\", with no distinct end point and one loop.",
+  "fingerprint": {
+    "detailedChars": 544,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

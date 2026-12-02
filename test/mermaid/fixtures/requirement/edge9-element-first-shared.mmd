@@ -1,0 +1,13 @@
+requirementDiagram
+  element Shared {
+    type: tool
+  }
+  requirement Shared {
+    id: 1
+    text: "declared second"
+  }
+  requirement other {
+    id: 2
+    text: "other"
+  }
+  other - derives -> Shared

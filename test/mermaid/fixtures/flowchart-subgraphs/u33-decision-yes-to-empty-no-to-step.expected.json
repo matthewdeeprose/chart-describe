@@ -1,0 +1,24 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD2 (H2), CD-102u source u33. A diamond with a yes way into an empty group and a no way to a step read as the plain step \"Approved.\"; it now reads \"Decision point: Approved\", the overview \"including one decision point.\" and the short gains \", with one decision point\". Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Start",
+    "Approved",
+    "Rework",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Start\" to \"Rework\" or \"Empty\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Start\" to \"Rework\" or \"Empty\", with one decision point.",
+  "expectedSubstrings": [
+    "through 3 steps, including one decision point."
+  ],
+  "forbiddenSubstrings": [
+    "through 3 steps. It begins"
+  ],
+  "fingerprint": {
+    "detailedChars": 834,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "note": "Item 189 build 4 (architecture), rule AR4, finding AX1 (21 November 2026). The source is byte for byte `AX1.mmd` from the item 189 measurement 1 scratch folder: a body line `title My architecture`. Measured on the canvas before the build: Mermaid's db holds the title (`getDiagramTitle` returns `My architecture`) and the picture does not draw it (the only drawn texts are `Hello` and `World`). So the title clause in both tiers says where the title lives, using the standing disclosure (kanban MR1): `titled \"My architecture\" (written in the code, not drawn in the picture)`. THE FORBIDDEN NEEDLE is the old clause that said `titled` with no disclosure; it is not a prefix of the correct output, which has the disclosure straight after the closing quotation mark.",
+  "labels": [
+    "Hello",
+    "World"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram titled \"My architecture\" (written in the code, not drawn in the picture) containing 2 services with 1 connection.",
+  "shortHTML": "An architecture diagram titled \"<span class=\"diagram-title\">My architecture</span>\" (written in the code, not drawn in the picture) containing <span class=\"diagram-count\">2</span> services with <span class=\"diagram-count\">1</span> connection.",
+  "expectedSubstrings": [
+    "This architecture diagram titled \"<span class=\"diagram-title\">My architecture</span>\" (written in the code, not drawn in the picture) contains"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-title\">My architecture</span>\" contains"
+  ],
+  "fingerprint": {
+    "detailedChars": 2316,
+    "headings": 5,
+    "listItems": 3,
+    "tables": 0
+  }
+}

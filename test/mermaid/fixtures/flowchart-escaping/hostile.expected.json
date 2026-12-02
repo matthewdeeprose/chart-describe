@@ -1,0 +1,23 @@
+{
+  "note": "The escaping-adoption fixture. Node labels carry an ampersand and HTML tag characters, so any module that stops escaping diagram-source text moves detailedChars and fails the baseline. The labels array carries the RAW labels deliberately: the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again, so raw labels are what a correctly escaped output must yield. REPOINTED 5 October 2026 (register item 82, markup enactment 1): node B's `<b>bold</b>` was pinned as the escaped characters `&lt;b&gt;bold&lt;/b&gt;`, i.e. the words read the tag aloud. The picture draws that label as the word bold in bold, and Matthew's ruling of 4 October 2026 (formatting the picture draws is read as the plain text it formats, with no tags) calls the old reading a defect, so B now reads `bold` and its label entry is `bold`. The ampersand in node A still pins escaping. The tag characters no longer reach the module from this source, so the forbidden `<b>` here no longer witnesses a dropped escape; the escaping of tag characters is now witnessed by flowchart-markup/escaped, whose author-escaped label reaches the module as the characters `<b>x</b>`. The forbidden `<b>` was REMOVED on 5 October 2026 (markup enactment 2, housekeeping): no bite can redden it now, since the tag cannot reach the module from this source, and an unreddenable forbidden entry comes out.",
+  "labels": [
+    "Tom & Jerry",
+    "bold",
+    "Plain end"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Tom & Jerry\" to \"Plain end\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Tom &amp; Jerry\" to \"Plain end\".",
+  "fingerprint": {
+    "detailedChars": 558,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Tom &amp; Jerry</span>.</li>",
+    "<li><span class=\"diagram-action\">bold</span>.</li>",
+    "<li><span class=\"diagram-node\">Plain end</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": []
+}

@@ -1,0 +1,25 @@
+{
+  "note": "Register item 113, 30 November 2026, form R8 (title: # draft). A title value that is only a YAML comment is null, so the picture draws no title and the words write none. Ruling R8: a title that draws nothing reads as if none was written, never as titled \"\". Measured in docs/mermaid-measure-113-81-2026-11-30.md; the short below is the state module's own output on a clean copy after the fix, and the form's old reading was no title sentence (unchanged). forbiddenSubstrings and expectedSubstrings read the DETAILED tier only, and the detailed tier never carries the title, so the guard on the title sentence is the short, shortHTML and coreShort pins; shortHTML is the explicit null because the state module publishes no HTML short tier.",
+  "labels": [
+    "Idle",
+    "Busy"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the Idle state and ending at the Busy state.",
+  "shortHTML": null,
+  "coreShort": "A state diagram showing a lifecycle with 2 states, starting from the Idle state and ending at the Busy state.",
+  "fingerprint": {
+    "detailedChars": 2274,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "The process starts in the <strong><span class=\"diagram-state\">Idle</span></strong> state.",
+    "<li>Transitions to the <strong><span class=\"diagram-state\">Busy</span></strong> state, labelled \"<span class=\"diagram-label\">start</span>\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "titled \"\"",
+    "# draft"
+  ]
+}

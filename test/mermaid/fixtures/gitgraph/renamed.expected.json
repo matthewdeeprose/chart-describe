@@ -1,0 +1,13 @@
+{
+  "note": "The mainBranchName pin (stage 2): the drawing applies the rename while the data path says main (git stage 1 probe A), so narration substitutes trunk. Labels name trunk, not main, deliberately: the completeness clause passes only if the substitution (or the measured render-config leak that pre-renames the data) holds. This fixture exposed the self-check ordering defect — a 'checkout main' fixture rejects outright in a renamed session — fixed in the adapter during stage 2.",
+  "labels": ["trunk", "R1", "R2"],
+  "detectedType": "gitGraph",
+  "short": "A git graph with 2 commits on 1 branch.",
+  "shortHTML": "A git graph with 2 commits on 1 branch.",
+  "fingerprint": {
+    "detailedChars": 287,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

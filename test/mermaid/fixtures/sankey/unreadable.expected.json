@@ -1,0 +1,13 @@
+{
+  "note": "The non-finite-value case (stage 2). 'abc' PARSES, silently, to a value of NaN with typeof 'number' (stage 0 K3) — no error anywhere warns you — so this fixture is the one that would redden if the module ever guarded values by truthiness or by typeof instead of Number.isFinite. Pins the counted 'One flow value could not be read.' overview clause, the 'value unknown' flow line, and that a side poisoned by one unreadable link reports 'an unknown total' as a whole rather than a partial sum that reads like a complete one — Input sends an unknown total even though its other flow is a readable 4. shortHTML is asserted null: the sankey module registers no generateShortHTML at all.",
+  "labels": ["Input", "Output", "Store"],
+  "detectedType": "sankey",
+  "short": "A sankey diagram with 3 nodes and 2 flows.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 538,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR22's zero arm, witness p14a taken verbatim. ticks 0 draws no graticule at all (sweep, measured 0), and RD5 as amended reads 'The grid has no rings' with no shape word. WHAT IT PINS: that zero form. Disjoint from ticks-fraction: removing the zero case reddens this fixture alone. The forbidden needle is the pre-RR22 reading, which carried the shape word.",
+  "labels": [
+    "Attack",
+    "Defence",
+    "Speed",
+    "Team A"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<p>The grid has no rings, and a legend names the series.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "no circular rings"
+  ],
+  "fingerprint": {
+    "detailedChars": 784,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

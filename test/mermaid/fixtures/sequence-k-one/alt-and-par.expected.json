@@ -1,0 +1,30 @@
+{
+  "note": "THE R13 FIXTURE. Added 3 September 2026, item 70 step 5, in the same change that enacted the ruling. An `alt` with NO `else` and a `par` with NO `and`, in one diagram, so the alt arm and the par arm of the ruling are both exercised in one fixture. WHY THE RULING EXISTS: rule S10's opener wording is 'Branch \"C\" begins, the first of K alternatives.' and its closer 'The alternatives end.' Both blocks here deliver K = 1, and the unamended wording would read 'the first of ONE ALTERNATIVES' — which is wrong English about a single branch AND a 'one <plural>' that contract clause C8 fires on. The rebuild session implemented S10 literally, hit it, and flagged it rather than inventing a carve-out (docs/mermaid-item-70-sequence-rebuild-2026-09-03.md section 7, 'Unruled edges'); the design seat ruled R13 on 3 September 2026, the gold document was amended to VERSION 2, and NO TARGET MOVED — none of the six exemplars carries a K of one, which is exactly why the gap survived the freeze. WHAT IT PINS: the alt K-1 opener 'Branch \"Ledger reachable\" begins.' with NO count clause, and its SINGULAR closer 'The branch ends.'; the par K-1 opener 'Parallel section \"Notify\" begins.' with no count clause, and its singular closer 'The parallel section ends.'. Note that the CLOSER is the harder half: the db's block-end entry carries no branch count, so K has to travel from the opener on the module's own open-block stack — a closer that recounted locally, or defaulted, would still pass an opener-only assertion. Both closers are pinned. It ALSO pins the negative: rule S2 counts an alt as ONE alternative and a par as ONE parallel section whatever their branch count, so the structure clause reads 'one alternative and one parallel section' on both tiers, in S2's fixed order. Short tiers guarded by `short` and `shortHTML`; expectedSubstrings verbatim from a capture.mjs run.",
+  "labels": [
+    "Job",
+    "Ledger",
+    "Ledger reachable",
+    "Reconcile balances",
+    "Notify",
+    "Write audit entry"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram titled \"Nightly reconciliation\" with two messages between \"Job\" and \"Ledger\", including one alternative and one parallel section.",
+  "shortHTML": "A sequence diagram titled &quot;Nightly reconciliation&quot; with two messages between &quot;Job&quot; and &quot;Ledger&quot;, including one alternative and one parallel section.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram titled \"Nightly reconciliation\" shows two messages between two participants. It includes one alternative and one parallel section.</p>",
+    "<li>Branch \"Ledger reachable\" begins. \"Job\" sends \"Reconcile balances\" to \"Ledger\". The branch ends.</li>",
+    "<li>Parallel section \"Notify\" begins. \"Job\" sends \"Write audit entry\" to \"Ledger\". The parallel section ends.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "the first of one",
+    "The alternatives end.",
+    "The parallel sections end."
+  ],
+  "fingerprint": {
+    "detailedChars": 495,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

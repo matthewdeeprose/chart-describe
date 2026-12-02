@@ -1,0 +1,30 @@
+{
+  "note": "GOLD EXEMPLAR 3 of 6 — nesting: an alt inside a loop, autonumber with a start and a step, and every arrow written WITH SPACES around it. Source VERBATIM from the FROZEN targets document, asserted byte-identical to its SOURCE block by a comparator carrying its own positive control. Added 3 September 2026, item 70 step 5. WHAT IT PINS: rule S8's nesting, recovered by a stack rather than by a depth field the db does not deliver — the alt's closer and the loop's closer BOTH attach backward to message three, in source order, so item three ends 'The alternatives end. The loop ends.' and the two are not transposed; rule S10's alt vocabulary at K of TWO, which is the arm ruling R13 left unchanged and which this fixture holds against the K-of-one arm that sequence-k-one/alt-and-par pins; rule S12's THIRD autonumber form, both start and step set, 'from 10 in steps of 10' — and with it the house numbering convention, words to nine and DIGITS from ten, which no other sequence fixture reaches; and rule S2's two-count structure clause, 'one loop and one alternative', in the fixed order loops-before-alternatives on both tiers. THE SPACING IS THE POINT AND IT IS HALF OF A PAIR: sequence-arrows/unspaced carries this same diagram with every arrow written without spaces, and pins the SAME message sentences. The old module read arrows with a regex over the diagram source and decided 'response' by whether the author had typed a space, so the two sources narrated differently (grounding A4.5); the rebuilt module reads the LINETYPE integer off Mermaid's own db, where spacing has already been consumed by the parser. Neither fixture proves that alone — the pair does. Short tiers guarded by `short` and `shortHTML`; expectedSubstrings verbatim from a capture.mjs run.",
+  "labels": [
+    "Client",
+    "Server",
+    "Every five minutes",
+    "Poll for results",
+    "Results ready",
+    "Results payload",
+    "Not ready",
+    "Retry later",
+    "Stop polling"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram titled \"Polling for results\" with four messages between \"Client\" and \"Server\", including one loop and one alternative.",
+  "shortHTML": "A sequence diagram titled &quot;Polling for results&quot; with four messages between &quot;Client&quot; and &quot;Server&quot;, including one loop and one alternative.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram titled \"Polling for results\" shows four messages between two participants. It includes one loop and one alternative. Messages are numbered in the diagram from 10 in steps of 10.</p>",
+    "<li>Loop \"Every five minutes\" begins. \"Client\" sends \"Poll for results\" to \"Server\".</li>",
+    "<li>Branch \"Results ready\" begins, the first of two alternatives. \"Server\" replies to \"Client\" with \"Results payload\".</li>",
+    "<li>Otherwise, branch \"Not ready\" begins. \"Server\" replies to \"Client\" with \"Retry later\". The alternatives end. The loop ends.</li>",
+    "<li>\"Client\" sends \"Stop polling\" to \"Server\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 723,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

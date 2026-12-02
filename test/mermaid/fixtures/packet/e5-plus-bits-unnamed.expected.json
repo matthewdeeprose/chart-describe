@@ -1,0 +1,28 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), E5, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. No title, the +bits form, and a field whose name draws nothing (read as Unnamed field N at the head of an item and unnamed field N inside a row, PK6).",
+  "labels": [
+    "Identifier",
+    "Flags",
+    "Length"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram with four fields over 48 bits in two rows of 32 bits.",
+  "shortHTML": "A packet diagram with four fields over 48 bits in two rows of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram with four fields over 48 bits in two rows of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"Identifier\"</td><td>bits 0 to 15</td><td>16 bits</td><td>row one</td></tr>",
+    "<li>Row two, bits 32 to 47: \"Length\".</li>",
+    "<dt>Length</dt><dd>48 bits (6 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>Unnamed field 2 and \"Flags\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 997,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

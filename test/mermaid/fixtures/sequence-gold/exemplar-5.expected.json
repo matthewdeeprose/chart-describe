@@ -1,0 +1,37 @@
+{
+  "note": "GOLD EXEMPLAR 5 of 6 — lifecycle and grouping: a box, a created and destroyed participant, a critical section with an option, and a rect. Source VERBATIM from the FROZEN targets document, asserted byte-identical to its SOURCE block by a comparator carrying its own positive control. Added 3 September 2026, item 70 step 5. WHAT IT PINS: rule S6's BOX, the only nested list the sequence module builds — 'Box \"Front end\", containing:' with a nested <ul> of its members in declaration order, ungrouped participants staying top-level in the same list, and the box COLOUR never narrated; ruling R7's create/destroy ORDINALS, which are the sharpest assertion in this fixture — the db delivers a list INDEX into getMessages() that counts markers and notes, so 'Kill worker' sits at index 11 and the number a reader can use is SEVEN, and the fixture pins the converted 'created by message one and destroyed by message seven' rather than the raw index; rule S5's qualifier ORDER, created before destroyed, joined with 'and' inside one clause; rule S10's critical vocabulary including the option branch 'If needed, option \"Timeout\" begins.'; ruling R6's rect, narrated in the list as 'A highlighted region begins.' with the colour never spoken AND excluded from the structure clause — which is why the short says 'one critical section' and NOT 'one critical section and one highlighted region', and why the rect is the one block type this corpus can prove is counted nowhere; rule S1's FOUR-participant naming, the boundary case of ruling R4 (four are named, five are counted — exemplar 6 holds the other side); and rule S7's cross suffix on a solid arrow. Short tiers guarded by `short` and `shortHTML`; expectedSubstrings verbatim from a capture.mjs run.",
+  "labels": [
+    "Front end",
+    "User",
+    "Client",
+    "Service",
+    "Worker",
+    "Spawn worker",
+    "Submit job",
+    "Queue job",
+    "Run job",
+    "Run",
+    "Timeout",
+    "Cancel",
+    "Job finished",
+    "Kill worker"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram titled \"Background job\" with seven messages between \"User\", \"Client\", \"Service\" and \"Worker\", including one critical section.",
+  "shortHTML": "A sequence diagram titled &quot;Background job&quot; with seven messages between &quot;User&quot;, &quot;Client&quot;, &quot;Service&quot; and &quot;Worker&quot;, including one critical section.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram titled \"Background job\" shows seven messages between four participants. It includes one critical section.</p>",
+    "<li>Box \"Front end\", containing:\n<ul>\n<li>\"User\".</li>\n<li>\"Client\".</li>\n</ul>\n</li>",
+    "<li>\"Worker\", created by message one and destroyed by message seven.</li>",
+    "<li>Critical section \"Run job\" begins. \"Service\" sends \"Run\" to \"Worker\".</li>",
+    "<li>If needed, option \"Timeout\" begins. \"Service\" sends \"Cancel\" to \"Worker\". The critical section ends.</li>",
+    "<li>A highlighted region begins. \"Worker\" replies to \"Service\" with \"Job finished\". The highlighted region ends.</li>",
+    "<li>\"Service\" sends \"Kill worker\" to \"Worker\", marked with a cross.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 925,
+    "headings": 3,
+    "listItems": 12,
+    "tables": 0
+  }
+}

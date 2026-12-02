@@ -1,0 +1,16 @@
+{
+  "note": "CANARY, AND THE SECOND-OR-THIRD INDEPENDENT WITNESS FOR CONTRACT CLAUSE X1 (the honest-unsupported statement). Added 27 October 2026, register item 129, ruling W1 to W5. WHY IT EXISTS: canary-cynefin/response and canary-wardley/map pin X1 only while wardley and cynefin stay unbuilt, and the wardley registering change retires canary-wardley. This fixture depends on NO real type staying unbuilt. HOW: the source is an ordinary pie chart and \"inject\": \"detect-unsupported\" makes run.mjs CAPTURE replace window.mermaid.detectType, for this fixture's detection call only, with a function answering the synthetic name zz-synthetic-unsupported, which no MERMAID_TYPE_TO_KEY row maps; the original is restored in a finally straight after the call. So the detector answers unsupported:zz-synthetic-unsupported and no generator is registered under that key. WHY THE GENERIC WORDING IS PINNED: a synthetic name has no UNSUPPORTED_HUMAN_NAMES row, so the core falls to its generic branch (A diagram. ... This is a diagram. ...), a different branch from the NAMED one the wardley and cynefin canaries pin. EVERY VALUE BELOW WAS READ FROM CAPTURE (run.mjs) ON 27 OCTOBER 2026, NONE TYPED FROM PROSE. shortHTML is null and that is a measurement: no generator exists for the key. THE BITE: registering any generator under the synthetic key makes every string below wrong by design; ignoring the inject value gives the pie its real generator.",
+  "inject": "detect-unsupported",
+  "labels": [],
+  "detectedType": "unsupported:zz-synthetic-unsupported",
+  "short": "A diagram. No generated description is available for this diagram type.",
+  "shortHTML": null,
+  "coreShort": "A diagram. No generated description is available for this diagram type.",
+  "coreDetailed": "<section class=\"mermaid-section unsupported-diagram\"><h4 class=\"mermaid-details-heading\">Description not available</h4><p>This is a diagram. Automatic description does not support this diagram type yet, so no account of its contents can be given here.</p><p>The author of this diagram can supply their own description in the diagram source using the <code>accTitle</code> and <code>accDescr</code> directives, which replace this message.</p></section>",
+  "fingerprint": {
+    "detailedChars": 451,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

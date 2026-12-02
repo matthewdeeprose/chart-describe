@@ -1,0 +1,23 @@
+{
+  "note": "EDGE FIXTURE for ruling KR12 of 21 September 2026, which settled the hostile sweep's owed ruling SR-1. SOURCE FROM THE SWEEP'S P11f, EXPECTED TIERS DERIVED BY HAND and only then compared with the capture. WHAT IT PINS IS A DELIBERATE DIFFERENCE FROM THE CANVAS, not an agreement with it: the canvas DRAWS a real anchor here, `xlink:href=\"mailto:someone@example.org?subject=ABC-1\"`, and the words carry NO link and read the ticket as plain text. Both sides were read in the same run. Matthew's rule has two clauses and rule K9 now orders them — NO UNSAFE LINK comes first, A LINK IN THE PICTURE IS A LINK IN THE WORDS second — so the allow-list is deliberately NARROWER than the canvas and this row fails in the SAFE direction: the ticket id is still read out and only the hyperlink is lost. The same holds for an `ftp:` base. Widening the list to `mailto:` would put an author-controlled address that opens a mail client into the description panel, for a benefit a reader already has by reading the ticket. IT IS THE ONLY THING BINDING THAT CHOICE. The adapter's own self-check asserts the allow-list in both directions, but its rows name `javascript:` and `data:` on the refusing side and `http:`, `https:` and a relative base on the admitting side — there is NO mailto row, so ADDING `mailto:` to KANBAN_TICKET_URL_SCHEMES passes the self-check untouched and reddens this fixture alone. That differs from `kanban/refused-base`, whose naive inversion trips the health guard and reddens every kanban fixture; the two are not interchangeable and the reason is in docs/mermaid-item-88-fix-7-2026-09-21.md. The two forbidden needles are the two halves of the defect: a link appearing at all, and the refused scheme reaching the HTML.",
+  "labels": [
+    "Work",
+    "Task"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and one card.",
+  "shortHTML": "A Kanban board with one column and one card.",
+  "expectedSubstrings": [
+    "<li>\"Task\", ticket \"ABC-1\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<a href",
+    "mailto:"
+  ],
+  "fingerprint": {
+    "detailedChars": 213,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold EDGE 6. An item written on a set nobody declared (Z) has no region: it is listed in the Not drawn section with the name as written, and no Intersections section exists.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "In A",
+    "Lost"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with two circles, no intersections and two items.",
+  "shortHTML": "A Venn diagram with two circles, no intersections and two items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with two circles, no intersections and two items. The two circles are labelled \"Alpha\" and \"Beta\". One item is written in the code and not drawn in the picture.</p>",
+    "<li>\"Alpha\". This circle contains one item, as follows.",
+    "<li>\"Beta\". This circle contains no items.</li>",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>none</dd>",
+    "<dt>Items</dt><dd>two</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Alpha\". This circle contains one item, as follows.\n<ol>\n<li>\"In A\".</li>\n</ol>\n</li>\n<li>\"Beta\". This circle contains no items.</li>\n</ol>",
+    "<li>\"Lost\", in \"Z\" (written in the code, not drawn in the picture).</li>",
+    "<h4>Not drawn</h4>\n<ol>\n<li>\"Lost\", in \"Z\" (written in the code, not drawn in the picture).</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 658,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

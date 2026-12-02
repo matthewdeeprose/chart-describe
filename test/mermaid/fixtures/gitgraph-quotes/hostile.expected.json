@@ -1,0 +1,22 @@
+{
+  "note": "The item 9 adoption fixture for the SVG-text surfaces (8 August 2026), and the counterpart to flowchart-quotes/hostile. Git graph's measured verdict is C-PH, not C-FULL, and the difference is the whole point of having two fixtures: this type draws into SVG <text> with 0 foreignObjects, so an author-typed &quot; is drawn LITERALLY on the canvas and must NOT be resolved, while the #quot; placeholder must be. The adapter therefore protects the author's own ampersands before resolving delimiters on this surface. Verdict table in docs/mermaid-quot-adoption-2026-08-08.md section 1; mechanism in docs/mermaid-quot-placeholder-capture-2026-08-08.md section 3. The title is the load-bearing field because it is the ONLY author text any of the five adapter-backed modules puts into a PLAIN short, and the plain short is what core.js sets as the SVG's aria-label — so this fixture is the only gate on what a screen-reader user actually hears for an author-typed quote. The title is deliberately tag-free: contract clause C2 (short-no-html) fires on the author's markup as readily as on a generator's, and a tag in a short-reaching field could not be pinned. The nested quotes in the short are the module's real output and are not a defect in the fixture — the git module's escapeNarration escapes < and > but deliberately never \", so the detailed tier carries real quote characters too. That is exactly what the '&quot;' forbiddenSubstring pins: it would redden if anyone swapped escapeNarration for a naive Common.escapeHtml, which is the over-escape regression the git escaping adoption existed to avoid. The delimiter forbiddenSubstring catches the under-decode, and both were demonstrated to redden by a counted bite. Both commit ids are unique, avoiding the duplicate-id self-parenting trap (git stage 0 section G10d). shortHTML was asserted null here until 14 August 2026, when register item 13's git half registered generateShortHTML; the key now pins the html tier's exact bytes, which are BYTE-IDENTICAL to the plain short because escapeNarration deliberately never touches the quote character — so this fixture pins that the quotes survive the html tier untouched, and the figcaption keeps its text branch. The labels array carries the decoded character form of the title, because the completeness clause compares against the detailed output's textContent.",
+  "labels": [
+    "Rule \"one\" applies",
+    "first step",
+    "second step",
+    "main"
+  ],
+  "detectedType": "gitGraph",
+  "short": "A git graph titled \"Rule \"one\" applies\" with 2 commits on 1 branch.",
+  "shortHTML": "A git graph titled \"Rule \"one\" applies\" with 2 commits on 1 branch.",
+  "expectedSubstrings": [
+    "titled \"Rule \"one\" applies\""
+  ],
+  "forbiddenSubstrings": ["\uFB02\u00B0", "&quot;"],
+  "fingerprint": {
+    "detailedChars": 332,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

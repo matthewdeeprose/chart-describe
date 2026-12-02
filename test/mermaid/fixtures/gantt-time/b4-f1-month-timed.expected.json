@@ -1,0 +1,25 @@
+{
+  "note": "Item 194 build 4, CD-102i F1 (a false unit word) and RG1, month form under a time format, ruling GR15 and GR16, 28 November 2026. The words must not depend on the reader's time zone. Mermaid reads M as months and y as years (case-sensitive, measured in the bundle), and the wall clock is carried as numbers, so a clock-change gap cannot move a date (scratch/item194-build-4, Part A1). Before the fix, In Europe/London: \"Month\" runs from 00:00 on 1 October 2026 to 01:00 on 1 November 2026, lasting 1 minute. THIS FIXTURE BITES IN THE HARNESS PAGE'S OWN ZONE: run.mjs's page reads Europe/London on this machine (measured 28 November 2026 with scratch/item194-build-3/page-zone.mjs), and the wrong words below are what the module at HEAD read there. The seven-zone matrix (scratch/item194-build-4/zone-matrix.mjs) covers the other zones.",
+  "labels": [
+    "Month"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with one task, running from 1 October 2026 to 31 October 2026.",
+  "shortHTML": "A Gantt chart with one task, running from 1 October 2026 to 31 October 2026.",
+  "expectedSubstrings": [
+    "<li>\"Month\" runs from 1 October 2026 to 31 October 2026, lasting 1 month.</li>",
+    "<tr><th scope=\"row\">Month</th><td>1 October 2026</td><td>31 October 2026</td><td>1 month</td></tr>",
+    "<p>The schedule spans 31 calendar days.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "lasting 1 minute",
+    "01:00 on 1 November 2026",
+    "to 1 November 2026"
+  ],
+  "fingerprint": {
+    "detailedChars": 694,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

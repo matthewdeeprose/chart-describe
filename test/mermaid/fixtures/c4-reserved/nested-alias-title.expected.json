@@ -1,0 +1,24 @@
+{
+  "note": "Item 195 part 2, 29 November 2026, rule C14 (rulings C4P1, C4P2). The X-C2 source plus one title line (measurement a02). The picture draws ONE text, the title, and no element, which is why C4P2 says `no element written in the code is drawn` and not `nothing`. The title sits after `diagram` as in the global case. Values from the gate's own capture.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Nested alias with a title\" that draws nothing: a boundary reuses the alias \"e\" of the boundary that holds it.",
+  "shortHTML": "A C4 system context diagram titled &quot;Nested alias with a title&quot; that draws nothing: a boundary reuses the alias &quot;e&quot; of the boundary that holds it.",
+  "coreShort": "A C4 system context diagram titled \"Nested alias with a title\" that draws nothing: a boundary reuses the alias \"e\" of the boundary that holds it.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This C4 system context diagram titled \"Nested alias with a title\" draws nothing. A boundary reuses the alias \"e\" of the boundary that holds it, so no element written in the code is drawn in the picture.</p>",
+  "expectedSubstrings": [
+    "<p>This C4 system context diagram titled \"Nested alias with a title\" draws nothing. A boundary reuses the alias \"e\" of the boundary that holds it, so no element written in the code is drawn in the picture.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "with one element in one boundary",
+    "\"P\", a person",
+    "<h4>Elements</h4>",
+    "so nothing written in the code"
+  ],
+  "fingerprint": {
+    "detailedChars": 227,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "note": "The cherry-pick and type-marker case (stage 2): a cherry-pick whose source resolves to a named commit ('Cherry-pick of \"Patch\" onto main'), the machine cherry-pick tag filtered while the source's own two author tags survive on the source, and REVERSE/HIGHLIGHT spoken as appendices. Matched byte for byte against the authored acceptance target.",
+  "labels": ["main", "side", "Base", "Patch", "Mainline", "Wrap", "wip", "urgent"],
+  "detectedType": "gitGraph",
+  "short": "A git graph with 5 commits on 2 branches.",
+  "shortHTML": "A git graph with 5 commits on 2 branches.",
+  "fingerprint": {
+    "detailedChars": 520,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

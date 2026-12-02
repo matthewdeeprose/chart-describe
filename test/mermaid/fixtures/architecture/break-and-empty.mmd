@@ -1,0 +1,11 @@
+architecture-beta
+    group api(cloud)[Edge<br>tier]
+    group blank(cloud)[<br>]
+    group bare(cloud)[   ]
+    service web(server)[Front<br/>door] in api
+    service upper(server)[Keep<BR>tag] in api
+    service gap(server)[Lead<br />gap]
+    service nothing(server)[<br>] in blank
+    service plain(server)[   ] in bare
+    web:R -- L:nothing
+    plain:T -- B:gap

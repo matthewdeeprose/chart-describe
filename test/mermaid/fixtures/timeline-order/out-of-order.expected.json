@@ -1,0 +1,23 @@
+{
+  "note": "Item 189 build 1 (21 November 2026), TL4, finding T5 second form. Source taken byte for byte from the measurement (T5b): 2005, then 1990, then 2010. The FIRST and LAST read forward, so a first-and-last test passes, which is why HEAD said `spanning from 2005 to 2010` over a list holding 1990. The test is every adjacent pair, so this goes to the same non-chronological wording as the descending list. Needles verbatim from capture.mjs output. The bare `from 2005 to 2010` is a prefix of the correct insight and is not used as a forbidden needle.",
+  "labels": ["A", "B", "C"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram with 3 events.",
+  "shortHTML": "A timeline diagram with <span class=\"timeline-events\">3</span> events.",
+  "expectedSubstrings": [
+    "<h4 class=\"timeline-section-heading\">Period Sequence</h4>",
+    "<p>The timeline presents 3 periods in the order listed, from 2005 to 2010.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Chronological Progression",
+    "progresses chronologically",
+    "chronologically from 2005 to 2010",
+    "spanning from 2005 to 2010"
+  ],
+  "fingerprint": {
+    "detailedChars": 1402,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "note": "Fault-injection fixture, register item 93, 28 September 2026: the RADAR generator is stubbed to throw so the core's generation-failed fallback (contract clause X2) is the output under test. It binds the bare `radar` row in UNSUPPORTED_HUMAN_NAMES, added with the generator; without that row both tiers say \"a diagram\". The key set is fault-pie's, copied exactly on the design seat's ruling: no `shortHTML`, because under generator-throw the HTML short tier is preempted twice and always reads null (measured on fault-pie). The SHORT tier is guarded by the `short` key; the detailed by its fingerprint, whose 455 characters are the core template with \"a radar chart\" in it, derived by hand from buildGenerationFailedDetailed before the gate ran. The generation-failed message deliberately makes no content claims, so labels is empty.",
+  "inject": "generator-throw",
+  "labels": [],
+  "detectedType": "radar",
+  "short": "A radar chart. A description could not be generated for this diagram.",
+  "fingerprint": {
+    "detailedChars": 455,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

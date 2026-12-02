@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUNDS 9 AND 10 (15 November 2026; the chart-describe seat's rounds 9 and 10 with S-5 and S-6 (sync ee58cc2, public 2093432), source p45-f3-must-move in the CD-45p round 10 pie message (moves: Total)). BEHAVIOUR: round 10 (CD-45p, finding 3, the owner's pick A as CD-46m section 4 states it): for a whole-number pie in which every value is a whole number a double holds exactly (up to 9007199254740991) the Total prints the exact sum of the written digits, not the nearest double. On the library at ee58cc2^ the detailed tier read \"Total: 12734948579454796\" and now reads \"Total: 12734948579454797\". The source and the chart seat's before and after lines were taken from the message's bytes and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at ee58cc2^. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round9-10-2026-11-15.md).",
+  "labels": [
+    "Share test",
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of three categories. A is the largest segment at 52.3%, representing over half of the total.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of three categories. A is the largest segment at 52.3%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">12734948579454797</span></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">12734948579454796</span></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2166,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

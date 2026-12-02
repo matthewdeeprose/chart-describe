@@ -1,0 +1,15 @@
+sequenceDiagram
+    title Module enrolment
+    autonumber
+    actor S as Student
+    participant P as Portal
+    participant D as Database
+    S->>P: Request enrolment
+    activate P
+    P->>+D: Check prerequisites
+    D-->>-P: Prerequisites met
+    P-)D: Log request
+    P--)S: Confirm place
+    P-xS: Send receipt
+    Note over S,P: Email confirmation follows
+    deactivate P

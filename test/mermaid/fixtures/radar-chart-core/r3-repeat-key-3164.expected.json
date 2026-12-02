@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source r3-repeat-key-3164 in the CD-26m message of 10 November 2026). BEHAVIOUR: two radar series that differ only by a trailing U+3164 are a repeat: each carries its series number in the comparison and in the table header. The chart seat quoted (a labelled expectation, matched by the capture): \"\"Quality\" (series 1) is higher than \"Quality\\u3164\" (series 2) on \"C\", lower on \"A\", and equal on \"B\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "Quality"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and two series.",
+  "shortHTML": "A radar chart with three axes and two series.",
+  "expectedSubstrings": [
+    "<li>\"Quality\" (series 1) is higher than \"Quality\u3164\" (series 2) on \"C\", lower on \"A\", and equal on \"B\".</li>",
+    "<tr><th scope=\"col\">Axis</th><th scope=\"col\">Quality (series 1)</th><th scope=\"col\">Quality\u3164 (series 2)</th></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Quality\" is higher than \"Quality\u3164\" on \"C\", lower on \"A\", and equal on \"B\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1099,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 1
+  }
+}

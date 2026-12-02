@@ -1,0 +1,26 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 15 (24 November 2026; the chart-describe seat's round 15, arm cin (CD-76x, public 93355bb), synced as be8b100 (CD-79s, public c36c198), source m76-m1t-19dp in the chart seat's round 15 messages (CD-77m pre-run message, 23 November 2026, and the CD-79s SYNC LANDED note, 24 November 2026)). BEHAVIOUR: an xychart bar chart whose two range ends are printed as typed, with 15 or more decimals, now reads an average one or two decimals longer than the ends, where the library at be8b100^ wrote the average with no more decimals than the ends, so it could read as one of them. Four places move together: the short sentence (plain and HTML), the detailed range sentence and the \"Average value:\" line. On the library at be8b100^ the short tier read \"A bar chart titled \"t\" showing \"Y\" for six categories. Values range from -0.0000000000000781272 to -0.0000000000000781269 with an average of -0.000000000000078127.\" and now reads \"A bar chart titled \"t\" showing \"Y\" for six categories. Values range from -0.0000000000000781272 to -0.0000000000000781269 with an average of -0.00000000000007812715.\"; the detailed range sentence read \"Values range from -0.0000000000000781272 to -0.0000000000000781269 with an average of -0.000000000000078127.\" and now reads \"Values range from -0.0000000000000781272 to -0.0000000000000781269 with an average of -0.00000000000007812715.\"; and the average line read \"Average value: -0.000000000000078127.\" and now reads \"Average value: -0.00000000000007812715.\". The whole .mmd, the before and after lines and the quoted source all came from the CD-77m message and equal the chart seat's own builders (make-reach76.mjs run unchanged, and the s36 definitions in make-reach77.mjs), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at be8b100^, checked by script not to occur in, or be a prefix of, any part of the new output (the trailing full stop is part of the check). Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round15-2026-11-24.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for six categories. Values range from -0.0000000000000781272 to -0.0000000000000781269 with an average of -0.00000000000007812715.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for six categories. Values range from -0.0000000000000781272 to -0.0000000000000781269 with an average of -0.00000000000007812715.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from -0.0000000000000781272 to -0.0000000000000781269 with an average of -0.00000000000007812715.</strong></li>",
+    "<li>Average value: -0.00000000000007812715.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>Values range from -0.0000000000000781272 to -0.0000000000000781269 with an average of -0.000000000000078127.</strong></li>",
+    "<li>Average value: -0.000000000000078127.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1276,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

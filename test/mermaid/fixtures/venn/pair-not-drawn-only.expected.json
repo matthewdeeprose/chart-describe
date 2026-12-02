@@ -1,0 +1,40 @@
+{
+  "note": "ITEM 121 SESSION 5. New. The not-drawn arm of VR7 ALONE: a chain of two unions (no union of three, so no derived pair) and one item on A and C, a pair nobody declared. The written-in-the-code sentence and the Not drawn section are present and the derived-pair sentence and disclosure are FORBIDDEN. Disjoint from pair-derived-only.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "First",
+    "Second",
+    "Missing"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram titled \"Not drawn only\" with three circles, two intersections and three items.",
+  "shortHTML": "A Venn diagram titled &quot;Not drawn only&quot; with three circles, two intersections and three items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram titled \"Not drawn only\" with three circles, two intersections and three items. The three circles are labelled \"Alpha\", \"Beta\" and \"Gamma\". One item is written in the code and not drawn in the picture.</p>",
+    "<li>\"Alpha\". This circle contains one item, as follows.",
+    "<li>\"Beta\". This circle contains no items.</li>",
+    "<li>\"Gamma\". This circle contains no items.</li>",
+    "<li>\"Alpha\" and \"Beta\". This intersection includes no items.</li>",
+    "<li>\"Beta\" and \"Gamma\". This intersection includes one item, as follows.",
+    "<dt>Circles</dt><dd>three</dd>",
+    "<dt>Intersections</dt><dd>two</dd>",
+    "<dt>Items</dt><dd>three</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Alpha\". This circle contains one item, as follows.\n<ol>\n<li>\"First\".</li>\n</ol>\n</li>\n<li>\"Beta\". This circle contains no items.</li>\n<li>\"Gamma\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Alpha\" and \"Beta\". This intersection includes no items.</li>\n<li>\"Beta\" and \"Gamma\". This intersection includes one item, as follows.\n<ol>\n<li>\"Second\".</li>\n</ol>\n</li>\n</ol>",
+    "<li>\"Missing\", in \"Alpha\" and \"Gamma\" (written in the code, not drawn in the picture).</li>",
+    "<h4>Not drawn</h4>\n<ol>\n<li>\"Missing\", in \"Alpha\" and \"Gamma\" (written in the code, not drawn in the picture).</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "drawn in the picture and not written in the code",
+    "(drawn in the picture, not written in the code)"
+  ],
+  "fingerprint": {
+    "detailedChars": 979,
+    "headings": 5,
+    "listItems": 8,
+    "tables": 0
+  }
+}

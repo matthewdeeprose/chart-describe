@@ -1,0 +1,13 @@
+{
+  "note": "The self-link floor (stage 2): one node flowing into itself, which parses cleanly (stage 0 K5). Pins BOTH singulars in the short form ('1 node and 1 flow'), that a self-link counts on both sides of its own node, and — the reason this fixture exists — that a self-link alone produces NO loop sentence, because cycle detection deliberately excludes self-links. Deleting that exclusion reddens this fixture rather than merely shifting a fingerprint. NOTE, measured this stage: Mermaid's sankey RENDERER rejects this source with 'circular link', so the SVG capture fails while the parse and the narration succeed; the harness does not assert on render errors. See the stage 2 report. shortHTML is asserted null: the sankey module registers no generateShortHTML at all.",
+  "labels": ["Loop"],
+  "detectedType": "sankey",
+  "short": "A sankey diagram with 1 node and 1 flow.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 375,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

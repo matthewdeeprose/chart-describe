@@ -1,0 +1,24 @@
+{
+  "note": "Item 187 round C, FC1 and FC2 (CD-102s, 'two steps into an empty group and one out'), 29 November 2026. The source is the smallest one that matches those words: A and B into E, E --> C. All three steps are one flow (FC1), and the empty group says where it leads (FC2). Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Alpha\" or \"Beta\" to \"Gamma\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Alpha\" or \"Beta\" to \"Gamma\".",
+  "expectedSubstrings": [
+    "From the group \"Empty\", proceed to step three, \"Gamma\"."
+  ],
+  "forbiddenSubstrings": [
+    "separate flows"
+  ],
+  "fingerprint": {
+    "detailedChars": 786,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

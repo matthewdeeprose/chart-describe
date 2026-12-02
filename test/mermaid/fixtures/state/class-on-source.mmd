@@ -1,0 +1,7 @@
+stateDiagram-v2
+    classDef notMoving fill:white
+    classDef movement font-style:italic
+    [*] --> Still:::notMoving
+    Still:::notMoving --> Moving : go
+    Moving:::movement --> Still : stop
+    Moving --> [*]

@@ -1,0 +1,28 @@
+{
+  "note": "RULED EDGE 7 - two boxes whose names decode alike. SOURCE and SHORT extracted from the frozen gold by script; the gold's printed DETAILED PREDATES the seat ruling of 9 October 2026 and is NOT compared - the expected tiers here are the module's capture, which differs from the printed bytes ONLY by the generator's ordinal qualifier outside the quotation marks (the later of the pair reads x (second)), asserted by removing the qualifier and comparing with the printed bytes. Pins RR7: ends matched on the raw key (two boxes, not one) and narrated by the decoded name, and the qualifier on every narration of the later box. The qualifier fires only here, so the qualifier-off bite reddens this fixture alone.",
+  "labels": [
+    "bold x",
+    "plain x"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with two requirements, no elements and one relationship.",
+  "shortHTML": "A requirement diagram with two requirements, no elements and one relationship.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with two requirements, no elements and one relationship.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"x\", a requirement, id \"1\": \"bold x\". Risk not stated, verification not stated.",
+    "<li>\"x\" derives \"x\" (second).</li>",
+    "<li>\"x\" (second), a requirement, id \"2\": \"plain x\". Risk not stated, verification not stated.",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>two not stated</dd>",
+    "<dt>Verification</dt><dd>two not stated</dd>",
+    "<dt>Relationships</dt><dd>one derives</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 571,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

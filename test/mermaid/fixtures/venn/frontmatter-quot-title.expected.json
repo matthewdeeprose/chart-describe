@@ -1,0 +1,28 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold EDGE 9 (VR8). A frontmatter title written with #quot; reads with real quotation marks; the Overview escapes them once and the short HTML escapes them once.",
+  "labels": [],
+  "detectedType": "venn",
+  "short": "A Venn diagram titled \"The \"quoted\" title\" with two circles, one intersection and no items.",
+  "shortHTML": "A Venn diagram titled &quot;The &quot;quoted&quot; title&quot; with two circles, one intersection and no items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram titled \"The &quot;quoted&quot; title\" with two circles, one intersection and no items. The two circles are labelled \"A\" and \"B\".</p>",
+    "<li>\"A\". This circle contains no items.</li>",
+    "<li>\"B\". This circle contains no items.</li>",
+    "<li>\"A\" and \"B\". This intersection includes no items.</li>",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>none</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"A\". This circle contains no items.</li>\n<li>\"B\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"A\" and \"B\". This intersection includes no items.</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;quot;"
+  ],
+  "fingerprint": {
+    "detailedChars": 568,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 0
+  }
+}

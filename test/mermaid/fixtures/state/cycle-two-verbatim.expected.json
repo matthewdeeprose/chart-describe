@@ -1,0 +1,22 @@
+{
+  "note": "Item 11 ledger entry 12 (docs/mermaid-entry12-fix-2026-08-15.md). The TWO-STATE branch of identifyCycles with BOTH cycles labelled, each reaching arm (c) of cycleLabelPhrase — quoted verbatim, case untouched. Before the fix that branch read `cycleStates` keys only and never its values, so it produced one merged sentence naming both states and speaking NO label at all: \"Both the Running and Paused states can return to the initial state, creating cycles that allow the process to restart\" — measured on this source before the edit. NO forbiddenSubstrings are authored, deliberately: the expectedSubstring is a per-state sentence shape the old code structurally cannot produce — it has no template that names one state, its clause, and then the second state — so the expectation is its own bite, and this absence is recorded so it is not read as an omission. The substring runs from \"The <span…>Running\" through the trailing clause rather than naming a label alone, because what this branch decides is the join either side of each label; a substring naming only \"Reset\" would be satisfied by the per-state transition list. \"Start\" and \"Pause\" are deliberately absent from labels: \"Start\" reaches the output only lower-cased as \"after start\" (the same reason it is excluded from state/labelled-transitions), and \"Pause\" likewise reaches it only as \"after pause\" while ALSO matching inside the state name \"Paused\", so it would pass the completeness clause without the label ever appearing. \"Reset\" and \"Abort\" ARE declared, and they are a second bite on this fix: pre-edit the output carried them only lower-cased inside the transition list, so their capitalised forms exist in the text only because the cycles sentence now quotes them verbatim. The labels are grammar-safe by design — no ampersand, tag, quote or numeral — because escaping is state-escaping/hostile's job and case preservation is state/cycle-propernoun's. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": [
+    "Idle",
+    "Running",
+    "Paused",
+    "Reset",
+    "Abort"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the Idle state and ending at the Running state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "The <span class=\"diagram-state\">Running</span> state can return to the initial state via the \"<span class=\"diagram-label\">Reset</span>\" transition, and the <span class=\"diagram-state\">Paused</span> state can return to the initial state via the \"<span class=\"diagram-label\">Abort</span>\" transition, creating cycles that allow the process to restart."
+  ],
+  "fingerprint": {
+    "detailedChars": 3494,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

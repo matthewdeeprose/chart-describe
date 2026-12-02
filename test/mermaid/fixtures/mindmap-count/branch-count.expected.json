@@ -1,0 +1,21 @@
+{
+  "note": "Item 189 build 2c (mindmap), 28 November 2026; finding M7 (CD-102b, item 193), source byte for byte from the third-review message. The overview line and the Key Insights sentence both state a branch's sub-topics, and they counted different things: the overview counted the branch's direct children (6 for Big) and the insight counted the whole subtree INCLUDING the branch (7), so the words said 'Big (contains 6 sub-topics)' and, a few lines on, 'the \"Big\" branch containing the most sub-topics (7)'. MM9 (design seat ruling): a branch's sub-topics are the concepts below it at every depth, not counting the branch; one function (countSubTopics) counts them and both sentences read it. Both now read 6. The drawn picture has 9 boxes (Root, Small, Big, b1 to b6), so 6 below Big is the drawn count. Needles and both shorts taken verbatim from capture.mjs output.",
+  "labels": ["Root", "Small", "Big", "b1", "b2", "b3", "b4", "b5", "b6"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Root\" containing 9 concepts organised into 3 levels. The main branches are: Small, Big.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Root</span>\" containing <span class=\"diagram-node-count\">9</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Small</span>, <span class=\"diagram-branch-name\">Big</span></span>.",
+  "fingerprint": {
+    "detailedChars": 2678,
+    "headings": 4,
+    "listItems": 14,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<span class=\"mindmap-topic\">Big</span> (contains 6 sub-topics)",
+    "branch containing the most sub-topics (6).</li>"
+  ],
+  "forbiddenSubstrings": [
+    "sub-topics (7)",
+    "(contains 7 sub-topics)"
+  ]
+}

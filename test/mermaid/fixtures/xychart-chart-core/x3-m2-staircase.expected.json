@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-m2-staircase in the CD-26m message of 10 November 2026). BEHAVIOUR: a staircase line (pairs of equal values rising) reads 'a generally increasing trend' with no 'with fluctuations'. The chart seat quoted (a labelled expectation, matched by the capture): \"The \"Price\" series shows a generally increasing trend.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Staircase",
+    "Price"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Staircase\" showing \"Y\" over eight categories. The \"Price\" series peaks at 4 during \"L7\" and \"L8\", well above its average.",
+  "shortHTML": "A line chart titled &quot;Staircase&quot; showing &quot;Y&quot; over eight categories. The &quot;Price&quot; series peaks at 4 during &quot;L7&quot; and &quot;L8&quot;, well above its average.",
+  "expectedSubstrings": [
+    "<li>The \"Price\" series shows a generally increasing trend.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The \"Price\" series shows a generally increasing trend, with fluctuations.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1139,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

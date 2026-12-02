@@ -1,0 +1,12 @@
+flowchart TD
+  G --> T[Plain]
+  G -->|x| G1
+  G -->|y| E
+  subgraph G [Review]
+    A[Alpha] --> B[Beta]
+  end
+  subgraph G1 [Pair]
+    C[Gamma] --> D[Delta]
+  end
+  subgraph E [Empty]
+  end

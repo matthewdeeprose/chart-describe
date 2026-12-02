@@ -1,0 +1,27 @@
+{
+  "note": "GOLD EXEMPLAR 5 of 6 — author text: HTML entities in a column label, a card label, an assignee and a ticket. SOURCE AND EVERY EXPECTED TIER EXTRACTED from the FROZEN gold document and confirmed against the capture byte for byte. WHAT IT PINS THAT NO OTHER KANBAN FIXTURE DOES: K9, on THREE of escapeHtml's five replacements — `&` to `&amp;`, `<` to `&lt;` and `\"` to `&quot;` — reaching all four author-text sinks the module writes into: a column label, a card label, an assignee and a ticket. The three EXPECTED needles are the escaped forms and the three FORBIDDEN ones are the raw forms the identity function would emit, so the pair is two-sided: a module that stopped escaping reddens on both halves, and one that DOUBLE-escaped reddens on the expected half alone. The needles are asserted against the RAW detailed HTML and not its text content, which is the whole reason the substring keys read `d.detailed`: textContent decodes entities, so `&lt;` and a live `<` element are indistinguishable there. The `labels` array carries the DECODED strings, because the completeness clause compares against decoded text content and a correctly escaped output still yields them.",
+  "labels": [
+    "Tom & Jerry",
+    "Says \"hello\"",
+    "Less than < here"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and two cards.",
+  "shortHTML": "A Kanban board with one column and two cards.",
+  "expectedSubstrings": [
+    "<p>The column is \"Tom &amp; Jerry\" with two cards.</p>",
+    "<li>\"Says &quot;hello&quot;\", assigned to \"R&amp;D\".</li>",
+    "<li>\"Less than &lt; here\", ticket \"A&amp;B-1\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Tom & Jerry",
+    "assigned to \"R&D\"",
+    "Less than < here"
+  ],
+  "fingerprint": {
+    "detailedChars": 315,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

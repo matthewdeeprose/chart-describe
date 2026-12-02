@@ -1,0 +1,19 @@
+{
+  "note": "Item 188 round A, SA2 (22 November 2026; finding SC-2, source s12). The overview chose 'the way on' from the first start state as its first outgoing edge even when that edge goes to the end marker, so it read 'proceeds to the [*] state, and then to the A state': it named the marker as a state and then read every `[*] -->` edge in the source as the next step. The first outgoing edge that does not go to the end marker is now the way on, so A (A --> [*], A --> B) reads 'proceeds to the B state, and then to completion'. A start state whose edges ALL go to the end marker gets no proceeds clause (the separate 'The process can end from' sentence carries it); that arm is pinned by no fixture here. The forbidden needle is the old marker-as-state wording; it is not a prefix of the correct text. The short tier ('ending at the A and B states') is unchanged by SA2. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["A", "B"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the A state and ending at the A and B states.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "proceeds to the <span class=\"diagram-state\">B</span> state, and then to completion."
+  ],
+  "forbiddenSubstrings": [
+    "proceeds to the <span class=\"diagram-state\">[*]</span> state"
+  ],
+  "fingerprint": {
+    "detailedChars": 2333,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

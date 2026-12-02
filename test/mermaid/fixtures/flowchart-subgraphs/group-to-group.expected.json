@@ -1,0 +1,26 @@
+{
+  "note": "Item 187 round B, FB1 to FB3, 28 November 2026. An arrow from one group to another is one link: the last listed step of the first group is told once, From the group \"Left\", proceed to the group \"Right\". Before this the link was narrated as a step-to-step link (Proceed to step three). Authored from the predicted text; the capture after the edit is the authority.",
+  "labels": [
+    "One",
+    "Two",
+    "Three",
+    "Four",
+    "Left",
+    "Right"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in two groups, from \"One\" to \"Four\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in two groups, from \"One\" to \"Four\".",
+  "expectedSubstrings": [
+    "From the group \"Left\", proceed to the group \"Right\"."
+  ],
+  "forbiddenSubstrings": [
+    "Proceed to step three."
+  ],
+  "fingerprint": {
+    "detailedChars": 864,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

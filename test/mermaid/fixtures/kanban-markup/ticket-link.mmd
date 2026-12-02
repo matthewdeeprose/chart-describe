@@ -1,0 +1,11 @@
+---
+config:
+  kanban:
+    ticketBaseUrl: 'https://tracker.example/browse/#TICKET#'
+---
+kanban
+  col[Todo]
+    a[Typed ticket]@{ ticket: "T<b>1</b>" }
+    b[Escaped ticket]@{ ticket: "T&lt;b&gt;2&lt;/b&gt;" }
+    c[Plain ticket]@{ ticket: "T3" }
+    d[Emphasis ticket]@{ ticket: "**T4**" }

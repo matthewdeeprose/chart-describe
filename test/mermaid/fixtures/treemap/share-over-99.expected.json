@@ -1,0 +1,28 @@
+{
+  "note": "ITEM 119 SESSION 5. An item that is not the whole but whose share rounds to 100 reads 'over 99 per cent' (TR18), in the Contents and as the Largest item. 995 of 1000 is 99.5, a half, rounded up. No share here rounds to 0 ('Small' is 0.5, rounded up to 1), so this fixture and share-under-one are disjoint.",
+  "labels": [
+    "Giant",
+    "Small"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with two items, totalling 1000.",
+  "shortHTML": "A treemap with two items, totalling 1000.",
+  "expectedSubstrings": [
+    "<p>A treemap with two items, totalling 1000. There are no groups.</p>",
+    "<li>\"Giant\", 995 (over 99 per cent of the whole).</li>",
+    "<dt>Largest item</dt><dd>\"Giant\", over 99 per cent of the whole</dd>",
+    "<li>\"Small\", 5 (1 per cent of the whole).</li>",
+    "<dt>Smallest item</dt><dd>\"Small\", 1 per cent of the whole</dd>",
+    "<dt>Total</dt><dd>1000</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Giant\", 995 (100 per cent of the whole)",
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 407,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

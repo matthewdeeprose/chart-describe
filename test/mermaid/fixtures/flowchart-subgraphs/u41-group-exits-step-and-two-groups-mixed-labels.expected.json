@@ -1,0 +1,28 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD1 (H1), CD-102u source u41. A group with one unlabelled exit to a step and two labelled exits to groups read \"From the group \"Review\": Go to step three, \"Plain\". If x, ...\" with no split lead; it now reads \"From the group \"Review\", the flow splits three ways.\" then the three ways. Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Plain",
+    "Review",
+    "Alpha",
+    "Beta",
+    "Pair",
+    "Gamma",
+    "Delta",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps in two groups, from \"Alpha\" to one of three outcomes.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps in two groups, from \"Alpha\" to one of three outcomes.",
+  "expectedSubstrings": [
+    "From the group \"Review\", the flow splits three ways. Go to step three, \"Plain\". If x, go to the group \"Pair\". If y, go to the group \"Empty\"."
+  ],
+  "forbiddenSubstrings": [
+    "From the group \"Review\": Go to step three"
+  ],
+  "fingerprint": {
+    "detailedChars": 1307,
+    "headings": 5,
+    "listItems": 5,
+    "tables": 0
+  }
+}

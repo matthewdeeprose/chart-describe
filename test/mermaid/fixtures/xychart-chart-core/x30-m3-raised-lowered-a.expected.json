@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source x30-m3-raised-lowered-a in the CD-31m message of 11 November 2026). BEHAVIOUR: a line with a raised and a lowered stretch that no longer reads 'mostly level' reads 'fluctuates with no clear trend'. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"The line series fluctuates with no clear trend.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"t\" showing \"Y\" over 16 categories. The line series peaks at 10 during four of the categories, well above its average.",
+  "shortHTML": "A line chart titled &quot;t&quot; showing &quot;Y&quot; over 16 categories. The line series peaks at 10 during four of the categories, well above its average.",
+  "expectedSubstrings": [
+    "<li>The line series fluctuates with no clear trend.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The line series is mostly level, apart from a lowered stretch.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1430,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

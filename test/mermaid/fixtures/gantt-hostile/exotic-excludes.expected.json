@@ -1,0 +1,25 @@
+{
+  "note": "RULE G8 AMENDED and RULE G16 AMENDED, 30 August 2026 (sweep findings F4 and F6), on the sweep's own p13 verbatim. The chart excludes three KINDS at once — weekends, a date and a weekday — and this fixture is the corpus's only witness for the multi-kind sentence: `The chart excludes weekends, Mondays and 7 January 2026.` Weekends first, weekday names as capitalised generator-owned plurals, dates in British form, an `and` before the last item and no Oxford comma. It pins the DATE RENDERING in particular: the excludes entry is the author's `2026-01-07` and the sentence says `7 January 2026`, which requires parsing the entry in the chart's own declared dateFormat. F6 measured the pre-amendment sentence naming weekends alone, so a chart excluding a date and a weekday said nothing whatever about them. The G16 needle is the sharper of the two. Alpha runs MONDAY 5 to FRIDAY 9 January — there is no weekend inside it — and the old sentence read `because the weekend is excluded`, blaming the weekend for a stretch the excluded WEDNESDAY caused. That is why `because the weekend is excluded` is a forbiddenSubstring here and why it can bite: it is a false statement this fixture exists to keep out. Both forbidden needles are proved reddenable by temporary reversion.",
+  "labels": [
+    "Alpha",
+    "Beta"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Exotic exclusions\" with two tasks, running from 5 January 2026 to 15 January 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Exotic exclusions&quot; with two tasks, running from 5 January 2026 to 15 January 2026.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This Gantt chart titled \"Exotic exclusions\" shows two tasks, running from 5 January 2026 to 15 January 2026. The chart excludes weekends, Mondays and 7 January 2026.</p>\n<h4>Schedule</h4>\n<ul>\n<li>\"Alpha\" runs from 5 January 2026 to 9 January 2026, lasting 4 days.</li>\n<li>\"Beta\" runs from 13 January 2026 to 15 January 2026, lasting 3 days, starting after \"Alpha\".</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>The longest task is \"Alpha\", lasting 4 days.</strong></p>\n<p>\"Alpha\" spans five calendar days because excluded days fall within it.</p>\n<p>The schedule spans 11 calendar days.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Exotic exclusions</caption>\n<thead>\n<tr><th scope=\"col\">Task</th><th scope=\"col\">Start</th><th scope=\"col\">End</th><th scope=\"col\">Duration</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Alpha</th><td>5 January 2026</td><td>9 January 2026</td><td>4 days</td></tr>\n<tr><th scope=\"row\">Beta</th><td>13 January 2026</td><td>15 January 2026</td><td>3 days</td></tr>\n</tbody>\n</table>",
+    "<p>This Gantt chart titled \"Exotic exclusions\" shows two tasks, running from 5 January 2026 to 15 January 2026. The chart excludes weekends, Mondays and 7 January 2026.</p>",
+    "<p>\"Alpha\" spans five calendar days because excluded days fall within it.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "no task is scheduled",
+    "because the weekend is excluded"
+  ],
+  "fingerprint": {
+    "detailedChars": 1054,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

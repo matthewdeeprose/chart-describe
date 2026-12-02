@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 13 (21 November 2026; the chart-describe seat's round 13 (sync 486f750, public a072c52), source x64-n15-0.04057-neg in the chart seat's round 13 pre-run message (CD-64m, 21 November 2026, section A) and its SYNC LANDED note (CD-67s)). BEHAVIOUR: moved by xychart N-14 and N-15 (when the mean lies past the figure of an end the short tier prints with \"about\", that end is printed as typed and the average is chosen after that). On the library at 486f750^ (public 2a9b2c6) the short tier read \"Values range from -0.04158 to -0.04057 with an average of -0.041.\" and now reads \"Values range from -0.04158 to -0.04057 with an average of -0.04091.\". The before and after lines came from those messages' bytes, the whole .mmd from the chart seat's reach builders (make-reach61p.mjs, make-reach64.mjs's x64 sources), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD. No forbidden needle is added (nothing the old library printed in the detailed tier differs from the new, so the exact short and shortHTML are the pins that go red under the old library). The detailed tier of this source does not move (the pre-run message lists the short tier only), so its needles are unchanged lines. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round13-2026-11-21.md).",
+  "labels": [
+    "t",
+    "c1",
+    "c2",
+    "c3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for three categories. Values range from -0.04158 to -0.04057 with an average of -0.04091.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for three categories. Values range from -0.04158 to -0.04057 with an average of -0.04091.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from -0.04158 to -0.04057 with an average of -0.04091.</strong></li>",
+    "<li>Average value: -0.04091.</li>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 785,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

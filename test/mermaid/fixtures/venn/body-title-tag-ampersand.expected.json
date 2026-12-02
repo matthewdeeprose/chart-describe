@@ -1,0 +1,28 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold EDGE 10 (VR9). A body title holding a typed tag: the canvas prints R&D  & co (the tag removed, two spaces left), so the title narrated is that, and it is escaped once. No tag survives into the plain short, so no per-fixture C2 exemption is wanted.",
+  "labels": [],
+  "detectedType": "venn",
+  "short": "A Venn diagram titled \"R&D  & co\" with two circles, one intersection and no items.",
+  "shortHTML": "A Venn diagram titled &quot;R&amp;D  &amp; co&quot; with two circles, one intersection and no items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram titled \"R&amp;D  &amp; co\" with two circles, one intersection and no items. The two circles are labelled \"A\" and \"B\".</p>",
+    "<li>\"A\". This circle contains no items.</li>",
+    "<li>\"B\". This circle contains no items.</li>",
+    "<li>\"A\" and \"B\". This intersection includes no items.</li>",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>none</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"A\". This circle contains no items.</li>\n<li>\"B\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"A\" and \"B\". This intersection includes no items.</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;"
+  ],
+  "fingerprint": {
+    "detailedChars": 557,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 0
+  }
+}

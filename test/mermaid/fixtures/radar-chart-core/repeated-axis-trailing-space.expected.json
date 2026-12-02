@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS R2 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 R2). BEHAVIOUR: an axis label with a trailing space is a repeat, narrated as written. The chart seat reported (a labelled expectation, matched by the capture): \"\"Quality \" (axis 1)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Supplier A",
+    "Supplier B",
+    "Cost"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and two series.",
+  "shortHTML": "A radar chart with three axes and two series.",
+  "expectedSubstrings": [
+    "<li>\"Supplier A\", averaging 5. Highest on \"Quality \" (axis 1), lowest on \"Quality\" (axis 2)."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Supplier A\", averaging 5. Highest on \"Quality \", lowest on \"Quality\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 1280,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 1
+  }
+}

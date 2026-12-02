@@ -1,0 +1,50 @@
+{
+  "note": "ITEM 130 SESSION 5. New. WD12, F7: & and < in the TITLE (so in the plain short, escaped once in the short HTML and the title paragraph) and inside quoted names, a placeholder a#b;c drawn as a&b;c, and a link label holding & and quotes, each read as drawn and escaped once at the sink; the plain short is never escaped. Gold E5 carries the same forms among others; this one has no undrawn-link noise.",
+  "labels": [
+    "Fish & chips < 5",
+    "Fish & chips",
+    "Rock < cod"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map titled \"Fish & chips < 5\" with one anchor, three components and three links.",
+  "shortHTML": "A Wardley map titled &quot;Fish &amp; chips &lt; 5&quot; with one anchor, three components and three links.",
+  "expectedSubstrings": [
+    "<p>This Wardley map is titled \"Fish &amp; chips &lt; 5\".</p>",
+    "<li>It has one anchor, three components and three links.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Genesis\", from 0 up to 25.</li>",
+    "<li>\"Custom Built\", from 25 up to 50.</li>",
+    "<li>\"Product\", from 50 up to 75.</li>",
+    "<li>\"Commodity\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<tr><td>\"Diner\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Fish &amp; chips\"</td><td>component</td><td>Product</td><td>55</td><td>80</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Rock &lt; cod\"</td><td>component</td><td>Custom Built</td><td>40</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"a&amp;b;c\"</td><td>component</td><td>Genesis</td><td>20</td><td>30</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<li>\"Diner\" is joined to \"Fish &amp; chips\".</li>",
+    "<li>\"Fish &amp; chips\" is joined to \"Rock &lt; cod\", labelled \"cod &amp; &quot;batter&quot;\".</li>",
+    "<li>\"Rock &lt; cod\" is joined to \"a&amp;b;c\".</li>",
+    "<dt>Anchors</dt><dd>one</dd>",
+    "<dt>Components</dt><dd>three</dd>",
+    "<dt>Links</dt><dd>three</dd>",
+    "<dt>Pipelines</dt><dd>none</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>\"Fish &amp; chips\" and \"Rock &lt; cod\", with two links each</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Diner\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Fish &amp; chips\"</td><td>component</td><td>Product</td><td>55</td><td>80</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Rock &lt; cod\"</td><td>component</td><td>Custom Built</td><td>40</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"a&amp;b;c\"</td><td>component</td><td>Genesis</td><td>20</td><td>30</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Links</h4>\n<ol>\n<li>\"Diner\" is joined to \"Fish &amp; chips\".</li>\n<li>\"Fish &amp; chips\" is joined to \"Rock &lt; cod\", labelled \"cod &amp; &quot;batter&quot;\".</li>\n<li>\"Rock &lt; cod\" is joined to \"a&amp;b;c\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>one</dd>\n<dt>Components</dt><dd>three</dd>\n<dt>Links</dt><dd>three</dd>\n<dt>Pipelines</dt><dd>none</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>\"Fish &amp; chips\" and \"Rock &lt; cod\", with two links each</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "Rock < cod",
+    "Fish & chips"
+  ],
+  "fingerprint": {
+    "detailedChars": 2019,
+    "headings": 4,
+    "listItems": 11,
+    "tables": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "SWEEP FINDING F4 (probe P10), RULED as R13, and the discharge of the gold's SECOND documented EDGE GAP — a single point ON a boundary, where Q7 form 4 had assumed the point was in a quadrant. WHAT IT PINS: form 4's centre variant, taking Q6's OWN boundary vocabulary (`boundaryPhrase`) rather than a sentence of its own, so a reader who has just heard the Quadrants section's boundary item hears the same geometric fact described the same way one paragraph later. The wording is unchanged from what the module composed before the ruling; what changed is that a rule now owns it and the `logWarn` that flagged it as unruled is gone. R12's four-empty sentence also appears in this description and is pinned by its own fixture. Authored 1 September 2026 by the item 69 FIX SESSION 1, which enacted the seven hostile-sweep rulings as gold VERSION 2. `short` and `shortHTML` are the gate's own reported values; the needle was extracted from the capture and asserted to occur exactly once. See docs/mermaid-item-69-quadrant-fix1-2026-09-01.md.",
+  "labels": [
+    "Single point on a boundary",
+    "Low",
+    "High",
+    "Down",
+    "Up",
+    "North east",
+    "North west",
+    "South west",
+    "South east",
+    "Alpha"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"Single point on a boundary\" with one point, plotting \"Low\" to \"High\" against \"Down\" to \"Up\".",
+  "shortHTML": "A quadrant chart titled &quot;Single point on a boundary&quot; with one point, plotting &quot;Low&quot; to &quot;High&quot; against &quot;Down&quot; to &quot;Up&quot;.",
+  "expectedSubstrings": [
+    "<p><strong>The chart has a single point, \"Alpha\", at the centre, where all four quadrants meet.</strong></p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1276,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 1
+  }
+}

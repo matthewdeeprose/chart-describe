@@ -1,0 +1,23 @@
+{
+  "note": "Item 195 part 3, 29 November 2026, rule C14 (rulings C4P4 and C4P5; chart seat CD-102h finding 1, source P2; byte for byte part 2's a22). A reused-alias boundary pair, then an ordinary second boundary. The picture draws Other and R only. The old words said `with two elements in two boundaries` and listed Inner and P. Now the counts and the list follow the picture and one sentence says what is written and not drawn. Values from the gate's own capture, never --record-baseline. Item 195 part 4, 29 November 2026 (ruling C4P8, CD-102 fourth c4 review V-1): the disclosure sentence said `One element and one boundary written in the code are not drawn in the picture: ...`; it now gives no boundary number, because Mermaid keeps one entry per alias and the delivery cannot count the boundary lines the code writes. Values from the gate's own reported value, never --record-baseline.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram with one element in one boundary and no relationships.",
+  "shortHTML": "A C4 system context diagram with one element in one boundary and no relationships.",
+  "coreShort": "A C4 system context diagram with one element in one boundary and no relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram with one element in one boundary and no relationships. One element written in the code is not drawn in the picture: a boundary reuses the alias \"e\" of the boundary that holds it.</p>\n<p>The element is one person.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Other\", an enterprise boundary containing:<ul>\n<li>\"R\", a person.</li>\n</ul></li>\n</ul>\n<h4>Relationships</h4>\n<p>None.</p>",
+  "expectedSubstrings": [
+    "One element written in the code is not drawn in the picture: a boundary reuses the alias \"e\" of the boundary that holds it.",
+    "<p>The element is one person.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "two elements in two boundaries",
+    "and one boundary written in the code"
+  ],
+  "fingerprint": {
+    "detailedChars": 417,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

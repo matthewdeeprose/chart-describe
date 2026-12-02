@@ -1,0 +1,27 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source x26-f1-sd-overflow in the CD-27m message of 10 November 2026). BEHAVIOUR: values near 1e308: the average and median print without float noise and the standard deviation is a finite figure, not Infinity. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"Average value: 350000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000. || Standard deviation: 170782512765993000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. shortMaxChars is set to this short's own length (283) because round 5 prints the full-precision figures in the short and clause C1's 250 would fail a correct sentence; any longer short fails. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "F-1 spread Infinity",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"F-1 spread Infinity\" showing \"Y\" for six categories. The highest value, 600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 at \"L6\", is 71% above the average.",
+  "shortHTML": "A bar chart titled &quot;F-1 spread Infinity&quot; showing &quot;Y&quot; for six categories. The highest value, 600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 at &quot;L6&quot;, is 71% above the average.",
+  "shortMaxChars": 283,
+  "shortMaxCharsNote": "Round 5 (CD-27m) prints this chart's full-precision figures (283 characters in the short); the corpus cap of 250 would reject a correct sentence. The cap is this short's own length, so any growth fails.",
+  "expectedSubstrings": [
+    "<li>Average value: 350000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000.</li>",
+    "<li>Standard deviation: 170782512765993000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Average value: 350000000000000030000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2853,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

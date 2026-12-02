@@ -1,0 +1,24 @@
+{
+  "note": "Item 187 round A, FA3 (CD-43a FC-3, option B), 21 November 2026. A group that holds no step at any depth stays in the group count, because the picture draws it as a box, and is named once after the step list: The group \"Empty\" holds no steps. It takes no step heading. KNOWN RESIDUAL, recorded and not ruled: the overview still reads 'The steps fall into one group, whose names appear as headings in the list below', which is not true of this group, and goes to the seat. Authored from the captured output. 28 November 2026, item 187 round A3, FA9b (CD-102d FC-A): no numbered step sits in this group, so the overview now reads 'The steps fall into one group, \"Empty\"; steps one and two sit outside the group.' and the headings promise is gone. That cures the known residual above. Before FA9b the overview read 'The steps fall into one group, whose names appear as headings in the list below; steps one and two sit outside the groups.' The detailed text is 599 characters, down from 640. The step list, the short tiers and the 'holds no steps' paragraph did not move. 28 November 2026, item 187 round B3, FB7 (CD-102q finding 4): the short's group clause counts only the groups that hold a step, and none here does, so the clause is gone. Before B3 the short read 'A flowchart of 2 steps in one group, from \"Alpha\" to \"Beta\".'; it now reads 'A flowchart of 2 steps from \"Alpha\" to \"Beta\".' The detailed text (599) did not move.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Alpha\" to \"Beta\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Alpha\" to \"Beta\".",
+  "expectedSubstrings": [
+    "</ol>\n<p>The group \"Empty\" holds no steps.</p>\n</section>"
+  ],
+  "forbiddenSubstrings": [
+    "<h5 class=\"flow-heading group-heading\">Empty</h5>",
+    "Ungrouped steps"
+  ],
+  "fingerprint": {
+    "detailedChars": 599,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

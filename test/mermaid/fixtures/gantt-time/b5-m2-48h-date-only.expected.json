@@ -1,0 +1,25 @@
+{
+  "note": "Item 194 build 5, CD-102i M1 and M2 (Matthew's ruling, 28 November 2026: \"Follow the picture\"), ruling GR20 (an hour, minute, second or millisecond duration adds real elapsed time on a rebuilt start) and GR21 (the target words, in Europe/London). This fixture bites only in a zone whose clock changes inside the task's interval: Europe/London (the harness page's own zone, measured on this machine) and Asia/Beirut for these dates. Before the fix the module read the wall-clock sum, one hour short of the picture across the change. One is 48 hours under a date-only dateFormat, from 28 March 2026, and crosses the London change; Two follows One at its GR20 end (GR20b) and lasts one calendar day. Before the fix: \"One\" read \"from 28 March 2026 to 29 March 2026\" and \"Two\" read \"runs on 30 March 2026\".",
+  "labels": [
+    "One",
+    "Two"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with two tasks, running from 28 March 2026 to 31 March 2026.",
+  "shortHTML": "A Gantt chart with two tasks, running from 28 March 2026 to 31 March 2026.",
+  "expectedSubstrings": [
+    "<li>\"One\" runs from 00:00 on 28 March 2026 to 01:00 on 30 March 2026, lasting 48 hours.</li>",
+    "<li>\"Two\" runs from 01:00 on 30 March 2026 to 01:00 on 31 March 2026, lasting 1 day, starting after \"One\".</li>",
+    "<tr><th scope=\"row\">One</th><td>28 March 2026, 00:00</td><td>30 March 2026, 01:00</td><td>48 hours</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "\"One\" runs from 28 March 2026 to 29 March 2026",
+    "\"Two\" runs on 30 March 2026"
+  ],
+  "fingerprint": {
+    "detailedChars": 935,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

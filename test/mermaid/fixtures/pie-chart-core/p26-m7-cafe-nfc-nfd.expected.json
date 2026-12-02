@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source p26-m7-cafe-nfc-nfd in the CD-27m message of 10 November 2026). BEHAVIOUR: two segment names that differ only by NFC against NFD are a repeat: each carries its declaration position. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"This pie chart shows the distribution of categories.The chart shows three categories:ZCaf\\u00e9 (segment 1)Cafe\\u0301 (segment 2) || Key InsightsZ is the largest segment at 40.0%, representing over a third of the total.Total: 100Largest segment: Z (40, 40.0%)Smallest segments: Caf\\u00e9 (segment 1) and Cafe\\u0301 (segment 2) (30 each, 30.0% each)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "Caf\u00e9",
+    "Cafe\u0301",
+    "Z"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. Z is the largest segment at 40.0%, representing over a third of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. Z is the largest segment at 40.0%, representing over a third of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segments: <span class=\"diagram-segment\">Caf\u00e9 (segment 1)</span> and <span class=\"diagram-segment\">Cafe\u0301 (segment 2)</span> (<span class=\"diagram-value\">30</span> each, <span class=\"diagram-percentage\">30.0%</span> each)</li>",
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">Caf\u00e9 (segment 1)</span>: <span class=\"diagram-value\">30</span> (<span class=\"diagram-percentage\">30.0%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segments: <span class=\"diagram-segment\">Caf\u00e9</span> and <span class=\"diagram-segment\">Cafe\u0301</span> (<span class=\"diagram-value\">30</span> each, <span class=\"diagram-percentage\">30.0%</span> each)</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2181,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

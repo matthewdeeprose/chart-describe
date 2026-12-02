@@ -1,0 +1,25 @@
+{
+  "note": "THE WITNESS FOR TWO RULINGS AT ONCE, minted 30 August 2026 — the sweep's own p16 (docs/mermaid-gantt-probe-sweep-2026-08-30.md finding F8 and confirmed-good CG11), verbatim. FIRST, RULES G1/G2's LENGTH DISCIPLINE. The two rules compose additively and neither had any, so this chart's short measured 274 characters against contract clause C1's 250 — and only 76 of them were the author's title, so unlike gold exemplar 5 of the XY chart set it was the GENERATOR's own prose carrying it over. The G2 status sentence is now dropped when the composed short exceeds the cap. THE `short` KEY IS THE ASSERTION: it holds the 197-character opening alone, so a reversion produces the 274-character string and `short-text` reddens — the short tier is pinned by `short` and `shortHTML`, never by a forbidden substring, which searches the DETAILED tier only. The status information is not lost, and the second expected needle is what proves it: the detailed tier's Key Insights still carries \"Two tasks are complete and one is in progress\", and the critical path is its takeaway. NO shortMaxChars OVERRIDE IS NEEDED HERE and that is the point — 197 is under the cap, so what this fixture pins is the rule's DROP branch, not an exemption from it. SECOND, RULE G14's NON-MERGED CRITICAL-PATH TAKEAWAY. \"Template corrections\" is the first crit task at 8 days and \"Document remediation\" is the longest at 10, so the merged form cannot fire and the bare form used to drop the duration the merged form carries — telling a reader LESS about the chart where the length is the more interesting fact. The forbidden needle is that bare sentence.",
+  "labels": [
+    "Stakeholder interviews",
+    "Template corrections",
+    "Document remediation",
+    "Programme close"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Institutional accessibility remediation programme for the academic year\" with 15 tasks in four sections, three of them milestones, running from 5 January 2026 to 16 March 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Institutional accessibility remediation programme for the academic year&quot; with 15 tasks in four sections, three of them milestones, running from 5 January 2026 to 16 March 2026.",
+  "expectedSubstrings": [
+    "<p><strong>\"Template corrections\", lasting 8 days, is on the critical path.</strong></p>",
+    "<p>Two tasks are complete and one is in progress.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<p><strong>\"Template corrections\" is on the critical path.</strong></p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 5493,
+    "headings": 4,
+    "listItems": 15,
+    "tables": 1
+  }
+}

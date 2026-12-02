@@ -1,0 +1,28 @@
+{
+  "note": "Register item 82, entity slice, enactment 2 (6 October 2026). Ruling (Matthew, 6 October 2026): where the picture prints an entity code for a character the author typed plainly (a bare `<` `>` `&`), the words read the author's character, and the canvas behaviour is an upstream watch. THE CARVE-OUT'S BARE HALF IS NOT REACHED ON THE ARCHITECTURE CANVAS: it prints a bare character as the character. Canvas read on 11.17.2 for this file: `Tom & Jerry`, `Compares a <b and c > d` (the canvas's tspan wrapping drops the space after the `<`; the characters are the author's), `Fish & Chips`. The words read the characters, escaped once. The forbidden `Tom &amp;amp; Jerry` and `a &amp;lt; b` are the entity-code reading a title canvas gives a bare character, applied to a service, which would double-escape what the picture prints plainly. The module reads raw source and a bare character is already the character, so this file passes with the resolver on or off; it binds the resolver's refusal to turn a bare character into entity text.",
+  "labels": [
+    "Tom & Jerry",
+    "Compares a < b and c > d",
+    "Fish & Chips"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram containing 3 services organised into 1 group. The main group is: Plain group.",
+  "shortHTML": "An architecture diagram containing <span class=\"diagram-count\">3</span> services organised into <span class=\"diagram-count\">1</span> group. The main group is: <span class=\"architecture-main-groups\"><span class=\"architecture-group-name\">Plain group</span></span>.",
+  "coreShort": "An architecture diagram containing 3 services organised into 1 group. The main group is: Plain group.",
+  "coreDetailed": "<div class=\"architecture-description\"><section class=\"mermaid-section architecture-overview\">\n        <h4 class=\"mermaid-section-heading\" id=\"architecture-overview-heading\">Architecture Overview</h4>\n        <p>This architecture diagram contains <span class=\"diagram-count\">3</span> services.\n      </section><section class=\"mermaid-section architecture-structure\" role=\"region\">\n        <h4 class=\"mermaid-section-heading\" id=\"architecture-structure-heading\">System Structure</h4>\n        <p>This architecture is organised into <span class=\"diagram-count\">1</span> group.</p><ul class=\"architecture-groups-list\"><li class=\"architecture-group\">\n      <span class=\"architecture-group-name\">Plain group</span> <span class=\"architecture-icon-info\">(represented by cloud icon)</span><ul class=\"architecture-children\"><li class=\"architecture-service\">\n              <span class=\"architecture-service-name\">Tom &amp; Jerry</span> <span class=\"architecture-icon-info\">(server icon)</span></li><li class=\"architecture-service\">\n              <span class=\"architecture-service-name\">Compares a &lt; b and c &gt; d</span> <span class=\"architecture-icon-info\">(server icon)</span></li><li class=\"architecture-service\">\n              <span class=\"architecture-service-name\">Fish &amp; Chips</span> <span class=\"architecture-icon-info\">(server icon)</span></li></ul></li></ul>\n      </section><section class=\"mermaid-section architecture-services\" role=\"region\">\n        <h4 class=\"mermaid-section-heading\" id=\"architecture-services-heading\">Services</h4>\n        <p>The architecture includes <span class=\"diagram-count\">3</span> services:</p><ul class=\"architecture-services-list\"><li class=\"architecture-service-item\">\n    <span class=\"architecture-service-name\">Tom &amp; Jerry</span> <span class=\"architecture-service-icon\">(server)</span> in <span class=\"architecture-parent-group\">Plain group</span></li><li class=\"architecture-service-item\">\n    <span class=\"architecture-service-name\">Compares a &lt; b and c &gt; d</span> <span class=\"architecture-service-icon\">(server)</span> in <span class=\"architecture-parent-group\">Plain group</span></li><li class=\"architecture-service-item\">\n    <span class=\"architecture-service-name\">Fish &amp; Chips</span> <span class=\"architecture-service-icon\">(server)</span> in <span class=\"architecture-parent-group\">Plain group</span></li></ul>\n      </section><section class=\"mermaid-section architecture-connections\" role=\"region\">\n        <h4 class=\"mermaid-section-heading\" id=\"architecture-connections-heading\">Connections</h4>\n        <p>This architecture diagram does not show any connections between services.</p>\n      </section><section class=\"mermaid-section architecture-visual-notes\">\n        <h4 class=\"mermaid-section-heading\" id=\"architecture-visual-notes-heading\">Visual Representation</h4>\n        <p>In the visual diagram, services are represented by icons with labels, showing their function in the system. Groups are shown as containers that visually enclose the services they contain, using icon and label to identify their purpose.</p>\n      </section></div>",
+  "expectedSubstrings": [
+    "<span class=\"architecture-service-name\">Tom &amp; Jerry</span>",
+    "<span class=\"architecture-service-name\">Compares a &lt; b and c &gt; d</span>",
+    "<span class=\"architecture-service-name\">Fish &amp; Chips</span>"
+  ],
+  "forbiddenSubstrings": [
+    "Tom &amp;amp; Jerry",
+    "a &amp;lt; b"
+  ],
+  "fingerprint": {
+    "detailedChars": 3111,
+    "headings": 5,
+    "listItems": 7,
+    "tables": 0
+  }
+}

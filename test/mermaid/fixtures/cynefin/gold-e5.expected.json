@@ -1,0 +1,50 @@
+{
+  "note": "ITEM 135 FIXTURES 1. EXTRACTED from docs/mermaid-cynefin-gold-targets-2026-10-30.md (VERSION 1, FROZEN) by scratch/cynefin-fixtures-1/build-fixtures.mjs, which types no pin from prose: Gold E5: showDomainDescriptions false through frontmatter (no subtitles, the cliff line kept without its reason, the layout item ending at the centre), awkward labels (& < a placeholder, an empty item), and a repeated arrow (twice in the Overview, second in the Arrows list).",
+  "labels": [
+    "Kitchen risks & fixes",
+    "Oil & fire"
+  ],
+  "detectedType": "cynefin",
+  "short": "A Cynefin diagram titled \"Kitchen risks & fixes\" with four items and two arrows.",
+  "shortHTML": "A Cynefin diagram titled &quot;Kitchen risks &amp; fixes&quot; with four items and two arrows.",
+  "coreShort": "A Cynefin diagram titled \"Kitchen risks & fixes\" with four items and two arrows.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This Cynefin diagram is titled \"Kitchen risks &amp; fixes\".</p>\n<ul>\n<li>It has four items and two arrows.</li>\n<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre.</li>\n<li>The arrows run from Complex to Chaotic (twice).</li>\n<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code).</li>\n</ul>\n<h4>Domains</h4>\n<h5>Complex, top left</h5>\n<p>Three items:</p>\n<ul>\n<li>\"Menu &lt;b&gt;trial&lt;/b&gt;\"</li>\n<li>\"Say &quot;hello&quot;\"</li>\n<li>An unlabelled item</li>\n</ul>\n<h5>Complicated, top right</h5>\n<p>No items.</p>\n<h5>Chaotic, bottom left</h5>\n<p>One item:</p>\n<ul>\n<li>\"Oil &amp; fire\"</li>\n</ul>\n<h5>Clear, bottom right</h5>\n<p>No items.</p>\n<h5>Confusion, centre</h5>\n<p>No items.</p>\n<h4>Arrows</h4>\n<ol>\n<li>From Complex to Chaotic.</li>\n<li>From Complex to Chaotic, labelled \"Escalate\" (second).</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>four</dd>\n<dt>Arrows</dt><dd>two</dd>\n<dt>Most items</dt><dd>Complex, with three items</dd>\n<dt>Empty domains</dt><dd>Complicated, Clear and Confusion</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>This Cynefin diagram is titled \"Kitchen risks &amp; fixes\".</p>",
+    "<li>It has four items and two arrows.</li>",
+    "<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre.</li>",
+    "<li>The arrows run from Complex to Chaotic (twice).</li>",
+    "<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code).</li>",
+    "<h5>Complex, top left</h5>",
+    "<p>Three items:</p>",
+    "<li>\"Menu &lt;b&gt;trial&lt;/b&gt;\"</li>",
+    "<li>\"Say &quot;hello&quot;\"</li>",
+    "<li>An unlabelled item</li>",
+    "<h5>Complicated, top right</h5>",
+    "<p>No items.</p>",
+    "<h5>Chaotic, bottom left</h5>",
+    "<p>One item:</p>",
+    "<li>\"Oil &amp; fire\"</li>",
+    "<h5>Clear, bottom right</h5>",
+    "<h5>Confusion, centre</h5>",
+    "<li>From Complex to Chaotic.</li>",
+    "<li>From Complex to Chaotic, labelled \"Escalate\" (second).</li>",
+    "<dt>Items</dt><dd>four</dd>",
+    "<dt>Arrows</dt><dd>two</dd>",
+    "<dt>Most items</dt><dd>Complex, with three items</dd>",
+    "<dt>Empty domains</dt><dd>Complicated, Clear and Confusion</dd>",
+    "<h4>Overview</h4>\n<p>This Cynefin diagram is titled \"Kitchen risks &amp; fixes\".</p>\n<ul>\n<li>It has four items and two arrows.</li>\n<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre.</li>\n<li>The arrows run from Complex to Chaotic (twice).</li>\n<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code).</li>\n</ul>",
+    "<h4>Domains</h4>\n<h5>Complex, top left</h5>\n<p>Three items:</p>\n<ul>\n<li>\"Menu &lt;b&gt;trial&lt;/b&gt;\"</li>\n<li>\"Say &quot;hello&quot;\"</li>\n<li>An unlabelled item</li>\n</ul>\n<h5>Complicated, top right</h5>\n<p>No items.</p>\n<h5>Chaotic, bottom left</h5>\n<p>One item:</p>\n<ul>\n<li>\"Oil &amp; fire\"</li>\n</ul>\n<h5>Clear, bottom right</h5>\n<p>No items.</p>\n<h5>Confusion, centre</h5>\n<p>No items.</p>",
+    "<h4>Arrows</h4>\n<ol>\n<li>From Complex to Chaotic.</li>\n<li>From Complex to Chaotic, labelled \"Escalate\" (second).</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>four</dd>\n<dt>Arrows</dt><dd>two</dd>\n<dt>Most items</dt><dd>Complex, with three items</dd>\n<dt>Empty domains</dt><dd>Complicated, Clear and Confusion</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;"
+  ],
+  "fingerprint": {
+    "detailedChars": 1261,
+    "headings": 9,
+    "listItems": 10,
+    "tables": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "ITEM 114 FIX 6B, R3. A QUOTED width, `bitsPerRow: \"16\"`. Mermaid coerces it and draws two rows of 16 (canvas, 16 October 2026); the surface used to read the value with its quotes and STOP (sweep 6, F3). Bound by the string branch of applyPacketWidth.",
+  "labels": [
+    "Type",
+    "Code",
+    "Checksum"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Quoted width\" with three fields over 32 bits in two rows of 16 bits.",
+  "shortHTML": "A packet diagram titled &quot;Quoted width&quot; with three fields over 32 bits in two rows of 16 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Quoted width\" with three fields over 32 bits in two rows of 16 bits. Bit numbers are shown.</p>",
+    "<tr><td>\"Code\"</td><td>bits 8 to 23</td><td>16 bits</td><td>rows one to two</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "one row of 32 bits",
+    "could not be generated"
+  ],
+  "fingerprint": {
+    "detailedChars": 918,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

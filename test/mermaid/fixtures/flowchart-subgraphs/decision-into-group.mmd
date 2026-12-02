@@ -1,0 +1,7 @@
+flowchart TD
+  S[Start] --> D{Choose}
+  D -->|yes| G
+  D -->|no| T[No end]
+  subgraph G [Pair]
+    A[Alpha] --> B[Beta]
+  end

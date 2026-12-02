@@ -1,0 +1,25 @@
+{
+  "note": "Item 187 round A, FA4 (CD-43a FC-5), 21 November 2026. The second shape CD-43a named: Poll has a plain self-loop, a labelled self-loop and an exit; Finish has only a self-loop. Finish reads 'This step can repeat itself.' and not 'This is the end of the process.'. Poll is unchanged by the fix and pins that its nested branch form is untouched. The overview and short still say the process ends at Finish: that is round B's question (FA4's overview clause) and is deliberately not pinned either way here, so the short is the only whole-string pin. Authored from the captured output.",
+  "labels": [
+    "Poll",
+    "Finish",
+    "again"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Poll\" to \"Finish\", with two steps that can repeat.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Poll\" to \"Finish\", with two steps that can repeat.",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Finish</span>. This step can repeat itself.</li>",
+    "<li>If again, this step repeats.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "This is the end of the process",
+    "This path ends here"
+  ],
+  "fingerprint": {
+    "detailedChars": 652,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

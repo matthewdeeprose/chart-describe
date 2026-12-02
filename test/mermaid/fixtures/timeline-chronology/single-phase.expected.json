@@ -1,0 +1,25 @@
+{
+  "note": "Item 65, case B with exactly ONE period. It exists because of a hazard the item 65 dispatch named explicitly: the plural case-B frame would render '1 periods', which contract clause C8 forbids, and the pre-existing chronological frame renders the equally poor 'from Phase one to Phase one' — measured, not assumed, on this very source before the fix. So the single-period branch is its own branch, and this fixture is what stops it silently acquiring the plural frame. The wording names the label rather than describing a range, because one period has no sequence to describe. The forbidden entries include the plural frame's own opening, so a regression that merged the two branches reddens here even if it also produced a grammatical sentence. Changed 21 November 2026 (item 189 build 1b, TL6b): this fixture pinned `spanning from Phase one to Phase one` in the short tier and the overview as correct. One period has no span, whether its label is a date or not, so both tiers now say `A timeline diagram titled \"Single phase\" with 1 event.` and the overview drops the same clause; the Period Sequence wording above is unchanged. The short moved, `shortHTML` moved, and the detailed length fell from 1180 to 1073 characters, read from the gate and from capture.mjs.",
+  "labels": ["Single phase", "Phase one", "Discovery"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Single phase\" with 1 event.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Single phase</span>\" with <span class=\"timeline-events\">1</span> event.",
+  "expectedSubstrings": [
+    "<h4 class=\"timeline-section-heading\">Period Sequence</h4>",
+    "<p>The timeline presents a single period, Phase one.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Chronological Progression",
+    "progresses chronologically",
+    "displaying how events develop over time",
+    "The timeline presents 1 period",
+    "spanning from Phase one to Phase one",
+    "<span class=\"timeline-start\">Phase one</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1073,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 0
+  }
+}

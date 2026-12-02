@@ -1,0 +1,31 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), EDGE8, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. bitsPerRow 1: three single-bit fields in three rows of 1 bit. The width and the field widths both agree with one (rows of 1 bit), and three fields tie as widest and narrowest.",
+  "labels": [
+    "a",
+    "b",
+    "c"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram with three fields over 3 bits in three rows of 1 bit.",
+  "shortHTML": "A packet diagram with three fields over 3 bits in three rows of 1 bit.",
+  "expectedSubstrings": [
+    "<p>A packet diagram with three fields over 3 bits in three rows of 1 bit. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"a\"</td><td>bit 0</td><td>1 bit</td><td>row one</td></tr>",
+    "<li>Row three, bit 2: \"c\".</li>",
+    "<dt>Length</dt><dd>3 bits</dd>",
+    "<dt>Narrowest field</dt><dd>\"a\", \"b\" and \"c\", 1 bit</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "1 bits",
+    "<h4>Fields</h4>\n<ol>",
+    "\"a\" and \"b\" and \"c\"",
+    "\"a\" and \"b\" and \"c\""
+  ],
+  "fingerprint": {
+    "detailedChars": 809,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

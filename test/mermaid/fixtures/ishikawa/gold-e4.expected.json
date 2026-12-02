@@ -1,0 +1,38 @@
+{
+  "note": "ITEM 125 SESSION 5. EXTRACTED from docs/mermaid-ishikawa-gold-targets-2026-10-26.md (VERSION 1, FROZEN) by scratch/ishikawa-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold E4. A second root line and an under-indented line read as categories, a title: line and the statement word style read as the nodes they are drawn as, none disclosed (IK6, IK7). The source carries a title: line and NO accTitle line, as the gold says (F4).",
+  "labels": [
+    "Missed deadlines",
+    "Planning",
+    "Under-indented line"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Missed deadlines\" with six categories and three causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Missed deadlines&quot; with six categories and three causes.",
+  "coreShort": "An Ishikawa diagram of \"Missed deadlines\" with six categories and three causes.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Missed deadlines\" at the head of the fish. It has six categories and three causes, up to one level deep.</p>\n<h4>Categories</h4>\n<ol>\n<li>Category \"Planning\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Estimates too low\".</li>\n</ol>\n</li>\n<li>Category \"Resourcing\" has no causes.</li>\n<li>Category \"Second root line\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Hidden cause\".</li>\n</ol>\n</li>\n<li>Category \"Under-indented line\" has no causes.</li>\n<li>Category \"title: Deadline review\" has no causes.</li>\n<li>Category \"style\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Colours chosen late\".</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>six</dd>\n<dt>Causes</dt><dd>three</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>one, in \"Planning\", \"Second root line\" and \"style\"</dd>\n<dt>Categories with no causes</dt><dd>\"Resourcing\", \"Under-indented line\" and \"title: Deadline review\"</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Missed deadlines\" at the head of the fish. It has six categories and three causes, up to one level deep.</p>",
+    "<li>Category \"Planning\". This category has one cause, as follows.",
+    "<li>Cause \"Estimates too low\".</li>",
+    "<li>Category \"Resourcing\" has no causes.</li>",
+    "<li>Category \"Second root line\". This category has one cause, as follows.",
+    "<li>Cause \"Hidden cause\".</li>",
+    "<li>Category \"Under-indented line\" has no causes.</li>",
+    "<li>Category \"title: Deadline review\" has no causes.</li>",
+    "<li>Category \"style\". This category has one cause, as follows.",
+    "<li>Cause \"Colours chosen late\".</li>",
+    "<dt>Categories</dt><dd>six</dd>",
+    "<dt>Causes</dt><dd>three</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>one, in \"Planning\", \"Second root line\" and \"style\"</dd>",
+    "<dt>Categories with no causes</dt><dd>\"Resourcing\", \"Under-indented line\" and \"title: Deadline review\"</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Planning\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Estimates too low\".</li>\n</ol>\n</li>\n<li>Category \"Resourcing\" has no causes.</li>\n<li>Category \"Second root line\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Hidden cause\".</li>\n</ol>\n</li>\n<li>Category \"Under-indented line\" has no causes.</li>\n<li>Category \"title: Deadline review\" has no causes.</li>\n<li>Category \"style\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Colours chosen late\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>six</dd>\n<dt>Causes</dt><dd>three</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>one, in \"Planning\", \"Second root line\" and \"style\"</dd>\n<dt>Categories with no causes</dt><dd>\"Resourcing\", \"Under-indented line\" and \"title: Deadline review\"</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1049,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  }
+}

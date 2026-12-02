@@ -1,0 +1,20 @@
+{
+  "note": "Item 188 round A, SA4 (22 November 2026; finding SC-4, source s20). The Completion and Error groups were chosen by `includes()` on the lower-cased name, so Abandoned ('done'), Undone ('done'), Successor ('success') and Confail ('fail') were filed under 'Completion States: States representing successful completion of the process' and 'Error States', which no part of the picture says. Names are now split into words (at non-letters and at a lower-to-upper hump) and a word must be one of the listed whole forms (error(s), fail, fails, failed, failing, failure(s), complete, completed, completes, completing, completion, done, finish, finished, finishes, finishing, success, successful, successfully). All four names fall to Operational States. The Completion-group fixtures state/job-lifecycle, state/labelled-transitions and state-escaping/hostile name whole words (Done, Failed, Job Done, Send failure) and do not move. The forbidden needles are the two old group headings; neither is a prefix of the correct text, which holds neither. Successor now reads Operational because 'successor' is not a listed form; whether it should be a completion is not decided here (item 159). shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Active", "Abandoned", "Undone", "Confail", "Successor"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 5 states, starting from the Active state and ending at the Abandoned state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<dt class=\"state-group-heading\">Operational States</dt>"
+  ],
+  "forbiddenSubstrings": [
+    "Completion States",
+    "Error States"
+  ],
+  "fingerprint": {
+    "detailedChars": 2967,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

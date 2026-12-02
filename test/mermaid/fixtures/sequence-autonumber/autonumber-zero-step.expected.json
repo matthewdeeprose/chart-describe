@@ -1,0 +1,25 @@
+{
+  "note": "Added 29 November 2026 (CD-101a S2-1, SQA1 and SQA2). `autonumber 0 1` delivers `{ start: 0, step: 1 }`. The picture draws 1, 2 on two messages (measured on mermaid@11.17.2), because a start of 0 keeps the running start of 1. Before SQA1 the module said `from zero`. The chart seat's review (CD-101a, finding 1) names this shape beside the one-parameter source. It is a separate fixture because it reaches the directive through the two-parameter grammar branch, where the step is the author's own and the start is the one that is dropped. Short tiers guarded by `short` and `shortHTML`; needles verbatim from a capture.mjs run.",
+  "labels": [
+    "A",
+    "B",
+    "a",
+    "b"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between \"A\" and \"B\".",
+  "shortHTML": "A sequence diagram with two messages between &quot;A&quot; and &quot;B&quot;.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows two messages between two participants. Messages are numbered in the diagram.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "from zero",
+    "Only some messages are numbered"
+  ],
+  "fingerprint": {
+    "detailedChars": 281,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

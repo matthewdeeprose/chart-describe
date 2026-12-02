@@ -1,0 +1,30 @@
+{
+  "note": "RULED EDGE 9 - an element declared before a requirement of the same name. Source and tiers extracted from the frozen gold by script. Pins M5/RR5 in the other declaration order: the requirement is not drawn and carries the RQ8 disclosure, and the relationship attaches to the element.",
+  "labels": [
+    "Shared",
+    "other"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with one requirement, one element and one relationship.",
+  "shortHTML": "A requirement diagram with one requirement, one element and one relationship.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with one requirement, one element and one relationship.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"Shared\" (written in the code, not drawn in the picture), a requirement, id \"1\": \"declared second\". Risk not stated, verification not stated.</li>",
+    "<li>\"other\", a requirement, id \"2\": \"other\". Risk not stated, verification not stated.",
+    "<li>\"other\" derives \"Shared\".</li>",
+    "<h4>Elements</h4>",
+    "<li>\"Shared\", type \"tool\".",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one not stated</dd>",
+    "<dt>Verification</dt><dd>one not stated</dd>",
+    "<dt>Relationships</dt><dd>one derives</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 686,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,25 @@
+cynefin-beta
+    title Change programme
+    complex
+        "Culture survey"
+        "New team rituals"
+        "Hackathon"
+    complicated
+        "Process mapping"
+        "Vendor review"
+        "Cost model"
+    chaotic
+        "System outage"
+        "Data breach drill"
+    clear
+        "Leave policy"
+        "Expense claims"
+        "Room booking"
+    confusion
+        "Unclear sponsor"
+    complex --> complicated : "Codify"
+    complicated --> clear : "Standardise"
+    clear --> chaotic : "Complacency"
+    chaotic --> complex : "Stabilise"
+    confusion --> complex
+    complex --> complicated : 'Codify again'

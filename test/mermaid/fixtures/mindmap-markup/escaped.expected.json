@@ -1,0 +1,24 @@
+{
+  "note": "Register item 82, markup slice, enactment 4 (5 October 2026), mindmap surface: the file carries no typed tag on purpose, so a bite that stops the markup rule reading typed tags reddens mindmap-markup/typed and not this file (the disjoint pair). `&lt;b&gt;` (an HTML character reference) and `#lt;i#gt;` (Mermaid's own escape) are tags the AUTHOR ESCAPED, and the picture prints them as characters. This file pins ONLY that the rule did not touch them: the forbidden strings are the stripped readings (the leaf without its tags), which is what the rule would produce if it ran AFTER an entity decode, where an escaped tag and a typed one become the same string. What the words DO say of the escaped form today is the entity text itself (`&lt;b&gt;` spoken as an entity, and the picture prints `<b>`), which is item 82 point 2's known mismatch and is left for that ruling; it is deliberately not an expected substring, because a fixture must not pin a defect. The escaped leaves are leaves, not main branches, so the plain short carries none of them and contract clause C2 is not reached. REPOINTED 6 October 2026 (register item 82, entity slice, enactment 1): this file pinned the escaped leaves only by absence, because the words read the entity text (`&amp;lt;b&amp;gt;escaped…`) while the picture printed `<b>escaped</b> leaf`; that reading was wrong under Matthew's ruling of 6 October 2026 (the words read the characters the picture prints, decoded once and escaped once). The node text now takes decodeAuthorTextFromSource after the markup rule, so both leaves read the tag characters the canvas prints, and two expected substrings pin that; the fingerprint moved 2375 to 2343. The forbidden stripped readings are unchanged and still hold: the decode runs after the markup rule, so an escaped tag is never stripped. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2343 to 2342. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": ["Escaped markup", "Plain branch", "Plain control"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Escaped markup\" containing 5 concepts organised into 3 levels. The main branches are: Plain branch.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Escaped markup</span>\" containing <span class=\"diagram-node-count\">5</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Plain branch</span></span>.",
+  "expectedSubstrings": [
+    "<span class=\"mindmap-root-concept\">Escaped markup</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Plain control</span>",
+    "level-3\">&lt;b&gt;escaped&lt;/b&gt; leaf</span>",
+    "level-3\">&lt;i&gt;placeholder&lt;/i&gt; leaf</span>"
+  ],
+  "forbiddenSubstrings": [
+    "level-3\">escaped leaf</span>",
+    "level-3\">placeholder leaf</span>",
+    "→ escaped leaf"
+  ],
+  "fingerprint": {
+    "detailedChars": 2342,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 0
+  }
+}

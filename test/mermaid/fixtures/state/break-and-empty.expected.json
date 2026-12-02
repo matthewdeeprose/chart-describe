@@ -1,0 +1,36 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enactment 5 on state, which reads the diagram SOURCE. ARM A, a line break the picture draws is read as a space: the canvas breaks on every typed spelling on a transition label and a state alias name (measured 2 October 2026, measurement 2 § 3), so `Send<br>on`, `Pass<br/>it`, `Check<br />twice`, `Shout<BR>out`, a leading break, a trailing break and a run on a label, and `Open<br>case` on the alias of the first state, each read with one space and none at either edge. ARM B, principle P1 (an optional label): `s8 --> s9 : <br>` is a break-only transition label the transform empties, so it reads in the module's existing no-label form, `Transitions to the s9 state.`, never `labelled \"\"`; `s9 --> s10` followed by four spaces is the spaces-only control (the source line carries trailing spaces, so keep them if the file is edited), which already read that way. No typed spelling is printed on this type, so there is no spelling control for a transform-widening bite; the escaped forms reach the module as typed source bytes and are out of scope for this slice. THE EMPTY ALIAS IS NOT IN THIS FIXTURE, DELIBERATELY: a `state \"<br>\" as id` name that is only a break is a HALTED position (P2's phrase carries its own noun and every sentence here writes the name followed by the word state), so the module leaves it as typed and the plain short would carry the tag, which contract clause C2 fails; and a spaces-only alias draws the id on the canvas, not nothing. The final-state sentence is another label-less transition, so the emptiness bite reddens it with the two break-only and spaces-only needles; the control needle no bite reddens is the Operational States heading. Authored as predictions from the step 1 draft; needles were then taken from capture.mjs --out output.",
+  "labels": [
+    "Open case"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 10 states, starting from the Open case state and ending at the s10 state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 4776,
+    "headings": 2,
+    "listItems": 11,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<span class=\"diagram-state\">Open case</span> state, proceeds to",
+    "state, labelled \"<span class=\"diagram-label\">Send on</span>\".",
+    "state, labelled \"<span class=\"diagram-label\">Pass it</span>\".",
+    "state, labelled \"<span class=\"diagram-label\">Check twice</span>\".",
+    "state, labelled \"<span class=\"diagram-label\">Shout out</span>\".",
+    "state, labelled \"<span class=\"diagram-label\">Lead break</span>\".",
+    "state, labelled \"<span class=\"diagram-label\">Trail break</span>\".",
+    "state, labelled \"<span class=\"diagram-label\">Run break</span>\".",
+    "<li>Transitions to the <strong><span class=\"diagram-state\">s9</span></strong> state.</li>",
+    "<li>Transitions to the <strong><span class=\"diagram-state\">s10</span></strong> state.</li>",
+    "<li>Transitions to the <strong>final state</strong>.</li>",
+    "<dt class=\"state-group-heading\">Operational States</dt>"
+  ],
+  "forbiddenSubstrings": [
+    "Send&lt;br&gt;on",
+    "Open&lt;br&gt;case",
+    "Run&lt;br&gt;&lt;br&gt;break",
+    "labelled \"<span class=\"diagram-label\">&lt;br&gt;</span>\"",
+    "labelled \"<span class=\"diagram-label\"></span>\""
+  ]
+}

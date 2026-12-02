@@ -1,0 +1,8 @@
+architecture-beta
+    group g1(cloud)[Plain group]
+    group g2(cloud)[Nested &lt; six] in g1
+    service s1(server)[Reads &lt; one] in g1
+    service s2(server)[Tom &amp; two] in g1
+    service s3(server)[Cache &gt; three] in g1
+    service s4(server)[Hash #lt; four and #amp;lt; once] in g2
+    service s5(server)[Twice &amp;lt; five] in g2

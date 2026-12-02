@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUNDS 9 AND 10 (15 November 2026; the chart-describe seat's rounds 9 and 10 with S-5 and S-6 (sync ee58cc2, public 2093432), source p45-f2-must-move in the CD-45p round 10 pie message (moves: sentence)). BEHAVIOUR: round 10 (CD-45p, findings 1 and 2): every pie is tested on the exact sum of its written digits, whole or decimal, so a share reads \"exactly\" a half, a third or a quarter only when it is exactly that, and \"about\" when it is one last-place unit over. On the library at ee58cc2^ the short tier read \"A is the largest segment at 50.0%, representing exactly half of the total.\" and now reads \"A is the largest segment at 50.0%, representing about half of the total.\"; and the detailed tier read \"A is the largest segment at 50.0%, representing exactly half of the total.\" and now reads \"A is the largest segment at 50.0%, representing about half of the total.\". The source and the chart seat's before and after lines were taken from the message's bytes and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at ee58cc2^. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round9-10-2026-11-15.md).",
+  "labels": [
+    "Share test",
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of three categories. A is the largest segment at 50.0%, representing about half of the total.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of three categories. A is the largest segment at 50.0%, representing about half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span> is the largest segment at <span class=\"diagram-percentage\">50.0%</span>, representing <span class=\"diagram-proportion\">about half</span> of the total.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span> is the largest segment at <span class=\"diagram-percentage\">50.0%</span>, representing <span class=\"diagram-proportion\">exactly half</span> of the total.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2169,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

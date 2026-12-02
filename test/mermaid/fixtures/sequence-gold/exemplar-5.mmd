@@ -1,0 +1,21 @@
+sequenceDiagram
+    title Background job
+    box Front end
+        participant U as User
+        participant C as Client
+    end
+    participant Svc as Service
+    create participant W as Worker
+    Svc->>W: Spawn worker
+    U->>C: Submit job
+    C->>Svc: Queue job
+    critical Run job
+        Svc->>W: Run
+    option Timeout
+        Svc->>W: Cancel
+    end
+    rect rgb(230, 230, 250)
+        W-->>Svc: Job finished
+    end
+    destroy W
+    Svc-xW: Kill worker

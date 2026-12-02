@@ -1,0 +1,23 @@
+{
+  "note": "ITEM 114 FIX 6B, R4. The BODY route of title-codes-fm-rd: `title R&D <team>`. Same canvas (`R&amp;D `), same reading (`R&D `). Sweep 6, F4.",
+  "labels": [
+    "Source",
+    "Destination"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"R&D \" with two fields over 32 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;R&amp;D &quot; with two fields over 32 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"R&amp;D \" with two fields over 32 bits in one row of 32 bits. Bit numbers are shown.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "<team>"
+  ],
+  "fingerprint": {
+    "detailedChars": 791,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

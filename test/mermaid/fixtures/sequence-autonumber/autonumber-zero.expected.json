@@ -1,0 +1,26 @@
+{
+  "note": "THE CD-101a S2-1 FIXTURE, added 29 November 2026 (SQA1). The source is the one in the chart seat's second review, wave 2, message 1 of 6, finding 1, taken from that file's bytes. WHAT WENT WRONG: `autonumber 0` delivers `{ start: 0, step: 1 }` and the module read the start as delivered, so it said `Messages are numbered in the diagram from zero.` The picture draws 1, 2, 3, because Mermaid's renderer runs `M = message.start || M` with M starting at 1, and a start of 0 is falsy (measured on mermaid@11.17.2 by rendering the source and reading the sequenceNumber text elements). SQA1: the words read the numbers the picture draws, through one function (`drawnNumbering`) that applies the renderer's own rule. SQA2: with the drawn start 1 and step 1 the sentence reads as an absent start reads, `Messages are numbered in the diagram.` THE FORBIDDEN SUBSTRING `from zero` is the old wording and is not a prefix of the correct sentence. Short tiers guarded by `short` and `shortHTML`; needles verbatim from a capture.mjs run.",
+  "labels": [
+    "A",
+    "B",
+    "a",
+    "b",
+    "c"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with three messages between \"A\" and \"B\".",
+  "shortHTML": "A sequence diagram with three messages between &quot;A&quot; and &quot;B&quot;.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows three messages between two participants. Messages are numbered in the diagram.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "from zero",
+    "Only some messages are numbered"
+  ],
+  "fingerprint": {
+    "detailedChars": 314,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

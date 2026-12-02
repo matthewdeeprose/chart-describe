@@ -1,0 +1,13 @@
+{
+  "note": "The cycle case (stage 2): a three-node directed cycle (Water to Plant to Soil to Water) plus a self-link on Mist. Pins the 'The flows include a loop.' overview clause, and — through Mist, which does NOT contribute to it — that self-links are deliberately excluded from cycle detection. Mist also pins that a self-link counts on BOTH sides of its own node (stage 0 K5). NOTE, measured this stage: Mermaid's sankey RENDERER rejects this source with 'circular link', so the SVG capture fails while the parse and the narration succeed; the harness does not assert on render errors. See the stage 2 report. shortHTML is asserted null: the sankey module registers no generateShortHTML at all.",
+  "labels": ["Water", "Plant", "Soil", "Mist"],
+  "detectedType": "sankey",
+  "short": "A sankey diagram with 4 nodes and 4 flows.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 613,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enacted on the sequence surface: a line break the picture draws is read as a space; a tag the picture prints as characters is read as written. Measured on 11.17.2 (docs/mermaid-item-82-enact-3-2026-10-02.md section 1): on a box name, a participant name, a message and a note the canvas draws every typed spelling as a break and draws `#lt;br#gt;` as the characters; `&lt;br&gt;` is a parse error on this type, so it cannot appear here. The box `Front<br>office`, the participant `Receive<br>desk`, the message `Pass<br>forward`, the note `File<br/>the papers` and the edge-break message `<br>Lead and trail<BR>` carry typed forms and must narrate with one space, the edge breaks removed with no space left. The box `Escaped#lt;br#gt;box`, the participant `Escaped#lt;br#gt;clerk`, the message `Check#lt;br#gt;the evidence` and the note `Escaped#lt;br#gt;note` carry the escaped form and must narrate as the characters, escaped once in the HTML. THE TITLE CARRIES NO BREAK, ON PURPOSE: the canvas prints a typed tag in the title, so under the ruling the title reads `<br>` as written, and the plain short tier quotes the title, where a `<br>` fails contract clause C2. The title half is pinned by the adapter's own break self-check instead. Five participants, so the short uses the counted form and carries no participant name. The decision is made in the parse adapter (decodePlaceholdersBreaks) on the raw string. Authored as predictions before any capture; needles were then taken verbatim from capture.mjs --out output. The needle sets are disjoint by design: the typed set reddens when the transform is off, the escaped set reddens when the transform also collapses the decoded form.",
+  "labels": [
+    "Front office",
+    "Receive desk",
+    "Escaped<br>box",
+    "Escaped<br>clerk",
+    "Records",
+    "Archive",
+    "Audit",
+    "Pass forward",
+    "Check<br>the evidence",
+    "File the papers",
+    "Escaped<br>note",
+    "Lead and trail",
+    "Done"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram titled \"Item 82 break fixture\" with four messages between five participants.",
+  "shortHTML": "A sequence diagram titled &quot;Item 82 break fixture&quot; with four messages between five participants.",
+  "fingerprint": {
+    "detailedChars": 782,
+    "headings": 3,
+    "listItems": 11,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Box \"Front office\", containing:",
+    "<li>\"Receive desk\" sends \"Pass forward\" to \"Records\".</li>",
+    "Note over \"Receive desk\": \"File the papers\".",
+    "sends \"Lead and trail\" to \"Archive\".</li>",
+    "<li>Box \"Escaped&lt;br&gt;box\", containing:",
+    "<li>\"Escaped&lt;br&gt;clerk\".</li>",
+    "<li>\"Records\" sends \"Check&lt;br&gt;the evidence\" to \"Escaped&lt;br&gt;clerk\".",
+    "Note over \"Escaped&lt;br&gt;clerk\": \"Escaped&lt;br&gt;note\"."
+  ],
+  "forbiddenSubstrings": [
+    "Front&lt;br&gt;office",
+    "Receive&lt;br&gt;desk",
+    "Pass&lt;br&gt;forward",
+    "File&lt;br/&gt;the papers",
+    "&lt;br&gt;Lead and trail",
+    "Escaped box",
+    "Escaped clerk",
+    "Check the evidence",
+    "Escaped note"
+  ]
+}

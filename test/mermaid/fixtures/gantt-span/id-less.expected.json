@@ -1,0 +1,25 @@
+{
+  "note": "Register item 62, hole (b): tasks whose id is OMITTED, which Mermaid's gantt grammar allows — INTENT UNCHANGED by the item 68 rewrite, assertions re-derived because the whole voice changed. `Book the room :2026-03-02, 3d` puts a start date in the FIRST metadata slot and a duration in the second. Before item 62's fix the module read the date as the task id, the duration landed in the timing slot where it matched no date pattern and was discarded, and every task ended up with neither a start date nor a duration, so nothing contributed to the project span. Item 68 removes the disambiguation problem rather than fixing it: Mermaid assigns the id and the adapter surface delivers it, with hasGeneratedId flagging that the id is the parser's and not the author's. TWO NEW THINGS THIS FIXTURE NOW PINS. First, the same-day form of gold rule G4 — a task whose start equals its narrated end 'runs on' a date rather than 'from' one 'to' another. Second, the forbiddenSubstring 'task1': Mermaid gives every id-less task a generated id, and a description quoting one would be quoting the parser at the reader; this is the only fixture in the corpus with generated ids, so it is the only place that needle can bite. The pre-rewrite note's TWO-SECTIONS reasoning is now HISTORICAL and the constraint it worked around is gone: it recorded that a single-section gantt emitted ZERO headings and failed the detailed-has-heading and heading-start-level contract clauses, which was item 68's defect. The new module always emits four H4 headings, so a one-section chart would pass; the second section is kept because changing the source would change what the fixture measures for no gain. 8 calendar days, 2 to 9 March inclusive, matches the paper derivation the pre-rewrite fixture recorded.",
+  "labels": [
+    "Book the room",
+    "Send invitations",
+    "Run the session"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Room booking\" with three tasks in two sections, running from 2 March 2026 to 9 March 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Room booking&quot; with three tasks in two sections, running from 2 March 2026 to 9 March 2026.",
+  "expectedSubstrings": [
+    "<p>This Gantt chart titled \"Room booking\" shows three tasks in two sections, running from 2 March 2026 to 9 March 2026.</p>",
+    "<p>The schedule spans eight calendar days.</p>",
+    "<li>\"Run the session\" runs on 9 March 2026, lasting 1 day.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "task1"
+  ],
+  "fingerprint": {
+    "detailedChars": 1244,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

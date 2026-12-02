@@ -1,0 +1,23 @@
+{
+  "note": "EDGE FIXTURE for RULED EDGE 6 — a ticketBaseUrl the allow-list REFUSES. Its SOURCE, SHORT and DETAILED are the gold's own RULED EDGES text, confirmed against the capture byte for byte. THE SOURCE CARRIES A YAML FRONTMATTER BLOCK, like `kanban/e6-digits-linked`. WHAT IT BINDS: the refused arm of K15, where the card falls back to K7's PLAIN ticket part with no link and no fallback text — `ticket \"ABC-1\"` and nothing else. THE ALLOW-LIST IT BINDS IS NOT IN THE GENERATOR: ruling KS8 puts it in the parse adapter, which delivers a ticketUrl only for an http or https address, and the generator branches on the delivered ticketUrl being non-null and on nothing else — so this fixture reaches the adapter's rule through the module, which is the only route a corpus fixture has to it. Note for whoever inverts it: the adapter's own self-check asserts the allow-list, so a naive inversion is refused by the health guard and reddens EVERY kanban fixture rather than this one; only an inversion that also neutralises the self-check's javascript row isolates this fixture. Both readings were taken and are recorded in docs/mermaid-item-88-fixtures-5-2026-09-21.md. The two forbidden needles are the two halves of the defect: a link appearing at all, and the refused scheme reaching the HTML.",
+  "labels": [
+    "Work",
+    "First task"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and one card.",
+  "shortHTML": "A Kanban board with one column and one card.",
+  "expectedSubstrings": [
+    "<li>\"First task\", ticket \"ABC-1\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<a href",
+    "javascript:"
+  ],
+  "fingerprint": {
+    "detailedChars": 219,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

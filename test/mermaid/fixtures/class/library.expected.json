@@ -1,0 +1,24 @@
+{
+  "note": "The full-furniture case (stage 2): a namespace, a standalone annotation, a generic class and a generic member, two isolated classes, and both note forms. The only fixture exercising the Namespaces and Notes sections, and the one that pins generics being spoken as \"of\" rather than emitted as HTML-escaped tildes. shortHTML is asserted null: the class module registers no generateShortHTML at all.",
+  "labels": [
+    "Shelf",
+    "Box",
+    "Catalogue",
+    "Rack of Item",
+    "Storage",
+    "findBook",
+    "List of int positions",
+    "capacity",
+    "Shelving follows aisle order",
+    "Boxes are stackable"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 4 classes and 1 relationship.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1261,
+    "headings": 5,
+    "listItems": 11,
+    "tables": 0
+  }
+}

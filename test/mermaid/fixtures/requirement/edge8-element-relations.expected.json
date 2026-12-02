@@ -1,0 +1,30 @@
+{
+  "note": "RULED EDGE 8 - relationships between elements only. Source and tiers extracted from the frozen gold by script. Pins RQ5 with no requirements: the Risk and Verification rows dropped (forbidden needle <dt>Risk</dt>) and both elements carrying both relationships.",
+  "labels": [
+    "e1",
+    "e2"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with no requirements, two elements and two relationships.",
+  "shortHTML": "A requirement diagram with no requirements, two elements and two relationships.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with no requirements, two elements and two relationships.</p>",
+    "<h4>Elements</h4>",
+    "<li>\"e1\", type \"a\".",
+    "<li>\"e1\" contains \"e2\".</li>",
+    "<li>\"e1\" traces \"e2\".</li>",
+    "<li>\"e2\", type \"b\".",
+    "<h4>Summary</h4>",
+    "<dt>Relationships</dt><dd>one contains and one traces</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<dt>Risk</dt>"
+  ],
+  "fingerprint": {
+    "detailedChars": 406,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

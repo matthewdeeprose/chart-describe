@@ -1,0 +1,21 @@
+{
+  "note": "Escaping-adoption fixture for the timeline module, plus the grammar fix that unblocked it. The title, a section name and an event carry an ampersand and HTML tag characters. TWO sections deliberately, and the defect that forced the choice has since been repaired: WHEN THIS FIXTURE WAS AUTHORED a one-section timeline's short tier read \"organised into 1 sections\", a singular-agreement defect that a fixture must not pin — and one no contract clause would catch, C8 (no-singular-plural) being computed over the detailed tier only, so the short and shortHTML keys are the only guards on a short tier. Commit f6f2035 (grammar-ledger entries 1-3, 7 August 2026) fixed it at the source: a one-section timeline now reads \"organised into 1 section\", and that singular form is pinned by the timeline/single-section fixture. Two sections are kept here regardless — this fixture exists to pin ESCAPING, and re-authoring it would move assertions for no gain. Each section holds exactly ONE event, so the structure list exercises the singular branch: \"(with 1 event)\" is an authored target that pins the singular-agreement guard at the structure-list site, and would fail against the pre-fix hard-coded plural. It appears twice in the output, once per section; includes() semantics make one entry sufficient. The labels array carries the RAW labels deliberately: the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again. The short string is the PLAIN tier, which the escaping adoption deliberately leaves unescaped because it feeds the SVG aria-label and the textContent fallback.",
+  "labels": ["Tom & Jerry", "<b>bold</b>", "Plain event"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Tom & Jerry\" spanning from 2026-01 to 2026-02 organised into 2 sections with 2 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Tom &amp; Jerry</span>\" spanning from <span class=\"timeline-start\">2026-01</span> to <span class=\"timeline-end\">2026-02</span> organised into <span class=\"timeline-sections\">2</span> sections with <span class=\"timeline-events\">2</span> events.",
+  "expectedSubstrings": [
+    "<span class=\"timeline-section-name\">&lt;b&gt;bold&lt;/b&gt;</span>",
+    "<h5 class=\"timeline-section-name\">&lt;b&gt;bold&lt;/b&gt;</h5>",
+    "<li class=\"timeline-event\">Tom &amp; Jerry</li>",
+    "\"<span class=\"diagram-title\">Tom &amp; Jerry</span>\"",
+    "(with 1 event)"
+  ],
+  "forbiddenSubstrings": ["<b>"],
+  "fingerprint": {
+    "detailedChars": 2186,
+    "headings": 6,
+    "listItems": 6,
+    "tables": 0
+  }
+}

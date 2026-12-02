@@ -1,0 +1,29 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), EDGE10, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. A field wider than two rows, then a field in the same row as its tail: a middle piece reads (continued and continues) and a short field shares the last row with the end of the long one.",
+  "labels": [
+    "Wide",
+    "Tail"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram with two fields over 48 bits in three rows of 16 bits.",
+  "shortHTML": "A packet diagram with two fields over 48 bits in three rows of 16 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram with two fields over 48 bits in three rows of 16 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"Wide\"</td><td>bits 0 to 39</td><td>40 bits</td><td>rows one to three</td></tr>",
+    "<li>Row three, bits 32 to 47: \"Wide\" (continued), \"Tail\".</li>",
+    "<li>Row one, bits 0 to 15: \"Wide\" (continues).</li>",
+    "<li>Row two, bits 16 to 31: \"Wide\" (continued and continues).</li>",
+    "<dt>Length</dt><dd>48 bits (6 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>\"Tail\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 862,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

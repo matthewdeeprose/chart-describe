@@ -1,0 +1,31 @@
+{
+  "note": "ITEM 114 SESSION 5. The item 82 set in this grammar: a typed <br> and a typed <b> read as WRITTEN (the canvas prints those characters), and the author's own escaped forms &lt;i&gt; and &amp; read as written too. Every author string is escaped once at its sink (PK8), so the HTML shows the typed forms escaped and the plain strings carry them verbatim.",
+  "labels": [
+    "a<br>b",
+    "<b>bold</b>",
+    "&lt;i&gt;",
+    "R&amp;D"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Markup in names\" with four fields over 32 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;Markup in names&quot; with four fields over 32 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Markup in names\" with four fields over 32 bits in one row of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"a&lt;br&gt;b\"</td><td>bits 0 to 7</td><td>8 bits</td><td>row one</td></tr>",
+    "<li>Row one, bits 0 to 31: \"a&lt;br&gt;b\", \"&lt;b&gt;bold&lt;/b&gt;\", \"&amp;lt;i&amp;gt;\", \"R&amp;amp;D\".</li>",
+    "<dt>Length</dt><dd>32 bits (4 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>\"a&lt;br&gt;b\", \"&lt;b&gt;bold&lt;/b&gt;\", \"&amp;lt;i&amp;gt;\" and \"R&amp;amp;D\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>",
+    "\"a&lt;br&gt;b\" and \"&lt;b&gt;bold&lt;/b&gt;\" and \"&amp;lt;i&amp;gt;\" and \"R&amp;amp;D\"",
+    "\"a&lt;br&gt;b\" and \"&lt;b&gt;bold&lt;/b&gt;\" and \"&amp;lt;i&amp;gt;\" and \"R&amp;amp;D\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1149,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

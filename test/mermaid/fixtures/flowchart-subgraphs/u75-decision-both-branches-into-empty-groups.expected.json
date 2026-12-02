@@ -1,0 +1,24 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD2 (H2), CD-102u source u75. A diamond whose two branches lead into two empty groups read as the plain step \"Ready.\" and the short said only \"from \"Start\" to \"Yes group\" or \"No group\".\"; it now reads \"Decision point: Ready\", the overview \"through 2 steps, including one decision point.\" and the short gains \", with one decision point\". Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Start",
+    "Ready",
+    "Yes group",
+    "No group"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Start\" to \"Yes group\" or \"No group\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Start\" to \"Yes group\" or \"No group\", with one decision point.",
+  "expectedSubstrings": [
+    "through 2 steps, including one decision point."
+  ],
+  "forbiddenSubstrings": [
+    "through 2 steps. It begins"
+  ],
+  "fingerprint": {
+    "detailedChars": 830,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

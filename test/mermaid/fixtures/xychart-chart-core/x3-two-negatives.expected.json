@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-two-negatives in the CD-26m message of 10 November 2026). BEHAVIOUR: a negative-valued line that ends higher than it starts: the closing line gives the start and end values, not an 'Overall increase of 90.0%'. The chart seat quoted (a labelled expectation, matched by the capture): \"Overall, the values go from -10 at the start to -1 at the end.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Observation for the design seat (R3-5 a): the short and the trend bullet read 'a consistently increasing trend, ranging from -12 to -1' although the series falls from -8 to -12 at L3. The design seat has queried this with the chart seat. The short is pinned as the capture reads today; no wording was changed. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md). 11 November 2026 (CD-28s): the vendored description library moved to public 7e8533d (round 5); the single-step gate of 0.25 now reads the line as \"generally increasing with fluctuations\" in place of \"a consistently increasing trend\", so short, shortHTML and detailedChars (951 to 963) were re-recorded from the run.",
+  "labels": [
+    "Two negatives",
+    "L1",
+    "L5"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Two negatives\" showing \"Y\" over five categories. The line series is generally increasing with fluctuations, with values between -12 and -1.",
+  "shortHTML": "A line chart titled &quot;Two negatives&quot; showing &quot;Y&quot; over five categories. The line series is generally increasing with fluctuations, with values between -12 and -1.",
+  "expectedSubstrings": [
+    "<li>Overall, the values go from -10 at the start to -1 at the end.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Overall increase of 90.0% from start to end.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 963,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

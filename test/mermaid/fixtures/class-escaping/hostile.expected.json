@@ -1,0 +1,21 @@
+{
+  "note": "Escaping-adoption fixture for the class module, adapter-backed batch (6 August 2026). Two class LABELS, one member DECLARATION, one method PARAMETER list, one relationship LABEL and one NOTE body carry an ampersand or HTML tag characters; the adapter delivers every one of them completely raw (adapter-four capture report § 3.1). NAMESPACE names are the one field of this module that no hostile string can reach — Mermaid's class grammar rejects both characters in the namespace identifier production (capture report § 1.2) — so the escaping there is defensive and is not exercised here. Nor is the LOLLIPOP arm: authoring one would synthesise an interface0 endpoint and drop a class from getClasses() (stage 0 C3), which is a separate hazard and not this fixture's subject. The five expectedSubstrings were DERIVED from the pre-adoption capture (capture report § 3.3) by the fixed entity transformation (& to &amp;, < to &lt;, > to &gt;), stated in the batch brief before the adoption was written, and never edited afterwards. The SECOND and THIRD are the transform pins: the module expands the visibility sigil '+' to the word 'public' and REASSEMBLES the method from the adapter's separate name, parameters and returnType fields into 'feed(...) returns bool' — both transforms run BEFORE escaping, so a correct run shows 'public feed(&lt;b&gt;bold&lt;/b&gt;) returns bool' while escaping first would mangle the entity and skipping the transform would read '+feed(...) : bool'. convertGenerics (tilde generics spoken as 'of') is on the same transform-first path at every one of those sites, though this fixture declares no generic. The FOURTH pins that the quotation marks around a relationship label are FURNITURE and stay unescaped while the label inside is escaped. The PLAIN short is count-only on EVERY branch of generateShortDescription (class.js:427-453), so contract clause C2 passes structurally rather than by fixture design, and the short below is the pre-adoption capture verbatim. shortHTML is asserted null: the class module registers no generateShortHTML at all. The labels array carries the RAW labels deliberately — the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again. REPOINTED 5 October 2026 (register item 82, markup enactment 2, class): class Duck's label `<b>bold</b>` was pinned as the escaped characters `&lt;b&gt;bold&lt;/b&gt;` in the relationship sentence (and, unpinned, in the class list), i.e. the words read the tag aloud. The picture draws that label as the word bold in bold, and Matthew's ruling of 4 October 2026 (formatting the picture draws is read as the plain text it formats, with no tags) calls that reading a defect, so Duck now reads `bold` at both sites, its label entry is `bold`, and the detailed length falls from 877 to 839 (two sites, 19 characters each; the old and new HTML differ in those two lines and nowhere else). The MEMBER `+feed(<b>bold</b>)` is not a probed position and keeps its escaped reading, which is why the third needle and the forbidden `<b>` are unchanged; they still pin the member's escaping (not bitten in this enactment). The class label, relation label and note positions are pinned by class-markup/typed, /escaped and /tag-only.",
+  "labels": ["Tom & Jerry", "bold"],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 2 classes and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>Tom &amp; Jerry: one attribute and one method.",
+    "<li>public String Tom &amp; Jerry.</li>",
+    "<li>public feed(&lt;b&gt;bold&lt;/b&gt;) returns bool.</li>",
+    "<li>bold inherits from Tom &amp; Jerry. Labelled \"Tom &amp; Jerry\".</li>",
+    "<li>A note on Tom &amp; Jerry reads: Tom &amp; Jerry.</li>"
+  ],
+  "forbiddenSubstrings": ["<b>"],
+  "fingerprint": {
+    "detailedChars": 839,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

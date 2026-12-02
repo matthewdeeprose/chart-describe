@@ -1,0 +1,27 @@
+{
+  "note": "GOLD EXEMPLAR 5 of 6, graduation clearance - R14's debut and the corpus's only parallel-split diagram. Source verbatim from the targets document. Its short tier is the sentence Matthew ruled on at version 5 of the targets document (19 August 2026): the frozen short had omitted the diagram's loop, the omission was ruled an authoring slip, and the target was amended to the reading the other five witnesses support. This fixture is authored against the amended sentence and is the reason Session 5 was told to report the difference rather than fit the code to it. The two needles pin R7's split sentence at the splitting step and R14's acknowledgement at the rejoin - and the second is deliberately cut to include the 'Decision point:' prefix that FOLLOWS it, because R14's whole shape is that the generator-owned sentence reads AHEAD of the step's own text even where the rejoin is a diamond.",
+  "labels": [
+    "Award ratified by the Board of Examiners",
+    "Graduation clearance opens",
+    "Finance confirms the tuition account is clear",
+    "Library confirms no outstanding loans or charges",
+    "Faculty confirms the award requirements are met",
+    "All clearance checks passed?",
+    "Invitation to the ceremony issued",
+    "Student contacted to resolve the outstanding block",
+    "Degree conferred at graduation"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 9 steps from \"Award ratified by the Board of Examiners\" to \"Degree conferred at graduation\", with one decision point, one loop and a three-way parallel split.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">9</span> steps from \"Award ratified by the Board of Examiners\" to \"Degree conferred at graduation\", with one decision point, one loop and a three-way parallel split.",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Graduation clearance opens</span>. The flow splits three ways, to steps three, four and five; all three paths rejoin at step six.</li>",
+    "<li>The three parallel paths from steps three, four and five meet here. Decision point: <span class=\"diagram-decision\">All clearance checks passed?</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1845,
+    "headings": 2,
+    "listItems": 11,
+    "tables": 0
+  }
+}

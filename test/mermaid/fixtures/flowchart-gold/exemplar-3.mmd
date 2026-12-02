@@ -1,0 +1,14 @@
+flowchart TD
+    A([Researcher submits the application in ERGO]) --> B[Ethics administrator screens the submission]
+    B --> C{Submission complete?}
+    C -->|No| D[Returned with a list of missing documents]
+    D --> A
+    C -->|Yes| E{Risk level}
+    E -->|Low risk| F[Chair reviews under the expedited route]
+    E -->|Higher risk| G[Full committee reviews at the next meeting]
+    F --> H{Committee decision}
+    G --> H
+    H -->|Approve| I([Ethical approval issued])
+    H -->|Revise and resubmit| J[Researcher addresses the committee comments]
+    J --> G
+    H -->|Reject| K([Application closed with reasons])

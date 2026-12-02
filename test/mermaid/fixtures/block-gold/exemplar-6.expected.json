@@ -1,0 +1,35 @@
+{
+  "note": "GOLD EXEMPLAR 6 of 6 — ten blocks, an uneven last row, and a labelled arrow. Source EXTRACTED from the FROZEN targets document by gold-compare's own parser, never typed; every tier asserted BYTE-EQUAL to that document before this file was written. Added 13 September 2026, register item 80 session 5 (fixtures). WHAT IT PINS, AND IT IS THE ONLY FIXTURE THAT PINS ANY OF IT: ruling R5's count convention at the switch — N is 10, so BOTH tiers read the DIGIT form `10 blocks` while `three rows` and `four columns` beside it stay words, which is the one place in the corpus where the two forms sit in one sentence; B3's UNEVEN LAST ROW, two cells where the grid is four; ruling R6's ABSENT-WHEN-ZERO clause at scale — seven of the ten blocks carry no arrow qualifier at all, and this is the exemplar that clause was written for, the alternative `, with no arrows` having put a clause on seven blocks to report nothing; and B8's CLAUSE ORDER, pinned here and nowhere else among the six, where the second edge carries a relation AND a label and the relation comes first. `coreShort` and `coreDetailed` are the gold's own bytes, hand-authored from the frozen document (B10). The expectedSubstrings are verbatim lines of the frozen DETAILED target.",
+  "labels": [
+    "Apply",
+    "Screen",
+    "Interview",
+    "Offer",
+    "Accept",
+    "Onboard",
+    "Train",
+    "Review",
+    "Promote",
+    "Retire",
+    "if suitable"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with 10 blocks in three rows across four columns, and two arrows.",
+  "shortHTML": "A block diagram with 10 blocks in three rows across four columns, and two arrows.",
+  "coreShort": "A block diagram with 10 blocks in three rows across four columns, and two arrows.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows 10 blocks in three rows across four columns, connected by two arrows.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Apply\", with one arrow.</li>\n<li>\"Screen\", with two arrows.</li>\n<li>\"Interview\", with one arrow.</li>\n<li>\"Offer\".</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"Accept\".</li>\n<li>\"Onboard\".</li>\n<li>\"Train\".</li>\n<li>\"Review\".</li>\n</ul></li>\n<li>Row three:<ul>\n<li>\"Promote\".</li>\n<li>\"Retire\".</li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"Apply\" points to \"Screen\", to its right.</li>\n<li>\"Screen\" points to \"Interview\", to its right, labelled \"if suitable\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This block diagram shows 10 blocks in three rows across four columns, connected by two arrows.</p>",
+    "<li>\"Screen\", with two arrows.</li>",
+    "<li>\"Offer\".</li>",
+    "<li>Row three:<ul>",
+    "<li>\"Retire\".</li>",
+    "<li>\"Screen\" points to \"Interview\", to its right, labelled \"if suitable\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 630,
+    "headings": 3,
+    "listItems": 15,
+    "tables": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "note": "Register item 19, phase 2 (8 August 2026). ER's attribute block holds three author-text fields and only ONE of them can ever carry a placeholder: the comment. The type and the name are C-NONE BY REJECTION, measured rather than assumed — the ATTRIBUTE_WORD lexer refuses U+00B0, and because encodeEntities runs over the whole source before the parser sees it, a #word; reaches that lexer already as delimiter bytes and rejects the whole diagram (docs/mermaid-item19-field-capture-2026-08-08.md section 2.3, with the quoted rejections). So there is deliberately no placeholder in the type or the name here: one would not be a hostile fixture, it would be a diagram that does not parse. The attribute keys field is a fixed enumeration and is not author text at all. ER's verdict is C-FULL — its labels are drawn inside an HTML label subtree, so the browser resolves the author's own character references on the canvas and the description must resolve them too. No bare double quote appears anywhere in this fixture: ER silently truncates a name at one, which is register item 18 and is data loss no decode repairs. No numeric character reference either, per the corpus rule. The single forbiddenSubstring is the exact delimiter sequence the comment would deliver undecoded, and it was demonstrated to redden by a counted bite. shortHTML is asserted null: the ER module registers no generateShortHTML, so null asserts the tier's ABSENCE. The labels array carries the decoded character forms, because the completeness clause compares against the detailed output's textContent.",
+  "labels": [
+    "CUSTOMER",
+    "a \" b"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 1 entity and no relationships.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>nickname: string. Comment: a &quot; b.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "ﬂ°quot¶ß"
+  ],
+  "fingerprint": {
+    "detailedChars": 371,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "note": "GOLD EXEMPLAR 4 of 6 — boundary points and styled points. Source and short VERBATIM from the FROZEN targets document, short compared programmatically. WHAT IT PINS: the rebuild's FACTUAL repair. `Dark mode:::big:` and `Auto save:::big:` are points the module this replaces DROPPED IN SILENCE — its regex could not match Mermaid's own `:::class` syntax — so a four-point chart narrated \"2 data points\" with two of the author's points invisible and nothing said about the loss. This fixture says four. It also pins ruling R4's strict boundary class: a coordinate EXACTLY 0.5 belongs to no quadrant, is still counted in N, and is excluded from every quadrant's count — the old module's 0.02 threshold band called 0.49 \"on the boundary\" and is gone. The two needles are rule Q6's fifth list item (both boundary forms in one sentence, the line and the centre) and rule Q9's `Centre (all four)` table cell. Short tiers guarded by `short` and `shortHTML`, not by substrings. REPOINTED 1 September 2026 (session 3a): the module's HTML short tier is now the plain tier escaped exactly once — `escapeText(text)` over a single composed string — rather than a second composition escaped field by field, so the two short tiers cannot disagree about what the chart says. The furniture quotation marks this module puts around author text are escaped with it, which is harmless (the figcaption sink is `innerHTML`, which decodes `&quot;` back) and is what gantt and xychart already do. gold-compare.mjs asserts the invariant `shortHTML === escapeHtml(short)` as its third column.",
+  "labels": [
+    "Low risk",
+    "High risk",
+    "Low reward",
+    "High reward",
+    "Bet",
+    "Ship",
+    "Skip",
+    "Avoid",
+    "Dark mode",
+    "Offline sync",
+    "Plugin API",
+    "Auto save"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"Feature triage\" with four points, plotting \"Low risk\" to \"High risk\" against \"Low reward\" to \"High reward\".",
+  "shortHTML": "A quadrant chart titled &quot;Feature triage&quot; with four points, plotting &quot;Low risk&quot; to &quot;High risk&quot; against &quot;Low reward&quot; to &quot;High reward&quot;.",
+  "expectedSubstrings": [
+    "<p><strong>No quadrant holds more than one point.</strong></p>",
+    "<caption>Data table for: Feature triage</caption>",
+    "<li>Two points sit on a boundary rather than in a quadrant: \"Offline sync\" on the line between \"Ship\" (top left) and \"Bet\" (top right), and \"Plugin API\" at the centre, where all four quadrants meet.</li>",
+    "<td>Centre (all four)</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1665,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 1
+  }
+}

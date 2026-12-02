@@ -1,0 +1,28 @@
+{
+  "note": "Written 30 September 2026 against the 11.17.2 arm and entered the corpus at the pin flip from 11.6.0 to 11.17.2 on 1 October 2026 (register item 99). On 11.6.0 every one of these spellings delivered a start of arrow_open and an end head and drew one end head, so the expected sentences below could not be met there. Baselines are verbatim from the 11.17.2 arm of the worktree proof in docs/mermaid-upgrade-block-arrows-enact-2026-09-30.md. R20's BOTH-HEADS form, `<-->`, in two directions. The second edge runs d to b so the relation is computed from A (the link's start) to B: \"Delta\" and \"Beta\", directly above. The relation stays straight after B's name, before the point-to-each-other tail.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Delta"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with four blocks in two rows across two columns, and two arrows.",
+  "shortHTML": "A block diagram with four blocks in two rows across two columns, and two arrows.",
+  "coreShort": "A block diagram with four blocks in two rows across two columns, and two arrows.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows four blocks in two rows across two columns, connected by two arrows.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Alpha\", with one arrow.</li>\n<li>\"Beta\", with two arrows.</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"Gamma\".</li>\n<li>\"Delta\", with one arrow.</li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"Alpha\" and \"Beta\", to its right, point to each other.</li>\n<li>\"Delta\" and \"Beta\", directly above, point to each other.</li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>\"Alpha\" and \"Beta\", to its right, point to each other.</li>",
+    "<li>\"Delta\" and \"Beta\", directly above, point to each other.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Alpha\" points to \"Beta\"",
+    "\"Beta\" and \"Delta\""
+  ],
+  "fingerprint": {
+    "detailedChars": 478,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

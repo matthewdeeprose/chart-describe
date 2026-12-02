@@ -1,0 +1,18 @@
+{
+  "note": "Item 189 build 2b (mindmap), 27 November 2026; finding N-M4 (CD-100c), reconstructed from the attachment's inline run (Root / A / ::icon (fa fa-book) / B) with the line at A's indent. With a space before the bracket Mermaid's lexer does not read an icon (its opener is '::icon(' with no white space), so the line is a node: the picture draws 4 boxes, the third reading 'fa fa-book' (a rounded node whose id is '::icon '). Before this build the count was right but the name was cut at the bracket ('::icon (fa fa-book'). MM7: a line the picture draws as a node is a node, and its name is the text the picture draws. MM6 (picture check) reading: 4 boxes, root 'Root', first-level children 'A', 'fa fa-book', 'B'. Needles and both shorts taken verbatim from capture.mjs output.",
+  "labels": ["Root", "A", "fa fa-book", "B"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Root\" containing 4 concepts organised into 2 levels. The main branches are: A, fa fa-book, B.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Root</span>\" containing <span class=\"diagram-node-count\">4</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">A</span>, <span class=\"diagram-branch-name\">fa fa-book</span>, <span class=\"diagram-branch-name\">B</span></span>.",
+  "fingerprint": {
+    "detailedChars": 2186,
+    "headings": 4,
+    "listItems": 10,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "and contains 4 total concepts organised into 2 levels.</p>",
+    "<span class=\"mindmap-topic\">fa fa-book</span>"
+  ],
+  "forbiddenSubstrings": ["::icon (fa fa-book", "::icon (fa fa-book)"]
+}

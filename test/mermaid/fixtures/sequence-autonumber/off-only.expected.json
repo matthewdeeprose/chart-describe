@@ -1,0 +1,25 @@
+{
+  "note": "THE R22 FIXTURE — the lone `autonumber off`, and the only case R22 reaches. Added 4 September 2026, item 70 graphical session. WHAT WENT WRONG: the fix session of the same day implemented R17 literally, as the R13 precedent requires, and REPORTED the edge it describes wrongly rather than carving it out — a diagram whose ONLY directive is `autonumber off` fell into R17's second branch and read `Only some messages are numbered in the diagram.` when the canvas draws NO numbers at all. That is not a weaker version of the truth: it tells a listener numbers exist somewhere in the diagram and leaves them to hunt for them. R22 narrows R17 so the sentence fires only when at least one DELIVERED directive is VISIBLE, and this source then says nothing about numbering — which is what a diagram with no `autonumber` line at all already says. THE DIRECTION IS THE OPPOSITE OF ITS SIBLING `off-after-two`, and that is why the assertions are shaped the other way round. There the pre-ruling output was SILENCE, so a forbidden needle could never have caught it and the whole overview paragraph had to be pinned as an expectedSubstring. Here the pre-ruling output is an OVER-CLAIM, so forbidden needles DO catch it — and the overview paragraph is pinned as well, so an inserted sentence of any wording breaks the row rather than only the two wordings named. BOTH S12 SENTENCES ARE FORBIDDEN, not one, because two different inversions reach them: restoring the pre-R22 branch reaches `Only some messages are numbered in the diagram.`, and an inversion that ignores `visible` in the whole-diagram test reaches `Messages are numbered in the diagram.` — the affirmative form, with both R18 clauses dropped, since a lone `off` delivers atOrdinal 1 and an undefined start and step. A forbidden needle no inversion can redden is a dead row, so both were run and both reddened. ITS SIBLING `off-after-two` MUST NOT MOVE, and the gate is what proves it: that diagram has a VISIBLE directive followed by an `off`, the canvas draws 1 and 2, and R17's second branch still owns it. Short tiers guarded by `short` and `shortHTML`; the short tier says nothing about numbering, which is rule S1 and S2's scope rather than an omission. Every string verbatim from a capture.mjs run in raw-HTML shape; neither forbidden sentence carries a character the HTML sink escapes, so the raw-HTML and plain shapes are identical here and no entity form is needed.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "One",
+    "Two"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between \"Alpha\" and \"Beta\".",
+  "shortHTML": "A sequence diagram with two messages between &quot;Alpha&quot; and &quot;Beta&quot;.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows two messages between two participants.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Only some messages are numbered in the diagram.",
+    "Messages are numbered in the diagram."
+  ],
+  "fingerprint": {
+    "detailedChars": 275,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

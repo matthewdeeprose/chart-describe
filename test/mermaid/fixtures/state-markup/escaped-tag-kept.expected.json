@@ -1,0 +1,28 @@
+{
+  "note": "Register item 112, enact 2 (state, 23 October 2026): the negative arm. A tag the author ESCAPED (`&lt;kbd&gt;`, and `#lt;div#gt;` as Mermaid's entity form) is characters, not a tag, and is kept as written in the aliases and the transition label: the rule runs on the raw string before the decode, where a typed tag and an escaped one are different bytes. Pins only that contentTags and deleteWholeElements did not touch the escaped forms; the entity reading itself is item 82 point 2's. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Plain start",
+    "Keep <kbd>x</kbd> as typed",
+    "Keep <div>y</div> too",
+    "Pass <var>z</var> on",
+    "Plain end"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the Plain start state and ending at the Plain end state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<span class=\"diagram-state\">Plain start</span> state, proceeds to the <span class=\"diagram-state\">Keep &lt;kbd&gt;x&lt;/kbd&gt; as typed</span> state, labelled \"<span class=\"diagram-label\">Pass &lt;var&gt;z&lt;/var&gt; on</span>\"",
+    "<span class=\"diagram-state\">Keep &lt;div&gt;y&lt;/div&gt; too</span>"
+  ],
+  "forbiddenSubstrings": [
+    "Keep x as typed",
+    "Keep y too",
+    "Pass z on"
+  ],
+  "fingerprint": {
+    "detailedChars": 3196,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

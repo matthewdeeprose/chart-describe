@@ -1,0 +1,31 @@
+{
+  "note": "GOLD EXEMPLAR 3 of 6 — shapes, a span and a space. Source EXTRACTED from the FROZEN targets document by gold-compare's own parser, never typed; every tier asserted BYTE-EQUAL to that document before this file was written. Added 13 September 2026, register item 80 session 5 (fixtures). WHAT IT PINS: five rows of B6's SHAPE TABLE — round, cylinder, diamond, circle and rect_left_inv_arrow, each keyed on the db's own delivered shape string and NOT on the author spelling — beside the default square, which takes no qualifier and is pinned by E1; B6's SPAN qualifier, `, spanning two columns`, which only this exemplar carries; B2's counting rule, where the space is a CELL and not a block, so N is six across seven cells; and B3's wrap, four cells of width one filling row one and the two-column span then starting row two. THE SPACE IS A RUN OF ONE and is the reason every gold target survived the U1 correction of 13 September 2026 untouched: a bare `space` delivers one cell of `width: 1`, where the withdrawn `width`-to-span mapping and the corrected one-column default agree exactly. A run of two or more is pinned by block-space/coalesced, not here. `coreShort` and `coreDetailed` are the gold's own bytes, hand-authored from the frozen document (B10 — no override route exists on this type). The expectedSubstrings are verbatim lines of the frozen DETAILED target.",
+  "labels": [
+    "Start",
+    "Store",
+    "Check",
+    "Done",
+    "Wide",
+    "Flag"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with six blocks in two rows across four columns.",
+  "shortHTML": "A block diagram with six blocks in two rows across four columns.",
+  "coreShort": "A block diagram with six blocks in two rows across four columns.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows six blocks in two rows across four columns.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Start\", shown as a rounded block.</li>\n<li>\"Store\", shown as a cylinder.</li>\n<li>\"Check\", shown as a diamond.</li>\n<li>\"Done\", shown as a circle.</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"Wide\", spanning two columns.</li>\n<li>An empty space.</li>\n<li>\"Flag\", shown as an asymmetric block.</li>\n</ul></li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This block diagram shows six blocks in two rows across four columns.</p>",
+    "<li>\"Start\", shown as a rounded block.</li>",
+    "<li>\"Store\", shown as a cylinder.</li>",
+    "<li>\"Done\", shown as a circle.</li>",
+    "<li>\"Wide\", spanning two columns.</li>",
+    "<li>An empty space.</li>",
+    "<li>\"Flag\", shown as an asymmetric block.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 444,
+    "headings": 2,
+    "listItems": 9,
+    "tables": 0
+  }
+}

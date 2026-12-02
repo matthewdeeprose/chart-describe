@@ -1,0 +1,25 @@
+{
+  "note": "EDGE FIXTURE — C1's TITLED CLAUSE DROPPED, ON A DIAGRAM THAT IS NOT E4. Added 17 September 2026, register item 84 session 5. WHAT IT ADDS OVER `c4/e4-components`, which also has no title. E4 drops the clause on a C4Component whose every element sits inside a boundary, so the untitled drop is entangled there with C1's singular boundary clause and with a single-family breakdown. This one drops it on a C4Container with NO boundary at all and TWO families, so the clause is isolated from both. With it comes the second corpus witness for the two short tiers being BYTE-IDENTICAL — there being no title whose quotation marks `escapeHtml` could turn into `&quot;` — and a module that started escaping the assembled line rather than the title at its interpolation site would leave both of these green while reddening every titled fixture, which is exactly the shape of the defect session 4's first gold-compare run found.",
+  "labels": [
+    "Library Reader",
+    "Catalogue Service"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 container diagram with two elements and one relationship.",
+  "shortHTML": "A C4 container diagram with two elements and one relationship.",
+  "coreShort": "A C4 container diagram with two elements and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 container diagram with two elements and one relationship.</p>\n<p>The elements are one person and one container.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Library Reader\", a person: Borrows books.</li>\n<li>\"Catalogue Service\", a container using \"Go\".</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Library Reader\", \"Searches\", \"Catalogue Service\", using \"HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 container diagram with two elements and one relationship.</p>",
+    "<p>The elements are one person and one container.</p>",
+    "<li>\"Library Reader\", a person: Borrows books.</li>",
+    "<li>\"Catalogue Service\", a container using \"Go\".</li>",
+    "<li>\"Library Reader\", \"Searches\", \"Catalogue Service\", using \"HTTPS\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 385,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

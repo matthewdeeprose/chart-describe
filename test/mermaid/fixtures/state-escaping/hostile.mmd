@@ -1,0 +1,6 @@
+stateDiagram-v2
+    state "Tom & Jerry" as tj
+    [*] --> tj
+    tj --> Done : <b>bold</b>
+    Done --> Archived : Tom & Jerry
+    Archived --> [*]

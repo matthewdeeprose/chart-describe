@@ -1,0 +1,23 @@
+{
+  "note": "GOLD EXEMPLAR 4 of 6 — exam mark distribution. Source, short and detailed VERBATIM from the frozen targets document. The corpus's only NUMERIC-RANGE x-axis, and the whole of rule XC6 rests on it: no x position is invented, so points are located by generator-owned ordinals ('the sixth point'); no trend, cyclic or start-to-end sentence fires at all; the takeaway falls to the label-free range form even though 31 / 11.5 would otherwise trip the above-average branch; and a unimodal series earns one sentence of its own. The table header is the witness for XC11's parenthetical: a numeric-range x gives 'Point' EVEN THOUGH the author titled the axis 'Mark awarded', which the short tier and the axis sentence both speak.",
+  "labels": [
+    "Mark awarded",
+    "Candidates"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Exam mark distribution, MATH1054 Mathematics for Engineers\" showing \"Candidates\" across \"Mark awarded\" from 0 to 100. Values range from 1 to 31 with an average of 11.5.",
+  "shortHTML": "A line chart titled &quot;Exam mark distribution, MATH1054 Mathematics for Engineers&quot; showing &quot;Candidates&quot; across &quot;Mark awarded&quot; from 0 to 100. Values range from 1 to 31 with an average of 11.5.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This line chart titled \"Exam mark distribution, MATH1054 Mathematics for Engineers\" shows \"Candidates\" across \"Mark awarded\". The chart has one data series.</p>\n<p>The x-axis, \"Mark awarded\", runs from 0 to 100, and the y-axis, \"Candidates\", runs from 0 to 40.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 1 to 31 with an average of 11.5.</strong></li>\n<li>The line series peaks at 31 (the sixth point).</li>\n<li>The line series reaches its lowest point at 1 (the first point).</li>\n<li>Values rise to a single peak and fall away after it.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Exam mark distribution, MATH1054 Mathematics for Engineers</caption>\n<thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Candidates</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">1</th><td>1</td></tr>\n<tr><th scope=\"row\">2</th><td>2</td></tr>\n<tr><th scope=\"row\">3</th><td>4</td></tr>\n<tr><th scope=\"row\">4</th><td>9</td></tr>\n<tr><th scope=\"row\">5</th><td>17</td></tr>\n<tr><th scope=\"row\">6</th><td>31</td></tr>\n<tr><th scope=\"row\">7</th><td>28</td></tr>\n<tr><th scope=\"row\">8</th><td>15</td></tr>\n<tr><th scope=\"row\">9</th><td>6</td></tr>\n<tr><th scope=\"row\">10</th><td>2</td></tr>\n</tbody>\n</table>",
+    "<li><strong>Values range from 1 to 31 with an average of 11.5.</strong></li>",
+    "<li>Values rise to a single peak and fall away after it.</li>",
+    "<caption>Data table for: Exam mark distribution, MATH1054 Mathematics for Engineers</caption>",
+    "<tr><th scope=\"row\">6</th><td>31</td></tr>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1252,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

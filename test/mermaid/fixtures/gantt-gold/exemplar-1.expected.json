@@ -1,0 +1,28 @@
+{
+  "note": "GOLD EXEMPLAR 1 of 6 — the minimal chart. Source, short and detailed VERBATIM from the frozen targets document docs/mermaid-gantt-gold-targets-2026-08-29.md, which is the gantt rules of record; the .mmd was EXTRACTED from that document programmatically rather than retyped. It is the corpus's floor case for the rebuilt module: no sections, no flags, no milestone, no dependencies and no exclusions, so the opener drops every optional clause (G1) and the table drops both optional columns (G11). Its two other jobs are the ones no richer chart can do as cleanly: it is the witness for rule G4's SAME-DAY form — 'Publish site' runs ON 12 March 2026, because a one-day task's start equals its narrated end — and for the plain single-longest takeaway of G14, with no critical path to merge into and no tie to collapse. forbiddenSubstrings carries 'starting after', which is REDDENABLE and not decoration: this chart declares no dependency at all, so the phrase can only appear if rule G5's guard is removed, and the pre-rebuild module's unconditional dependency sentence is exactly that defect. Bite proof recorded in docs/mermaid-item-68-fixtures-2026-08-29.md.",
+  "labels": [
+    "Draft content",
+    "Review draft",
+    "Publish site"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Website redesign\" with three tasks, running from 2 March 2026 to 12 March 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Website redesign&quot; with three tasks, running from 2 March 2026 to 12 March 2026.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This Gantt chart titled \"Website redesign\" shows three tasks, running from 2 March 2026 to 12 March 2026.</p>\n<h4>Schedule</h4>\n<ul>\n<li>\"Draft content\" runs from 2 March 2026 to 6 March 2026, lasting 5 days.</li>\n<li>\"Review draft\" runs from 9 March 2026 to 11 March 2026, lasting 3 days.</li>\n<li>\"Publish site\" runs on 12 March 2026, lasting 1 day.</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>The longest task is \"Draft content\", lasting 5 days.</strong></p>\n<p>The schedule spans 11 calendar days.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Website redesign</caption>\n<thead>\n<tr><th scope=\"col\">Task</th><th scope=\"col\">Start</th><th scope=\"col\">End</th><th scope=\"col\">Duration</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Draft content</th><td>2 March 2026</td><td>6 March 2026</td><td>5 days</td></tr>\n<tr><th scope=\"row\">Review draft</th><td>9 March 2026</td><td>11 March 2026</td><td>3 days</td></tr>\n<tr><th scope=\"row\">Publish site</th><td>12 March 2026</td><td>12 March 2026</td><td>1 day</td></tr>\n</tbody>\n</table>",
+    "<p>This Gantt chart titled \"Website redesign\" shows three tasks, running from 2 March 2026 to 12 March 2026.</p>",
+    "<li>\"Publish site\" runs on 12 March 2026, lasting 1 day.</li>",
+    "<p><strong>The longest task is \"Draft content\", lasting 5 days.</strong></p>",
+    "<p>The schedule spans 11 calendar days.</p>",
+    "<tr><th scope=\"row\">Publish site</th><td>12 March 2026</td><td>12 March 2026</td><td>1 day</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "starting after"
+  ],
+  "fingerprint": {
+    "detailedChars": 1076,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

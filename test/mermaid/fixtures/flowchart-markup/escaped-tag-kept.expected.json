@@ -1,0 +1,23 @@
+{
+  "note": "Register item 112, enact 1, iteration 2 (flowchart, 23 October 2026): the negative arm. A tag the author ESCAPED (`&lt;kbd&gt;`, and `#lt;div#gt;` as Mermaid's entity form) is characters, not a tag, and is kept as written: the rule runs on the raw string before the decode, where a typed tag and an escaped one are different bytes. Pins only that contentTags did not touch the escaped forms; the entity reading itself is item 82 point 2's. Escaped text sits on node B and the pipe edge so the plain short carries no tag (contract C2). Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Keep <kbd>x</kbd> as typed"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Start the review\" to \"Finish the review\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Start the review\" to \"Finish the review\".",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Keep &lt;kbd&gt;x&lt;/kbd&gt; as typed</span>.",
+    "<li>If Pass &lt;div&gt;y&lt;/div&gt;, go to step three, \"Finish the review\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Keep x as typed",
+    "If Pass y,"
+  ],
+  "fingerprint": {
+    "detailedChars": 727,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

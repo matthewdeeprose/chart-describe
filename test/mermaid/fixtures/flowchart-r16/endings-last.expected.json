@@ -1,0 +1,22 @@
+{
+  "note": "R16 ENDINGS-LAST witness, added 19 August 2026 (Session 6). R16 is a tie-break in the Kahn ready-choice, pinned by the targets document's Ordering specification: with two steps of a component left and a free choice between them, the one that still leads somewhere is taken first, so the step list closes on an ending rather than on a loop-back with the reader left mid-loop. Nothing in the corpus exercised it - exemplar 6 satisfies R16 without acting, because R15 has already put its thread last. Here the two final candidates are 'Case closed' (an ending, mentioned third) and 'Send back for more work' (a return, mentioned fourth), so mention order ALONE would number the ending first and close the list on 'The process returns to step one.' The second needle is the whole fixture: it pins the ending as the last list item by including the closing </ol> in the needle, so it reddens if anything is numbered after it. Bite recorded in docs/mermaid-flowchart-session6-2026-08-19.md: with the tie-break disabled the fixture reddens on fp-chars and on that needle, and restoring it was SHA256-verified.",
+  "labels": [
+    "Open the case",
+    "Ready to close?",
+    "Case closed",
+    "Send back for more work"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Open the case\" to \"Case closed\", with one decision point and one loop.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Open the case\" to \"Case closed\", with one decision point and one loop.",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Send back for more work</span>. The process returns to step one.</li>",
+    "<li><span class=\"diagram-node\">Case closed</span>. This is the end of the process.</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 919,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,12 @@
+C4Context
+    title Every External Token
+    Person_Ext(p, "External Person", "A person outside the enterprise.")
+    System_Ext(s, "External System", "A system outside the enterprise.")
+    SystemDb_Ext(sdb, "External Database System", "A database outside the enterprise.")
+    SystemQueue_Ext(sq, "External Queue System", "A queue outside the enterprise.")
+    Container_Ext(c, "External Container", "Node.js", "A container outside the enterprise.")
+    ContainerDb_Ext(cdb, "External Database Container", "PostgreSQL", "A database container outside the enterprise.")
+    ContainerQueue_Ext(cq, "External Queue Container", "RabbitMQ", "A queue container outside the enterprise.")
+    Component_Ext(cmp, "External Component", "Spring Bean", "A component outside the enterprise.")
+    ComponentDb_Ext(cmpdb, "External Database Component", "Spring Bean", "A database component outside the enterprise.")
+    Rel(p, s, "Uses", "HTTPS")

@@ -1,0 +1,29 @@
+{
+  "note": "ITEM 119 SESSION 7 (sweep F9, seat ruling 22 October 2026, gold EDGE 21 note). A value of 309 digits, which Mermaid stores as Infinity. It takes the NaN reading: the canvas sums it as 0, so the words read the corrupted zero, the total is the plain leaf's alone, and nothing reads Infinity or NaN. Before the fix the description read 'totalling Infinity' and 'NaN per cent'.",
+  "labels": [
+    "Shop",
+    "Till",
+    "Stock"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with two items in one group, totalling 4.",
+  "shortHTML": "A treemap with two items in one group, totalling 4.",
+  "expectedSubstrings": [
+    "<p>A treemap with two items in one group, totalling 4. Groups do not nest.</p>",
+    "<li>\"Till\", 0 (written as \"999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999\" in the code, not drawn in the picture).</li>",
+    "<dt>Total</dt><dd>4</dd>",
+    "<dt>Largest item</dt><dd>\"Stock\" in \"Shop\", 100 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"Till\" in \"Shop\", 0 per cent of the whole (written in the code, not drawn in the picture)</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "Infinity",
+    "NaN",
+    "undefined"
+  ],
+  "fingerprint": {
+    "detailedChars": 932,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

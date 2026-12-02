@@ -1,0 +1,24 @@
+{
+  "note": "Item 187 round A, FA7 (CD-43a FC-10), 21 November 2026. A flowchart of one step and nothing else: it is not 'not connected to the others', because there are no others. Short 'A flowchart of 1 step.'; overview 'This flowchart has one step, \"Only step\".'; the unconnected-steps paragraph is not written; and the Steps heading is omitted, heading and list together, because it would introduce an empty list (the gantt G3 principle: a heading that introduces no content is omitted). Authored from the captured output. New sentences: the two named above, checked against contract clauses C8 and C9 by the gate.",
+  "labels": [
+    "Only step"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 1 step.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">1</span> step.",
+  "expectedSubstrings": [
+    "<p>This flowchart has one step, \"Only step\".</p>"
+  ],
+  "forbiddenSubstrings": [
+    "not connected to the others",
+    "no distinct end point",
+    ">Steps</h4>",
+    "<ol"
+  ],
+  "fingerprint": {
+    "detailedChars": 143,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

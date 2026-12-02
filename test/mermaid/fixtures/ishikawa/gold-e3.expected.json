@@ -1,0 +1,36 @@
+{
+  "note": "ITEM 125 SESSION 5. EXTRACTED from docs/mermaid-ishikawa-gold-targets-2026-10-26.md (VERSION 1, FROZEN) by scratch/ishikawa-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold E3. Causes four levels down (up to four levels deep, IR2a), nested sub-cause counts one and two, one category with no causes named under Categories with no causes. No depth is summarised away (IR10).",
+  "labels": [
+    "Slow checkout",
+    "Payments",
+    "Basket"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Slow checkout\" with two categories and five causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Slow checkout&quot; with two categories and five causes.",
+  "coreShort": "An Ishikawa diagram of \"Slow checkout\" with two categories and five causes.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Slow checkout\" at the head of the fish. It has two categories and five causes, up to four levels deep.</p>\n<h4>Categories</h4>\n<ol>\n<li>Category \"Payments\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Gateway timeouts\". This cause has two sub-causes, as follows.\n<ol>\n<li>Cause \"Retries stack up\". This cause has one sub-cause, as follows.\n<ol>\n<li>Cause \"Queue grows\". This cause has one sub-cause, as follows.\n<ol>\n<li>Cause \"Alarms are late\".</li>\n</ol>\n</li>\n</ol>\n</li>\n<li>Cause \"Slow bank replies\".</li>\n</ol>\n</li>\n</ol>\n</li>\n<li>Category \"Basket\" has no causes.</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>two</dd>\n<dt>Causes</dt><dd>five</dd>\n<dt>Cause levels</dt><dd>four</dd>\n<dt>Most causes</dt><dd>five, in \"Payments\"</dd>\n<dt>Categories with no causes</dt><dd>\"Basket\"</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Slow checkout\" at the head of the fish. It has two categories and five causes, up to four levels deep.</p>",
+    "<li>Category \"Payments\". This category has one cause, as follows.",
+    "<li>Cause \"Gateway timeouts\". This cause has two sub-causes, as follows.",
+    "<li>Cause \"Retries stack up\". This cause has one sub-cause, as follows.",
+    "<li>Cause \"Queue grows\". This cause has one sub-cause, as follows.",
+    "<li>Cause \"Alarms are late\".</li>",
+    "<li>Cause \"Slow bank replies\".</li>",
+    "<li>Category \"Basket\" has no causes.</li>",
+    "<dt>Categories</dt><dd>two</dd>",
+    "<dt>Causes</dt><dd>five</dd>",
+    "<dt>Cause levels</dt><dd>four</dd>",
+    "<dt>Most causes</dt><dd>five, in \"Payments\"</dd>",
+    "<dt>Categories with no causes</dt><dd>\"Basket\"</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Payments\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Gateway timeouts\". This cause has two sub-causes, as follows.\n<ol>\n<li>Cause \"Retries stack up\". This cause has one sub-cause, as follows.\n<ol>\n<li>Cause \"Queue grows\". This cause has one sub-cause, as follows.\n<ol>\n<li>Cause \"Alarms are late\".</li>\n</ol>\n</li>\n</ol>\n</li>\n<li>Cause \"Slow bank replies\".</li>\n</ol>\n</li>\n</ol>\n</li>\n<li>Category \"Basket\" has no causes.</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>two</dd>\n<dt>Causes</dt><dd>five</dd>\n<dt>Cause levels</dt><dd>four</dd>\n<dt>Most causes</dt><dd>five, in \"Payments\"</dd>\n<dt>Categories with no causes</dt><dd>\"Basket\"</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 900,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 0
+  }
+}

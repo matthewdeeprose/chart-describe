@@ -1,0 +1,30 @@
+{
+  "note": "Register item 82, markup enactment 1 (5 October 2026), on Matthew's rulings of 4 and 5 October 2026: formatting the picture draws (bold, italic, underline, strikethrough, colour, and from 5 October code and mark) is read as the plain text it formats, with no tags; a tag the picture prints as characters is read as written; an image is read as its alt text as written, and as nothing with no alt (I1); a link is read as its text (this pass; L2 later); a label that draws nothing after the transform is an empty label under the 2 October ruling. Decided in the parse adapter (replaceDrawnMarkup) on the RAW db string, after the break rule and before the decode, because after the decode a typed tag and an author-escaped one are the same characters. Needles taken verbatim from capture.mjs --out output. ESCAPED: the author-escaped forms `&lt;b&gt;` and Mermaid's own `#lt;b#gt;` print as characters on the canvas, so they must read as written, escaped once in the HTML tiers. They sit on MIDDLE nodes and on the two edges, never the start or end, because the short names the start and end and the characters `<b>` in the plain short would trip contract C2. The expected needles also witness escaping of tag characters at the step and preview sites, a witness flowchart-escaping/hostile and /preview no longer carry. The forbidden readings are what the rule produces if it runs after the decode.",
+  "labels": [
+    "Start the review",
+    "Read <b>x</b> carefully",
+    "Mark <b>z</b> now",
+    "Finish the review"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Start the review\" to \"Finish the review\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Start the review\" to \"Finish the review\".",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Read &lt;b&gt;x&lt;/b&gt; carefully</span>.",
+    "<li>If Keep &lt;i&gt;y&lt;/i&gt;, go to step three, \"Mark &lt;b&gt;z&lt;/b&gt; now\".</li>",
+    "<li><span class=\"diagram-action\">Mark &lt;b&gt;z&lt;/b&gt; now</span>.",
+    "<li>If Pass &lt;u&gt;w&lt;/u&gt;, go to step four, \"Finish the review\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Read x carefully",
+    "Mark z now",
+    "If Keep y,",
+    "If Pass w,"
+  ],
+  "fingerprint": {
+    "detailedChars": 920,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

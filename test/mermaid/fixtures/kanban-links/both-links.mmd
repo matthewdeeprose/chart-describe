@@ -1,0 +1,10 @@
+---
+config:
+  kanban:
+    ticketBaseUrl: 'https://tracker.example/browse/#TICKET#'
+---
+kanban
+  col1[Todo]
+    a["Fix <a href='https://example.org/bug'>the bug</a>"]@{ ticket: "T1", assigned: "<a href='https://example.org/sam'>Sam</a>", priority: "High" }
+    b["Plain card"]@{ ticket: "T2" }
+    c["<a href='https://example.org/refused'>Linked</a> only"]

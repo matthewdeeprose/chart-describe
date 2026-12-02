@@ -1,0 +1,20 @@
+wardley-beta
+title Online bookshop
+anchor Reader [0.96, 0.55]
+component Website [0.82, 0.48] (build)
+component Search [0.70, 0.30] (build) inertia
+component Payments [0.60, 0.72] (buy)
+component Hosting [0.30, 0.85] (outsource)
+component Delivery [0.45, 0.62] (outsource) inertia
+component Recommendations [0.65, 0.15]
+component Stock data [0.40, 0.55] (market)
+Reader -> Website
+Website -> Search
+Website -> Payments
+Website -> Recommendations
+Website -> Hosting
+Website -> Delivery
+Search -> Stock data
+evolve Search 0.55
+evolve Recommendations 0.40
+evolve Delivery 0.80

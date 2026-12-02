@@ -1,0 +1,26 @@
+{
+  "note": "ALIAS DIAMOND, LABELLED EXITS. The corpus's first fixture written in the `@{ shape: … }` syntax, and the witness for the adapter's diamond alias map. Measured in docs/mermaid-shape-grounding-2026-08-20.md § 5.2: Mermaid delivers `@{ shape: decision }` as the string \"decision\", so `decisionIds` — which tests `shape === \"diamond\"` — missed it, the step lost its R13 prefix and its `diagram-decision` span, and the short tier dropped \"with one decision point\" while the branch list was still emitted. The forbidden substring is that shipped defect verbatim; the expected block is the R7 labelled-exit form the identical graph produces in classic `{ }` syntax. Branch labels are the author's own casing, per the standing verbatim convention.",
+  "labels": [
+    "Start",
+    "Approved?",
+    "Publish",
+    "Reject"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Start\" to \"Publish\" or \"Reject\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Start\" to \"Publish\" or \"Reject\", with one decision point.",
+  "expectedSubstrings": [
+    "<li>Decision point: <span class=\"diagram-decision\">Approved?</span>\n<ul class=\"decision-paths\">\n<li>If Yes, go to step three, \"Publish\".</li>\n<li>If No, go to step four, \"Reject\".</li>\n</ul>\n</li>",
+    "<li><span class=\"diagram-node\">Publish</span>. This path ends here.</li>",
+    "<li><span class=\"diagram-node\">Reject</span>. This path ends here.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><span class=\"diagram-action\">Approved?</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 790,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

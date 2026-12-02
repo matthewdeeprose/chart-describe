@@ -1,0 +1,24 @@
+{
+  "note": "Item 195 build 1, 21 November 2026, rule C14. The title clause: a title is placed after `diagram` exactly as the module's existing title clause places it, in the short (`titled \"T\" that draws nothing`) and in the detailed paragraph (`diagram titled \"T\" draws nothing`). The source is the C1 source plus one title line (no measurement source carries a title). The title carries a comma and no character the escaper touches. Values from the gate's own capture. Item 195 part 2, 29 November 2026, ruling C4P2 (CD-100b X-C1): this is the source where the wording matters most, because the title IS drawn. The detailed reason sentence said \"nothing written in the code is drawn\" and now says \"no element written in the code is drawn\". Moved by hand from the gate's own value (detailedChars 249 to 252).",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Hidden by alias, with a title\" that draws nothing: a boundary uses the alias \"global\", which Mermaid keeps for its own outer boundary.",
+  "shortHTML": "A C4 system context diagram titled &quot;Hidden by alias, with a title&quot; that draws nothing: a boundary uses the alias &quot;global&quot;, which Mermaid keeps for its own outer boundary.",
+  "coreShort": "A C4 system context diagram titled \"Hidden by alias, with a title\" that draws nothing: a boundary uses the alias \"global\", which Mermaid keeps for its own outer boundary.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This C4 system context diagram titled \"Hidden by alias, with a title\" draws nothing. A boundary uses the alias \"global\", which Mermaid keeps for its own outer boundary, so no element written in the code is drawn in the picture.</p>",
+  "expectedSubstrings": [
+    "<p>This C4 system context diagram titled \"Hidden by alias, with a title\" draws nothing. A boundary uses the alias \"global\", which Mermaid keeps for its own outer boundary, so no element written in the code is drawn in the picture.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Inside\", a person",
+    "\"Outside\", a person",
+    "with two elements",
+    "<h4>Elements</h4>"
+  ],
+  "fingerprint": {
+    "detailedChars": 252,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

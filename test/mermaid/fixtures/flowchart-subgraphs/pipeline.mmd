@@ -1,0 +1,9 @@
+flowchart TB
+    subgraph prep [Preparation]
+        A[Gather data] --> B[Clean data]
+    end
+    subgraph model [Modelling]
+        C[Train] --> D[Evaluate]
+    end
+    B --> C
+    D --> E[Publish report]

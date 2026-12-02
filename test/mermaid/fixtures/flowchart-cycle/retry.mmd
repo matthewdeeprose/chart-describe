@@ -1,0 +1,6 @@
+graph TB
+    A[Submit form] --> B{Valid?}
+    B -->|Yes| C[Save]
+    B -->|No| D[Show errors]
+    D -->|Retry| A
+    C --> E[Done]

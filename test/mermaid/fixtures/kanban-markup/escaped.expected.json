@@ -1,0 +1,37 @@
+{
+  "note": "Register item 82, markup slice, enactment 3 (5 October 2026), kanban surface: a tag the AUTHOR ESCAPED is read as written, because the picture prints it as characters. `&lt;b&gt;` (an HTML character reference) and `#lt;b#gt;` (Mermaid's own escape) are both delivered as the characters `<b>` and escaped once at the sink, on the column label, the card label, the ticket and the assigned. The file carries no typed tag on purpose, so a bite that stops the markup rule reading typed tags reddens kanban-markup/typed and not this file (the disjoint pair): the markup rule runs on the RAW db string before the decode, where a typed tag and an escaped one are still different strings (measurement 3 section 6, which found this true of the ticket and the assigned as well). The forbidden strings are what the rule would produce if it ran AFTER the decode. The kanban short tier is count-only (rule K1) and carries no author label, so contract clause C2 is not reached.",
+  "labels": [
+    "<b>escaped</b> column",
+    "<b>placeholder</b> column",
+    "Plain column",
+    "<i>escaped</i> card",
+    "<i>placeholder</i> card",
+    "Plain control"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with three columns and three cards.",
+  "shortHTML": "A Kanban board with three columns and three cards.",
+  "fingerprint": {
+    "detailedChars": 727,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"&lt;b&gt;escaped&lt;/b&gt; column\", one card:",
+    "<li>\"&lt;b&gt;placeholder&lt;/b&gt; column\", one card:",
+    "<li>\"&lt;i&gt;escaped&lt;/i&gt; card\", ticket \"&lt;b&gt;T1&lt;/b&gt;\", assigned to \"&lt;u&gt;Sam&lt;/u&gt;\".</li>",
+    "<li>\"&lt;i&gt;placeholder&lt;/i&gt; card\", ticket \"&lt;b&gt;T2&lt;/b&gt;\", assigned to \"&lt;u&gt;Kim&lt;/u&gt;\".</li>",
+    "<li>\"Plain control\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"escaped column\"",
+    "\"placeholder column\"",
+    "\"escaped card\"",
+    "\"placeholder card\"",
+    "ticket \"T1\"",
+    "ticket \"T2\"",
+    "assigned to \"Sam\"",
+    "assigned to \"Kim\""
+  ]
+}

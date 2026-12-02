@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-average-on-end in the CD-26m message of 10 November 2026). BEHAVIOUR: the average of 100 and 101 prints as 100.5, not rounded to 101. The chart seat quoted (a labelled expectation, matched by the capture): \"Average value: 100.5.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Average on an end",
+    "L1",
+    "L2"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Average on an end\" showing \"Y\" for two categories. Values range from 100 to 101 with an average of 100.5.",
+  "shortHTML": "A bar chart titled &quot;Average on an end&quot; showing &quot;Y&quot; for two categories. Values range from 100 to 101 with an average of 100.5.",
+  "expectedSubstrings": [
+    "<li>Average value: 100.5.</li>",
+    "<li><strong>Values range from 100 to 101 with an average of 100.5.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Average value: 101.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 720,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

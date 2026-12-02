@@ -1,0 +1,30 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source x26-f2-sd-underflow in the CD-27m message of 10 November 2026). BEHAVIOUR: values that differ by 1e-210: a spread too small to print reads 'less than 0.000000000000001', and the skew line reads from the real values. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"Standard deviation: less than 0.000000000000001. || Distribution is approximately symmetric.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. shortMaxChars is set to this short's own length (351) because round 5 prints the full-precision figures in the short and clause C1's 250 would fail a correct sentence; any longer short fails. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md). ROUND 8 (14 November 2026; the chart-describe seat's CD-40s sync, public 5f4ec5f): the short tiers read \"The highest value, about 0.00000000000000000000…6 at \"L6\", is 71% above the average.\" on the earlier library (public 8ac6c92) and now read \"The highest value, 0.00000000000000000000…6 at \"L6\", is 71% above the average.\". It changed because an end printed exactly as its typed digits no longer carries \"about\", in the two-significant-figure branch too (round 8, C1b). The detailed tier, the needles and the fingerprint do not move; short and shortHTML were re-recorded from the run on the synced copy, none retyped. 14 November 2026 (item 181): round 7 (9d74b72, public 8ac6c92) rounds an exact decimal tie half away from zero, so the median sentence's last digit went from 3 to 4; this pair of needles now pins it, taken from the run. 25 November 2026 (round 16, item mc: round 16's earlier five): the Median value line moved when the chart-describe seat's round 16 (xychart arm mc, CD-81x, public 384ef91) was synced as public 475075a in CD-84s, having been measured on the page in CD-82m2 and agreed by the Mermaid seat (reply of 24 November 2026, Q1 and Q3). Re-baselined: the line read \"Median value: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004.\" and now reads \"Median value: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000035.\", and fingerprint.detailedChars moved from 3262 to 3263 (+1). No other line, and neither short tier, moved. The one expected substring that pinned the old line was replaced by the new line (the Mermaid seat's Q4 in the CD-82m2 reply, 24 November 2026). Both values came from the run on the synced copy, none retyped. 25 November 2026 (round 16 witnesses, docs/mermaid-chart-core-witnesses-round16-2026-11-25.md): added a forbidden needle for the old one (each the whole list item: the new one verbatim from capture on a clean copy of HEAD, the old one from the library at ff49074^), so the line is pinned by its text, the expected needle having been changed by the sync as agreed. Before the sync the line read \"Median value: 0.000000000000000000000000...00000000004. (217 characters in all)\" and it now reads \"Median value: 0.000000000000000000000000...00000000035. (218 characters in all)\". Nothing else in this file changed.",
+  "labels": [
+    "F-2 spread 0 for values that differ",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"F-2 spread 0 for values that differ\" showing \"Y\" for six categories. The highest value, 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006 at \"L6\", is 71% above the average.",
+  "shortHTML": "A bar chart titled &quot;F-2 spread 0 for values that differ&quot; showing &quot;Y&quot; for six categories. The highest value, 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006 at &quot;L6&quot;, is 71% above the average.",
+  "shortMaxChars": 351,
+  "shortMaxCharsNote": "Round 5 (CD-27m) prints this chart's full-precision figures (351 characters in the short); the corpus cap of 250 would reject a correct sentence. The cap is this short's own length, so any growth fails.",
+  "expectedSubstrings": [
+    "<li>Standard deviation: less than 0.000000000000001.</li>",
+    "<li>Distribution is approximately symmetric.</li>",
+    "<li>Median value: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000035.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Standard deviation: 0.</li>",
+    "<li>Median value: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003.</li>",
+    "<li>Median value: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 3263,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

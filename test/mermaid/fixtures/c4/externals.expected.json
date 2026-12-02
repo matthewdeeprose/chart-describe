@@ -1,0 +1,39 @@
+{
+  "note": "EDGE FIXTURE — RULING CR6, ALL NINE EXTERNAL TOKENS IN ONE DIAGRAM. Added 17 September 2026, register item 84 session 5. WHAT IT PINS, and it is the sharpest miss the gold ever recorded. C4 as originally drafted named the external marker as the SUFFIX `_ext`; measurement V1 found it is the PREFIX `external_`, so read literally the rule's own STOP clause halted on every external token and E2 could not have been authored at all. CR6 rewrote the table to nineteen tokens. This fixture carries all NINE reachable external spellings in one source, in one parse — external_person, external_system, external_system_db, external_system_queue, external_container, external_container_db, external_container_queue, external_component and external_component_db — each narrated with its BASE KIND WORD UNCHANGED and `, external` appended AFTER it, so `SystemDb_Ext` reads `a database system, external`. The canvas draws the stereotype INCLUDING the prefix, `<<external_system_db>>`, so the clause withholds nothing and invents nothing. external_component_queue is ABSENT BY NECESSITY, not by omission: `ComponentQueue_Ext` is a hard lexical error on this build, which is why CR6 retains the token in C4's table as UNREACHABLE — if a later Mermaid makes that spelling parse, this fixture is where the tenth line should appear. IT ALSO REACHES CR2's SEMICOLON ARM FURTHER THAN ANY GOLD EXEMPLAR DOES: every one of the four family parts carries an external count of its own, so all three joins are semicolons and the last is `; and`, where E2 reaches the arm with two parts and one semicolon.",
+  "labels": [
+    "External Person",
+    "External System",
+    "External Database System",
+    "External Queue System",
+    "External Container",
+    "External Database Container",
+    "External Queue Container",
+    "External Component",
+    "External Database Component"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Every External Token\" with nine elements and one relationship.",
+  "shortHTML": "A C4 system context diagram titled &quot;Every External Token&quot; with nine elements and one relationship.",
+  "coreShort": "A C4 system context diagram titled \"Every External Token\" with nine elements and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram titled \"Every External Token\" with nine elements and one relationship.</p>\n<p>The elements are one person, one of them external; three software systems, three of them external; three containers, three of them external; and two components, two of them external.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"External Person\", a person, external: A person outside the enterprise.</li>\n<li>\"External System\", a software system, external: A system outside the enterprise.</li>\n<li>\"External Database System\", a database system, external: A database outside the enterprise.</li>\n<li>\"External Queue System\", a queue system, external: A queue outside the enterprise.</li>\n<li>\"External Container\", a container, external using \"Node.js\": A container outside the enterprise.</li>\n<li>\"External Database Container\", a database container, external using \"PostgreSQL\": A database container outside the enterprise.</li>\n<li>\"External Queue Container\", a queue container, external using \"RabbitMQ\": A queue container outside the enterprise.</li>\n<li>\"External Component\", a component, external using \"Spring Bean\": A component outside the enterprise.</li>\n<li>\"External Database Component\", a database component, external using \"Spring Bean\": A database component outside the enterprise.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"External Person\", \"Uses\", \"External System\", using \"HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 system context diagram titled \"Every External Token\" with nine elements and one relationship.</p>",
+    "<p>The elements are one person, one of them external; three software systems, three of them external; three containers, three of them external; and two components, two of them external.</p>",
+    "<li>\"External Person\", a person, external: A person outside the enterprise.</li>",
+    "<li>\"External System\", a software system, external: A system outside the enterprise.</li>",
+    "<li>\"External Database System\", a database system, external: A database outside the enterprise.</li>",
+    "<li>\"External Queue System\", a queue system, external: A queue outside the enterprise.</li>",
+    "<li>\"External Container\", a container, external using \"Node.js\": A container outside the enterprise.</li>",
+    "<li>\"External Database Container\", a database container, external using \"PostgreSQL\": A database container outside the enterprise.</li>",
+    "<li>\"External Queue Container\", a queue container, external using \"RabbitMQ\": A queue container outside the enterprise.</li>",
+    "<li>\"External Component\", a component, external using \"Spring Bean\": A component outside the enterprise.</li>",
+    "<li>\"External Database Component\", a database component, external using \"Spring Bean\": A database component outside the enterprise.</li>",
+    "<li>\"External Person\", \"Uses\", \"External System\", using \"HTTPS\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1424,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

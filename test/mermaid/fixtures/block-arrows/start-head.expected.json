@@ -1,0 +1,25 @@
+{
+  "note": "Written 30 September 2026 against the 11.17.2 arm and entered the corpus at the pin flip from 11.6.0 to 11.17.2 on 1 October 2026 (register item 99). On 11.6.0 every one of these spellings delivered a start of arrow_open and an end head and drew one end head, so the expected sentences below could not be met there. Baselines are verbatim from the 11.17.2 arm of the worktree proof in docs/mermaid-upgrade-block-arrows-enact-2026-09-30.md. R20's START-HEAD-ONLY form. `c <-.- a` delivers arrowTypeStart arrow_point and arrowTypeEnd \"\": the canvas draws one head, at a, so a is the subject and the relation runs from a to c (to its right). The end-only reading would say \"Gamma\" points to \"Alpha\" and to its left, which is the forbidden string. `<-.-` is the only start-head-only spelling Mermaid 11.17.2 delivers and it is dotted, so this fixture carries the line-style clause as well and reddens when that clause is dropped.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with three blocks in one row across three columns, and one arrow.",
+  "shortHTML": "A block diagram with three blocks in one row across three columns, and one arrow.",
+  "coreShort": "A block diagram with three blocks in one row across three columns, and one arrow.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows three blocks in one row across three columns, connected by one arrow.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Alpha\", with one arrow.</li>\n<li>\"Beta\".</li>\n<li>\"Gamma\", with one arrow.</li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"Alpha\" points to \"Gamma\", to its right, on a dotted line.</li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>\"Alpha\" points to \"Gamma\", to its right, on a dotted line.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Gamma\" points to \"Alpha\""
+  ],
+  "fingerprint": {
+    "detailedChars": 354,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

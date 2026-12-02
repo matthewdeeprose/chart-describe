@@ -1,0 +1,18 @@
+{
+  "note": "Item 189 build 2 (mindmap), 21 November 2026, ruling MM2; finding M1 (CD-44b), source M1c of the measurement (byte for byte). An `::icon(...)` line at the SIBLING indent of A is a decoration of the node before it, not a node: Mermaid draws 3 nodes (Root, A, B). Before the ruling the module read it as a concept named by the icon: 'containing 4 concepts organised into 2 levels. The main branches are: A, Icon: book, B.' Whether the words should mention an icon at all is item 142 and stays open, so they say nothing about it. Needles and both shorts taken verbatim from capture.mjs output.",
+  "labels": ["Root", "A", "B"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Root\" containing 3 concepts organised into 2 levels. The main branches are: A, B.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Root</span>\" containing <span class=\"diagram-node-count\">3</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">A</span>, <span class=\"diagram-branch-name\">B</span></span>.",
+  "fingerprint": {
+    "detailedChars": 1943,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "and contains 3 total concepts organised into 2 levels.</p>",
+    "<ul class=\"mindmap-main-topics\"><li><span class=\"mindmap-topic\">A</span></li><li><span class=\"mindmap-topic\">B</span></li></ul>"
+  ],
+  "forbiddenSubstrings": ["Icon: book", "contains 4 total concepts"]
+}

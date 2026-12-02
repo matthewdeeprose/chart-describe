@@ -1,0 +1,19 @@
+flowchart TD
+    subgraph early["Stage 1: Early resolution"]
+        A([Student raises a complaint]) --> B[Department attempts early resolution within 21 days]
+        B --> C{Complaint resolved at this stage?}
+    end
+    subgraph formal["Stage 2: Formal investigation"]
+        D[Casework team appoints an investigating officer] --> E[Investigation completed within 42 days]
+        E --> F{Complaint upheld?}
+    end
+    subgraph external["Stage 3: External review"]
+        G[Completion of Procedures letter issued] --> H[Student may take the complaint to the OIA within 12 months]
+    end
+    C -->|Yes| I([Case closed])
+    C -->|No| D
+    F -->|Yes, in full or in part| J[Remedy offered and implemented]
+    F -->|No| G
+    J --> K{Student satisfied with the remedy?}
+    K -->|Yes| I
+    K -->|No| G

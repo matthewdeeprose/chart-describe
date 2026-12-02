@@ -1,0 +1,19 @@
+{
+  "note": "Item 188 round A, SA2 (22 November 2026; finding SC-2, source s34). Same defect as state/first-edge-to-end with a labelled first edge: Run --> [*] : crash came first, so the overview read 'proceeds to the [*] state, labelled \"crash\", and then to the Run state'. The way on is now the first edge that does not go to the end marker, Run --> Next : success, so it reads 'proceeds to the Next state, labelled \"success\", and then to completion'. The labels array carries the raw labels. The forbidden needle is the old wording with the end marker named as a state; it is not a prefix of the correct text. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Run", "Next", "crash", "success"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the Run state and ending at the Run and Next states.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "proceeds to the <span class=\"diagram-state\">Next</span> state, labelled \"<span class=\"diagram-label\">success</span>\", and then to completion."
+  ],
+  "forbiddenSubstrings": [
+    "proceeds to the <span class=\"diagram-state\">[*]</span> state"
+  ],
+  "fingerprint": {
+    "detailedChars": 2526,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "note": "Pie fix session follow-up (29 October 2026), RX3: a largest share of exactly one quarter (25 of 100) reads \"exactly a quarter\". Pins the quarter rung of the proportion ladder, which the pie fix implemented with no fixture. Five slices with a single largest, so it is not joint-largest or all-equal, and 25 is the only share the quarter test accepts as exact: 25.0% is neither over a third nor over half, so the earlier rungs cannot answer for it. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes. detailedChars 2936 to 2928: a line break and eight spaces inside the Distribution Pattern sentence became one space. 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); the detailed text no longer carries the average segment size sentence (the Distribution Pattern heading stays), so detailedChars went 2928 to 2851; the new forbidden needle \"The average segment size is\" keeps the old sentence out.",
+  "labels": ["Exactly a quarter", "Alpha", "Beta", "Gamma", "Delta", "Epsilon"],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Exactly a quarter\" showing the distribution of five categories. Alpha is the largest segment at 25.0%, representing exactly a quarter of the total.",
+  "shortHTML": "A pie chart titled &quot;Exactly a quarter&quot; showing the distribution of five categories. Alpha is the largest segment at 25.0%, representing exactly a quarter of the total.",
+  "expectedSubstrings": [
+    "representing <span class=\"diagram-proportion\">exactly a quarter</span> of the total.</strong></li>"
+  ],
+  "forbiddenSubstrings": ["over a quarter", "exactly a third", "over a third", "The average segment size is"],
+  "fingerprint": {
+    "detailedChars": 2851,
+    "headings": 4,
+    "listItems": 14,
+    "tables": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "EDGE FIXTURE for rule K9's href ATTRIBUTE sink, which nothing in the corpus reached before 21 September 2026 — the fixtures session listed it BOUND BY NOTHING and named it the one to write first. SOURCE WRITTEN THIS SESSION, EXPECTED TIERS DERIVED BY HAND from K1 to K15 and only then compared with the capture, byte for byte. WHAT IT PINS: K9 says the replacement that matters inside an attribute is the DOUBLE QUOTE, because unescaped it would close the attribute — and no URL in the corpus carried a byte escapeHtml would change, so K15's link FORM was pinned while its ESCAPING was not. The base here carries both a `\"` and an `&`, and the second card's ticket carries an `&` as well. THE BASE SURVIVES MERMAID'S CONFIG LAYER, measured rather than assumed: a base carrying `<` is stripped entirely before anyone downstream sees it (sweep P10 row d), and one carrying `\"` and `&` is not. CARD b IS THE DOUBLE ESCAPE AND IT LOOKS WRONG: the canvas builds its href from decodePlaceholders of the RAW ticket, so the address already contains `&amp;` as four literal characters, and escapeHtml then turns that `&` into `&amp;` giving `A&amp;amp;B-1` in the attribute — which the browser parses back to the canvas's own address exactly. A reviewer tempted to remove it would break the destination. Both delivered addresses were read against the canvas's own xlink:href in the same run and agree on both cards.",
+  "labels": [
+    "Work",
+    "Plain ticket",
+    "Escapable ticket"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and two cards.",
+  "shortHTML": "A Kanban board with one column and two cards.",
+  "expectedSubstrings": [
+    "<li>\"Plain ticket\", <a href=\"https://example.org/b&quot;q/?a=1&amp;t=ABC-1\">ticket \"ABC-1\"</a>.</li>",
+    "<li>\"Escapable ticket\", <a href=\"https://example.org/b&quot;q/?a=1&amp;t=A&amp;amp;B-1\">ticket \"A&amp;B-1\"</a>.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "/b\"q/"
+  ],
+  "fingerprint": {
+    "detailedChars": 401,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

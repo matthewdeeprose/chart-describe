@@ -1,0 +1,31 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 3 (6 October 2026), block surface, on Matthew's rulings of 5 and 6 October 2026 (see block-links/typed for the rule and the admission test). REFUSED: an address that is not http: or https: is text (mailto: on a block label and on an edge label; Mermaid's own sanitiser removes a javascript: href before the adapter sees it, so that anchor arrives with no href, which is also text), an anchor with no href is text on a block label and on an edge label, and an anchor with an href but no text leaves no text and no anchor (and an edge whose label is only such an anchor is an unlabelled arrow). The words read 'Write to the team', 'Run it', 'No address here', 'Empty link', 'Mail the team now' and 'No address edge', with no anchor anywhere. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Write to the team",
+    "Run it",
+    "No address here",
+    "Empty link"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with four blocks in two rows across two columns, and three arrows.",
+  "shortHTML": "A block diagram with four blocks in two rows across two columns, and three arrows.",
+  "fingerprint": {
+    "detailedChars": 660,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"Write to the team\", with one arrow.</li>",
+    "<li>\"Run it\", with two arrows.</li>",
+    "<li>\"No address here\", with two arrows.</li>",
+    "<li>\"Empty link\", with one arrow.</li>",
+    "<li>\"Write to the team\" points to \"Run it\", to its right, labelled \"Mail the team now\".</li>",
+    "<li>\"No address here\" points to \"Empty link\", to its right, labelled \"No address edge\".</li>",
+    "<li>\"Run it\" points to \"No address here\", in the row below, to the left.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<a href",
+    "mailto:"
+  ]
+}

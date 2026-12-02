@@ -1,0 +1,32 @@
+{
+  "note": "GOLD EXEMPLAR 5 of 6 — C4Dynamic. Source EXTRACTED from the FROZEN targets document by gold-compare's own parser regexes, never typed; every tier asserted BYTE-EQUAL to the document before this file was written. Added 17 September 2026, register item 84 session 5 (fixtures). WHAT IT PINS THAT NO OTHER GOLD FIXTURE DOES: CR5, and it pins it as an ABSENCE. The canvas numbers these four relationships `1: ` to `4: ` in source order — measurement M2, which also established that a RelIndex argument is discarded by the db and the canvas alike — and C7 originally had the generator write that number itself. CR5 approved session 3's departure: the <ol> supplies the number, C7 lost its `1. ` prefix, and the two numberings agree by construction because both are source order. So what is pinned here is that NO line begins `1. `, and a module that reinstated the prefix would render `1. 1. \"Retail Customer\"…` and redden on the detailed tier. C1's dynamic KIND reading is pinned with it. `coreShort` and `coreDetailed` are MEASURED and asserted equal to the gold's tiers — see exemplar 1's note.",
+  "labels": [
+    "Retail Customer",
+    "Single Page Application",
+    "API Application",
+    "Database"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 dynamic diagram titled \"Sign In Sequence\" with four elements and four relationships.",
+  "shortHTML": "A C4 dynamic diagram titled &quot;Sign In Sequence&quot; with four elements and four relationships.",
+  "coreShort": "A C4 dynamic diagram titled \"Sign In Sequence\" with four elements and four relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 dynamic diagram titled \"Sign In Sequence\" with four elements and four relationships.</p>\n<p>The elements are one person and three containers.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Retail Customer\", a person: Holds a current account.</li>\n<li>\"Single Page Application\", a container using \"JavaScript and Angular\".</li>\n<li>\"API Application\", a container using \"Java and Spring MVC\".</li>\n<li>\"Database\", a database container using \"Oracle Database Schema\".</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Retail Customer\", \"Submits credentials to\", \"Single Page Application\".</li>\n<li>\"Single Page Application\", \"Submits credentials to\", \"API Application\", using \"JSON over HTTPS\".</li>\n<li>\"API Application\", \"Validates credentials against\", \"Database\", using \"JDBC\".</li>\n<li>\"API Application\", \"Returns a session token to\", \"Single Page Application\", using \"JSON over HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 dynamic diagram titled \"Sign In Sequence\" with four elements and four relationships.</p>",
+    "<p>The elements are one person and three containers.</p>",
+    "<li>\"Retail Customer\", a person: Holds a current account.</li>",
+    "<li>\"Single Page Application\", a container using \"JavaScript and Angular\".</li>",
+    "<li>\"API Application\", a container using \"Java and Spring MVC\".</li>",
+    "<li>\"Database\", a database container using \"Oracle Database Schema\".</li>",
+    "<li>\"Retail Customer\", \"Submits credentials to\", \"Single Page Application\".</li>",
+    "<li>\"Single Page Application\", \"Submits credentials to\", \"API Application\", using \"JSON over HTTPS\".</li>",
+    "<li>\"API Application\", \"Validates credentials against\", \"Database\", using \"JDBC\".</li>",
+    "<li>\"API Application\", \"Returns a session token to\", \"Single Page Application\", using \"JSON over HTTPS\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 904,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

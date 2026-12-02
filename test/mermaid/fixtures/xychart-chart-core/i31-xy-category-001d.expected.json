@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source i31-xy-category-001d in the CD-31m message of 11 November 2026). BEHAVIOUR: ruling I: an xychart category written as U+001D reads 'unlabelled category 2' in every line that names it. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A bar chart titled \"t\" showing \"Y\" for three categories. The highest value, 5 at unlabelled category 2, is 88% above the average. || The highest value, 5 at unlabelled category 2, is 88% above the average.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. The label [\"\\u001d\"] is not in \"labels\" because the completeness clause reads white-space-collapsed text (or, for a mark that draws nothing, the library now says 'unlabelled'). Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "t",
+    "A",
+    "C"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for three categories. The highest value, 5 at unlabelled category 2, is 88% above the average.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for three categories. The highest value, 5 at unlabelled category 2, is 88% above the average.",
+  "expectedSubstrings": [
+    "<li><strong>The highest value, 5 at unlabelled category 2, is 88% above the average.</strong></li>",
+    "<li>Highest value: 5 (unlabelled category 2).</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The highest value, 5 at \"\u001d\", is 88% above the average.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 773,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

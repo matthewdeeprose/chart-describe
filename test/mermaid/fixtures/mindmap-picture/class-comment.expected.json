@@ -1,0 +1,18 @@
+{
+  "note": "Item 189 build 2b (mindmap), 27 November 2026; finding N-M3 (CD-100c), reconstructed from the attachment's inline run (Root / A / :::big %% note / B) with the class line at A's indent. In Mermaid's mindmap lexer the class opener ':::' is followed, in the class state, by /^(?:.+)/ (the rest of the line), so a comment after the class name is still part of the class line: the picture draws 3 boxes (Root, A, B). Build 2's class test allowed only class names, so the line was read as a concept ('4 concepts ... A, %% note, B'). MM7 lets a %% comment follow the class line. MM6 (picture check) reading: 3 boxes, root 'Root', first-level children 'A', 'B'. Needles and both shorts taken verbatim from capture.mjs output.",
+  "labels": ["Root", "A", "B"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Root\" containing 3 concepts organised into 2 levels. The main branches are: A, B.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Root</span>\" containing <span class=\"diagram-node-count\">3</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">A</span>, <span class=\"diagram-branch-name\">B</span></span>.",
+  "fingerprint": {
+    "detailedChars": 1943,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "and contains 3 total concepts organised into 2 levels.</p>",
+    "<ul class=\"mindmap-main-topics\"><li><span class=\"mindmap-topic\">A</span></li><li><span class=\"mindmap-topic\">B</span></li></ul>"
+  ],
+  "forbiddenSubstrings": ["%% note", "contains 4 total concepts"]
+}

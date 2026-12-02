@@ -1,0 +1,13 @@
+{
+  "note": "The floor case (stage 2): one flow between two nodes. Pins the singular short form ('1 flow'), the source-only and sink-only node arms, and that a plain integer value passes through formatValue unchanged. Matched byte for byte against the authored acceptance target. shortHTML is asserted null: the sankey module registers no generateShortHTML at all.",
+  "labels": ["Coal", "Grid"],
+  "detectedType": "sankey",
+  "short": "A sankey diagram with 2 nodes and 1 flow.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 396,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

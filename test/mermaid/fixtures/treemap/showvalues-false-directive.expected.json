@@ -1,0 +1,26 @@
+{
+  "note": "ITEM 119 SESSION 5. showValues false by an init DIRECTIVE alone (the frontmatter route is its sibling, showvalues-false-frontmatter). The values sentence is written (MR1) and every value is still narrated in digits (M4).",
+  "labels": [
+    "Fruit",
+    "Apples",
+    "Pears",
+    "Veg"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with three items in one group, totalling 25.",
+  "shortHTML": "A treemap with three items in one group, totalling 25.",
+  "expectedSubstrings": [
+    "<p>A treemap with three items in one group, totalling 25. Groups do not nest. Values are not shown on the picture.</p>",
+    "<li>\"Fruit\", total 20 (80 per cent of the whole), two items.",
+    "<dt>Total</dt><dd>25</dd>",
+    "<dt>Largest item</dt><dd>\"Apples\" in \"Fruit\", 48 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"Veg\", 20 per cent of the whole</dd>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 628,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

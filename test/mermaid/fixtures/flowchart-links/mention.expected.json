@@ -1,0 +1,25 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 1 (5 October 2026), on Matthew's rulings of 5 and 6 October 2026: a link the picture draws is a working link in the words (L2), the anchor goes on the FIRST narration of the label in the detailed tier's own structure list (for flowchart the step list; an edge label at its single list item; a subgraph at its heading), and every other mention of that label reads the text. The parse adapter delivers segments (the plain text unchanged, plus [{ text }, { text, href }]); the href is decoded once and must equal the href attribute the canvas draws, which was read from the rendered SVG for every anchor in this fixture; admission is the kanban ticket link's test (http: or https: after resolving against document.baseURI). The anchor is written in one place, Common.renderSegmentsHtml, with no target, rel or title. No anchor ever reaches a short tier. Needles taken verbatim from capture.mjs --out output. MENTION: a linked step that is also named in a path sentence. The step list carries the anchor once ('Do the work'); the decision's branch item names the same step by its preview and reads the text. The linked step is off the short path (the short names Start and Finish only), so the short tiers hold with no anchor.",
+  "labels": [
+    "Start",
+    "Do the work",
+    "Skip",
+    "Finish"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps from \"Start\" to \"Finish\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps from \"Start\" to \"Finish\", with one decision point.",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Do <a href=\"https://example.org/work\">the work</a></span>. Proceed to step five.</li>",
+    "<li>If yes, go to step three, \"Do the work\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "go to step three, \"Do <a "
+  ],
+  "fingerprint": {
+    "detailedChars": 964,
+    "headings": 2,
+    "listItems": 7,
+    "tables": 0
+  }
+}

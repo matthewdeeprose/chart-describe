@@ -1,0 +1,23 @@
+{
+  "note": "CONFIRMED-GOOD CG6's WITNESS — NO MODULE CHANGE, minted 30 August 2026 from the sweep's own p09 (docs/mermaid-gantt-probe-sweep-2026-08-30.md § 3, CG6), verbatim. Two tasks share the id `dup` and a third declares `after dup`. Mermaid resolves that to the LATER definition, and the module's own id map is built last-wins, so both sides name \"Second\" — an agreement the sweep recorded as correct and flagged as STRUCTURAL BUT UNGUARDED: nothing anywhere tested it, so a change on either side would have moved the narration silently and no gate would have said so. That is what this fixture exists for. It pins the agreement FROM OUR SIDE ONLY — it cannot detect a change in Mermaid's own resolution except as a flip, which is exactly the alarm wanted. The forbidden needle is the first-wins answer. Note also that the two tasks have DISTINCT NAMES, so the duplicate-name addressing of rules G5/G11 does not fire here and the two mechanisms stay separable; `duplicate-names` is its sibling and shares no cause with it.",
+  "labels": [
+    "First",
+    "Second",
+    "Third"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Duplicate ids\" with three tasks, running from 5 January 2026 to 14 January 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Duplicate ids&quot; with three tasks, running from 5 January 2026 to 14 January 2026.",
+  "expectedSubstrings": [
+    "<li>\"Third\" runs on 14 January 2026, lasting 1 day, starting after \"Second\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "starting after \"First\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1073,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

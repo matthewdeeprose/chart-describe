@@ -1,0 +1,28 @@
+{
+  "note": "Escaping-adoption AND described-as-drawn fixture for the state module. Redesigned onto the quoted-alias form on 5 August 2026 (docs/mermaid-state-alias-fix-2026-08-05.md): the previous diagram wrote the state name unquoted, which Mermaid drew as five boxes — 'Tom', '&', 'Jerry', 'Done', 'Archived' — while the module described three, so the fixture pinned a description that disagreed with the picture. The quoted-alias form draws ONE box named 'Tom & Jerry', and the module now narrates that display name instead of the alias id, so short, detailed and drawing finally agree. State names and a transition label carry an ampersand and HTML tag characters. The third expectedSubstring was the lower-casing transform pin — 'tom &amp; Jerry', lower-cased first and escaped second. Item 11 ledger entry 4 removed that lower-casing on 7 August 2026 (docs/mermaid-state-wording-2026-08-07.md): both transition labels here now take arm (d) of transitionLabelPhrase, which quotes the label VERBATIM, so the pin reads 'Tom &amp; Jerry' and the narration reads ', labelled \"Tom &amp; Jerry\"' rather than ' when the tom &amp; Jerry'. Mangling a proper noun's case was the defect that arm existed to fix. Escape-after-transform is still pinned, by the first expectedSubstring: display-name resolution runs before escaping, so 'Tom &amp; Jerry' inside diagram-state fails if the order is swapped. detailedChars 2991 -> 3003; short, shortHTML, headings and list items are unmoved, as is the group membership ('Tom &amp; Jerry' and the id 'tj' both classify as Operational, which is why entry 5 does not reach this fixture). The forbidden '>tj<' pins the id leak closed: the alias id must never appear as narrated text content, and the >...< frame keeps it from matching inside an id or an attribute by accident. State is the only module of the nine with NO generateShortHTML, so the short string below is its ONLY short tier: it feeds both the figcaption and the SVG aria-label, and stays raw per the plain-tier exclusion, so the ampersand in it is unescaped by design. The labels array carries the RAW labels deliberately: the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again. REPOINTED 5 October 2026 (register item 82, markup slice, enactment 4): the transition label `<b>bold</b>` is formatting the picture DRAWS, so it is read as the plain text it formats, `bold`; the old escaped-tag expectation became the forbidden string `&lt;b&gt;`, and detailedChars moved 3003 to 2965 (19 characters at each of the two sites the label is narrated).",
+  "labels": [
+    "Tom & Jerry",
+    "Done",
+    "Archived",
+    "bold"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the Tom & Jerry state and ending at the Archived state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<span class=\"diagram-state\">Tom &amp; Jerry</span>",
+    "<span class=\"diagram-label\">bold</span>",
+    "<span class=\"diagram-label\">Tom &amp; Jerry</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<b>",
+    ">tj<",
+    "&lt;b&gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 2965,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

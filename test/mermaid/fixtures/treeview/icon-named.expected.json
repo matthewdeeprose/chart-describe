@@ -1,0 +1,35 @@
+{
+  "note": "ITEM 122 SESSION 5. New. MQ3's NAME-ONLY arm: icon(folder) on a file and icon(file) on a folder read by name; icon(file) on a file equals the default and reads nothing (TV4). The unknown-name arm is bound by icon-unknown and the two are disjoint.",
+  "labels": [
+    "notes.txt",
+    "photos",
+    "plain.txt"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with three items in one level.",
+  "shortHTML": "A tree view with three items in one level.",
+  "expectedSubstrings": [
+    "<p>The tree view has three items in one level: one folder and two files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>File \"notes.txt\", icon \"folder\".</li>",
+    "<li>Empty folder \"photos\", icon \"file\".</li>",
+    "<li>File \"plain.txt\".</li>",
+    "<dt>Items</dt><dd>three</dd>",
+    "<dt>Folders</dt><dd>one</dd>",
+    "<dt>Files</dt><dd>two</dd>",
+    "<dt>Leaves</dt><dd>three</dd>",
+    "<dt>Deepest level</dt><dd>one, with \"notes.txt\", \"photos\" and \"plain.txt\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>File \"notes.txt\", icon \"folder\".</li>\n<li>Empty folder \"photos\", icon \"file\".</li>\n<li>File \"plain.txt\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>three</dd>\n<dt>Folders</dt><dd>one</dd>\n<dt>Files</dt><dd>two</dd>\n<dt>Leaves</dt><dd>three</dd>\n<dt>Deepest level</dt><dd>one, with \"notes.txt\", \"photos\" and \"plain.txt\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "(drawn as a question mark)"
+  ],
+  "fingerprint": {
+    "detailedChars": 611,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

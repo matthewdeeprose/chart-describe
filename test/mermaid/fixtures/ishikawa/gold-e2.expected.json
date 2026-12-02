@@ -1,0 +1,39 @@
+{
+  "note": "ITEM 125 SESSION 5. EXTRACTED from docs/mermaid-ishikawa-gold-targets-2026-10-26.md (VERSION 1, FROZEN) by scratch/ishikawa-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold E2. A frontmatter diagramPadding of 30 (a finite number: the picture draws, so no padding sentence, IK11), two cause levels, a cause with one sub-cause and one with two, and a tie of two for Most causes counted at every level.",
+  "labels": [
+    "Late delivery",
+    "Process",
+    "Paper manifests"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Late delivery\" with three categories and seven causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Late delivery&quot; with three categories and seven causes.",
+  "coreShort": "An Ishikawa diagram of \"Late delivery\" with three categories and seven causes.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Late delivery\" at the head of the fish. It has three categories and seven causes, up to two levels deep.</p>\n<h4>Categories</h4>\n<ol>\n<li>Category \"People\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Too few drivers\". This cause has one sub-cause, as follows.\n<ol>\n<li>Cause \"Rota gaps\".</li>\n</ol>\n</li>\n<li>Cause \"Training lapsed\".</li>\n</ol>\n</li>\n<li>Category \"Process\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Manual routing\". This cause has two sub-causes, as follows.\n<ol>\n<li>Cause \"Paper manifests\".</li>\n<li>Cause \"No live map\".</li>\n</ol>\n</li>\n</ol>\n</li>\n<li>Category \"Equipment\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Van breakdowns\".</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>three</dd>\n<dt>Causes</dt><dd>seven</dd>\n<dt>Cause levels</dt><dd>two</dd>\n<dt>Most causes</dt><dd>three, in \"People\" and \"Process\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Late delivery\" at the head of the fish. It has three categories and seven causes, up to two levels deep.</p>",
+    "<li>Category \"People\". This category has two causes, as follows.",
+    "<li>Cause \"Too few drivers\". This cause has one sub-cause, as follows.",
+    "<li>Cause \"Rota gaps\".</li>",
+    "<li>Cause \"Training lapsed\".</li>",
+    "<li>Category \"Process\". This category has one cause, as follows.",
+    "<li>Cause \"Manual routing\". This cause has two sub-causes, as follows.",
+    "<li>Cause \"Paper manifests\".</li>",
+    "<li>Cause \"No live map\".</li>",
+    "<li>Category \"Equipment\". This category has one cause, as follows.",
+    "<li>Cause \"Van breakdowns\".</li>",
+    "<dt>Categories</dt><dd>three</dd>",
+    "<dt>Causes</dt><dd>seven</dd>",
+    "<dt>Cause levels</dt><dd>two</dd>",
+    "<dt>Most causes</dt><dd>three, in \"People\" and \"Process\"</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"People\". This category has two causes, as follows.\n<ol>\n<li>Cause \"Too few drivers\". This cause has one sub-cause, as follows.\n<ol>\n<li>Cause \"Rota gaps\".</li>\n</ol>\n</li>\n<li>Cause \"Training lapsed\".</li>\n</ol>\n</li>\n<li>Category \"Process\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Manual routing\". This cause has two sub-causes, as follows.\n<ol>\n<li>Cause \"Paper manifests\".</li>\n<li>Cause \"No live map\".</li>\n</ol>\n</li>\n</ol>\n</li>\n<li>Category \"Equipment\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Van breakdowns\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>three</dd>\n<dt>Causes</dt><dd>seven</dd>\n<dt>Cause levels</dt><dd>two</dd>\n<dt>Most causes</dt><dd>three, in \"People\" and \"Process\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1038,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

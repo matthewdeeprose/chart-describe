@@ -1,0 +1,28 @@
+sequenceDiagram
+  title Item 82 block labels
+  participant A
+  participant B
+  loop Check<br>twice
+    A->>B: Ask
+  end
+  alt Good<br/>path
+    A->>B: Yes
+  else Bad<br />path
+    B->>A: No
+  end
+  opt <br>
+    A->>B: Maybe
+  end
+  par Left#lt;br#gt;side
+    A->>B: One
+  and <br>
+    B->>A: Two
+  end
+  critical Lead<BR>and trail<br>
+    A->>B: Go
+  option Done
+    B->>A: Stop
+  end
+  break    
+    A->>B: Halt
+  end

@@ -1,0 +1,50 @@
+{
+  "note": "ITEM 130 SESSION 5. New. O7: a pipeline parent is drawn at the midpoint of its outermost variants (40 and 85 give 62.5) and above their line; the picture computes that place, so the row reads it rounded to the nearest whole number with a half rounding UP (63), while the variants keep the author's 40 and 85. The Stage cell still reads the unrounded 62.5 (Product).",
+  "labels": [
+    "Rounding a parent",
+    "Supply",
+    "Solar"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map titled \"Rounding a parent\" with one anchor, three components and one link.",
+  "shortHTML": "A Wardley map titled &quot;Rounding a parent&quot; with one anchor, three components and one link.",
+  "expectedSubstrings": [
+    "<p>This Wardley map is titled \"Rounding a parent\".</p>",
+    "<li>It has one anchor, three components and one link.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Genesis\", from 0 up to 25.</li>",
+    "<li>\"Custom Built\", from 25 up to 50.</li>",
+    "<li>\"Product\", from 50 up to 75.</li>",
+    "<li>\"Commodity\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<li>The components include one pipeline, \"Supply\", with two variants.</li>",
+    "<tr><td>\"Household\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Supply\"</td><td>pipeline</td><td>Product</td><td>63</td><td>63</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Coal\"</td><td>pipeline variant</td><td>Custom Built</td><td>40</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Solar\"</td><td>pipeline variant</td><td>Commodity</td><td>85</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<li>\"Household\" is joined to \"Supply\".</li>",
+    "<li>Pipeline \"Supply\" spans its variants from evolution 40 to evolution 85: \"Coal\" and \"Solar\".</li>",
+    "<dt>Anchors</dt><dd>one</dd>",
+    "<dt>Components</dt><dd>three</dd>",
+    "<dt>Links</dt><dd>one</dd>",
+    "<dt>Pipelines</dt><dd>one</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>\"Household\" and \"Supply\", with one link each</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Household\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Supply\"</td><td>pipeline</td><td>Product</td><td>63</td><td>63</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Coal\"</td><td>pipeline variant</td><td>Custom Built</td><td>40</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Solar\"</td><td>pipeline variant</td><td>Commodity</td><td>85</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Links</h4>\n<ol>\n<li>\"Household\" is joined to \"Supply\".</li>\n</ol>",
+    "<h4>Pipelines</h4>\n<ol>\n<li>Pipeline \"Supply\" spans its variants from evolution 40 to evolution 85: \"Coal\" and \"Solar\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>one</dd>\n<dt>Components</dt><dd>three</dd>\n<dt>Links</dt><dd>one</dd>\n<dt>Pipelines</dt><dd>one</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>\"Household\" and \"Supply\", with one link each</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "<td>62.5</td>",
+    "<td>62</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2038,
+    "headings": 5,
+    "listItems": 11,
+    "tables": 1
+  }
+}

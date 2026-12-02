@@ -1,0 +1,47 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 4 (6 October 2026), state surface, on Matthew's rulings of 5 October 2026: a link the picture draws on a state alias or a transition label is a working link in the words, once, at its own site in the structure lists. An alias's anchor is written in the per-state list (`<dt>`); a transition label's in the per-state transition list, or in the Initial State sentence for the edge out of `[*]`. The overview, the main flow and the final-states list read the text. Only an http or https address resolving against the page is a link; the href is decoded once (`&quot;` in an alias href is read by the adapter and `#quot;` in a transition label, Mermaid's spelling of a double quote, by this module; each becomes a double quote, which the helper then escapes once); no target, rel or title is written. The alias attributes are single-quoted: a double quote inside a double-quoted alias drops the alias before any rule runs (item 106), so a double-quoted href on an alias is blocked and not in this file. The phrase arms lower-case what they quote, and apply that to the linked words too, so the words do not change: arm (c) `Start` reads `after start` with `start` as the anchor text, and arm (a) `When ready now` reads `when ready now`. The plain short names `Plain start` and `Plain end` and carries no anchor; the linked aliases sit on states it does not name. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Plain start",
+    "Open the page now",
+    "Two: one and two",
+    "bold link first",
+    "Plain end",
+    "Begin here",
+    "Quote q mark",
+    "Protocol relative",
+    "start",
+    "when ready now"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 5 states, starting from the Plain start state and ending at the Plain end state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 3978,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<dt><span class=\"diagram-state\">Open <a href=\"https://example.org/a b?x=1&amp;y=2\">the page</a> now</span></dt>",
+    "<dt><span class=\"diagram-state\">Two: <a href=\"https://example.org\">one</a> and <a href=\"/rel&quot;ative\">two</a></span></dt>",
+    "<dt><span class=\"diagram-state\"><a href=\"HTTPS://EXAMPLE.ORG/X\">bold link</a> first</span></dt>",
+    "state, labelled \"<span class=\"diagram-label\">Begin <a href=\"https://example.org/init\">here</a></span>\".",
+    "labelled \"<span class=\"diagram-label\">Quote <a href=\"https://example.org/a&quot;b\">q</a> mark</span>\"",
+    "labelled \"<span class=\"diagram-label\">Protocol <a href=\"//example.org/p\">relative</a></span>\"",
+    "state after <span class=\"diagram-label\"><a href=\"https://example.org/all\">start</a></span>.",
+    "state <span class=\"diagram-label\">when <a href=\"https://example.org/w\">ready</a> now</span>.",
+    "proceeds to the <span class=\"diagram-state\">Open the page now</span> state, labelled \"<span class=\"diagram-label\">Quote q mark</span>\""
+  ],
+  "forbiddenSubstrings": [
+    "&lt;a",
+    "<dt><span class=\"diagram-state\">Open the page now</span></dt>",
+    "<dt><span class=\"diagram-state\">Two: one and two</span></dt>",
+    "state, labelled \"<span class=\"diagram-label\">Begin here</span>\".",
+    "<strong><span class=\"diagram-state\"><a ",
+    "&amp;quot;",
+    "#quot;",
+    "target=",
+    "rel=",
+    "title="
+  ]
+}

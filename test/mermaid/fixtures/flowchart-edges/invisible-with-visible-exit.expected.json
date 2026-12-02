@@ -1,0 +1,26 @@
+{
+  "note": "Item 187 round A, FA2 (CD-43a FC-2), 21 November 2026. A step with an invisible link (~~~) AND a visible exit lists only the visible exit: the invisible link draws nothing and is not a way on. Before the fix First read as a two-way branch (Go to step two, \"Second\" and Go to step three, \"Third\"). The narrow form matters: a step whose ONLY exit is invisible keeps it, which flowchart-edges/invisible-link pins, so the filter is not unconditional. Authored from the captured output. REPOINTED 28 November 2026 (item 187 round A2, FA8 and FA8b, CD-100a FF-2): this fixture pinned Second as a start and an end the picture does not draw. It said the short read 'from First to Second or Third' and that First proceeds to step three, and the sentence above says a step whose only exit is invisible keeps it. FA8b withdrew that: Second has no drawn link, so it is an unconnected step that takes no number, is not an end, and is named in the closing paragraph. FA2's rule about First is unchanged (the invisible link is not a way on); with Second out of the list, First's next item is Third, so nothing needs saying.",
+  "labels": [
+    "First",
+    "Second",
+    "Third"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"First\" to \"Third\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"First\" to \"Third\".",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-node\">Third</span>. This is the end of the process.</li>",
+    "<p>One step, Second, is not connected to the others.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Go to step two, \"Second\"",
+    "decision-paths",
+    "ends at either \"Second\" or \"Third\""
+  ],
+  "fingerprint": {
+    "detailedChars": 581,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

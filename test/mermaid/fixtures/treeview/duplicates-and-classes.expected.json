@@ -1,0 +1,39 @@
+{
+  "note": "ITEM 122 SESSION 5. New. TR6: notes.txt sits under two folders and is read twice in place. TR7: the highlight class is read and another class (sidebar) draws nothing and is not read.",
+  "labels": [
+    "docs",
+    "notes.txt",
+    "pinned.txt",
+    "archive",
+    "muted.txt"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with six items in two levels.",
+  "shortHTML": "A tree view with six items in two levels.",
+  "expectedSubstrings": [
+    "<p>The tree view has six items in two levels: two folders and four files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code). One item is highlighted.</p>",
+    "<li>Folder \"docs\". This folder contains two items, as follows.",
+    "<li>File \"notes.txt\".</li>",
+    "<li>File \"pinned.txt\", highlighted.</li>",
+    "<li>Folder \"archive\". This folder contains two items, as follows.",
+    "<li>File \"muted.txt\".</li>",
+    "<dt>Items</dt><dd>six</dd>",
+    "<dt>Folders</dt><dd>two</dd>",
+    "<dt>Files</dt><dd>four</dd>",
+    "<dt>Leaves</dt><dd>four</dd>",
+    "<dt>Deepest level</dt><dd>two, with \"notes.txt\", \"pinned.txt\", \"notes.txt\" and \"muted.txt\"</dd>",
+    "<dt>Highlighted</dt><dd>\"pinned.txt\"</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>Folder \"docs\". This folder contains two items, as follows.\n<ol>\n<li>File \"notes.txt\".</li>\n<li>File \"pinned.txt\", highlighted.</li>\n</ol>\n</li>\n<li>Folder \"archive\". This folder contains two items, as follows.\n<ol>\n<li>File \"notes.txt\".</li>\n<li>File \"muted.txt\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>six</dd>\n<dt>Folders</dt><dd>two</dd>\n<dt>Files</dt><dd>four</dd>\n<dt>Leaves</dt><dd>four</dd>\n<dt>Deepest level</dt><dd>two, with \"notes.txt\", \"pinned.txt\", \"notes.txt\" and \"muted.txt\"</dd>\n<dt>Highlighted</dt><dd>\"pinned.txt\"</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "File \"muted.txt\", highlighted"
+  ],
+  "fingerprint": {
+    "detailedChars": 831,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

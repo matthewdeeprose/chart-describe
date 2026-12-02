@@ -1,0 +1,27 @@
+{
+  "note": "Item 187 round A2, FA8 and FA8b (CD-100a FF-2, third source), 28 November 2026. A decision with two labelled exits and a step reached only by an invisible link (D ~~~ Z[Spacer]). No line reaches Spacer, so it is not an outcome: it has no drawn link, which makes it an unconnected step (FA8b), named in the closing paragraph. Before the fix the overview read: every path ends at one of three outcomes: \"Alpha\", \"Beta\" or \"Spacer\". The source is reconstructed from the prose of the attachment, which gives no code block (S --> D{Choose}, D -->|yes| A[Alpha], D -->|no| B[Beta], D ~~~ Z[Spacer]); HEAD reproduces the reported outcome sentence from it. KNOWN RESIDUAL, not pinned and not ruled: the flow sentence now reads 'including one decision point, one of which is not connected to the others', where 'one of which' can be read as the decision point; it goes to the seat. Authored from the captured output.",
+  "labels": [
+    "Start",
+    "Choose",
+    "Alpha",
+    "Beta",
+    "Spacer"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps from \"Start\" to \"Alpha\" or \"Beta\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps from \"Start\" to \"Alpha\" or \"Beta\", with one decision point.",
+  "expectedSubstrings": [
+    "It begins at \"Start\" and ends at either \"Alpha\" or \"Beta\".",
+    "<p>One step, Spacer, is not connected to the others.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Alpha\", \"Beta\" or \"Spacer\"",
+    "one of three outcomes"
+  ],
+  "fingerprint": {
+    "detailedChars": 877,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

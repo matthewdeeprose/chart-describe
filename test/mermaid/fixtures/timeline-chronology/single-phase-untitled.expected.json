@@ -1,0 +1,23 @@
+{
+  "note": "Item 189 build 1b (21 November 2026), TL6b. One period whose label is not a date, with no title, so the span clause was the only thing to go. Mermaid's db delivers one period (`Phase one`) and one event; the old short read `A timeline diagram spanning from Phase one to Phase one with 1 event.` A single period has no span in any tier, date or not, so the short and the overview say nothing of one and the Period Sequence names the label. Needles verbatim from capture.mjs output. The forbidden `spanning from Phase one to Phase one` is not a prefix of any correct output.",
+  "labels": ["Phase one", "Discovery"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram with 1 event.",
+  "shortHTML": "A timeline diagram with <span class=\"timeline-events\">1</span> event.",
+  "expectedSubstrings": [
+    "This is a timeline diagram with <span class=\"timeline-events\">1</span> total event.",
+    "<p>The timeline presents a single period, Phase one.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "spanning from Phase one to Phase one",
+    "<span class=\"timeline-start\">Phase one</span>",
+    "Chronological Progression",
+    "The timeline presents 1 period"
+  ],
+  "fingerprint": {
+    "detailedChars": 1016,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "Register item 82, entity slice, enactment 1 (6 October 2026). Ruling (Matthew, 6 October 2026): the words read the characters the picture prints, decoded once and escaped once. A timeline event is drawn into SVG <text>, which resolves Mermaid's own #name; and #digits; codes and prints an author-typed named reference as written. Canvas read on 11.17.2 for this file (tspans drop some inter-word spaces): `Code<br>printed`, `Ampersand& andquote\"q\"`, `Heart ♥and apostrophe's`, `Named &lt;ref&gt;as printed`, `Hash #lt;once`. The module decodes with decodeSourcePlaceholders, last on the raw string, and the list site escapes once. THE FIVE EXPECTED NEEDLES are those five events as narrated. THE ONCE NEEDLE is the last event: `#35;lt;` is Mermaid's code for `#` followed by `lt;`, so one decode reads `#lt;` (as the canvas prints) and a second decode would read `<`; the forbidden `Hash &lt; once` is that double decode. The forbidden `Named &lt;ref&gt;` is the FULL decode (decodeAuthorTextFromSource, the foreignObject route), which would resolve the author's reference the canvas prints as written. The other two forbidden needles are today's undecoded reading. The timeline short tier is counts and the time range only, so no event text reaches it and contract clause C2 is not reached.",
+  "labels": [
+    "Entity events",
+    "Code <br> printed",
+    "Ampersand & and quote \"q\"",
+    "Heart ♥ and apostrophe 's",
+    "Named &lt;ref&gt; as printed",
+    "Hash #lt; once"
+  ],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Entity events\" spanning from 2024 to 2028 with 5 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Entity events</span>\" spanning from <span class=\"timeline-start\">2024</span> to <span class=\"timeline-end\">2028</span> with <span class=\"timeline-events\">5</span> events.",
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">Code &lt;br&gt; printed</li>",
+    "<li class=\"timeline-event\">Ampersand &amp; and quote &quot;q&quot;</li>",
+    "<li class=\"timeline-event\">Heart ♥ and apostrophe &#39;s</li>",
+    "<li class=\"timeline-event\">Named &amp;lt;ref&amp;gt; as printed</li>",
+    "<li class=\"timeline-event\">Hash #lt; once</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Hash &lt; once",
+    "Named &lt;ref&gt; as printed",
+    "Code #lt;br#gt; printed",
+    "Heart #9829;"
+  ],
+  "fingerprint": {
+    "detailedChars": 2116,
+    "headings": 4,
+    "listItems": 10,
+    "tables": 0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD1 (H1), CD-102u source u63. One unlabelled way into an empty group and one labelled way into a group with steps read as a branch list with no split; it now reads \"Start. The flow splits two ways.\", the overview \"At step one the flow splits into two paths.\" and the short \"with a two-way split\". Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Start",
+    "Pair",
+    "Alpha",
+    "Beta",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps in one group, from \"Start\" to \"Beta\" or \"Empty\", with a two-way split.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps in one group, from \"Start\" to \"Beta\" or \"Empty\", with a two-way split.",
+  "expectedSubstrings": [
+    "The flow splits two ways.",
+    "At step one the flow splits into two paths.",
+    "Go to the group \"Empty\"."
+  ],
+  "forbiddenSubstrings": [
+    "parallel paths"
+  ],
+  "fingerprint": {
+    "detailedChars": 1064,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

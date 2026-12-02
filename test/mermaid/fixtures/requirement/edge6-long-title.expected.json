@@ -1,0 +1,27 @@
+{
+  "note": "RULED EDGE 6 - a title long enough to overflow the 250-character short. Source and tiers extracted from the frozen gold by script. RQ12: the short is 346 characters, of which a 259-character title is verbatim author text and never truncated.",
+  "labels": [
+    "a_req"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram titled \"A very long title for a requirement diagram that goes on and on A very long title for a requirement diagram that goes on and on A very long title for a requirement diagram that goes on and on A very long title for a requirement diagram that goes on and on end\" with one requirement, no elements and no relationships.",
+  "shortHTML": "A requirement diagram titled &quot;A very long title for a requirement diagram that goes on and on A very long title for a requirement diagram that goes on and on A very long title for a requirement diagram that goes on and on A very long title for a requirement diagram that goes on and on end&quot; with one requirement, no elements and no relationships.",
+  "shortMaxChars": 360,
+  "shortMaxCharsNote": "Gold ruling RQ12 (requirement gold VERSION 1, 8 October 2026): a title that pushes the short past 250 characters is NOT truncated, because RQ1 narrates the author's title verbatim. 259 of this short's 346 characters are that title; the furniture is 87. The cap is 360, not null, so a generator padding its own prose here would still redden (the radar RR27 and xychart exemplar-5 precedent). This is the long-title case: the short DOES overflow, so the override is needed.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram titled \"A very long title for a requirement diagram that goes on and on A very long title for a requirement diagram that goes on and on A very long title for a requirement diagram that goes on and on A very long title for a requirement diagram that goes on and on end\" with one requirement, no elements and no relationships.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"a_req\", a requirement, id \"1\": \"alpha\". Risk not stated, verification not stated.</li>",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one not stated</dd>",
+    "<dt>Verification</dt><dd>one not stated</dd>",
+    "<dt>Relationships</dt><dd>none</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 642,
+    "headings": 3,
+    "listItems": 1,
+    "tables": 0
+  }
+}

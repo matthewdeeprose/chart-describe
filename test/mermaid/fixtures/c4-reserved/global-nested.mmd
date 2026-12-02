@@ -1,0 +1,8 @@
+C4Context
+  Boundary(outer, "Outer") {
+    Boundary(global, "Inner aliased global") {
+      Person(p, "Deep")
+    }
+    Person(m, "Middle")
+  }
+  Person(q, "Outside")

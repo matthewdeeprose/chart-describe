@@ -1,0 +1,28 @@
+{
+  "note": "Banks probe-sweep XP31 — no `title` at all, the absence of the field every opening sentence is built around. Nothing is manufactured (rule XC8 forbids a fabricated title), no sentence reads \"titled\" with nothing after it, and the table caption falls back to `Data table` with NO dangling `for:` — that last is the sharpest needle here, because a one-branch caption would emit `Data table for: ` with a trailing colon and space and look almost right. The chart keeps its y-descriptor, so rule XC22's merge does NOT fire and the two-sentence construction is intact: this fixture and `xychart-no-y-descriptor/untitled-chart` are a pair that separate the two conditionals, one carrying a y-descriptor without a title and the other neither. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart shows \"Rooms\" for three days. The chart has It now says: This bar chart shows \"Rooms\" for three days, from \"Mon\" to \"Wed\". The chart has",
+  "labels": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Rooms"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart showing \"Rooms\" for three days. Values range from 9 to 15 with an average of 12.",
+  "shortHTML": "A bar chart showing &quot;Rooms&quot; for three days. Values range from 9 to 15 with an average of 12.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart shows \"Rooms\" for three days, from \"Mon\" to \"Wed\". The chart has one data series.</p>\n<p>Days are plotted on the x-axis, and the y-axis, \"Rooms\", runs from 0 to 20.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 9 to 15 with an average of 12.</strong></li>\n<li>Highest value: 15 (\"Tue\").</li>\n<li>Lowest value: 9 (\"Wed\").</li>\n<li>Average value: 12.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table</caption>\n<thead><tr><th scope=\"col\">Day</th><th scope=\"col\">Rooms</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Mon</th><td>12</td></tr>\n<tr><th scope=\"row\">Tue</th><td>15</td></tr>\n<tr><th scope=\"row\">Wed</th><td>9</td></tr>\n</tbody>\n</table>",
+    "<p>This bar chart shows \"Rooms\" for three days, from \"Mon\" to \"Wed\". The chart has one data series.</p>",
+    "<caption>Data table</caption>"
+  ],
+  "forbiddenSubstrings": [
+    "titled",
+    "Data table for:",
+    "has one data series of"
+  ],
+  "fingerprint": {
+    "detailedChars": 713,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

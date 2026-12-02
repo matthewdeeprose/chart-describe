@@ -1,0 +1,28 @@
+{
+  "note": "EDGE FIXTURE for rule K10's TEST-ONLY TRIMMING clause, listed BOUND BY NOTHING by the fixtures session and confirmed good by the hostile sweep's P04. SOURCE WRITTEN THIS SESSION, EXPECTED TIERS DERIVED BY HAND and only then compared with the capture. WHAT IT PINS: K10 says trimming is a test for EMPTINESS ONLY and never alters narrated bytes, so a padded label is quoted with its padding, exactly as the canvas draws it. It is pinned on BOTH kinds and in BOTH sinks — a padded CARD label inside K6's list, and a padded COLUMN label inside K4's distribution sentence, which is the mid-sentence path K10's lower-case unlabelled form also uses. K10 and ruling KS7 read like a contradiction on a first pass (one trims, the other does not) and this fixture is what makes the reconciliation a measurement: the delivery was read against the canvas's own foreignObject text and they agree byte for byte. The plain second column is the positive control in the same expectation, so a build that padded EVERY label could not satisfy this fixture. The forbidden needles are the unpadded forms, which cannot appear in a correct description because a quote sits immediately against the P in both.",
+  "labels": [
+    "Padded column",
+    "Padded card",
+    "Done",
+    "Plain card"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with two columns and two cards.",
+  "shortHTML": "A Kanban board with two columns and two cards.",
+  "expectedSubstrings": [
+    "<p>From left to right, the columns are \"  Padded column  \" with one card and \"Done\" with one card.</p>",
+    "<li>\"  Padded column  \", one card:<ol>",
+    "<li>\"  Padded card  \".</li>",
+    "<li>\"Plain card\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Padded column\"",
+    "\"Padded card\""
+  ],
+  "fingerprint": {
+    "detailedChars": 343,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

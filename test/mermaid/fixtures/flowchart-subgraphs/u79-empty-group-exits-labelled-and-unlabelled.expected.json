@@ -1,0 +1,23 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD1 (H1), CD-102u source u79. An empty group with one labelled and one unlabelled exit to steps read \"From the group \"Empty\": If a, go to step one, \"Alpha\". Go to step two, \"Beta\".\" with no split lead; it now reads \"From the group \"Empty\", the flow splits two ways.\" then the same two ways. Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Empty\" to \"Alpha\" or \"Beta\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Empty\" to \"Alpha\" or \"Beta\".",
+  "expectedSubstrings": [
+    "From the group \"Empty\", the flow splits two ways. If a, go to step one, \"Alpha\". Go to step two, \"Beta\"."
+  ],
+  "forbiddenSubstrings": [
+    "From the group \"Empty\": If a"
+  ],
+  "fingerprint": {
+    "detailedChars": 730,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

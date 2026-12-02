@@ -1,0 +1,19 @@
+{
+  "note": "Item 188 round A, SA5 (22 November 2026; finding SC-13, source s13). An edge label of two or more words whose last word ends in 's' was read as subject plus verb ('payment occurs'), so 'time: 5s' read 'proceeds to the B state when the time: 5s'. A last word holding a digit is a quantity, not a verb, so it now takes the quoted form: 'labelled \"time: 5s\"'. Only this no-digit variant is built. A label such as 'time: five minutes' would still read as a clause, and the letters-only and all-plain-words variants, which also move state-entity/typed ('heart ♥ and 's'), go to round B. The second label ('a & b < c') takes arm (d) as before and rides along as an escaping check. The labels array carries the raw labels. The forbidden needle is the old clause wording; it is not a prefix of the correct text. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["A", "B", "C", "time: 5s", "a & b < c"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the A state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "state, labelled \"<span class=\"diagram-label\">time: 5s</span>\", and then"
+  ],
+  "forbiddenSubstrings": [
+    "when the <span class=\"diagram-label\">time: 5s</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2326,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

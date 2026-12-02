@@ -1,0 +1,28 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), EDGE15, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. A typed tag in a title: the canvas prints the characters <b>, so the title is narrated as printed and the plain short carries a tag, which clause C2 refuses. KNOWN, not reworded, by the per-fixture exemption with its mandatory note.",
+  "labels": [
+    "a"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"A <b>bold</b> title\" with one field over 8 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;A &lt;b&gt;bold&lt;/b&gt; title&quot; with one field over 8 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"A &lt;b&gt;bold&lt;/b&gt; title\" with one field over 8 bits in one row of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"a\"</td><td>bits 0 to 7</td><td>8 bits</td><td>row one</td></tr>",
+    "<li>Row one, bits 0 to 7: \"a\".</li>",
+    "<dt>Length</dt><dd>8 bits (1 byte)</dd>",
+    "<dt>Narrowest field</dt><dd>\"a\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 648,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  },
+  "shortNoHtmlExempt": true,
+  "shortNoHtmlExemptNote": "The title is the author's own typed tag, and the canvas prints those characters, so the plain short states what the picture shows (PR11); stripping the tag was rejected as reading text the canvas does not draw. The exemption is for this fixture only."
+}

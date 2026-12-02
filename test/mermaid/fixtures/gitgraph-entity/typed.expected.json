@@ -1,0 +1,38 @@
+{
+  "note": "Register item 82, entity slice, enactment 3 (6 October 2026). Ruling (Matthew, 6 October 2026): the words read the characters the picture prints, decoded once and escaped once. A git graph draws a branch name, commit id, tag and title as SVG text, and the parse adapter's delivered string equals what the picture prints on every form drawn (measured on Mermaid 11.17.2, 125 cells at five positions, docs/mermaid-item-82-entity-enact-3-2026-10-06.md § 1). So the words are the delivered string escaped once, decoding nothing, which is what escapeNarration now does (6c7c65e). Canvas read on 11.17.2 for this file, svg <text> nodes verbatim: `Rules &lt; one and > two` (title: an author's &lt; is printed as the text &lt;, a Mermaid #gt; code is the character), `a &lt; b`, `c &amp; d`, `e < f` (a #lt; code is the character), `g &gt; h & i`, `&lt;b&gt;bold&lt;/b&gt;`, `&amp;lt;`. The words read exactly those. The commit message `m &gt; n and &amp; o` is NOT drawn (the picture prints the auto-generated id, measured undrawn at all 25 forms), so its words follow the same rule by consistency and are not checked against a canvas. The forbiddenSubstrings pin the old partial escape, which let &lt; &gt; &amp; through as markup so that the words read the author's character where the picture prints the entity text: `Commit \"a &lt; b\"` and `on c &amp; d` are the bytes it produced. The title is tag-free on purpose, contract clause C2 fires on a tag in the plain short.",
+  "labels": [
+    "Rules &lt; one and > two",
+    "a &lt; b",
+    "m &gt; n and &amp; o",
+    "c &amp; d",
+    "e < f",
+    "g &gt; h & i",
+    "&lt;b&gt;bold&lt;/b&gt;",
+    "&amp;lt;",
+    "main"
+  ],
+  "detectedType": "gitGraph",
+  "short": "A git graph titled \"Rules &lt; one and > two\" with 4 commits on 2 branches.",
+  "shortHTML": "A git graph titled \"Rules &amp;lt; one and &gt; two\" with 4 commits on 2 branches.",
+  "expectedSubstrings": [
+    "titled \"Rules &amp;lt; one and &gt; two\"",
+    "The branches are main and c &amp;amp; d.",
+    "<li>Commit \"a &amp;lt; b\" on main.</li>",
+    "<li>Commit \"m &amp;gt; n and &amp;amp; o\" on main.</li>",
+    "<li>Commit \"e &lt; f\" on c &amp;amp; d. Tagged \"g &amp;gt; h &amp; i\".</li>",
+    "<li>Commit \"&amp;lt;b&amp;gt;bold&amp;lt;/b&amp;gt;\" on c &amp;amp; d. Tagged \"&amp;amp;lt;\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<b>",
+    "Commit \"a &lt; b\"",
+    "Commit \"m &gt; n",
+    "on c &amp; d",
+    "Tagged \"&amp;lt;\""
+  ],
+  "fingerprint": {
+    "detailedChars": 582,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

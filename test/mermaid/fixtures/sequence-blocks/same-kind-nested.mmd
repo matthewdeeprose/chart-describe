@@ -1,0 +1,22 @@
+sequenceDiagram
+    participant A as Alpha
+    participant B as Beta
+    loop Outer loop
+        A->>B: Outer work
+        loop Inner loop
+            A->>B: Inner work
+        end
+    end
+    par Outer parallel
+        A->>B: Par one
+        par Inner parallel
+            A->>B: Nested par one
+        and Inner second
+            B-->>A: Nested par two
+        end
+    and Outer second
+        B-->>A: Par two
+    end
+    opt Standalone option
+        A->>B: Optional work
+    end

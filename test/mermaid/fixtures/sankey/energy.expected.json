@@ -1,0 +1,13 @@
+{
+  "note": "The primary regression case (stage 2), on stage 0's census shape: fan-in and fan-out on one hub, a decimal, a quoted name containing a comma, a duplicated source/target pair, and a zero-value link. Gas's 60 and Homes' 115 prove duplicates are SUMMED in node totals while the Flows list keeps the two Gas-to-Homes bands separate (stage 0 K4); Losses pins both the zero-value link and the inflow-only arm, which is decided by link existence rather than by a non-zero total. Node order is the measured first-mention order, so 'Coal, imported' sits third. Matched byte for byte against the authored acceptance target. shortHTML is asserted null: the sankey module registers no generateShortHTML at all.",
+  "labels": ["Coal", "Electricity", "Coal, imported", "Gas", "Homes", "Industry", "Losses"],
+  "detectedType": "sankey",
+  "short": "A sankey diagram with 7 nodes and 8 flows.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 862,
+    "headings": 3,
+    "listItems": 15,
+    "tables": 0
+  }
+}

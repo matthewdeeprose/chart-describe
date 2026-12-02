@@ -1,0 +1,13 @@
+{
+  "note": "The relation sweep (stage 2): composition, aggregation with a multiplicity pair and a label, association, dependency, realisation and a plain link — six kinds across six relations. Pins that lineType alone separates association from dependency and inheritance from realisation (stage 0 C3), and that AGGREGATION's falsy 0 code survives the decode. shortHTML is asserted null: the class module registers no generateShortHTML at all.",
+  "labels": ["Car", "Engine", "Wheel", "Driver", "Fuel", "Vehicle", "Garage"],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 7 classes and 6 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1032,
+    "headings": 3,
+    "listItems": 13,
+    "tables": 0
+  }
+}

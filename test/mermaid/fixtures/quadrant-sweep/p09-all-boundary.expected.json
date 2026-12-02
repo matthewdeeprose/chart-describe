@@ -1,0 +1,27 @@
+{
+  "note": "SWEEP FINDING F2 (probe P09) — THE SWEEP'S ONLY MODULE-LOCUS FINDING — RULED as R11, and the discharge of the gold's FIRST documented EDGE GAP. WHAT IT PINS: rule Q7's NEW form 5, for a maximum of zero. Before VERSION 2 this chart's takeaway read `No quadrant holds more than one point.` — literally true, materially misleading, and immediately followed by a sentence saying all four quadrants are empty, so the reader was told the shape twice and correctly neither time. A maximum of zero happens if and only if every point sits on a boundary, so the sentence is true by construction rather than by a second scan. The detailed also carries R12's four-empty form; `p10-single-boundary` is the fixture that pins THAT, so this fixture's needle is form 5 alone and the two rulings stay separately attributable. Authored 1 September 2026 by the item 69 FIX SESSION 1, which enacted the seven hostile-sweep rulings as gold VERSION 2. `short` and `shortHTML` are the gate's own reported values; the needle was extracted from the capture and asserted to occur exactly once. See docs/mermaid-item-69-quadrant-fix1-2026-09-01.md.",
+  "labels": [
+    "Every point on a boundary",
+    "Low",
+    "High",
+    "Down",
+    "Up",
+    "North east",
+    "North west",
+    "South west",
+    "South east",
+    "Charlie"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"Every point on a boundary\" with three points, plotting \"Low\" to \"High\" against \"Down\" to \"Up\".",
+  "shortHTML": "A quadrant chart titled &quot;Every point on a boundary&quot; with three points, plotting &quot;Low&quot; to &quot;High&quot; against &quot;Down&quot; to &quot;Up&quot;.",
+  "expectedSubstrings": [
+    "<p><strong>Every point sits on a boundary rather than in a quadrant.</strong></p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1678,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 1
+  }
+}

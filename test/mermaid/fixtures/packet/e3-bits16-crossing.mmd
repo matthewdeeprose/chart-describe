@@ -1,0 +1,12 @@
+---
+title: Sensor frame
+config:
+  packet:
+    bitsPerRow: 16
+---
+packet
+0-7: "Sync"
+8-23: "Length"
+24-31: "Flags"
+32-47: "Payload"
+48-55: "CRC"

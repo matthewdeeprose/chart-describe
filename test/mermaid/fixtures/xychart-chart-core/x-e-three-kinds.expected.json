@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source x-e-three-kinds in the message of 9 November 2026). BEHAVIOUR: a second line series named with a single space reads 'The second line series', and its table header reads 'Line series 2'. The chart seat quoted (a labelled expectation, matched by the capture): \"The second line series peaks at 3, at \"L3\" and \"L4\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md).",
+  "labels": [
+    "E three kinds",
+    "Alpha",
+    "Beta"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"E three kinds\" showing \"Y\" with one bar series and two line series over four shared categories. The series have the same average.",
+  "shortHTML": "A combined chart titled &quot;E three kinds&quot; showing &quot;Y&quot; with one bar series and two line series over four shared categories. The series have the same average.",
+  "expectedSubstrings": [
+    "<li>The second line series peaks at 3, at \"L3\" and \"L4\".</li>",
+    "<th scope=\"col\">Line series 2</th>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Unlabelled series 3 peaks at 3, at \"L3\" and \"L4\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1419,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 1
+  }
+}

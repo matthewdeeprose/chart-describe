@@ -1,0 +1,19 @@
+{
+  "note": "Empty-name fix, 7 November 2026. The emptiness test is the project's (only white space and Unicode format characters), so a choice named with one zero-width space (U+200B, written into the source by a script with an explicit escape) reads as an unlabelled choice point as well. Before the fix it was counted and listed as a blank entry. Needles verbatim from capture.mjs output; the short was authored at creation.",
+  "labels": ["a", "b"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the a state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1935,
+    "headings": 2,
+    "listItems": 1,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<span class=\"diagram-state\">unlabelled choice point</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-state\">​</span>"
+  ]
+}

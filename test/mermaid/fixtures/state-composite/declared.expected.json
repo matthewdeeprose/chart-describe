@@ -1,0 +1,19 @@
+{
+  "note": "Item 188 round A, SA1 (22 November 2026; finding SC-1 of the CD-43a review, source s36). A declared composite was counted twice: the module's greedy capture took the space before `{`, so `Work ` and `Work` were two states, the short said 6 states for a picture of 5, and the composite note landed on the spaced name, which has no transitions (HTML `<span class=\"diagram-state\">Work </span>`, and `Work : Composite state ... No outgoing transitions`). The capture is now trimmed at the one place it is read. This source has no inner start or end markers, so it isolates SA1 from SA3. The forbidden needle is the old spaced name; it is not a prefix of the correct text, which holds `Work</span>`. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Prep", "Work", "Step1", "Step2", "Clean"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 5 states, starting from the Prep state and ending at the Clean state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<p><strong>Composite state</strong> containing nested states.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-state\">Work </span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2917,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

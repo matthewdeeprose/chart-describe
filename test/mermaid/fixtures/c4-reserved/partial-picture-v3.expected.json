@@ -1,0 +1,22 @@
+{
+  "note": "Item 195 part 4, 29 November 2026, rule C14 (ruling C4P11; chart seat CD-102 fourth c4 review V-3, source V3). A drawn boundary beside another: Fine holds A, and Alpha is drawn as an empty box because its contents reuse an alias and are not reached. Its line read `containing:` and was followed by an empty list. It now reads `with nothing drawn inside.` and writes no list. The counts and the disclosure sentence are as part 3 and C4P8 give them. Values from the gate's own capture, never --record-baseline.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram with one element in two boundaries and no relationships.",
+  "shortHTML": "A C4 system context diagram with one element in two boundaries and no relationships.",
+  "coreShort": "A C4 system context diagram with one element in two boundaries and no relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram with one element in two boundaries and no relationships. One element written in the code is not drawn in the picture: a boundary reuses the alias \"b\" of the boundary that holds it.</p>\n<p>The element is one person.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Fine\", an enterprise boundary containing:<ul>\n<li>\"A\", a person.</li>\n</ul></li>\n<li>\"Alpha\", an enterprise boundary, with nothing drawn inside.</li>\n</ul>\n<h4>Relationships</h4>\n<p>None.</p>",
+  "expectedSubstrings": [
+    "<li>\"Alpha\", an enterprise boundary, with nothing drawn inside.</li>",
+    "One element written in the code is not drawn in the picture: a boundary reuses the alias \"b\" of the boundary that holds it."
+  ],
+  "forbiddenSubstrings": [
+    "containing:<ul>\n</ul>"
+  ],
+  "fingerprint": {
+    "detailedChars": 487,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "note": "ITEM 130 SESSION 5. New. O11: every strategy, declared in the REVERSE of the order the words read them (market, outsource, buy, build), so the Summary reads build two, buy one, outsource two, market one, strategy first, comma separated, never with and; one component carries no mark and reads none in its row.",
+  "labels": [
+    "Who supplies what",
+    "Maps",
+    "Prototype"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map titled \"Who supplies what\" with seven components.",
+  "shortHTML": "A Wardley map titled &quot;Who supplies what&quot; with seven components.",
+  "expectedSubstrings": [
+    "<p>This Wardley map is titled \"Who supplies what\".</p>",
+    "<li>It has seven components.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Genesis\", from 0 up to 25.</li>",
+    "<li>\"Custom Built\", from 25 up to 50.</li>",
+    "<li>\"Product\", from 50 up to 75.</li>",
+    "<li>\"Commodity\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<tr><td>\"Maps\"</td><td>component</td><td>Commodity</td><td>80</td><td>90</td><td>market</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Mail\"</td><td>component</td><td>Product</td><td>70</td><td>80</td><td>outsource</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Hosting\"</td><td>component</td><td>Commodity</td><td>75</td><td>70</td><td>outsource</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Payments\"</td><td>component</td><td>Product</td><td>65</td><td>60</td><td>buy</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Search\"</td><td>component</td><td>Custom Built</td><td>35</td><td>50</td><td>build</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Checkout\"</td><td>component</td><td>Custom Built</td><td>30</td><td>40</td><td>build</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Prototype\"</td><td>component</td><td>Genesis</td><td>10</td><td>30</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<dt>Anchors</dt><dd>none</dd>",
+    "<dt>Components</dt><dd>seven</dd>",
+    "<dt>Links</dt><dd>none</dd>",
+    "<dt>Pipelines</dt><dd>none</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>none</dd>",
+    "<dt>Sourcing</dt><dd>build two, buy one, outsource two, market one</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Maps\"</td><td>component</td><td>Commodity</td><td>80</td><td>90</td><td>market</td><td>no</td><td>none</td></tr>\n<tr><td>\"Mail\"</td><td>component</td><td>Product</td><td>70</td><td>80</td><td>outsource</td><td>no</td><td>none</td></tr>\n<tr><td>\"Hosting\"</td><td>component</td><td>Commodity</td><td>75</td><td>70</td><td>outsource</td><td>no</td><td>none</td></tr>\n<tr><td>\"Payments\"</td><td>component</td><td>Product</td><td>65</td><td>60</td><td>buy</td><td>no</td><td>none</td></tr>\n<tr><td>\"Search\"</td><td>component</td><td>Custom Built</td><td>35</td><td>50</td><td>build</td><td>no</td><td>none</td></tr>\n<tr><td>\"Checkout\"</td><td>component</td><td>Custom Built</td><td>30</td><td>40</td><td>build</td><td>no</td><td>none</td></tr>\n<tr><td>\"Prototype\"</td><td>component</td><td>Genesis</td><td>10</td><td>30</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>none</dd>\n<dt>Components</dt><dd>seven</dd>\n<dt>Links</dt><dd>none</dd>\n<dt>Pipelines</dt><dd>none</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>none</dd>\n<dt>Sourcing</dt><dd>build two, buy one, outsource two, market one</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "market one, "
+  ],
+  "fingerprint": {
+    "detailedChars": 2115,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 1
+  }
+}

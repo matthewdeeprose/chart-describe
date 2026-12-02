@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> Run
+    state "Running mode" as Run { %% opens here
+        [*] --> Fast
+        Fast --> Slow
+    }
+    Run --> [*]

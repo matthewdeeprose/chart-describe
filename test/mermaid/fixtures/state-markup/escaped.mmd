@@ -1,0 +1,10 @@
+stateDiagram-v2
+    state "Plain start" as s1
+    state "&lt;b&gt;escaped&lt;/b&gt; state" as s2
+    state "#lt;i#gt;placeholder#lt;/i#gt; state" as s3
+    state "Plain end" as s4
+    [*] --> s1
+    s1 --> s2 : #lt;b#gt;placeholder#lt;/b#gt; label
+    s2 --> s3
+    s3 --> s4
+    s4 --> [*]

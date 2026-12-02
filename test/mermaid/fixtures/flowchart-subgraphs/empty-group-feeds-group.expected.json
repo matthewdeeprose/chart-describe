@@ -1,0 +1,27 @@
+{
+  "note": "Item 187 round C2, FC6 (CD-102t G2, FALSE), 29 November 2026. An empty group, with nothing leading into it, links into a group that holds steps. At HEAD the link was dropped, so Beta read as a start and the empty group was not named as one. FC6: the link is kept, so Empty is a start and Beta is not; the diagram still has two flows (Start and Alpha; Beta and Gamma), which is correct. Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module.",
+  "labels": [
+    "Start",
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Pair",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Start\" or \"Empty\" to \"Alpha\" or \"Gamma\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Start\" or \"Empty\" to \"Alpha\" or \"Gamma\".",
+  "expectedSubstrings": [
+    "It begins at either \"Start\" or \"Empty\" and ends at either \"Alpha\" or \"Gamma\".",
+    "From the group \"Empty\", proceed to the group \"Pair\"."
+  ],
+  "forbiddenSubstrings": [
+    "begins at either \"Start\" or \"Beta\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1094,
+    "headings": 5,
+    "listItems": 4,
+    "tables": 0
+  }
+}

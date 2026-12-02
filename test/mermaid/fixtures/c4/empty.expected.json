@@ -1,0 +1,18 @@
+{
+  "note": "EDGE FIXTURE — CR9, FIRST ARM: ZERO ELEMENTS. Added 17 September 2026, register item 84 session 5. Reaches a case NO GOLD EXEMPLAR CARRIES, so there is no document byte to compare against; the source was PROBED and the capture read against CR9 by hand BEFORE this file was written, and the fixture is then proved to bite by a perturbation. WHAT IT PINS. `C4Context` plus a title line alone parses and RENDERS — measurement Z1 of 16 September 2026, confirmed here, the canvas drawing exactly one text, the title. The short takes C1's zero-element form, `with no elements and no relationships`, with NO boundary clause whatever B is; the detailed tier is the Overview heading and that one sentence and NOTHING ELSE — no family sentence, no Elements heading, no Relationships heading — which the fingerprint's `headings: 1` and `listItems: 0` hold against a would-be 3 and 0. It is the only fixture in the corpus where a c4 detailed tier carries one heading. `labels` is deliberately EMPTY because the diagram declares nothing, so clause C7 reports `no labels declared` rather than passing on a list it was never given; the pins that bite here are the short tiers, the core tiers and the fingerprint.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"An Empty Context\" with no elements and no relationships.",
+  "shortHTML": "A C4 system context diagram titled &quot;An Empty Context&quot; with no elements and no relationships.",
+  "coreShort": "A C4 system context diagram titled \"An Empty Context\" with no elements and no relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram titled \"An Empty Context\" with no elements and no relationships.</p>",
+  "expectedSubstrings": [
+    "<p>A C4 system context diagram titled \"An Empty Context\" with no elements and no relationships.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 117,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

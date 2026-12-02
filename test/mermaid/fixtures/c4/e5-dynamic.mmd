@@ -1,0 +1,10 @@
+C4Dynamic
+    title Sign In Sequence
+    Person(customer, "Retail Customer", "Holds a current account.")
+    Container(spa, "Single Page Application", "JavaScript and Angular")
+    Container(api, "API Application", "Java and Spring MVC")
+    ContainerDb(database, "Database", "Oracle Database Schema")
+    Rel(customer, spa, "Submits credentials to")
+    Rel(spa, api, "Submits credentials to", "JSON over HTTPS")
+    Rel(api, database, "Validates credentials against", "JDBC")
+    Rel(api, spa, "Returns a session token to", "JSON over HTTPS")

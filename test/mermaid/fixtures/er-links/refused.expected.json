@@ -1,0 +1,38 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 2 (6 October 2026), ER surface, on Matthew's rulings of 5 and 6 October 2026 (see er-links/typed for the rule and the admission test). REFUSED: an address that is not http: or https: is text (mailto: on an alias, a comment and a role; Mermaid's own sanitiser removes a javascript: href before the adapter sees it, so that anchor arrives with no href, which is also text), an anchor with no href is text on an alias, a comment and a role, and an anchor with an href but no text leaves no text and no anchor (on an alias and on a comment). The words read 'Write to the team', 'Mail the team now', 'Run it', 'No address note', 'No address here', 'Empty comment', 'Empty link', 'mail role' and 'No address role', with no anchor anywhere. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Write to the team",
+    "Mail the team now",
+    "Run it",
+    "No address note",
+    "No address here",
+    "Empty comment",
+    "Empty link",
+    "mail role",
+    "No address role"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 4 entities and 2 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1146,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Write to the team: one attribute.",
+    "<li>name: string. Comment: Mail the team now.</li>",
+    "<li>Run it: one attribute.",
+    "<li>size: string. Comment: No address note.</li>",
+    "<li>No address here: one attribute.",
+    "<li>code: string. Comment: Empty comment.</li>",
+    "<li>Empty link: one attribute.",
+    "<li>The \"mail role\" relationship links",
+    "<li>The \"No address role\" relationship links"
+  ],
+  "forbiddenSubstrings": [
+    "<a href",
+    "mailto:"
+  ]
+}

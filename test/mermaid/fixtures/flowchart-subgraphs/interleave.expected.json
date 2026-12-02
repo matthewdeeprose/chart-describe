@@ -1,0 +1,23 @@
+{
+  "note": "R8 NON-CONTIGUOUS GROUP witness, added 19 August 2026 at the arc close-out. This is Session 6's group-interleave probe, which was captured and deliberately NOT pinned at the time: it split a group and repeated its heading, which R8 did not then define, and fixtures never pin undefined behaviour. Matthew ruled it on 19 August 2026 and R8 gained the sentence 'Where the diagram's own dependencies force a group's steps apart, the group takes more than one segment and its heading is repeated verbatim over each' (targets document version 6). The ruling PINS THE MODULE'S EXISTING BEHAVIOUR - no code changed - so this fixture became authorable without anything moving. WHY THIS DIAGRAM CANNOT BE FIXED BY RE-ORDERING, which is the point the probe made and the reason the ruling lands on R8 rather than on the ordering of record: the graph is the chain A -> B -> C with the group holding A and C, and a chain has exactly ONE topological order, so every ordering - the shipped one, path-contiguity, any other - numbers it A, B, C and splits the group. R8's former contiguity expectation was unsatisfiable in general, not merely unmet here. The three needles pin the cut, the ruled repeat (the start=\"3\" is what makes the second needle unique to the second segment), and the fact that the OVERVIEW still counts ONE group while its heading is spoken twice - a distinction the ruling creates and nothing else in the corpus measures. Bite recorded in docs/mermaid-flowchart-arc-closeout-2026-08-19.md: merging non-adjacent same-group runs into one segment reddens the second needle and the fingerprint, and the restore was SHA256-verified. Moved 30 November 2026 (item 210 round D, RD3): the overview said \"whose names appear as headings in the list below\" for its one group; it now says \"whose name appears as a heading in the list below\". Changed from the gate's reported values (detailedChars 1026 to 1027).",
+  "labels": [
+    "Draft the paper",
+    "External legal check",
+    "Approve the paper",
+    "Approval group"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps in one group, from \"Draft the paper\" to \"Approve the paper\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps in one group, from \"Draft the paper\" to \"Approve the paper\".",
+  "expectedSubstrings": [
+    "<h5 class=\"flow-heading group-heading\">Approval group</h5>\n<ol class=\"flowchart-steps\" start=\"1\">\n<li><span class=\"diagram-action\">Draft the paper</span>. Proceed to step two.</li>\n</ol>\n<h5 class=\"flow-heading group-heading\">Ungrouped steps</h5>",
+    "<h5 class=\"flow-heading group-heading\">Approval group</h5>\n<ol class=\"flowchart-steps\" start=\"3\">",
+    "The steps fall into one group, whose name appears as a heading in the list below; step two sits outside the group."
+  ],
+  "fingerprint": {
+    "detailedChars": 1027,
+    "headings": 5,
+    "listItems": 3,
+    "tables": 0
+  }
+}

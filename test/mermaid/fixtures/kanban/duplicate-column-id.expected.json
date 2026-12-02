@@ -1,0 +1,24 @@
+{
+  "note": "EDGE FIXTURE for RULED EDGE 3 — a duplicate column id, narrated AS DELIVERED, which is as DRAWN. Its SOURCE, SHORT and DETAILED are the gold's own RULED EDGES text, confirmed against the capture byte for byte. WHAT IT BINDS: K11's NEVER DE-DUPLICATED clause, which ruling KR7 put into those words precisely because a module author meeting a repeated column first in a bug report will be tempted to de-duplicate — and the surface record's M1 table measured the id filter reproducing the canvas on 12 of 12 drawn columns, so de-duplicating would break the one rule ruling KS2 exists to enforce. THE EXPECTED TEXT LOOKS WRONG AND IS NOT: two columns of FOUR cards each, from a source writing one card under each, is what Mermaid's own db delivers and what the canvas draws for a duplicate id. It also binds K12 — duplicate card LABELS take no qualifier, `\"Card A\"` reading identically at both of its positions, the ordered lists carrying identity by position. THE CARD-LINE NEEDLE IS THERE FOR K12 ALONE: without it a qualifier inversion reddens only the character count, and a fingerprint red says a board changed size without saying what changed.",
+  "labels": [
+    "First",
+    "Second",
+    "Card A",
+    "Card B"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with two columns and eight cards.",
+  "shortHTML": "A Kanban board with two columns and eight cards.",
+  "expectedSubstrings": [
+    "<p>From left to right, the columns are \"First\" with four cards and \"Second\" with four cards.</p>",
+    "<li>\"First\", four cards:<ol>",
+    "<li>\"Second\", four cards:<ol>",
+    "<li>\"Card A\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 434,
+    "headings": 2,
+    "listItems": 10,
+    "tables": 0
+  }
+}

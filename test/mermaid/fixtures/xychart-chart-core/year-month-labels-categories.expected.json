@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS X7 (7 November 2026; the chart-describe seat's CD-15 (the chart-describe core as vendored at 721f5ed), relayed in the design seat's brief of 7 November 2026, RW1 X7). BEHAVIOUR: labels 2024-01 to 2024-03 are categories, not years or dates. The chart seat reported (a labelled expectation, matched by the capture): \"the noun 'categories'.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Year-month labels",
+    "2024-01",
+    "2024-03"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Year-month labels\" showing \"Count\" for three categories. Values range from 3 to 9 with an average of 6.",
+  "shortHTML": "A bar chart titled &quot;Year-month labels&quot; showing &quot;Count&quot; for three categories. Values range from 3 to 9 with an average of 6.",
+  "expectedSubstrings": [
+    "shows \"Count\" for three categories, from \"2024-01\" to \"2024-03\".",
+    "<p>Categories are plotted on the x-axis"
+  ],
+  "forbiddenSubstrings": [
+    "shows \"Count\" for three years, from \"2024-01\"",
+    "<p>Years are plotted on the x-axis"
+  ],
+  "fingerprint": {
+    "detailedChars": 802,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

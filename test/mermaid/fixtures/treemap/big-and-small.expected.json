@@ -1,0 +1,33 @@
+{
+  "note": "ITEM 119 SESSION 6b (sweep F4 and F5, rulings R4 and R5, gold amendment 7). A 13-digit item (read in full, never trimmed), a value of 10^24 typed in full and a value of 4e-7 typed in full (both written as digits, never in exponent form, in the words and the short). The whole is 1e24 plus 1234567890123 rounded by the addition, so it is trimmed to twelve significant digits and reads 10^24; the words say 'over 99 per cent' for Huge because the two numbers differ. The canvas prints 1.23456789012e+12, 1e+24 and 4e-7.",
+  "labels": [
+    "Wide",
+    "Thirteen",
+    "Huge",
+    "Tiny"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with three items in one group, totalling 1000000000000000000000000.",
+  "shortHTML": "A treemap with three items in one group, totalling 1000000000000000000000000.",
+  "expectedSubstrings": [
+    "<p>A treemap with three items in one group, totalling 1000000000000000000000000. Groups do not nest.</p>",
+    "<li>\"Huge\", 1000000000000000000000000 (over 99 per cent of the whole).</li>",
+    "<li>\"Thirteen\", 1234567890123 (100 per cent of \"Wide\").</li>",
+    "<li>\"Wide\", total 1234567890123 (under 1 per cent of the whole), one item.",
+    "<li>\"Tiny\", 0.0000004 (under 1 per cent of the whole).</li>",
+    "<dt>Total</dt><dd>1000000000000000000000000</dd>",
+    "<dt>Smallest item</dt><dd>\"Tiny\", under 1 per cent of the whole</dd>",
+    "<h4>Contents</h4>\n<ol>\n<li>\"Huge\", 1000000000000000000000000 (over 99 per cent of the whole).</li>\n<li>\"Wide\", total 1234567890123 (under 1 per cent of the whole), one item.\n<ol>\n<li>\"Thirteen\", 1234567890123 (100 per cent of \"Wide\").</li>\n</ol>\n</li>\n<li>\"Tiny\", 0.0000004 (under 1 per cent of the whole).</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "e+",
+    "e-",
+    "1234567890120"
+  ],
+  "fingerprint": {
+    "detailedChars": 710,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source p26-m7-north-zwsp in the CD-27m message of 10 November 2026). BEHAVIOUR: two segment names that differ only by a zero-width space are a repeat: each carries its declaration position. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"This pie chart shows the distribution of categories.The chart shows three categories:SouthNorth (segment 1)No\\u200brth (segment 2) || Key InsightsSouth is the largest segment at 50.0%, representing exactly half of the total.Total: 100Largest segment: South (50, 50.0%)Smallest segment: No\\u200brth (segment 2) (20, 20.0%)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "North",
+    "No\u200brth",
+    "South"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. South is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. South is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segment: <span class=\"diagram-segment\">No\u200brth (segment 2)</span> (<span class=\"diagram-value\">20</span>, <span class=\"diagram-percentage\">20.0%</span>)</li>",
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">North (segment 1)</span>: <span class=\"diagram-value\">30</span> (<span class=\"diagram-percentage\">30.0%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segment: <span class=\"diagram-segment\">No\u200brth</span> (<span class=\"diagram-value\">20</span>, <span class=\"diagram-percentage\">20.0%</span>)</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2133,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

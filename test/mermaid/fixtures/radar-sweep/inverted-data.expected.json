@@ -1,0 +1,24 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR19 on RO-1, witness p05c taken verbatim. An author min of 100 above the data's own maximum of 70 inverts the scale through the DATA branch, and the renderer draws every vertex at the maximum exactly as on EDGE 5; the pre-fix guard sat on the author branch only. WHAT IT PINS: the DATA-branch inverted sentence exactly as EDGE 5's ruling quotes it, and no below-minimum sentence although all three values are below 100. Disjoint from inverted-author: reverting the data arm reddens this fixture alone. The forbidden needle is the below-minimum sentence, which removing the inverted branch altogether produces.",
+  "labels": [
+    "Attack",
+    "Defence",
+    "Speed",
+    "Team A"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<p>The scale runs from 100 to 70, set by the highest value, so every value is drawn at the scale's maximum.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "drawn at the centre"
+  ],
+  "fingerprint": {
+    "detailedChars": 845,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

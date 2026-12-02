@@ -1,0 +1,20 @@
+{
+  "note": "The section 7 post-mortem fixture. Kept as the primary flowchart regression case.",
+  "labels": [
+    "Start",
+    "Is it raining?",
+    "Take umbrella",
+    "Take sunglasses",
+    "Go out",
+    "Return home"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 6 steps from \"Start\" to \"Return home\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">6</span> steps from \"Start\" to \"Return home\", with one decision point.",
+  "fingerprint": {
+    "detailedChars": 1030,
+    "headings": 2,
+    "listItems": 8,
+    "tables": 0
+  }
+}

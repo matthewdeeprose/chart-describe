@@ -1,0 +1,17 @@
+{
+  "note": "UPSTREAM TRIPWIRE, NOT A BOUND ROW. Register item 82, entity slice, enactment 3 (6 October 2026). Ruling (Matthew, 6 October 2026), the carve-out: where what the picture prints is an entity code for a character the author typed plainly (a bare < > &), the words read the author's character and the canvas is an upstream watch. A timeline TITLE is such a position: Mermaid 11.17.2 draws a title typed `Tom & Jerry < Tuffy` as the text `Tom &amp; Jerry &lt; Tuffy` (canvas read for this file, svg <text> verbatim), while the words read `Tom & Jerry < Tuffy`. The reading was already today's behaviour, so this fixture has NO inversion: nothing in the engine was changed for it and no bite reddens it. It exists so that the day Mermaid's timeline canvas prints the characters, or the title route in this module changes, a person is told. The title is tag-free on purpose: contract clause C2 fires on a tag in the plain short. MOVED 21 November 2026 (register item 189, build 1, ruling TL6): the source has ONE period, `2026-02`, and the short used to say `spanning from 2026-02 to 2026-02`. One period has no span, so the span clause is left out of the short tier and the overview. The short and shortHTML now read `... organised into 1 section with 1 event.` with no span, and the fingerprint moved 1643 to 1463 characters, all read from the gate. The title route this fixture watches is unchanged: its one needle still passes.",
+  "labels": ["Tom & Jerry < Tuffy", "Plain section", "Plain event"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Tom & Jerry < Tuffy\" organised into 1 section with 1 event.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Tom &amp; Jerry &lt; Tuffy</span>\" organised into <span class=\"timeline-sections\">1</span> section with <span class=\"timeline-events\">1</span> event.",
+  "expectedSubstrings": [
+    "titled \"<span class=\"diagram-title\">Tom &amp; Jerry &lt; Tuffy</span>\""
+  ],
+  "forbiddenSubstrings": ["&amp;amp;", "&amp;lt;", "<b>"],
+  "fingerprint": {
+    "detailedChars": 1463,
+    "headings": 5,
+    "listItems": 3,
+    "tables": 0
+  }
+}

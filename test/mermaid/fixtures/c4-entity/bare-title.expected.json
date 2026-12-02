@@ -1,0 +1,26 @@
+{
+  "note": "Register item 82, entity slice, follow-up 2 (6 October 2026), the c4 title carve-out, option 1 (design seat, 6 October 2026). The body `title` grammar rejects a typed `&amp;` `&lt;` `&gt;` `&quot;`, so every `&amp;` `&lt;` `&gt;` in getTitle()'s string on a title this line wrote is Mermaid's sanitiser encoding a bare character the author typed. Measured on 11.17.2: a bare `<` makes the sanitiser encode all three, and the db and the canvas both read `Tom &amp; Jerry a &lt; b c &gt; d`. The words read the author's characters, escaped once: the plain short and coreShort `Tom & Jerry a < b c > d`, the HTML short and the detailed tier `Tom &amp; Jerry a &lt; b c &gt; d`. coreShort and coreDetailed are authored by hand from capture; the core path carries no accTitle here, so it is the module's reading. The forbidden needles are the entity reading this fixture replaced, which a screen reader speaks as entity text. The elements carry plain text, so only the title is under test.",
+  "labels": [
+    "Reader",
+    "Site"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Tom & Jerry a < b c > d\" with two elements and one relationship.",
+  "shortHTML": "A C4 system context diagram titled &quot;Tom &amp; Jerry a &lt; b c &gt; d&quot; with two elements and one relationship.",
+  "coreShort": "A C4 system context diagram titled \"Tom & Jerry a < b c > d\" with two elements and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram titled \"Tom &amp; Jerry a &lt; b c &gt; d\" with two elements and one relationship.</p>\n<p>The elements are one person and one software system.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Reader\", a person: Reads the page.</li>\n<li>\"Site\", a software system: Serves the page.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Reader\", \"Uses\", \"Site\", using \"HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 system context diagram titled \"Tom &amp; Jerry a &lt; b c &gt; d\" with two elements and one relationship.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Tom &amp;amp; Jerry",
+    "a &amp;lt; b",
+    "c &amp;gt; d"
+  ],
+  "fingerprint": {
+    "detailedChars": 406,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

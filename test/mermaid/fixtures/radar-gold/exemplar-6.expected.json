@@ -1,0 +1,29 @@
+{
+  "note": "GOLD EXEMPLAR 6 of 6 (register item 93) - an unplotted series, an author max below the data, and a non-zero min. SOURCE AND EVERY EXPECTED TIER TAKEN from the FROZEN gold document (VERSION 2) and written by hand before the gate ran. WHAT IT PINS THAT NO OTHER RADAR FIXTURE DOES: RD4's clipped-value sentence on a non-zero min, RD8's unplotted series with the legend arm ('though the legend names it') and its bare values, and RD9's rule that the unplotted series has no table column. The forbidden needle is RD8's no-legend replacement clause, which this chart, having a legend, must never read. RE-AUTHORED 29 September 2026 (item 93 fix session 6) from the gold's VERSION 3 bytes: ruling RR23 moved the clipped sentence from 'drawn at the outer ring' to 'drawn at the scale's maximum', so the scale-sentence substring and detailedChars (1341 to 1346, the five characters that phrase adds) moved with it; nothing else in this file moved.",
+  "labels": [
+    "Sprint velocity",
+    "Planned",
+    "Done",
+    "Bugs",
+    "Sprint 1",
+    "Sprint 2",
+    "Sprint 3"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart titled \"Sprint velocity\" with three axes and three series.",
+  "shortHTML": "A radar chart titled &quot;Sprint velocity&quot; with three axes and three series.",
+  "expectedSubstrings": [
+    "<p>The scale runs from 10 to 50. One value is above 50 and is drawn at the scale's maximum.</p>",
+    "<li>\"Sprint 3\": two values for three axes, so it is not plotted, though the legend names it. Its values, in the order written:",
+    "<thead><tr><th scope=\"col\">Axis</th><th scope=\"col\">Sprint 1</th><th scope=\"col\">Sprint 2</th></tr></thead>"
+  ],
+  "forbiddenSubstrings": [
+    "so it is not plotted, and it is named in the code, not in the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 1346,
+    "headings": 4,
+    "listItems": 12,
+    "tables": 1
+  }
+}

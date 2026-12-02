@@ -1,0 +1,25 @@
+{
+  "note": "ITEM 110, SESSION 7b (F7, R6): a frontmatter title the author typed as markup (sweep p12d). The plain short carries the title VERBATIM (RQ1; XC8 forbids altering author text), so it holds tag-shaped text and clause C2 would read it as HTML; the exemption below waives C2 for this fixture only, and the HTML tiers prove the text is escaped. Bites (measured): the note removed fails the run on short-no-html; the exemption removed reddens C2 on this fixture alone; the escape off in the HTML tiers reddens the two forbidden needles.",
+  "shortNoHtmlExempt": true,
+  "shortNoHtmlExemptNote": "The plain short quotes the author's title verbatim (RQ1, XC8) and the author typed it as <b>Bold</b> and <i>x</i>; the clause reads that text as a tag. The HTML tiers escape it, asserted below by the forbidden raw tags.",
+  "labels": [
+    "r",
+    "e"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram titled \"<b>Bold</b> &amp; **strong** <i>x</i>\" with one requirement, one element and one relationship.",
+  "shortHTML": "A requirement diagram titled &quot;&lt;b&gt;Bold&lt;/b&gt; &amp;amp; **strong** &lt;i&gt;x&lt;/i&gt;&quot; with one requirement, one element and one relationship.",
+  "expectedSubstrings": [
+    "<p>A requirement diagram titled \"&lt;b&gt;Bold&lt;/b&gt; &amp;amp; **strong** &lt;i&gt;x&lt;/i&gt;\" with one requirement, one element and one relationship.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<b>",
+    "<i>"
+  ],
+  "fingerprint": {
+    "detailedChars": 560,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

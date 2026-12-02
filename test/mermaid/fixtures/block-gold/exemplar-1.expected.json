@@ -1,0 +1,25 @@
+{
+  "note": "GOLD EXEMPLAR 1 of 6 — the minimal diagram. Source EXTRACTED from the FROZEN targets document (docs/mermaid-block-gold-targets-2026-09-05.md) by gold-compare's own parser, never typed, and every tier below asserted BYTE-EQUAL to that document's own SHORT and DETAILED blocks before this file was written; a difference would have been a STOP. Added 13 September 2026, register item 80 session 5 (fixtures). WHAT IT PINS: rule B1's two DROPPED clauses, which no other gold fixture carries together — rootColumns is null so R is one and the whole columns clause goes (`in one row`, not `in one row across N columns`), and M is zero so the arrows clause goes from both tiers; and rule B4 with gantt G3 inherited, the Arrows HEADING AND ITS LIST OMITTED ENTIRELY rather than emitted empty, which the listItems fingerprint of 4 holds against a would-be 5. Every shape is square, so B6's shape qualifier fires nowhere and the three cells are bare quoted labels — the NEGATIVE half of E3's shape table. `coreShort` and `coreDetailed` are the gold's own SHORT and DETAILED bytes, hand-authored from the frozen document rather than recorded from a run: block has NO author-override route at all (B10 — accTitle and accDescr are hard parse errors on this grammar and a frontmatter title reaches neither db, store nor canvas), so the core path can only ever return the generator's own text, and this pair is what pins that the core REACHES the module rather than answering the honest-unsupported fallback. Before the detector row of 13 September 2026 it would have returned `A block diagram. No generated description is available for this diagram type.` The expectedSubstrings are verbatim lines of the frozen DETAILED target.",
+  "labels": [
+    "Plan",
+    "Build",
+    "Test"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with three blocks in one row.",
+  "shortHTML": "A block diagram with three blocks in one row.",
+  "coreShort": "A block diagram with three blocks in one row.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows three blocks in one row.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Plan\".</li>\n<li>\"Build\".</li>\n<li>\"Test\".</li>\n</ul></li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This block diagram shows three blocks in one row.</p>",
+    "<li>Row one:<ul>",
+    "<li>\"Plan\".</li>",
+    "<li>\"Test\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 181,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

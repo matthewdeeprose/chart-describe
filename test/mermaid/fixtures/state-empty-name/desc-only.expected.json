@@ -1,0 +1,17 @@
+{
+  "note": "State two-faults, T1, 7 November 2026. A state given ONLY by a description line (`z : Some text`, no `state z`, no transition) is held by Mermaid and drawn: the db has z, root_start, s2, s3 and the canvas draws 4 nodes, exactly as for the control real-described (`state z` plus the same line), measured on 11.17.2 at securityLevel strict. Before the fix the words said 2 states and never listed z; now they read byte for byte as the control reads (3 states, z listed). Needles verbatim from capture.mjs output; the short was authored at creation.",
+  "labels": ["z", "s2", "s3"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the s2 state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1921,
+    "headings": 2,
+    "listItems": 1,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<dt><span class=\"diagram-state\">z</span></dt>"
+  ],
+  "forbiddenSubstrings": []
+}

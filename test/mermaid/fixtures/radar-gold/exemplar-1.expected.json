@@ -1,0 +1,30 @@
+{
+  "note": "GOLD EXEMPLAR 1 of 6 (register item 93) - the minimal chart: three axes, one series, a title, every option at its default. SOURCE AND EVERY EXPECTED TIER TAKEN from the FROZEN gold document docs/mermaid-radar-gold-targets-2026-09-23.md (VERSION 2) by gold-compare.mjs's own regexes and written by hand before the gate ran; the gate's own capture was then compared with those values. --record-baseline was not used. WHAT IT PINS THAT NO OTHER RADAR FIXTURE DOES: RD4's DATA branch on a single series (', set by the highest value'), RD5's defaults, and the corpus's coreShort/coreDetailed pair for radar with NO author override, so the pair pins that the core production path REACHES this module rather than answering the honest-unsupported fallback (kanban e1 precedent: one core pair per type). The forbidden needle is the author-scale form the data branch would collapse to, so a bite dropping the data clause reddens both halves.",
+  "labels": [
+    "Team skills",
+    "Attack",
+    "Defence",
+    "Speed",
+    "Team A"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart titled \"Team skills\" with three axes and one series.",
+  "shortHTML": "A radar chart titled &quot;Team skills&quot; with three axes and one series.",
+  "coreShort": "A radar chart titled \"Team skills\" with three axes and one series.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This radar chart titled \"Team skills\" plots one series across three axes.</p>\n<p>The axes, clockwise from the top, are \"Attack\", \"Defence\" and \"Speed\".</p>\n<p>The scale runs from 0 to 70, set by the highest value.</p>\n<p>The grid has five circular rings, and a legend names the series.</p>\n<h4>Series</h4>\n<ol>\n<li>\"Team A\", averaging 55. Highest on \"Defence\", lowest on \"Attack\".\n<ul>\n<li>\"Attack\": 40</li>\n<li>\"Defence\": 70</li>\n<li>\"Speed\": 55</li>\n</ul>\n</li>\n</ol>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Team skills</caption>\n<thead><tr><th scope=\"col\">Axis</th><th scope=\"col\">Team A</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Attack</th><td>40</td></tr>\n<tr><th scope=\"row\">Defence</th><td>70</td></tr>\n<tr><th scope=\"row\">Speed</th><td>55</td></tr>\n</tbody>\n</table>",
+  "expectedSubstrings": [
+    "<p>The scale runs from 0 to 70, set by the highest value.</p>",
+    "<p>The grid has five circular rings, and a legend names the series.</p>",
+    "<li>\"Team A\", averaging 55. Highest on \"Defence\", lowest on \"Attack\".",
+    "<caption>Data table for: Team skills</caption>"
+  ],
+  "forbiddenSubstrings": [
+    "<p>The scale runs from 0 to 70.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 812,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

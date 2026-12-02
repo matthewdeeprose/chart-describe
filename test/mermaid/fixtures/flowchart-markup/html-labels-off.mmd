@@ -1,0 +1,14 @@
+---
+config:
+  htmlLabels: false
+---
+flowchart TD
+    A["Open the file"] -->|"<i>ok</i> *yes* `go`"| B["<b>Check</b> *now* `c` <a href='https://example.org'>link</a>"]
+    B --> C["Keep&lt;br&gt;this"]
+    C --> D["Close the file"]
+    subgraph sg ["<u>Review</u> *stage*"]
+        A
+        B
+        C
+        D
+    end

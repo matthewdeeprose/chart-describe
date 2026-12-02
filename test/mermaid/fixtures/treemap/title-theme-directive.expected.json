@@ -1,0 +1,30 @@
+{
+  "note": "ITEM 119 SESSION 5. A frontmatter title AND a theme directive. The directive names no treemap setting, so the source reader leaves it alone and the title still reaches the words; values stay shown and no values sentence is written (MR1). The same word 'Shops' sits in two groups (TM8).",
+  "labels": [
+    "North",
+    "Shops",
+    "Online",
+    "South",
+    "Shops"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap titled \"Quarterly sales\" with three items in two groups, totalling 95.",
+  "shortHTML": "A treemap titled &quot;Quarterly sales&quot; with three items in two groups, totalling 95.",
+  "expectedSubstrings": [
+    "<p>A treemap titled \"Quarterly sales\" with three items in two groups, totalling 95. Groups do not nest.</p>",
+    "<li>\"Shops\", 40 (62 per cent of \"North\").</li>",
+    "<li>\"Shops\", 30 (100 per cent of \"South\").</li>",
+    "<dt>Largest item</dt><dd>\"Shops\" in \"North\", 42 per cent of the whole</dd>",
+    "<dt>Total</dt><dd>95</dd>",
+    "<dt>Smallest item</dt><dd>\"Online\" in \"North\", 26 per cent of the whole</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 710,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "note": "Empty-name fix, 7 November 2026. Ruling M3 (Matthew): a blank branch name reads `an unlabelled branch`. Here the blank-named main branch is the target of a merge (`checkout \"\"` then `merge dev`, which Mermaid accepts), so the merge sentence names it. Before the fix it read `Merge of dev into .`. Needles verbatim from capture.mjs output; the short was authored at creation.",
+  "labels": ["c1", "d1"],
+  "detectedType": "gitGraph",
+  "short": "A git graph with 3 commits on 2 branches.",
+  "shortHTML": "A git graph with 3 commits on 2 branches.",
+  "fingerprint": {
+    "detailedChars": 398,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Merge of dev into an unlabelled branch.</li>"
+  ],
+  "forbiddenSubstrings": [
+    " into .",
+    " on ."
+  ]
+}

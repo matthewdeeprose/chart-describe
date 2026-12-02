@@ -1,0 +1,36 @@
+{
+  "note": "Register item 82, markup enactment 1 (5 October 2026), on Matthew's rulings of 4 and 5 October 2026: formatting the picture draws (bold, italic, underline, strikethrough, colour, and from 5 October code and mark) is read as the plain text it formats, with no tags; a tag the picture prints as characters is read as written; an image is read as its alt text as written, and as nothing with no alt (I1); a link is read as its text in every sentence except the label's own list site, where (item 82, L2, enactment 1, 5 October 2026, on Matthew's ruling of 6 October 2026) a link the picture draws is a working link; a label that draws nothing after the transform is an empty label under the 2 October ruling. Decided in the parse adapter (replaceDrawnMarkup) on the RAW db string, after the break rule and before the decode, because after the decode a typed tag and an author-escaped one are the same characters. Needles taken verbatim from capture.mjs --out output. TYPED: typed tags at all four flowchart positions: node (A `<b>`, `<B>`; B `<s>`, `<strong><em>`; C nested `<b><i>` and an unclosed `<b>`; D `<img>` with alt; E `<img>` without alt), pipe edge (`<i>`, `<u>`), dash edge (`<span style>`, `<code>`, `<mark>`) and subgraph title (`<u>` and an `<a href>`). Each must read as its plain text, the alt text in place. The subgraph title's link is the exception to text-only: this fixture pinned the interim reading, the link text with no anchor (heading `Review stage`), which L2 replaced; the heading now carries the anchor, `Review <a href=\"https://example.org\">stage</a>`, taken from the capture. The other positions carry no link here (see flowchart-links). F carries markdown emphasis and backticks, which flowchart PRINTS (measurement 3 section 3.2), so it reads as written, in the short tiers too. Start and end carry no tag characters after the transform, so contract C2 holds on the short. Moved 30 November 2026 (item 210 round D, RD3): the overview said \"whose names appear as headings in the list below\" for its one group; it now says \"whose name appears as a heading in the list below\". Changed from the gate's reported values (detailedChars 1450 to 1451).",
+  "labels": [
+    "Open the file",
+    "Old new form",
+    "Nested and unclosed",
+    "Check a picture here",
+    "Image gone",
+    "Close *the* `file` now"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 6 steps in one group, from \"Open the file\" to \"Close *the* `file` now\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">6</span> steps in one group, from \"Open the file\" to \"Close *the* `file` now\".",
+  "expectedSubstrings": [
+    "It begins at \"Open the file\" and ends at \"Close *the* `file` now\".",
+    "<li>If approved today, go to step two, \"Old new form\".</li>",
+    "<li>If urgent code review, go to step three, \"Nested and unclosed\".</li>",
+    "<h5 class=\"flow-heading group-heading\">Review <a href=\"https://example.org\">stage</a></h5>",
+    "<li><span class=\"diagram-action\">Check a picture here</span>.</li>",
+    "<li><span class=\"diagram-action\">Image gone</span>. Proceed to step six.</li>",
+    "<li><span class=\"diagram-node\">Close *the* `file` now</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;b&gt;",
+    "&lt;span",
+    "&lt;img",
+    "&lt;a ",
+    "Close the file now"
+  ],
+  "fingerprint": {
+    "detailedChars": 1451,
+    "headings": 5,
+    "listItems": 8,
+    "tables": 0
+  }
+}

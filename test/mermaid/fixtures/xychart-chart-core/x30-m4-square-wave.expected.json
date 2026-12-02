@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source x30-m4-square-wave in the CD-31m message of 11 November 2026). BEHAVIOUR: a square wave whose highest value sits on its first point reads 'and it starts at its highest value' after the peak and trough count. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"The data rises and falls repeatedly, with four peaks and four troughs, and it starts at its highest value.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"t\" showing \"Y\" over 35 categories. The line series is mostly level, apart from a large fall, with values between 5 and 10.",
+  "shortHTML": "A line chart titled &quot;t&quot; showing &quot;Y&quot; over 35 categories. The line series is mostly level, apart from a large fall, with values between 5 and 10.",
+  "expectedSubstrings": [
+    "<li>The data rises and falls repeatedly, with four peaks and four troughs, and it starts at its highest value.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The data rises and falls repeatedly, with four peaks and four troughs.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2337,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

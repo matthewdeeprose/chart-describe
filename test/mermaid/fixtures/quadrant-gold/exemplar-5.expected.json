@@ -1,0 +1,27 @@
+{
+  "note": "GOLD EXEMPLAR 5 of 6 — one point, untitled, all four quadrants labelled. Source and short VERBATIM from the FROZEN targets document, short compared programmatically. WHAT IT PINS: rule Q7 FORM 4, the single-point takeaway (\"The chart has a single point, \"Search\", in \"Fix\" (bottom right).\"), which is the only form of the four that names a point rather than a count and the only fixture in the corpus reaching it; and rule Q8's three-empty form with its colon and its no-Oxford-comma join. The takeaway needle IS the single-point form — it is not a second needle. Short tiers guarded by `short` and `shortHTML`, not by substrings. REPOINTED 1 September 2026 (session 3a): the module's HTML short tier is now the plain tier escaped exactly once — `escapeText(text)` over a single composed string — rather than a second composition escaped field by field, so the two short tiers cannot disagree about what the chart says. The furniture quotation marks this module puts around author text are escaped with it, which is harmless (the figcaption sink is `innerHTML`, which decodes `&quot;` back) and is what gantt and xychart already do. gold-compare.mjs asserts the invariant `shortHTML === escapeHtml(short)` as its third column.",
+  "labels": [
+    "Unhappy",
+    "Happy",
+    "Slow",
+    "Fast",
+    "Keep",
+    "Speed up",
+    "Rethink",
+    "Fix",
+    "Search"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart with one point, plotting \"Unhappy\" to \"Happy\" against \"Slow\" to \"Fast\".",
+  "shortHTML": "A quadrant chart with one point, plotting &quot;Unhappy&quot; to &quot;Happy&quot; against &quot;Slow&quot; to &quot;Fast&quot;.",
+  "expectedSubstrings": [
+    "<p><strong>The chart has a single point, \"Search\", in \"Fix\" (bottom right).</strong></p>",
+    "<caption>Data table for this quadrant chart</caption>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1151,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

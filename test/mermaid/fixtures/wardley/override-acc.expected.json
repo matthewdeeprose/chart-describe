@@ -1,0 +1,52 @@
+{
+  "note": "ITEM 130 SESSION 5. Gold E1 plus one accTitle line and one accDescr line straight after the header (clause X3, EDGE 5). Neither is drawn or narrated by the module (WD16), so its own tiers equal E1's; the core's author override still wins on the production path, so coreShort is the accTitle text and coreDetailed the accDescr text, hand-authored from the source lines. The deliberate override pair; no other fixture carries an acc line.",
+  "labels": [
+    "Tea shop",
+    "Cup of tea",
+    "Kettle"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map titled \"Tea shop\" with one anchor, five components and two links.",
+  "shortHTML": "A Wardley map titled &quot;Tea shop&quot; with one anchor, five components and two links.",
+  "coreShort": "Tea shop map for screen readers",
+  "coreDetailed": "A small map of making tea.",
+  "expectedSubstrings": [
+    "<p>This Wardley map is titled \"Tea shop\".</p>",
+    "<li>It has one anchor, five components and two links.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Genesis\", from 0 up to 25.</li>",
+    "<li>\"Custom Built\", from 25 up to 50.</li>",
+    "<li>\"Product\", from 50 up to 75.</li>",
+    "<li>\"Commodity\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<li>The components include one pipeline, \"Power\", with two variants.</li>",
+    "<li>One component evolves.</li>",
+    "<tr><td>\"Customer\"</td><td>anchor</td><td>Product</td><td>60</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Cup of tea\"</td><td>component</td><td>Product</td><td>65</td><td>80</td><td>build</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Kettle\"</td><td>component</td><td>Custom Built</td><td>35</td><td>40</td><td>market</td><td>yes</td><td>evolution 75</td></tr>",
+    "<tr><td>\"Power\"</td><td>pipeline</td><td>Custom Built</td><td>40</td><td>23</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Gas\"</td><td>pipeline variant</td><td>Genesis</td><td>20</td><td>20</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Mains\"</td><td>pipeline variant</td><td>Product</td><td>60</td><td>20</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<li>\"Customer\" is joined to \"Cup of tea\".</li>",
+    "<li>\"Cup of tea\" is joined to \"Kettle\", labelled \"boils water\".</li>",
+    "<li>Pipeline \"Power\" spans its variants from evolution 20 to evolution 60: \"Gas\" and \"Mains\".</li>",
+    "<dt>Anchors</dt><dd>one</dd>",
+    "<dt>Components</dt><dd>five</dd>",
+    "<dt>Links</dt><dd>two</dd>",
+    "<dt>Pipelines</dt><dd>one</dd>",
+    "<dt>Evolving components</dt><dd>\"Kettle\"</dd>",
+    "<dt>Most linked</dt><dd>\"Cup of tea\", with two links</dd>",
+    "<dt>Sourcing</dt><dd>build one, market one</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Customer\"</td><td>anchor</td><td>Product</td><td>60</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Cup of tea\"</td><td>component</td><td>Product</td><td>65</td><td>80</td><td>build</td><td>no</td><td>none</td></tr>\n<tr><td>\"Kettle\"</td><td>component</td><td>Custom Built</td><td>35</td><td>40</td><td>market</td><td>yes</td><td>evolution 75</td></tr>\n<tr><td>\"Power\"</td><td>pipeline</td><td>Custom Built</td><td>40</td><td>23</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Gas\"</td><td>pipeline variant</td><td>Genesis</td><td>20</td><td>20</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Mains\"</td><td>pipeline variant</td><td>Product</td><td>60</td><td>20</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Links</h4>\n<ol>\n<li>\"Customer\" is joined to \"Cup of tea\".</li>\n<li>\"Cup of tea\" is joined to \"Kettle\", labelled \"boils water\".</li>\n</ol>",
+    "<h4>Pipelines</h4>\n<ol>\n<li>Pipeline \"Power\" spans its variants from evolution 20 to evolution 60: \"Gas\" and \"Mains\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>one</dd>\n<dt>Components</dt><dd>five</dd>\n<dt>Links</dt><dd>two</dd>\n<dt>Pipelines</dt><dd>one</dd>\n<dt>Evolving components</dt><dd>\"Kettle\"</dd>\n<dt>Most linked</dt><dd>\"Cup of tea\", with two links</dd>\n<dt>Sourcing</dt><dd>build one, market one</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2390,
+    "headings": 5,
+    "listItems": 13,
+    "tables": 1
+  }
+}

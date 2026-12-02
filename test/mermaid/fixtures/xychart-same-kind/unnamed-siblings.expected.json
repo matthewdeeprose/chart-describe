@@ -1,0 +1,32 @@
+{
+  "note": "WITNESS FOR THE SERIES-IDENTITY RULING of 24 August 2026, the choke-point half of rule XC15's enactment. Five series — three bar (the first named) and two line (the first named) — so both within-kind ordinals are exercised and both named/unnamed forms sit in one description. IT PINS THREE THINGS THAT USED TO DISAGREE. (1) The composition clause introduces every series by kind, ordinal and name: `a bar series named \"Lecture attendance\", a second bar series, a third bar series, a line series named \"Panopto views\", and a second line series` — position 1 carries no ordinal because it IS the visible first the later ordinals count from, and the count includes named series, which is what gives `a second bar series` a first to refer to (probe sweep XP5). (2) The insight labels are UNCHANGED by this ruling and are pinned anyway, because they are now computed from the same `seriesIdentity` as the headers and must not drift from them. (3) The column headers are numbered — `Bar series 2`, `Bar series 3`, `Line series 2` — where before this the header path consulted no position at all and emitted `Bar series` TWICE, so one description called a series `the second bar series` in prose and gave its column the same header as its sibling's (probe sweep XP3, XP4). The FORBIDDEN needles are each attributable to one rule: `<th scope=\"col\">Bar series</th>` cannot occur in correct output here and reddens if the header numbering is removed; `a series named \"` reddens on a revert to name-replaces-kind. The Oxford comma before the fifth item is the shared list formatter's own behaviour at three-plus items, derived from its source rather than assumed. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This combined chart titled \"Module engagement, five measures\" shows \"Students\" for four shared weeks. The chart has It now says: This combined chart titled \"Module engagement, five measures\" shows \"Students\" for four shared weeks, from \"Week 1\" to \"Week 4\". The chart has",
+  "labels": [
+    "Module engagement, five measures",
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Students",
+    "Lecture attendance",
+    "Panopto views"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"Module engagement, five measures\" showing \"Students\" with three bar series and two line series over four shared weeks. The \"Lecture attendance\" series shows the highest overall values.",
+  "shortHTML": "A combined chart titled &quot;Module engagement, five measures&quot; showing &quot;Students&quot; with three bar series and two line series over four shared weeks. The &quot;Lecture attendance&quot; series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This combined chart titled \"Module engagement, five measures\" shows \"Students\" for four shared weeks, from \"Week 1\" to \"Week 4\". The chart has five data series: a bar series named \"Lecture attendance\", a second bar series, a third bar series, a line series named \"Panopto views\", and a second line series.</p>\n<p>Weeks are plotted on the x-axis, and the y-axis, \"Students\", runs from 0 to 300.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The \"Lecture attendance\" series shows the highest overall values.</strong></li>\n<li>The \"Panopto views\" series shows a consistently increasing trend.</li>\n<li>The \"Panopto views\" series peaks at 210 (\"Week 4\").</li>\n<li>The \"Panopto views\" series reaches its lowest point at 90 (\"Week 1\").</li>\n<li>The second line series shows a generally increasing trend, with fluctuations.</li>\n<li>The second line series peaks at 70 (\"Week 4\").</li>\n<li>The second line series reaches its lowest point at 40 (\"Week 1\").</li>\n<li>Highest value in the \"Lecture attendance\" series: 210 (\"Week 1\").</li>\n<li>Lowest value in the \"Lecture attendance\" series: 160 (\"Week 4\").</li>\n<li>Highest value in the second bar series: 150 (\"Week 4\").</li>\n<li>Lowest value in the second bar series: 120 (\"Week 1\").</li>\n<li>Highest value in the third bar series: 80 (\"Week 4\").</li>\n<li>Lowest value in the third bar series: 60 (\"Week 1\").</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Module engagement, five measures</caption>\n<thead><tr><th scope=\"col\">Week</th><th scope=\"col\">Lecture attendance</th><th scope=\"col\">Bar series 2</th><th scope=\"col\">Bar series 3</th><th scope=\"col\">Panopto views</th><th scope=\"col\">Line series 2</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Week 1</th><td>210</td><td>120</td><td>60</td><td>90</td><td>40</td></tr>\n<tr><th scope=\"row\">Week 2</th><td>198</td><td>140</td><td>72</td><td>130</td><td>55</td></tr>\n<tr><th scope=\"row\">Week 3</th><td>175</td><td>132</td><td>66</td><td>160</td><td>52</td></tr>\n<tr><th scope=\"row\">Week 4</th><td>160</td><td>150</td><td>80</td><td>210</td><td>70</td></tr>\n</tbody>\n</table>",
+    "<p>This combined chart titled \"Module engagement, five measures\" shows \"Students\" for four shared weeks, from \"Week 1\" to \"Week 4\". The chart has five data series: a bar series named \"Lecture attendance\", a second bar series, a third bar series, a line series named \"Panopto views\", and a second line series.</p>",
+    "<li>Highest value in the third bar series: 80 (\"Week 4\").</li>",
+    "<thead><tr><th scope=\"col\">Week</th><th scope=\"col\">Lecture attendance</th><th scope=\"col\">Bar series 2</th><th scope=\"col\">Bar series 3</th><th scope=\"col\">Panopto views</th><th scope=\"col\">Line series 2</th></tr></thead>"
+  ],
+  "forbiddenSubstrings": [
+    "<th scope=\"col\">Bar series</th>",
+    "a series named \""
+  ],
+  "fingerprint": {
+    "detailedChars": 2113,
+    "headings": 3,
+    "listItems": 13,
+    "tables": 1
+  }
+}

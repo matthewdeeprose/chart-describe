@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS X14 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 X14). BEHAVIOUR: two series with the same name are told apart by position. The chart seat reported (a labelled expectation, matched by the capture): \"The first \"Total\" series ... and the table header \"Total (series 1)\"\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Two series with one name",
+    "Total",
+    "Jan"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Two series with one name\" showing \"Count\" over three months. The series have the same average.",
+  "shortHTML": "A line chart titled &quot;Two series with one name&quot; showing &quot;Count&quot; over three months. The series have the same average.",
+  "expectedSubstrings": [
+    "<li>The first \"Total\" series rises.</li>",
+    "<th scope=\"col\">Total (series 1)</th>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The \"Total\" series shows a consistently increasing trend.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1155,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

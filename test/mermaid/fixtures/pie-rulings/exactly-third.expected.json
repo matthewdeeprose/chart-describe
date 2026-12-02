@@ -1,0 +1,17 @@
+{
+  "note": "Pie fix session (29 October 2026), PQ1: a largest share of exactly one third (30 of 90) reads \"exactly a third\". Before the fix it read \"over a third\", which is false. The values are integers so the share is 0.3333... to within 1e-9 and the tolerance, not equality, is what makes it exact. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes. 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); the detailed text no longer carries the average segment size sentence or the Distribution Pattern section, so detailedChars went 2558 to 2344 and headings 4 to 3; the new forbidden needles \"The average segment size is\" and \"Distribution Pattern\" keep the old text out.",
+  "labels": ["Exactly a third", "Alpha", "Beta", "Gamma", "Delta"],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Exactly a third\" showing the distribution of four categories. Alpha is the largest segment at 33.3%, representing exactly a third of the total.",
+  "shortHTML": "A pie chart titled &quot;Exactly a third&quot; showing the distribution of four categories. Alpha is the largest segment at 33.3%, representing exactly a third of the total.",
+  "expectedSubstrings": [
+    "representing <span class=\"diagram-proportion\">exactly a third</span> of the total.</strong></li>"
+  ],
+  "forbiddenSubstrings": ["<span class=\"diagram-proportion\">over a third</span>", "The average segment size is", "Distribution Pattern"],
+  "fingerprint": {
+    "detailedChars": 2344,
+    "headings": 3,
+    "listItems": 12,
+    "tables": 0
+  }
+}

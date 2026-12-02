@@ -1,0 +1,16 @@
+{
+  "note": "Item 64, case A: two or more DISTINCT non-default shapes, so the plural claim is supported and the existing sentence stays exactly as it was. This fixture pins behaviour the item 64 fix deliberately did NOT change — the session that shipped that fix verified case A by probe only, which is not a gate, so nothing would have reddened had the plural branch broken later. It completes a deliberate triple that differs by one shape at a time: circled-root.mmd is case C (shapes below the root: none), marked-child.mmd is case B (one, rounded), and this is case A (two, rounded and square) — built from marked-child by giving its second child a square. The shape list order 'rounded, square' is the Set's insertion order over nodeMap, taken from capture.mjs output rather than predicted. It carries NO forbiddenSubstrings, deliberately: the only candidate worth forbidding here is the case-B stem 'The diagram uses the', and no single-edit bite reddens it on this fixture, because disabling the plural branch drops a two-shape diagram into the final else rather than into case B. An unbiteable forbidden entry is decoration, so the case-B stem is forbidden on circled-root.mmd instead, where its bite is decisive. 21 November 2026 (item 189 build 2, ruling MM3, item 71): REPOINTED. This fixture pinned a defect as correct: its root is written `root((Assessment))`, a circle, which the module read as rounded, so the shape list read 'rounded, square' with the ROOT supplying 'rounded' (the child written `Formative(Formative)` is rounded too, so the set did not change). The module now reads the root as a circle, so the set holds three shapes and the list reads 'circle, rounded, square' (the root is first in the Set's insertion order). The expected substring and detailedChars (2119 to 2126, the gate's reported value) are repointed. The case it stands for, two or more distinct shapes giving the plural sentence, is unchanged.",
+  "labels": ["Assessment", "Formative", "Summative"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Assessment\" containing 3 concepts organised into 2 levels. The main branches are: Formative, Summative.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Assessment</span>\" containing <span class=\"diagram-node-count\">3</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Formative</span>, <span class=\"diagram-branch-name\">Summative</span></span>.",
+  "expectedSubstrings": [
+    "<p>The diagram uses different shapes (circle, rounded, square) to visually distinguish between different types of concepts.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2126,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  }
+}

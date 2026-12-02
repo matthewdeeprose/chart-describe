@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source x-e-single-blank in the message of 9 November 2026). BEHAVIOUR: the only series, named with a single space, reads 'The line series', not 'Unlabelled series 1', in the short and in the insights. The chart seat quoted (a labelled expectation, matched by the capture): \"(short) A line chart titled \"E single\" showing \"Y\" over six categories. The line series shows a consistently increasing trend, ranging from 1 to 6.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md).",
+  "labels": [
+    "E single",
+    "L1",
+    "L6"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"E single\" showing \"Y\" over six categories. The line series shows a consistently increasing trend, ranging from 1 to 6.",
+  "shortHTML": "A line chart titled &quot;E single&quot; showing &quot;Y&quot; over six categories. The line series shows a consistently increasing trend, ranging from 1 to 6.",
+  "expectedSubstrings": [
+    "<li><strong>The line series shows a consistently increasing trend, ranging from 1 to 6.</strong></li>",
+    "<li>The line series peaks at 6 (\"L6\").</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Unlabelled series 1 shows a consistently increasing trend"
+  ],
+  "fingerprint": {
+    "detailedChars": 962,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

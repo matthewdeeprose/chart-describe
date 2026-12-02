@@ -1,0 +1,21 @@
+{
+  "note": "Item 194 build 2, CD-100b R1 control (ruling GR8), 27 November 2026. The same source as r1-bst with the date moved to 18 January 2026, when UTC and London agree. It reads the whole-day sentence before and after the fix, in any zone, so a red here is a defect in the fix and not a time-zone effect. Measured in Part A: in Europe/London and in UTC both read '\"Whole day\" runs on 18 January 2026, lasting 1 day.'",
+  "labels": ["Whole day"],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with one task, on 18 January 2026.",
+  "shortHTML": "A Gantt chart with one task, on 18 January 2026.",
+  "expectedSubstrings": [
+    "<li>\"Whole day\" runs on 18 January 2026, lasting 1 day.</li>",
+    "<tr><th scope=\"row\">Whole day</th><td>18 January 2026</td><td>18 January 2026</td><td>1 day</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "01:00",
+    "00:00"
+  ],
+  "fingerprint": {
+    "detailedChars": 653,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

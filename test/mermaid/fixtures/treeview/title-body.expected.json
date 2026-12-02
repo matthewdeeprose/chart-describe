@@ -1,0 +1,32 @@
+{
+  "note": "ITEM 122 SESSION 5. New. MQ4 on the body route: a body title holding an ampersand is read as the title in the short (plain, never escaped), in the short HTML and in the Overview (escaped once), with its disclosure once. The module has no route-specific branch, so the pair with title-frontmatter binds the surface's two title routes rather than two module arms.",
+  "labels": [
+    "Plans & notes",
+    "readme.md"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view titled \"Plans & notes\" with one item in one level.",
+  "shortHTML": "A tree view titled &quot;Plans &amp; notes&quot; with one item in one level.",
+  "expectedSubstrings": [
+    "<p>The tree view is titled \"Plans &amp; notes\" (written in the code, not drawn in the picture). The tree view has one item in one level: one file. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>File \"readme.md\".</li>",
+    "<dt>Items</dt><dd>one</dd>",
+    "<dt>Folders</dt><dd>none</dd>",
+    "<dt>Files</dt><dd>one</dd>",
+    "<dt>Leaves</dt><dd>one</dd>",
+    "<dt>Deepest level</dt><dd>one, with \"readme.md\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>File \"readme.md\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>one</dd>\n<dt>Folders</dt><dd>none</dd>\n<dt>Files</dt><dd>one</dd>\n<dt>Leaves</dt><dd>one</dd>\n<dt>Deepest level</dt><dd>one, with \"readme.md\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;"
+  ],
+  "fingerprint": {
+    "detailedChars": 569,
+    "headings": 3,
+    "listItems": 1,
+    "tables": 0
+  }
+}

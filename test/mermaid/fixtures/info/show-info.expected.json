@@ -1,0 +1,16 @@
+{
+  "note": "RULED EDGE 1 of 1 (register item 96) - `info showInfo`. SOURCE AND EVERY EXPECTED TIER TAKEN from the ruled edge of docs/mermaid-info-gold-targets-2026-09-30.md (VERSION 1), whose bytes equal target E1's, and written by hand before the gate ran. WHAT IT PINS: rule IN3, that `showInfo` draws nothing different (census Q3: byte-identical SVG) and is therefore not narrated. The db records no `showInfo` at all (census Q2), so the module has nothing to read it from even if it wanted to. `shortHTML` equals `short` by ruling IS3. MOVED 1 October 2026 at the pin flip to mermaid@11.17.2: the drawn version text moves with the Mermaid version by construction (`v11.17.2`, one character longer, so detailedChars 124 to 125); replaced by hand and checked against the gate's own value, never recorded. The first sentences of this note describe the 11.6.0 state it was written on.",
+  "labels": [],
+  "detectedType": "info",
+  "short": "A Mermaid information panel showing Mermaid version 11.17.2.",
+  "shortHTML": "A Mermaid information panel showing Mermaid version 11.17.2.",
+  "expectedSubstrings": [
+    "<p>This Mermaid information panel draws one line of text, the Mermaid version 11.17.2, and nothing else.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 125,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

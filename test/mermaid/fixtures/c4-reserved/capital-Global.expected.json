@@ -1,0 +1,27 @@
+{
+  "note": "CONTROL for item 195 build 1 (rule C14, ruling C4B3), 21 November 2026. A boundary aliased `Global` with a capital draws normally (measurement c-title-Global, byte for byte: 6 texts, 19 shapes), so the description reads as it always did and must NOT say the picture is blank. Only the exact lower-case alias collides. Values from the gate's own capture.",
+  "labels": [
+    "Boundary label",
+    "Inside",
+    "Outside"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram with two elements in one boundary and no relationships.",
+  "shortHTML": "A C4 system context diagram with two elements in one boundary and no relationships.",
+  "coreShort": "A C4 system context diagram with two elements in one boundary and no relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram with two elements in one boundary and no relationships.</p>\n<p>The elements are two people.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Boundary label\", a boundary of kind \"system\" containing:<ul>\n<li>\"Inside\", a person.</li>\n</ul></li>\n<li>\"Outside\", a person.</li>\n</ul>\n<h4>Relationships</h4>\n<p>None.</p>",
+  "expectedSubstrings": [
+    "<li>\"Boundary label\", a boundary of kind \"system\" containing:<ul>",
+    "<li>\"Inside\", a person.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "draws nothing",
+    "Mermaid keeps"
+  ],
+  "fingerprint": {
+    "detailedChars": 345,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "ITEM 122 SESSION 7 (the treeView fix). New. TF1 on the title route (body route): a bare & and a bare < in a body title. The sanitiser writes &amp; and &lt; for both as soon as the string holds a <, so the db title reads the codes; the author typed the characters, so the short reads Plans & notes < drafts (plain, never escaped) and the Overview escapes it once. The frontmatter route is bound by the adapter's self-check row TV18.",
+  "labels": [
+    "Plans & notes < drafts",
+    "readme.md"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view titled \"Plans & notes < drafts\" with one item in one level.",
+  "shortHTML": "A tree view titled &quot;Plans &amp; notes &lt; drafts&quot; with one item in one level.",
+  "expectedSubstrings": [
+    "<p>The tree view is titled \"Plans &amp; notes &lt; drafts\" (written in the code, not drawn in the picture). The tree view has one item in one level: one file. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>File \"readme.md\".</li>",
+    "<dt>Items</dt><dd>one</dd>",
+    "<dt>Folders</dt><dd>none</dd>",
+    "<dt>Files</dt><dd>one</dd>",
+    "<dt>Leaves</dt><dd>one</dd>",
+    "<dt>Deepest level</dt><dd>one, with \"readme.md\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>File \"readme.md\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>one</dd>\n<dt>Folders</dt><dd>none</dd>\n<dt>Files</dt><dd>one</dd>\n<dt>Leaves</dt><dd>one</dd>\n<dt>Deepest level</dt><dd>one, with \"readme.md\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "&amp;lt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 581,
+    "headings": 3,
+    "listItems": 1,
+    "tables": 0
+  }
+}

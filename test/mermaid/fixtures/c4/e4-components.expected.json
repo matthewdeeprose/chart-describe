@@ -1,0 +1,31 @@
+{
+  "note": "GOLD EXEMPLAR 4 of 6 — C4Component, UNTITLED. Source EXTRACTED from the FROZEN targets document by gold-compare's own parser regexes, never typed; every tier asserted BYTE-EQUAL to the document before this file was written. Added 17 September 2026, register item 84 session 5 (fixtures). WHAT IT PINS THAT NO OTHER GOLD FIXTURE DOES: C1's UNTITLED DROP, getTitle() being the empty string and the canvas drawing no title text — the only one of the six — and with it the ONLY case in the corpus where the two short tiers are BYTE-IDENTICAL, `shortHTML` equalling `short` because there is no title whose quotation marks could be escaped. The document states that identity in place of a SHORT HTML block and this fixture pins it as a value, so a module that started escaping the assembled line would redden here as well as on the five with titles. C1's SINGULAR `in one boundary`. A single-family breakdown, `The elements are three components.`, the only one of the six. C13's EMPTY-WRAPPER arm, the first relationship having three arguments so its techn is a wrapper holding the empty string rather than an absent key, and taking no technology clause either way. And CR12's `to itself`, which SURVIVED CR14 — the construction is CR12's and only the spelling around it moved. `coreShort` and `coreDetailed` are MEASURED and asserted equal to the gold's tiers — see exemplar 1's note.",
+  "labels": [
+    "Sign In Controller",
+    "Security Component",
+    "Credential Store",
+    "API Application"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 component diagram with three elements in one boundary and three relationships.",
+  "shortHTML": "A C4 component diagram with three elements in one boundary and three relationships.",
+  "coreShort": "A C4 component diagram with three elements in one boundary and three relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 component diagram with three elements in one boundary and three relationships.</p>\n<p>The elements are three components.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"API Application\", a container boundary containing:<ul>\n<li>\"Sign In Controller\", a component using \"Spring MVC Rest Controller\": Allows users to sign in.</li>\n<li>\"Security Component\", a component using \"Spring Bean\": Provides functionality related to signing in.</li>\n<li>\"Credential Store\", a database component using \"Spring Bean\": Reads credentials from the database.</li>\n</ul></li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Sign In Controller\", \"Uses\", \"Security Component\".</li>\n<li>\"Security Component\", \"Reads from\", \"Credential Store\", using \"JDBC\".</li>\n<li>\"Security Component\" to itself, \"Retries against itself\", using \"In-process\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 component diagram with three elements in one boundary and three relationships.</p>",
+    "<p>The elements are three components.</p>",
+    "<li>\"API Application\", a container boundary containing:<ul>",
+    "<li>\"Sign In Controller\", a component using \"Spring MVC Rest Controller\": Allows users to sign in.</li>",
+    "<li>\"Security Component\", a component using \"Spring Bean\": Provides functionality related to signing in.</li>",
+    "<li>\"Credential Store\", a database component using \"Spring Bean\": Reads credentials from the database.</li>",
+    "<li>\"Sign In Controller\", \"Uses\", \"Security Component\".</li>",
+    "<li>\"Security Component\", \"Reads from\", \"Credential Store\", using \"JDBC\".</li>",
+    "<li>\"Security Component\" to itself, \"Retries against itself\", using \"In-process\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 833,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 0
+  }
+}

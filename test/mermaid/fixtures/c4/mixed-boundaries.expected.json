@@ -1,0 +1,29 @@
+{
+  "note": "EDGE FIXTURE for ruling CR17, the ONE ruling of 18 September 2026 that cures a defect a reader could already meet. Added 18 September 2026, register item 84 session 7. Every expected value below is DERIVED from the VERSION 2 rules and the detailed fragment is ASSEMBLED from the derived lines, so the character count is a consequence of them rather than a reading of the module; --record-baseline was not used. WHAT IT PINS THAT NO OTHER FIXTURE DOES: C1's boundary clause with BOTH SORTS PRESENT. Sweep finding F2 measured the old form - which substituted the noun on getC4Type() and then applied it to EVERY boundary - reading `in four deployment nodes` about a diagram drawing two deployment nodes and two system boundaries, while its own detailed tier named both sorts correctly eleven lines away. THE SHORT AND THE DETAILED CONTRADICTED EACH OTHER ON A FACT THE READER IS GIVEN TWICE, and the short is the one a listener hears first. NO GOLD TARGET REACHES THIS ARM: E6's four boundaries are all deployment nodes and no other exemplar carries one, which is why the defect sat in a module gold-compare had already read at six of six. The counts are ONE node and TWO boundaries deliberately, so the two nouns are exercised at DIFFERENT numbers and a form that pluralised them together would redden here. IT REACHED BOTH OF THE TWO RESIDUALS THE ITEM 84 CLOSE REFERRED BACK, THE SEAT HAS NOW RULED BOTH, AND THIS FIXTURE THEREFORE MOVED TWICE ON 18 September 2026 - once per ruling, being the only place in the corpus either form can be read. It said of the first: the deployment nodes technology is UNQUOTED on its boundary line while both containers are quoted, pinned here as the CURRENT answer rather than the settled one, and if the seat rules it the other way this fixture moves. CR23 RULED IT THE OTHER WAY AND THE FIXTURE MOVED - the node line now reads `a deployment node using \"Ubuntu 16.04 LTS\" containing:`, ONE value, in coreDetailed and in expectedSubstrings. It said of the second: reading the short aloud shows CR17s own unconsidered consequence, three \"and\"s in a row. CR24 RULED THAT JOIN A COMMA LIST and dropped the preposition, so the short now reads `with two elements, one deployment node, two boundaries and one relationship` - FIVE values, the short, the shortHTML, the coreShort, the coreDetailed opening and the first expectedSubstring. CR17s PER-SORT COUNTING IS UNTOUCHED and is still what this fixture exists to pin; the counts are still ONE node and TWO boundaries deliberately, so the two nouns stay exercised at different numbers and a form that pluralised them together would still redden here. detailedChars 793 -> 790: CR23 adds two characters and CR24 removes five, and the net of MINUS THREE is that arithmetic rather than a number read off a run.",
+  "labels": [
+    "A System Boundary",
+    "Node Inside A Boundary",
+    "First Application",
+    "Another System Boundary",
+    "Second Application"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 deployment diagram titled \"Mixed Containment\" with two elements, one deployment node, two boundaries and one relationship.",
+  "shortHTML": "A C4 deployment diagram titled &quot;Mixed Containment&quot; with two elements, one deployment node, two boundaries and one relationship.",
+  "coreShort": "A C4 deployment diagram titled \"Mixed Containment\" with two elements, one deployment node, two boundaries and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 deployment diagram titled \"Mixed Containment\" with two elements, one deployment node, two boundaries and one relationship.</p>\n<p>The elements are two containers.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"A System Boundary\", a system boundary containing:<ul>\n<li>\"Node Inside A Boundary\", a deployment node using \"Ubuntu 16.04 LTS\" containing:<ul>\n<li>\"First Application\", a container using \"Java and Spring MVC\": Runs inside a node inside a boundary.</li>\n</ul></li>\n</ul></li>\n<li>\"Another System Boundary\", a system boundary containing:<ul>\n<li>\"Second Application\", a container using \"C# and ASP.NET\": Runs inside a boundary with no node.</li>\n</ul></li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"First Application\", \"Calls\", \"Second Application\", using \"HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 deployment diagram titled \"Mixed Containment\" with two elements, one deployment node, two boundaries and one relationship.</p>",
+    "<li>\"Node Inside A Boundary\", a deployment node using \"Ubuntu 16.04 LTS\" containing:<ul>",
+    "<li>\"First Application\", a container using \"Java and Spring MVC\": Runs inside a node inside a boundary.</li>",
+    "<li>\"Another System Boundary\", a system boundary containing:<ul>",
+    "<li>\"Second Application\", a container using \"C# and ASP.NET\": Runs inside a boundary with no node.</li>",
+    "<li>\"First Application\", \"Calls\", \"Second Application\", using \"HTTPS\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 790,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

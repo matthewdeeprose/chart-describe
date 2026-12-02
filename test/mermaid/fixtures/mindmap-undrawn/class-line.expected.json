@@ -1,0 +1,18 @@
+{
+  "note": "Item 189 build 2 (mindmap), 21 November 2026, ruling MM2; finding M5 (CD-44b), source M5 of the measurement (byte for byte): a standalone `:::big` line after A. It is a class decoration of the node before it, not a node. Before the ruling the line left empty text and was read as a concept: '3 concepts organised into 2 levels. The main branches are: A, an unlabelled node.'; Mermaid draws 2 nodes (Root, A). The sentence 'an unlabelled node' still exists in this build for a node that genuinely draws nothing (see mindmap-empty/*); only this false source of it is gone. Needles and both shorts taken verbatim from capture.mjs output.",
+  "labels": ["Root", "A"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Root\" containing 2 concepts organised into 2 levels. The main branches are: A.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Root</span>\" containing <span class=\"diagram-node-count\">2</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">A</span></span>.",
+  "fingerprint": {
+    "detailedChars": 1791,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "and contains 2 total concepts organised into 2 levels.</p>",
+    "<ul class=\"mindmap-main-topics\"><li><span class=\"mindmap-topic\">A</span></li></ul>"
+  ],
+  "forbiddenSubstrings": ["An unlabelled node", "an unlabelled node", "contains 3 total concepts"]
+}

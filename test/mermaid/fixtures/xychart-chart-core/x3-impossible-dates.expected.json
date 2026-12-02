@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-impossible-dates in the CD-26m message of 10 November 2026). BEHAVIOUR: x-axis labels shaped like dates that are not dates (month 13) are 'categories', not 'dates'. The chart seat quoted (a labelled expectation, matched by the capture): \"Categories are plotted on the x-axis, and the y-axis is titled \"Y\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Impossible dates",
+    "2026-13-45",
+    "2026-14-46"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Impossible dates\" showing \"Y\" for two categories. Values range from 1 to 2 with an average of 1.5.",
+  "shortHTML": "A bar chart titled &quot;Impossible dates&quot; showing &quot;Y&quot; for two categories. Values range from 1 to 2 with an average of 1.5.",
+  "expectedSubstrings": [
+    "<p>Categories are plotted on the x-axis, and the y-axis is titled \"Y\".</p>",
+    "<tr><th scope=\"col\">Category</th><th scope=\"col\">Y</th></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "<p>Dates are plotted on the x-axis, and the y-axis is titled \"Y\".</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 750,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

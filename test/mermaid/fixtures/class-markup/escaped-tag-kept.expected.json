@@ -1,0 +1,28 @@
+{
+  "note": "Register item 112, enact 1, iteration 3 (class, 23 October 2026): the negative arm. A tag the author ESCAPED (`&lt;kbd&gt;`, and `#lt;div#gt;` as Mermaid's entity form) is characters, not a tag, and is kept as written, at the class labels, the relation and the note, including an escaped script in the note: the rule runs on the raw string before the decode, where a typed tag and an escaped one are different bytes. Pins only that contentTags and deleteWholeElements did not touch the escaped forms; the entity reading itself is item 82 point 2's. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Keep <kbd>x</kbd> as typed",
+    "Keep <div>y</div> too"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 2 classes and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>Keep &lt;kbd&gt;x&lt;/kbd&gt; as typed: no attributes or methods listed.</li>",
+    "<li>Keep &lt;div&gt;y&lt;/div&gt; too: no attributes or methods listed.</li>",
+    "Labelled \"Pass &lt;var&gt;z&lt;/var&gt; on\".</li>",
+    "<li>A note on Keep &lt;kbd&gt;x&lt;/kbd&gt; as typed reads: Note &lt;script&gt;w&lt;/script&gt; kept.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Keep x as typed",
+    "Keep y too",
+    "Pass z on",
+    "Note kept"
+  ],
+  "fingerprint": {
+    "detailedChars": 882,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

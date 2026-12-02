@@ -1,0 +1,26 @@
+{
+  "note": "THE FOUR-FIELD FLAGS SHAPE, now parsed correctly — this fixture's intent is UPGRADED, not merely re-derived. It writes its status flags as a separate comma-separated metadata field (`Research :done, r1, 2026-01-05, 5d`), giving FOUR fields against the old module's three-capture task-line regex: firstMeta became 'done', no id was found, the real id was read as a timing field, and parseDate was handed the malformed '2026-01-05, 5d'. NO task contributed a start date, so the old baseline encoded a chart with NO PROJECT SPAN AT ALL, and that absence was what this fixture pinned. It was green throughout item 62 for that reason, and the parser hole was registered as the third defect in item 68. WHAT IT USED TO PIN WAS WRONG: a faithful encoding of a dateless chart is a faithful encoding of a defect, and holding it steady protected the defect rather than the behaviour (the pie-escaping precedent). It now pins the opposite — that the four-field shape yields full dates, both flags, the milestone, the `after` chain and the weekend exclusion — because item 68's module reads Mermaid's own resolved gantt db through the parse adapter's seventh surface instead of re-parsing the source. It is ALSO the corpus's first carrier of gold rule G2's status sentence, which is why '\"is\"' enters contract.config.json's pluralExceptions in the same change (the ruling of 29 August 2026 measured zero corpus impact at the time; this fixture is what makes it bite). NO forbiddenSubstrings: the old voice's strings cannot be reddened by any bite now that the code emitting them is gone, and a needle nothing can redden is decoration. See docs/mermaid-item-68-module-build-2026-08-29.md and docs/mermaid-gantt-gold-targets-2026-08-29.md.",
+  "labels": [
+    "Research",
+    "Wireframe",
+    "Code",
+    "Launch"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Build\" with four tasks in two sections, one of them a milestone, running from 5 January 2026 to 30 January 2026. One task is complete and one is in progress.",
+  "shortHTML": "A Gantt chart titled &quot;Build&quot; with four tasks in two sections, one of them a milestone, running from 5 January 2026 to 30 January 2026. One task is complete and one is in progress.",
+  "expectedSubstrings": [
+    "<p>This Gantt chart titled \"Build\" shows four tasks in two sections, one of them a milestone, running from 5 January 2026 to 30 January 2026. The chart excludes weekends.</p>",
+    "<li>\"Research\" runs from 5 January 2026 to 9 January 2026, lasting 5 days, and is complete.</li>",
+    "<li>\"Wireframe\" runs from 12 January 2026 to 15 January 2026, lasting 4 days, starting after \"Research\", and is in progress.</li>",
+    "<li>\"Launch\" is a milestone on 30 January 2026, following \"Code\".</li>",
+    "<p>\"Code\" spans 14 calendar days because excluded days fall within it.</p>",
+    "<tr><th scope=\"row\">Launch</th><td>Build</td><td>30 January 2026</td><td>30 January 2026</td><td>0 days</td><td>Milestone</td></tr>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1832,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

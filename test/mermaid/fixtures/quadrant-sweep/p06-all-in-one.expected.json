@@ -1,0 +1,28 @@
+{
+  "note": "SWEEP FINDING F1 (probe P06), RULED as R10 — the maximum EQUALS N. WHAT IT PINS: rule Q7 form 1's amended wording. Before VERSION 2 this read `\"Beta zone\" (top left) holds the most points, five of the five.` — a ratio of a number to itself, which makes a listener hold both numbers only to discover they are the same one. The `short` key pins the matching Q2 sentence, `All five points fall in \"Beta zone\".`, which differs from the takeaway ONLY in omitting the position: the two come from one function (`allPointsSentence`) precisely so they cannot drift. THE FIRING CONDITION IS UNCHANGED — the same unique maximum of at least two — so this is a second wording of one rule and not a second rule. Authored 1 September 2026 by the item 69 FIX SESSION 1, which enacted the seven hostile-sweep rulings as gold VERSION 2. `short` and `shortHTML` are the gate's own reported values; the needle was extracted from the capture and asserted to occur exactly once. See docs/mermaid-item-69-quadrant-fix1-2026-09-01.md.",
+  "labels": [
+    "All in one quadrant",
+    "Low",
+    "High",
+    "Down",
+    "Up",
+    "Alpha zone",
+    "Beta zone",
+    "Gamma zone",
+    "Delta zone",
+    "Charlie",
+    "Echo"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"All in one quadrant\" with five points, plotting \"Low\" to \"High\" against \"Down\" to \"Up\". All five points fall in \"Beta zone\".",
+  "shortHTML": "A quadrant chart titled &quot;All in one quadrant&quot; with five points, plotting &quot;Low&quot; to &quot;High&quot; against &quot;Down&quot; to &quot;Up&quot;. All five points fall in &quot;Beta zone&quot;.",
+  "expectedSubstrings": [
+    "<p><strong>All five points fall in \"Beta zone\" (top left).</strong></p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1604,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

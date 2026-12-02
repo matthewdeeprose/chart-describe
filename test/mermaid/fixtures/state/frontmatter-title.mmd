@@ -1,0 +1,9 @@
+---
+title: Accessibility issue lifecycle
+---
+stateDiagram-v2
+    [*] --> Reported
+    Reported --> Triaged : adviser reviews
+    Triaged --> InProgress : assigned to a team
+    InProgress --> Closed : fix applied
+    Closed --> [*]

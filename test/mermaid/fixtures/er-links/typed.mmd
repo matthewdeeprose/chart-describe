@@ -1,0 +1,15 @@
+erDiagram
+    ALPHA["Read <a href='https://example.org/one'>the guide</a> and <a href='https://example.org/two'>the form</a>"] {
+        string name "Note <a href='https://example.org/note'>link</a> here"
+    }
+    BETA["<a href='https://example.org/bold'><b>Bold link</b></a>"] {
+        string size "See <a href='https://example.org/dup'>dup</a> and dup"
+    }
+    GAMMA["Query <a href='https://example.org/a b?x=1&y=2'>spaced</a>"] {
+        string code "Entity <a href='https://example.org/a&quot;b'>quoted</a>"
+    }
+    DELTA["<a href='/relative'>relative</a>, <a href='//example.org/p'>network</a> and <a href='HTTPS://EXAMPLE.ORG/X'>upper</a>"] {
+        string id
+    }
+    ALPHA ||--o{ BETA : "<a href='https://example.org/go'>approved</a>"
+    GAMMA ||--o{ DELTA : "Query <a href='https://example.org/a b?x=1&y=2'>spaced</a> role"

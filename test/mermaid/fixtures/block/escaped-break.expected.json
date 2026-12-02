@@ -1,0 +1,35 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enacted on the block surface: a line break the picture draws is read as a space; a tag the picture prints as characters is read as written. Mermaid draws a typed `<br>` as a break and an author-escaped `&lt;br&gt;` or `#lt;br#gt;` as the characters (measured on 11.17.2, docs/mermaid-item-82-measure-2-2026-10-02.md section 3). The block label `Receive<br>the form`, the edge label `Pass<br>forward` and the label `<br>Lead and trail<br>` carry the typed form and must narrate with one space, the edge-of-string breaks being removed with no space left. The blocks `Check&lt;br&gt;the evidence` and `File#lt;br#gt;the papers` and the edge label `Escaped&lt;br&gt;edge` carry the two escaped forms and must narrate as the characters, escaped once in the HTML. Block labels arrive with every typed spelling already normalised to `<br>` (measured in the raw db, all ten forms). The block short tiers carry no author label, so the short-tier clash with contract clause C2 does not arise; the HTML short tier is published and equals the plain one, which one prediction written before the capture got wrong (it expected none). The decision is made in the parse adapter (decodeAuthorTextBreaks) on the raw string, because after decodeAuthorText the two forms are the same four characters. Authored as predictions before any capture; needles were then taken verbatim from capture.mjs --out output. The needle sets are disjoint by design: the typed set reddens when the transform is off, the escaped set reddens when the transform also collapses the decoded form.",
+  "labels": [
+    "Receive the form",
+    "Check<br>the evidence",
+    "File<br>the papers",
+    "Lead and trail",
+    "Pass forward",
+    "Escaped<br>edge"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with six blocks in two rows across three columns, and two arrows.",
+  "shortHTML": "A block diagram with six blocks in two rows across three columns, and two arrows.",
+  "fingerprint": {
+    "detailedChars": 672,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"Receive the form\", with one arrow.</li>",
+    "<li>\"Lead and trail\".</li>",
+    "to its right, labelled \"Pass forward\".</li>",
+    "<li>\"Check&lt;br&gt;the evidence\", with two arrows.</li>",
+    "<li>\"File&lt;br&gt;the papers\", with one arrow.</li>",
+    "to its right, labelled \"Escaped&lt;br&gt;edge\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Receive&lt;br&gt;the form",
+    "Pass&lt;br&gt;forward",
+    "Check the evidence",
+    "File the papers",
+    "Escaped edge"
+  ]
+}

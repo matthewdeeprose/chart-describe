@@ -1,0 +1,22 @@
+{
+  "note": "Item 195 part 4, 29 November 2026, rule C14 (ruling C4P9; chart seat CD-102 fourth c4 review V-4, source V4). A deployment diagram where a deployment node reuses its holding node's alias: Fine and A are drawn, and the containers C and D are not. The reason reads with the diagram's own word. HEAD said `a boundary reuses the alias \"e\" of the boundary that holds it`. Values from the gate's own capture, never --record-baseline.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 deployment diagram with one element in one deployment node and no relationships.",
+  "shortHTML": "A C4 deployment diagram with one element in one deployment node and no relationships.",
+  "coreShort": "A C4 deployment diagram with one element in one deployment node and no relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 deployment diagram with one element in one deployment node and no relationships. Two elements written in the code are not drawn in the picture: a deployment node reuses the alias \"e\" of the deployment node that holds it.</p>\n<p>The element is one container.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Fine\", a deployment node using \"Linux\" containing:<ul>\n<li>\"A\", a container using \"Go\".</li>\n</ul></li>\n</ul>\n<h4>Relationships</h4>\n<p>None.</p>",
+  "expectedSubstrings": [
+    "Two elements written in the code are not drawn in the picture: a deployment node reuses the alias \"e\" of the deployment node that holds it.",
+    "<p>The element is one container.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "a boundary reuses"
+  ],
+  "fingerprint": {
+    "detailedChars": 461,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

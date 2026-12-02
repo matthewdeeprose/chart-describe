@@ -1,0 +1,31 @@
+{
+  "note": "Rule XC17's n>1 form, `All five values are 12.`, with the count as a word below ten (XC10). The discriminating content is what is ABSENT and what is NOT: the extremes pair goes (XP10), and the whole statistics tier stays — `Standard deviation: 0.` two items below is the honest statement of the same fact and is the strongest argument that the extremes pair should say something different when the range is degenerate. It is also the only fixture in the corpus reaching the skew test at an EXACTLY ZERO tolerance, where `mean > median + 0` and `mean < median - 0` are both false and the symmetric branch fires by the one route with no slack in it. Source is probe 4a verbatim. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Rooms available each weekday\" shows \"Rooms\" for five days. The chart has It now says: This bar chart titled \"Rooms available each weekday\" shows \"Rooms\" for five days, from \"Mon\" to \"Fri\". The chart has",
+  "labels": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Rooms"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Rooms available each weekday\" showing \"Rooms\" for five days. All five values are 12.",
+  "shortHTML": "A bar chart titled &quot;Rooms available each weekday&quot; showing &quot;Rooms&quot; for five days. All five values are 12.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Rooms available each weekday\" shows \"Rooms\" for five days, from \"Mon\" to \"Fri\". The chart has one data series.</p>\n<p>Days are plotted on the x-axis, and the y-axis, \"Rooms\", runs from 0 to 20.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>All five values are 12.</strong></li>\n<li>Average value: 12.</li>\n<li>Standard deviation: 0.</li>\n<li>Median value: 12.</li>\n<li>Distribution is approximately symmetric.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Rooms available each weekday</caption>\n<thead><tr><th scope=\"col\">Day</th><th scope=\"col\">Rooms</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Mon</th><td>12</td></tr>\n<tr><th scope=\"row\">Tue</th><td>12</td></tr>\n<tr><th scope=\"row\">Wed</th><td>12</td></tr>\n<tr><th scope=\"row\">Thu</th><td>12</td></tr>\n<tr><th scope=\"row\">Fri</th><td>12</td></tr>\n</tbody>\n</table>",
+    "<li><strong>All five values are 12.</strong></li>",
+    "<li>Standard deviation: 0.</li>",
+    "<li><strong>All five values are 12.</strong></li>\n<li>Average value: 12.</li>\n<li>Standard deviation: 0.</li>\n<li>Median value: 12.</li>\n<li>Distribution is approximately symmetric.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Highest value: 12",
+    "Lowest value: 12",
+    "Values range from 12 to 12"
+  ],
+  "fingerprint": {
+    "detailedChars": 889,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

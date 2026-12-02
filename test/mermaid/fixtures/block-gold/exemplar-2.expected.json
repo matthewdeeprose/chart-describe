@@ -1,0 +1,29 @@
+{
+  "note": "GOLD EXEMPLAR 2 of 6 — the representative diagram, and the one Matthew's review named. Source EXTRACTED from the FROZEN targets document by gold-compare's own parser, never typed; every tier asserted BYTE-EQUAL to that document before this file was written. Added 13 September 2026, register item 80 session 5 (fixtures). WHAT IT PINS, AND IT IS THE ONLY FIXTURE THAT PINS RULING R6 IN BOTH DIRECTIONS: rule B6's ARROWS QUALIFIER on every one of six blocks, including the three-arrow case on \"Web server\" that no other exemplar reaches; and rule B8's SPATIAL RELATION in both of the two forms the six exemplars reach — `, to its right` three times, and `, in the row below, to the left` ONCE, on b-->d, which is the sentence Matthew's review was about and the only pin the down-and-back form has anywhere in the corpus. It also pins B3's row derivation at its simplest — six cells of width one into rows of three — and B1's full form with every clause firing. `coreShort` and `coreDetailed` are the gold's own bytes, hand-authored from the frozen document: no override can fire on block (B10), so the pair pins that the core production path reaches this module. The expectedSubstrings are verbatim lines of the frozen DETAILED target.",
+  "labels": [
+    "Browser",
+    "Web server",
+    "Database",
+    "Cache",
+    "Queue",
+    "Worker"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with six blocks in two rows across three columns, and four arrows.",
+  "shortHTML": "A block diagram with six blocks in two rows across three columns, and four arrows.",
+  "coreShort": "A block diagram with six blocks in two rows across three columns, and four arrows.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows six blocks in two rows across three columns, connected by four arrows.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Browser\", with one arrow.</li>\n<li>\"Web server\", with three arrows.</li>\n<li>\"Database\", with one arrow.</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"Cache\", with one arrow.</li>\n<li>\"Queue\", with one arrow.</li>\n<li>\"Worker\", with one arrow.</li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"Browser\" points to \"Web server\", to its right.</li>\n<li>\"Web server\" points to \"Database\", to its right.</li>\n<li>\"Web server\" points to \"Cache\", in the row below, to the left.</li>\n<li>\"Queue\" points to \"Worker\", to its right.</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This block diagram shows six blocks in two rows across three columns, connected by four arrows.</p>",
+    "<li>\"Web server\", with three arrows.</li>",
+    "<li>\"Browser\", with one arrow.</li>",
+    "<li>\"Browser\" points to \"Web server\", to its right.</li>",
+    "<li>\"Web server\" points to \"Cache\", in the row below, to the left.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 686,
+    "headings": 3,
+    "listItems": 12,
+    "tables": 0
+  }
+}

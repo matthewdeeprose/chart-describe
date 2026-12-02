@@ -1,0 +1,35 @@
+{
+  "note": "ITEM 125 SESSION 5. New. The NAMES arm of the Categories with no causes row at its boundary: five categories and no causes, so all five are named. Most causes reads none, so no fixture shares a row with the Most causes pair. Disjoint from no-causes-count.",
+  "labels": [
+    "Five bare",
+    "Alpha",
+    "Echo"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Five bare\" with five categories and no causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Five bare&quot; with five categories and no causes.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Five bare\" at the head of the fish. It has five categories and no causes.</p>",
+    "<li>Category \"Alpha\" has no causes.</li>",
+    "<li>Category \"Bravo\" has no causes.</li>",
+    "<li>Category \"Charlie\" has no causes.</li>",
+    "<li>Category \"Delta\" has no causes.</li>",
+    "<li>Category \"Echo\" has no causes.</li>",
+    "<dt>Categories</dt><dd>five</dd>",
+    "<dt>Causes</dt><dd>none</dd>",
+    "<dt>Cause levels</dt><dd>none</dd>",
+    "<dt>Most causes</dt><dd>none</dd>",
+    "<dt>Categories with no causes</dt><dd>\"Alpha\", \"Bravo\", \"Charlie\", \"Delta\" and \"Echo\"</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Alpha\" has no causes.</li>\n<li>Category \"Bravo\" has no causes.</li>\n<li>Category \"Charlie\" has no causes.</li>\n<li>Category \"Delta\" has no causes.</li>\n<li>Category \"Echo\" has no causes.</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>five</dd>\n<dt>Causes</dt><dd>none</dd>\n<dt>Cause levels</dt><dd>none</dd>\n<dt>Most causes</dt><dd>none</dd>\n<dt>Categories with no causes</dt><dd>\"Alpha\", \"Bravo\", \"Charlie\", \"Delta\" and \"Echo\"</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "five categories</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 644,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "Register item 112, enact 1, iteration 2 (flowchart, 23 October 2026), R2c: an input tag reads as its value attribute's text, and as nothing when it has none. Measurement 1 section 5: Mermaid's sanitiser keeps the input and the canvas draws a text box, so the words read the value it carries; the drawn control itself is item 107's. Node A `<input value=Ann>` reads `Name Ann here`; node B `<input>` with no value reads `Blank field`. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Name Ann here",
+    "Blank field"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Name Ann here\" to \"Blank field\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Name Ann here\" to \"Blank field\".",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Name Ann here</span>.</li>",
+    "<li><span class=\"diagram-node\">Blank field</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;input"
+  ],
+  "fingerprint": {
+    "detailedChars": 507,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

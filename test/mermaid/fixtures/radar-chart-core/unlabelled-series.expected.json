@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS R4 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 R4). BEHAVIOUR: a series named with only a zero-width space reads 'Unlabelled series N'. The chart seat reported (a labelled expectation, matched by the capture): \"Unlabelled series 1 (the chart seat's disclosure (b))\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Speed",
+    "Power",
+    "Skill"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<li>Unlabelled series 1, averaging 4. Highest on \"Skill\", lowest on \"Speed\"."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"\u200b\", averaging 4."
+  ],
+  "fingerprint": {
+    "detailedChars": 799,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

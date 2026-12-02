@@ -1,0 +1,17 @@
+{
+  "note": "REGRESSION PIN for measurement report D4. A valid flowchart whose second body line begins with the word 'pie'. Under the old keyword scan this was described as a pie chart; it must detect as flowchart. Renders cleanly, so 'pie' is a legal node id and this is not a contrived input.",
+  "labels": [
+    "Collect responses",
+    "Draw pie chart",
+    "Publish results"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Collect responses\" to \"Publish results\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Collect responses\" to \"Publish results\".",
+  "fingerprint": {
+    "detailedChars": 584,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

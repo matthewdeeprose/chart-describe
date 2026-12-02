@@ -1,0 +1,29 @@
+{
+  "note": "GROUPS TWO DEEP. Added 14 September 2026, register item 80 session 6 (fix), pinning hostile sweep P06. B7's nested `<ol>` is STATED FOR ONE LEVEL AND RECURSES BY CONSTRUCTION, and the gold's own EDGE GAPS table carried this as UNREACHED: gold exemplar E4 is the only group among the six and it is one level deep, so the second level had nothing holding it. THREE THINGS AT ONCE, and each would fail differently. (1) ROW NUMBERING RESTARTS INSIDE EACH GRID — `outer` contains its own `Row one:` and `Row two:`, and `inner` its own `Row one:` — which falls out of `layoutTree` numbering each grid independently and would be invisible in a one-level fixture, where the inner numbering and the root numbering coincide. (2) N COUNTS A GROUP AS A BLOCK AT EVERY DEPTH (B2): six, being `Outside`, `outer`, its two members, `inner`, and `Innermost`; a reading that counted leaves only would give four and a reading that counted the root grid only would give two. (3) B9's ID FALLBACK FIRES ON BOTH COMPOSITES, because the db delivers the EMPTY STRING for a group's label — not the id, not absent — so `outer` and `inner` are the ids narrated, which is the ABSENT-label arm and not R14's whitespace arm. THE CANVAS AGREES ON THE NESTING and the sweep measured it: `b` and `c` share a y inside `outer`, `inner` sits below them, and `d` is inside `inner`. THE BITE: flattening the recursion in `renderCell` — returning the group's own `<li>` without its nested `<ol>` — reddens `coreDetailed` and all four fingerprint rows; making `layoutTree` share one grid across depths reddens the `Row two:` needle alone, which is the half a flattening bite cannot reach. `<h4>Arrows</h4>` is forbidden because this diagram has no edge and gantt G3's omit-the-empty-section rule must hold at the same time the nesting does.",
+  "labels": [
+    "Outside",
+    "In outer one",
+    "In outer two",
+    "Innermost"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with six blocks in one row across two columns.",
+  "shortHTML": "A block diagram with six blocks in one row across two columns.",
+  "coreShort": "A block diagram with six blocks in one row across two columns.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows six blocks in one row across two columns.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Outside\".</li>\n<li>\"outer\", a group containing:<ol>\n<li>Row one:<ul>\n<li>\"In outer one\".</li>\n<li>\"In outer two\".</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"inner\", a group containing:<ol>\n<li>Row one:<ul>\n<li>\"Innermost\".</li>\n</ul></li>\n</ol></li>\n</ul></li>\n</ol></li>\n</ul></li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>\"outer\", a group containing:<ol>",
+    "<li>Row two:<ul>\n<li>\"inner\", a group containing:<ol>\n<li>Row one:<ul>\n<li>\"Innermost\".</li>\n</ul></li>\n</ol></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Arrows</h4>",
+    "Unlabelled block",
+    "Row three:"
+  ],
+  "fingerprint": {
+    "detailedChars": 418,
+    "headings": 2,
+    "listItems": 10,
+    "tables": 0
+  }
+}

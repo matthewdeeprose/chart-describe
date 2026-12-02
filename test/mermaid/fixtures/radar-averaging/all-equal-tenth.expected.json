@@ -1,0 +1,24 @@
+{
+  "note": "RADAR AVERAGING WITNESS W3 (6 November 2026; ruling RA1 on the CD-15e change to RD7). Source taken verbatim from the ruling. Three equal values of 0.3. WHAT IT PINS: that the averaging clause is carried by an all-equal series and follows the one-decimal arm (RD7 as amended 5 November 2026: the clause is omitted only where the scale has no range, EDGE 3), with the RD7 sentence 'The same value on every axis.' after it. The series line is taken verbatim from capture.mjs output. The forbidden needle is the old false text, which read 'averaging 0. The same value on every axis.' for this source. Bites: B1 (whole number only) and B0 (the pre-CD-15e radar file) redden it.",
+  "labels": [
+    "Speed",
+    "Power",
+    "Skill",
+    "S"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<li>\"S\", averaging 0.3. The same value on every axis."
+  ],
+  "forbiddenSubstrings": [
+    "averaging 0. The same"
+  ],
+  "fingerprint": {
+    "detailedChars": 772,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

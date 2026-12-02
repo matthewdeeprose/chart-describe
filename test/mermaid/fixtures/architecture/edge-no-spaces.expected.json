@@ -1,0 +1,22 @@
+{
+  "note": "Item 189 build 4 (architecture), rule AR3, finding A5 (21 November 2026). The source is byte for byte `A5.mmd` from the item 189 measurement 1 scratch folder: an edge written `a:R--L:b`, with no spaces round the dashes. Mermaid accepts it and draws one edge. The old edge pattern needed a space on each side of the dashes, so it read no edge: the words said `containing 2 services.` and the Connections section said `does not show any connections between services.` THE FORBIDDEN NEEDLE is the old no-connections sentence.",
+  "labels": [
+    "Hello",
+    "World"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram containing 2 services with 1 connection.",
+  "shortHTML": "An architecture diagram containing <span class=\"diagram-count\">2</span> services with <span class=\"diagram-count\">1</span> connection.",
+  "expectedSubstrings": [
+    "<span class=\"architecture-source\">Hello</span> connects with <span class=\"architecture-target\">World</span> (from the right side to the left side)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "does not show any connections"
+  ],
+  "fingerprint": {
+    "detailedChars": 2208,
+    "headings": 5,
+    "listItems": 3,
+    "tables": 0
+  }
+}

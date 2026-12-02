@@ -1,0 +1,24 @@
+{
+  "note": "Register item 19, phase 2 (8 August 2026). Pins the one flowchart author-text field item 9 left undecoded, subgraphs[].title, verdict C-FULL — the same verdict as the node and edge labels item 9 adopted, and for the same measured reason: flowchart draws its labels inside an HTML label subtree. THE BRACKETED FORM IS LOAD-BEARING AND NOT A STYLE CHOICE. Mermaid has two ways to title a subgraph and they behave differently: the BARE form (subgraph a #quot; b) rejects every placeholder with a lexical error, and it additionally TRUNCATES an author entity at the semicolon and turns the remainder into a node, changing the diagram itself (docs/mermaid-item19-field-capture-2026-08-08.md section 2.2). Only the bracketed form can carry a placeholder to the description, so only it can pin the transform. subgraphs[].id stays RAW: it is the join key childSubgraphIds resolve against. One consequence is recorded in the adapter at the call site and repeated here so a future editor meets it twice: the consumer narrates sub.title || sub.id, so the fallback branch would speak a raw id where the primary speaks a decoded title. That is unreachable today, precisely because the only form in which the title and the id are the same string is the bare form, which cannot carry a placeholder. The third node sits outside the group so the step list carries an 'Ungrouped steps' segment as well as the titled one. UPDATED 19 August 2026 (Session 5, R8): the title used to be narrated in a trailing Groups list item and is now the group segment's own h5 subheading, so the pinned substring moved with it. What the fixture pins is unchanged - that subgraphs[].title reaches the description DECODED - and the forbidden delimiter sequence still guards the under-decode. No author-typed &#nn; appears, per the corpus rule. The single forbiddenSubstring is the exact delimiter sequence the title would deliver undecoded, and it was demonstrated to redden by a counted bite. Unlike the other three fixtures in this family the flowchart module DOES define an HTML short tier, so shortHTML is pinned as a string rather than asserted null. The labels array carries the decoded character form of the title, because the completeness clause compares against the detailed output's textContent. Moved 30 November 2026 (item 210 round D, RD3): the overview said \"whose names appear as headings in the list below\" for its one group; it now says \"whose name appears as a heading in the list below\". Changed from the gate's reported values (detailedChars 846 to 847).",
+  "labels": [
+    "a \" b",
+    "fetch",
+    "publish",
+    "archive"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps in one group, from \"fetch\" to \"archive\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps in one group, from \"fetch\" to \"archive\".",
+  "expectedSubstrings": [
+    "<h5 class=\"flow-heading group-heading\">a &quot; b</h5>"
+  ],
+  "forbiddenSubstrings": [
+    "ﬂ°quot¶ß"
+  ],
+  "fingerprint": {
+    "detailedChars": 847,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 0
+  }
+}

@@ -1,0 +1,6 @@
+flowchart TD
+    A[Request received] --> B{Route the request?}
+    B -->|Accept| C["Tom & Jerry <b>bold</b>"]
+    B -->|Reject| D[say #quot;stop#quot; now]
+    C --> E[Outcome recorded]
+    D --> E

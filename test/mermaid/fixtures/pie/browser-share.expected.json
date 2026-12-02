@@ -1,0 +1,22 @@
+{
+  "note": "Simple distribution with a clear dominant segment. REPOINTED 29 October 2026 (pie fix session): this said \"4 categories\" in both short tiers and \"significantly larger\" in the Distribution Pattern; it now says \"four categories\" (Matthew's count ruling PC: words to nine) and the pattern paragraph is only \"The average segment size is 25.0%.\" (PQ5 removed the skew sentence and its threshold test), which moved detailedChars from 2801 to 2559 (+3 for the word, -245 for the pattern paragraph). The 62.0% share is not an exact fraction, so \"over half\" is unchanged. Item 66 (28 August 2026) moved detailedChars by 14: seven value renderings each lost a trailing \".0\", and the Chart Construction list stopped lower-casing the four category names, which costs no characters and so contributes nothing to the delta. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes. 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); the detailed text no longer carries the average segment size sentence or the Distribution Pattern section, so detailedChars went 2559 to 2345 and headings 4 to 3; the new forbidden needles \"The average segment size is\" and \"Distribution Pattern\" keep the old text out.",
+  "labels": [
+    "Chrome",
+    "Safari",
+    "Firefox",
+    "Other"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Browser share\" showing the distribution of four categories. Chrome is the largest segment at 62.0%, representing over half of the total.",
+  "shortHTML": "A pie chart titled &quot;Browser share&quot; showing the distribution of four categories. Chrome is the largest segment at 62.0%, representing over half of the total.",
+  "forbiddenSubstrings": [
+    "The average segment size is",
+    "Distribution Pattern"
+  ],
+  "fingerprint": {
+    "detailedChars": 2345,
+    "headings": 3,
+    "listItems": 12,
+    "tables": 0
+  }
+}

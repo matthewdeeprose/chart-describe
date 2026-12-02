@@ -1,0 +1,9 @@
+stateDiagram-v2
+    [*] --> Menu
+    Menu --> Playing : when a game begins
+    Playing --> Menu : Quit Game
+    Playing --> Paused : when the player waits
+    Paused --> Menu : if abandoned
+    Paused --> Settings : when options open
+    Settings --> Menu : Reset All
+    Settings --> [*]

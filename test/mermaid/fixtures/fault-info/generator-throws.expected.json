@@ -1,0 +1,13 @@
+{
+  "note": "Fault-injection fixture, register item 96, 29 September 2026: the INFO generator is stubbed to throw so the core's generation-failed fallback (contract clause X2) is the output under test. It binds the bare `info` row in UNSUPPORTED_HUMAN_NAMES, added with the generator (ruling IS2, the shared phrase `a Mermaid information panel`); without that row both tiers say \"a diagram\". The key set is fault-pie's, copied exactly: no `shortHTML`, because under generator-throw the HTML short tier is preempted and always reads null. The SHORT tier is guarded by the `short` key; the detailed by its fingerprint, whose 469 characters are the core template with \"a Mermaid information panel\" in it, derived by hand from buildGenerationFailedDetailed before the gate ran (the same derivation returns fault-pie's 453 and fault-radar's 455). The generation-failed message deliberately makes no content claims, so labels is empty.",
+  "inject": "generator-throw",
+  "labels": [],
+  "detectedType": "info",
+  "short": "A Mermaid information panel. A description could not be generated for this diagram.",
+  "fingerprint": {
+    "detailedChars": 469,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

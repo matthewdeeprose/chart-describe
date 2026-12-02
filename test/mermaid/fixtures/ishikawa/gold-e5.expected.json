@@ -1,0 +1,44 @@
+{
+  "note": "ITEM 125 SESSION 5. EXTRACTED from docs/mermaid-ishikawa-gold-targets-2026-10-26.md (VERSION 1, FROZEN) by scratch/ishikawa-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold E5. A bare break and a removed script read as unlabelled causes, a blank category with and without a cause (IK4), a duplicate cause read twice in place (IK5), a bare break as one space, an attributed break and a bold tag as written, a placeholder decoded and a bare ampersand and less-than read as typed (IK8, SA1), each escaped once.",
+  "labels": [
+    "Messy labels",
+    "Duplicate name",
+    "Text labels"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Messy labels\" with three categories and 10 causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Messy labels&quot; with three categories and 10 causes.",
+  "coreShort": "An Ishikawa diagram of \"Messy labels\" with three categories and 10 causes.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Messy labels\" at the head of the fish. It has three categories and 10 causes, up to one level deep.</p>\n<h4>Categories</h4>\n<ol>\n<li>Category \"Text labels\". This category has nine causes, as follows.\n<ol>\n<li>An unlabelled cause.</li>\n<li>An unlabelled cause.</li>\n<li>Cause \"Duplicate name\".</li>\n<li>Cause \"Duplicate name\".</li>\n<li>Cause \"line break\".</li>\n<li>Cause \"split&lt;br class=&quot;x&quot;&gt;kept\".</li>\n<li>Cause \"Tag &lt;b&gt;bold&lt;/b&gt; shown\".</li>\n<li>Cause \"a&amp;b;c\".</li>\n<li>Cause \"fish &amp; chips &lt; pie\".</li>\n</ol>\n</li>\n<li>An unlabelled category. This category has one cause, as follows.\n<ol>\n<li>Cause \"Under a blank category\".</li>\n</ol>\n</li>\n<li>An unlabelled category has no causes.</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>three</dd>\n<dt>Causes</dt><dd>10</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>nine, in \"Text labels\"</dd>\n<dt>Categories with no causes</dt><dd>an unlabelled category</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Messy labels\" at the head of the fish. It has three categories and 10 causes, up to one level deep.</p>",
+    "<li>Category \"Text labels\". This category has nine causes, as follows.",
+    "<li>An unlabelled cause.</li>",
+    "<li>Cause \"Duplicate name\".</li>",
+    "<li>Cause \"line break\".</li>",
+    "<li>Cause \"split&lt;br class=&quot;x&quot;&gt;kept\".</li>",
+    "<li>Cause \"Tag &lt;b&gt;bold&lt;/b&gt; shown\".</li>",
+    "<li>Cause \"a&amp;b;c\".</li>",
+    "<li>Cause \"fish &amp; chips &lt; pie\".</li>",
+    "<li>An unlabelled category. This category has one cause, as follows.",
+    "<li>Cause \"Under a blank category\".</li>",
+    "<li>An unlabelled category has no causes.</li>",
+    "<dt>Categories</dt><dd>three</dd>",
+    "<dt>Causes</dt><dd>10</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>nine, in \"Text labels\"</dd>",
+    "<dt>Categories with no causes</dt><dd>an unlabelled category</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Text labels\". This category has nine causes, as follows.\n<ol>\n<li>An unlabelled cause.</li>\n<li>An unlabelled cause.</li>\n<li>Cause \"Duplicate name\".</li>\n<li>Cause \"Duplicate name\".</li>\n<li>Cause \"line break\".</li>\n<li>Cause \"split&lt;br class=&quot;x&quot;&gt;kept\".</li>\n<li>Cause \"Tag &lt;b&gt;bold&lt;/b&gt; shown\".</li>\n<li>Cause \"a&amp;b;c\".</li>\n<li>Cause \"fish &amp; chips &lt; pie\".</li>\n</ol>\n</li>\n<li>An unlabelled category. This category has one cause, as follows.\n<ol>\n<li>Cause \"Under a blank category\".</li>\n</ol>\n</li>\n<li>An unlabelled category has no causes.</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>three</dd>\n<dt>Causes</dt><dd>10</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>nine, in \"Text labels\"</dd>\n<dt>Categories with no causes</dt><dd>an unlabelled category</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "&amp;lt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 1054,
+    "headings": 3,
+    "listItems": 13,
+    "tables": 0
+  }
+}

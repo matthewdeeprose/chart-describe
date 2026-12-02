@@ -1,0 +1,17 @@
+{
+  "note": "Empty-name fix, 7 November 2026 (control found while measuring M2). A bare `state z` followed by a description line `z : Some text` DOES give Mermaid a state (db: z, root_start, s2, s3; 4 nodes against 3), because the description line holds it. The M2 fix drops a bare declaration's state, so it keeps the name when a description line names it; this fixture pins that the state is still counted (3 states) and listed. Needles verbatim from capture.mjs output; the short was authored at creation.",
+  "labels": ["z", "s2", "s3"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the s2 state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1921,
+    "headings": 2,
+    "listItems": 1,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<dt><span class=\"diagram-state\">z</span></dt>"
+  ],
+  "forbiddenSubstrings": []
+}

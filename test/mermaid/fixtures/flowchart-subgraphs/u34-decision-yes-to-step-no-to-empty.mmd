@@ -1,0 +1,6 @@
+flowchart TD
+  S[Start] --> D{Approved}
+  D -->|yes| P[Publish]
+  D -->|no| E
+  subgraph E [Empty]
+  end

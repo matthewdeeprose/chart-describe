@@ -1,0 +1,30 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD1 (H1), CD-102u source u53. One step with a labelled way into a group, an unlabelled way to a step and an unlabelled way into a second group read as a branch list under Start with no split; it now reads \"Start. The flow splits three ways.\" over the nested list, the overview says \"At step one the flow splits into three paths.\" and the short gains \"with a three-way split\". Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Start",
+    "Alpha",
+    "Left",
+    "Beta",
+    "Gamma",
+    "Right",
+    "Delta",
+    "Echo"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 6 steps in two groups, from \"Start\" to one of three outcomes, with a three-way split.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">6</span> steps in two groups, from \"Start\" to one of three outcomes, with a three-way split.",
+  "expectedSubstrings": [
+    "The flow splits three ways.",
+    "At step one the flow splits into three paths.",
+    "If a, go to the group \"Left\"."
+  ],
+  "forbiddenSubstrings": [
+    "parallel paths"
+  ],
+  "fingerprint": {
+    "detailedChars": 1364,
+    "headings": 5,
+    "listItems": 9,
+    "tables": 0
+  }
+}

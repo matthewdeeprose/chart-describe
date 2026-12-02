@@ -1,0 +1,12 @@
+flowchart TD
+    A([Award ratified by the Board of Examiners]) --> B[Graduation clearance opens]
+    B --> C[Finance confirms the tuition account is clear]
+    B --> D[Library confirms no outstanding loans or charges]
+    B --> E[Faculty confirms the award requirements are met]
+    C --> F{All clearance checks passed?}
+    D --> F
+    E --> F
+    F -->|Yes| G[Invitation to the ceremony issued]
+    F -->|No| H[Student contacted to resolve the outstanding block]
+    H --> F
+    G --> I([Degree conferred at graduation])

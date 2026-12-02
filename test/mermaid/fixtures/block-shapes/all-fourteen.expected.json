@@ -1,0 +1,50 @@
+{
+  "note": "ALL FOURTEEN ROWS OF THE B6 SHAPE TABLE. Added 14 September 2026, register item 80 session 6 (fix), pinning hostile sweep P18. THE CORPUS PINNED FIVE — `a rounded block`, `a cylinder`, `a diamond`, `a circle` and `an asymmetric block`, all from gold exemplars E3 and E5 — so nine of the fourteen nouns R3 minted on 5 September 2026 had nothing holding them. The sweep measured all fourteen delivered shape strings against the table and found every one present and every narrated noun the table's; this file is what stops any of them regressing. THREE PROPERTIES OF THE TABLE ARE PINNED HERE AND NOWHERE ELSE. (1) `square` TAKES NO QUALIFIER — it is the default and is deliberately absent from the table, so a lookup miss and \"the default shape\" are the same answer; the forbidden `\"Square\", shown as` is what a `square` row being added would produce, and nothing else in the corpus would notice it. (2) THE MAPPING IS NOT INJECTIVE, ON PURPOSE: `lean_right` and `lean_left` share `a slanted block`, and `trapezoid` and `inv_trapezoid` share `a trapezium`, because the pairs differ only in which way the slope leans, which is not a distinction a description can carry usefully — so any check asserting injectivity over this table must assert it over the DISTINCT-NOUN set instead, and this file is the reason that trap is discoverable. (3) NO COLUMNS ARE DECLARED, so B1 drops the columns clause entirely and the short reads `in one row` with nothing after it — the other half of R9's neighbourhood, which only gold exemplar E1 otherwise reaches, and here at 14 blocks so the digit form fires in the same sentence. THE BITE, PER ROW: deleting any single row from `SHAPE_NOUNS` reddens exactly the one expected substring that names it and leaves the other thirteen green — except the two shared-noun pairs, where deleting one row of a pair reddens one line and leaves its partner green, which is the cheapest possible proof that the two rows are genuinely separate entries and not one.",
+  "labels": [
+    "Square",
+    "Round",
+    "Stadium",
+    "Subroutine",
+    "Cylinder",
+    "Circle",
+    "Double",
+    "Flag",
+    "Diamond",
+    "Hexagon",
+    "LeanRight",
+    "LeanLeft",
+    "Trapezoid",
+    "InvTrapezoid"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with 14 blocks in one row.",
+  "shortHTML": "A block diagram with 14 blocks in one row.",
+  "coreShort": "A block diagram with 14 blocks in one row.",
+  "expectedSubstrings": [
+    "<li>\"Square\".</li>",
+    "<li>\"Round\", shown as a rounded block.</li>",
+    "<li>\"Stadium\", shown as a pill-shaped block.</li>",
+    "<li>\"Subroutine\", shown as a subroutine block.</li>",
+    "<li>\"Cylinder\", shown as a cylinder.</li>",
+    "<li>\"Circle\", shown as a circle.</li>",
+    "<li>\"Double\", shown as a double circle.</li>",
+    "<li>\"Flag\", shown as an asymmetric block.</li>",
+    "<li>\"Diamond\", shown as a diamond.</li>",
+    "<li>\"Hexagon\", shown as a hexagon.</li>",
+    "<li>\"LeanRight\", shown as a slanted block.</li>",
+    "<li>\"LeanLeft\", shown as a slanted block.</li>",
+    "<li>\"Trapezoid\", shown as a trapezium.</li>",
+    "<li>\"InvTrapezoid\", shown as a trapezium.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Square\", shown as",
+    "<h4>Arrows</h4>",
+    "across"
+  ],
+  "fingerprint": {
+    "detailedChars": 729,
+    "headings": 2,
+    "listItems": 15,
+    "tables": 0
+  }
+}

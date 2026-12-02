@@ -1,0 +1,21 @@
+{
+  "note": "CHART-CORE WITNESS P13 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 P13). BEHAVIOUR: positional digits for a value that JavaScript prints in exponent form. The chart seat reported (a labelled expectation, matched by the capture): \"Total: 3000000000000000000000\" SOURCE ADOPTED UNDER RW7: the brief's source was \"A\" : 1e+21 and \"B\" : 2e+21; it missed because Mermaid's lexer rejects exponent notation in a pie value (the generator then reads 1 and 2); the same numbers written as positional digits reach the rule. Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Big numbers"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Big numbers\" showing the distribution of two categories. B is the largest segment at 66.7%, representing over half of the total.",
+  "shortHTML": "A pie chart titled &quot;Big numbers&quot; showing the distribution of two categories. B is the largest segment at 66.7%, representing over half of the total.",
+  "expectedSubstrings": [
+    "Total: <span class=\"diagram-value\">3000000000000000000000</span>"
+  ],
+  "forbiddenSubstrings": [
+    "Total: <span class=\"diagram-value\">3e+21</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1977,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "Rule XC22's UNTITLED form — `This bar chart has one data series of three values.` — the shape with neither a chart title nor a y-descriptor, where the old opener degenerated to the almost contentless `This bar chart is drawn.` It is the sibling of `both-axes-absent` and exists because the title clause and the y-descriptor clause are separate conditionals: a fixture carrying a title cannot prove the untitled branch. It also pins the singular agreement inside the new clause by its absence — three values, so `values`; the one-value form is covered by the degenerate fixtures. The caption falls back to `Data table` with no dangling `for:`, which is XP31's behaviour reached by a second route.",
+  "labels": [],
+  "detectedType": "xychart",
+  "short": "A bar chart. Values range from 4 to 9 with an average of 6.",
+  "shortHTML": "A bar chart. Values range from 4 to 9 with an average of 6.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart has one data series of three values.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 4 to 9 with an average of 6.</strong></li>\n<li>Highest value: 9 (the second point).</li>\n<li>Lowest value: 4 (the third point).</li>\n<li>Average value: 6.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table</caption>\n<thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Value</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">1</th><td>5</td></tr>\n<tr><th scope=\"row\">2</th><td>9</td></tr>\n<tr><th scope=\"row\">3</th><td>4</td></tr>\n</tbody>\n</table>",
+    "<p>This bar chart has one data series of three values.</p>",
+    "<caption>Data table</caption>"
+  ],
+  "forbiddenSubstrings": [
+    "is drawn",
+    "titled",
+    "Data table for:"
+  ],
+  "fingerprint": {
+    "detailedChars": 596,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

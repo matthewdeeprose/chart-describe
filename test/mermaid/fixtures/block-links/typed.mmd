@@ -1,0 +1,9 @@
+block-beta
+    columns 3
+    a["Read <a href='https://example.org/one'>the guide</a> and <a href='https://example.org/two'>the form</a>"] b["<a href='https://example.org/bold'><b>Bold link</b></a>"] c["See <a href='https://example.org/dup'>dup</a> and dup"]
+    d["Query <a href='https://example.org/a b?x=1&y=2'>spaced</a>"] e["Entity <a href='https://example.org/a&quot;b'>quoted</a>"] f["<a href='/relative'>relative</a>, <a href='//example.org/p'>network</a> and <a href='HTTPS://EXAMPLE.ORG/X'>upper</a>"]
+    block:g["Group <a href='https://example.org/group'>link</a>"]
+        h["Inside"]
+    end
+    a -- "Edge <a href='https://example.org/edge'>link</a> here" --> b
+    d -- "<a href='https://example.org/q?x=1&y=2'>spaced edge</a>" --> e

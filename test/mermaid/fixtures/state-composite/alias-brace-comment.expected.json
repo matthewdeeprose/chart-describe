@@ -1,0 +1,19 @@
+{
+  "note": "Item 188 round A3, SA13 (28 November 2026; finding S3-2 of the CD-102c third review, source p01). A `%%` comment after the opening brace of an alias composite (`state \"Running mode\" as Run { %% opens here`) still opens the composite: Mermaid draws one cluster and three states. Round A2's SA8 tested the brace at the very end of the line, so this form was not seen as a composite and Fast, the composite's own start, was narrated as a start of the whole diagram: 'starting from the Running mode and Fast states'. The pattern now allows white space and a `%%` comment after the brace. The same source has one start and one end that are both Running mode, so SA12 gives 'starting from and ending at the Running mode state.' A brace on the NEXT line (n23) is still not matched and goes to the state known-issues item. The forbidden needle is the old start-list sentence as the detailed HTML held it at HEAD 74b64e3 and is not a prefix of the correct text. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Running mode", "Fast", "Slow"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from and ending at the Running mode state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<p><strong>Composite state</strong> containing nested states.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "The process can start in any of these states:"
+  ],
+  "fingerprint": {
+    "detailedChars": 2306,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

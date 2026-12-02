@@ -1,0 +1,23 @@
+{
+  "note": "Register item 208, 1 December 2026 (journey round 2, CD-102aa JB28 to JB30). Here title F#35; and style:x: the style pre-pass needs a # then a ; AFTER the colon, so it does not reach this line and the entity code stands. The old fragment is the forbidden needle where the words changed. The short, shortHTML and coreShort below are the journey module's own output on a clean copy after the change. Measured in docs/mermaid-journey-round2-2026-12-01.md.",
+  "labels": [
+    "A",
+    "Me"
+  ],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"F#35; and style:x\" showing 1 task across 1 section involving Me with a satisfaction score of 3.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">F#35; and style:x</span>\" showing <span class=\"diagram-count\">1</span> task across <span class=\"diagram-count\">1</span> section involving <span class=\"diagram-actors\">Me</span><span class=\"diagram-scores\"> with a satisfaction score of 3</span>.",
+  "coreShort": "A user journey diagram titled \"F#35; and style:x\" showing 1 task across 1 section involving Me with a satisfaction score of 3.",
+  "expectedSubstrings": [
+    "<span class=\"diagram-title\">F#35; and style:x</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-title\">F</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2389,
+    "headings": 5,
+    "listItems": 6,
+    "tables": 0
+  }
+}

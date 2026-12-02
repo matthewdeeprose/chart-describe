@@ -1,0 +1,10 @@
+flowchart TD
+  S[Start] -->|a| G1
+  S --> A[Alpha]
+  S --> G2
+  subgraph G1 [Left]
+    B[Beta] --> C[Gamma]
+  end
+  subgraph G2 [Right]
+    D[Delta] --> F[Echo]
+  end

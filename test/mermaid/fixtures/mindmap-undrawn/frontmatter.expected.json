@@ -1,0 +1,18 @@
+{
+  "note": "Item 189 build 2 (mindmap), 21 November 2026, ruling MM1; finding M2 (CD-44b), source M2 of the measurement (byte for byte). A YAML frontmatter block at the start of the source is not drawn and is not a node. Before the ruling the first line (`---`) was taken as the root, the module fell over, and the words said 'central concept \"Unknown\" containing 0 concepts organised into 0 levels', with the detailed tier saying the diagram could not be parsed for details; Mermaid draws 2 nodes (Root, A). Needles and both shorts taken verbatim from capture.mjs output.",
+  "labels": ["Root", "A"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Root\" containing 2 concepts organised into 2 levels. The main branches are: A.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Root</span>\" containing <span class=\"diagram-node-count\">2</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">A</span></span>.",
+  "fingerprint": {
+    "detailedChars": 1791,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "and contains 2 total concepts organised into 2 levels.</p>",
+    "<ul class=\"mindmap-main-topics\"><li><span class=\"mindmap-topic\">A</span></li></ul>"
+  ],
+  "forbiddenSubstrings": ["Unknown", "could not be parsed", "Study plan"]
+}

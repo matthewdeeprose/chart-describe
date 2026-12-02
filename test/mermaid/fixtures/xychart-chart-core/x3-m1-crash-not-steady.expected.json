@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-m1-crash-not-steady in the CD-26m message of 10 November 2026). BEHAVIOUR: a line that climbs to a peak and then crashes reads 'peaks ... well above its average' and 'rises, then falls', not 'a consistently increasing trend'. The chart seat quoted (a labelled expectation, matched by the capture): \"The \"S\" series rises, then falls.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Crash",
+    "L4"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Crash\" showing \"Y\" over five categories. The \"S\" series peaks at 91 during \"L4\", well above its average.",
+  "shortHTML": "A line chart titled &quot;Crash&quot; showing &quot;Y&quot; over five categories. The &quot;S&quot; series peaks at 91 during &quot;L4&quot;, well above its average.",
+  "expectedSubstrings": [
+    "<li>The \"S\" series rises, then falls.</li>",
+    "<li><strong>The \"S\" series peaks at 91 during \"L4\", well above its average.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The \"S\" series shows a consistently increasing trend, ranging from 1 to 91.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 940,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

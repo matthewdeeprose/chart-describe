@@ -1,0 +1,24 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR25 on the sweep's DEFECT F1, witness p09b taken verbatim. The mean of 0.1, 4.1 and 3.3 is exactly 2.5, a half, which RR14 rounds away from zero to 3; binary floating point sums the three to 7.499999999999999 and the pre-fix module read 'averaging 2'. RR25 finds a half on twice the mean within 1e-9. WHAT IT PINS: the float half rounding UP. Bite: revert roundedMean to Math.round(Math.abs(mean)), which reddens this fixture and half-mean-float-point5 and leaves half-mean-exact green. The forbidden needle is the pre-fix reading.",
+  "labels": [
+    "Attack",
+    "Defence",
+    "Speed",
+    "Drifts low"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<li>\"Drifts low\", averaging 3. Highest on \"Defence\", lowest on \"Attack\"."
+  ],
+  "forbiddenSubstrings": [
+    "averaging 2."
+  ],
+  "fingerprint": {
+    "detailedChars": 809,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

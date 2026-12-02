@@ -1,0 +1,29 @@
+{
+  "note": "Register item 112, enact 1, iteration 2 (flowchart, 23 October 2026): script, style and iframe carry nothing into the words. At the four flowchart positions Mermaid's own database step has already removed them before the adapter sees the label (measurement 1 section 3, group P), so this fixture pins that the words carry nothing of them: the deletion is Mermaid's, not the adapter's, and deleteWholeElements stays false at this surface. A bite of that option therefore moves nothing here; the option is bound on the surfaces whose raw string reaches the helper. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Start here",
+    "Middle step",
+    "End now"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Start here\" to \"End now\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Start here\" to \"End now\".",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Start here</span>.</li>",
+    "<li><span class=\"diagram-action\">Middle step</span>.</li>",
+    "<li><span class=\"diagram-node\">End now</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "alert(1)",
+    "p{}",
+    "&lt;script",
+    "&lt;style",
+    "&lt;iframe"
+  ],
+  "fingerprint": {
+    "detailedChars": 551,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

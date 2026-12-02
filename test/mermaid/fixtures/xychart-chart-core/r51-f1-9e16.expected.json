@@ -1,0 +1,21 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 11 (16 November 2026; the chart-describe seat's round 11 (sync 85fc83d, public 183cdea), source r51-f1-9e16 in the chart seat's round 11 combined pre-run message (15 November 2026, with its cover note of 16 November), section \"THE SENTENCES THAT MOVE, WHOLE\", tagged there \"X1\"). BEHAVIOUR: moved by X1 (the very small numbers, as the message's section 5 names it). On the library at 85fc83d^ the short tier read \"Values range from 0.0000000000000009 to about 0.000000000000001 with an average of 0.00000000000000094.\" and now reads \"Values range from 0.0000000000000009 to about 0.00000000000000098 with an average of 0.00000000000000094.\". The source data line and the chart seat's before and \"becomes\" lines were taken from the message's bytes (the whole .mmd from the chart seat's CD-52m reach builder, proved against the message), and each \"becomes\" line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD. The change is in the short tiers only, so this fixture carries no forbidden needle (forbiddenSubstrings reads the detailed HTML only) and its one needle is an unchanged line; the exact short and shortHTML are the pins that go red under the old library. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round11-2026-11-16.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for two categories. Values range from 0.0000000000000009 to about 0.00000000000000098 with an average of 0.00000000000000094.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for two categories. Values range from 0.0000000000000009 to about 0.00000000000000098 with an average of 0.00000000000000094.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from 0.0000000000000009 to 0.0000000000000009777 with an average of 0.00000000000000094.</strong></li>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 815,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

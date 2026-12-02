@@ -1,0 +1,24 @@
+{
+  "note": "Item 195 part 2, 29 November 2026, rule C14 (rulings C4P1, C4P2). The C4Deployment kind: a Deployment_Node reusing the alias of the Deployment_Node holding it draws nothing (measurement a12), so the kind word is `deployment`. Values from the gate's own capture.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 deployment diagram that draws nothing: a boundary reuses the alias \"d\" of the boundary that holds it.",
+  "shortHTML": "A C4 deployment diagram that draws nothing: a boundary reuses the alias &quot;d&quot; of the boundary that holds it.",
+  "coreShort": "A C4 deployment diagram that draws nothing: a boundary reuses the alias \"d\" of the boundary that holds it.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This C4 deployment diagram draws nothing. A boundary reuses the alias \"d\" of the boundary that holds it, so no element written in the code is drawn in the picture.</p>",
+  "expectedSubstrings": [
+    "<p>This C4 deployment diagram draws nothing. A boundary reuses the alias \"d\" of the boundary that holds it, so no element written in the code is drawn in the picture.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "\"App\", a container",
+    "a deployment node",
+    "<h4>Elements</h4>",
+    "containing:"
+  ],
+  "fingerprint": {
+    "detailedChars": 188,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

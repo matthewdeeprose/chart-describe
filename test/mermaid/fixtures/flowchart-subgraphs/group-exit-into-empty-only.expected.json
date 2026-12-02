@@ -1,0 +1,26 @@
+{
+  "note": "Item 187 round C2, FC6 (CD-102t G1b, FALSE), 29 November 2026. A group that holds steps links to an empty group and nothing follows. At HEAD the link was dropped, so Beta read 'This is the end of the process' and the overview ended at Beta. FC6: the link is kept, so Beta is not an end, the empty group is the end, and Beta carries the group's exit line. Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Work",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps in one group, from \"Alpha\" to \"Empty\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps in one group, from \"Alpha\" to \"Empty\".",
+  "expectedSubstrings": [
+    "It begins at \"Alpha\" and ends at \"Empty\".",
+    "</span>. From the group \"Work\", proceed to the group \"Empty\"."
+  ],
+  "forbiddenSubstrings": [
+    "Beta. This is the end of the process.",
+    "ends at \"Beta\""
+  ],
+  "fingerprint": {
+    "detailedChars": 710,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

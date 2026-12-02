@@ -1,0 +1,27 @@
+{
+  "note": "Item 187 round C2, FC6 (CD-102t F8b, residual R2 of round C), 29 November 2026. Two empty groups sit in a chain between two steps. At HEAD the link between the two empty groups was dropped, so the diagram read as 'two separate flows' with Alpha and Two as starts and One and Beta as ends. FC6: a link between two empty groups is kept (a bridge); the chain is one flow from Alpha to Beta, and each empty group says where it leads. Neither empty group is numbered. Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "One",
+    "Two"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Alpha\" to \"Beta\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Alpha\" to \"Beta\".",
+  "expectedSubstrings": [
+    "It begins at \"Alpha\" and ends at \"Beta\".",
+    "From the group \"One\", proceed to the group \"Two\".",
+    "From the group \"Two\", proceed to step two, \"Beta\"."
+  ],
+  "forbiddenSubstrings": [
+    "separate flows",
+    "begins at either \"Alpha\" or \"Two\""
+  ],
+  "fingerprint": {
+    "detailedChars": 768,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

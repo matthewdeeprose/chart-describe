@@ -1,0 +1,29 @@
+{
+  "note": "Register item 82, entity slice, enactment 2 (6 October 2026). Ruling (Matthew, 6 October 2026): the words read the characters the picture prints, decoded once and escaped once; where the picture prints an HTML entity the author typed unresolved, the words read it as the picture prints it. SEAT READING for this session: Mermaid's own `#name;` codes are the author's plain characters, so `#quot;` which the c4 element canvas prints as `&quot;` reads as a quotation mark; an HTML entity the author typed that the canvas prints unresolved reads as printed. Canvas read on 11.17.2 for this file: `Quote &quot;q&quot;one`, `Apostrophe &apos;a&apos;two and equals &equals;three.`, `Code &quot;c&quot;four`, `Code &#39;t&#39;five`, `Heart &#9829; six.` (the missing space after each closing reference is the canvas's own tspan wrapping). So `&quot;` `&apos;` `&equals;` read as written, as before; `#quot;` `#39;` `#9829;` read as `\"`, `'` and the heart, as before. Nothing moves from the pre-change reading; the file pins the boundary of the resolver: it resolves three references and nothing else. The forbidden `Quote &quot;q&quot; one` is the resolver widened to `&quot;`, and `Code &amp;quot;c` is the code read as the canvas prints it rather than as the author's character. The hex reference `&#x3c;` is NOT in this file: it reads as the picture prints it (`&&x3c;`), the carve-out would read `<`, and the owner has not ruled; that reading is pinned in the adapter's own self-check instead.",
+  "labels": [
+    "Quote &quot;q&quot; one",
+    "Code \"c\" four",
+    "Code 't' five",
+    "Heart ♥ six"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 container diagram titled \"Unresolved forms\" with two elements and one relationship.",
+  "shortHTML": "A C4 container diagram titled &quot;Unresolved forms&quot; with two elements and one relationship.",
+  "coreShort": "A C4 container diagram titled \"Unresolved forms\" with two elements and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 container diagram titled \"Unresolved forms\" with two elements and one relationship.</p>\n<p>The elements are one person and one container.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Quote &amp;quot;q&amp;quot; one\", a person: Apostrophe &amp;apos;a&amp;apos; two and equals &amp;equals; three.</li>\n<li>\"Code &quot;c&quot; four\", a container using \"Code &#39;t&#39; five\": Heart ♥ six.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Quote &amp;quot;q&amp;quot; one\", \"Uses\", \"Code &quot;c&quot; four\", using \"HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>\"Quote &amp;quot;q&amp;quot; one\", a person: Apostrophe &amp;apos;a&amp;apos; two and equals &amp;equals; three.</li>",
+    "<li>\"Code &quot;c&quot; four\", a container using \"Code &#39;t&#39; five\": Heart ♥ six.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Quote &quot;q&quot; one\"",
+    "Apostrophe &#39;a&#39;",
+    "Code &amp;quot;c"
+  ],
+  "fingerprint": {
+    "detailedChars": 538,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

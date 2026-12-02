@@ -1,0 +1,24 @@
+{
+  "note": "THE FIRST X3 GATE IN THE CORPUS, 30 August 2026. Contract clause X3 — the author's accTitle and accDescr overriding the CORE PRODUCTION PATH — is a behaviour on all fifteen generator types, and until this fixture NOTHING in the harness asserted it anywhere. `state/title-and-acctitle` pinned the negative half and its own note warned, in terms, that the positive half was not gated. run.mjs captured `coreShort` and `coreDetailed` per fixture from the start and never read them; the design seat's ruling of 29 August 2026 added the read, and this is the first fixture to use it. The chart is GOLD EXEMPLAR 6's, unchanged, with the two directives inserted in the one-line colon form — deliberately, so the generator halves can be compared against a frozen target rather than against themselves: `short`, `shortHTML` and the whole detailed fragment here are BYTE-IDENTICAL to gantt-gold/exemplar-6's, including the untitled caption 'Data table for this Gantt chart', and the fingerprint agrees at 1019 chars. That identity IS rule G13: the generator never reads accTitle, so a chart carrying one must narrate exactly as the same chart without one. `coreShort` pins the accTitle string and `coreDetailed` the accDescr string, which is where the override actually lands. NO forbiddenSubstrings: the whole-fragment expectedSubstring already reddens on ANY intrusion of the accTitle into the detailed tier, which is strictly stronger than forbidding one string, and no forbidden needle could have been proved to bite within this session's permissions — reddening one would need a temporary reversion of the gantt module, and only mermaid-accessibility-utils.js was in scope for that. Bite proofs, including the utils reversion that reddens coreShort here, are in docs/mermaid-item-68-x3-gate-2026-08-30.md.",
+  "labels": [
+    "Pack boxes",
+    "Move boxes",
+    "Unpack"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with three tasks, running from 2 March 2026 to 7 March 2026.",
+  "shortHTML": "A Gantt chart with three tasks, running from 2 March 2026 to 7 March 2026.",
+  "coreShort": "Moving day schedule",
+  "coreDetailed": "Three packing tasks running from 2 to 7 March 2026.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This Gantt chart shows three tasks, running from 2 March 2026 to 7 March 2026.</p>\n<h4>Schedule</h4>\n<ul>\n<li>\"Pack boxes\" runs from 2 March 2026 to 4 March 2026, lasting 3 days.</li>\n<li>\"Move boxes\" runs on 5 March 2026, lasting 1 day.</li>\n<li>\"Unpack\" runs from 6 March 2026 to 7 March 2026, lasting 2 days.</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>The longest task is \"Pack boxes\", lasting 3 days.</strong></p>\n<p>The schedule spans six calendar days.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for this Gantt chart</caption>\n<thead>\n<tr><th scope=\"col\">Task</th><th scope=\"col\">Start</th><th scope=\"col\">End</th><th scope=\"col\">Duration</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Pack boxes</th><td>2 March 2026</td><td>4 March 2026</td><td>3 days</td></tr>\n<tr><th scope=\"row\">Move boxes</th><td>5 March 2026</td><td>5 March 2026</td><td>1 day</td></tr>\n<tr><th scope=\"row\">Unpack</th><td>6 March 2026</td><td>7 March 2026</td><td>2 days</td></tr>\n</tbody>\n</table>",
+    "<p>This Gantt chart shows three tasks, running from 2 March 2026 to 7 March 2026.</p>",
+    "<caption>Data table for this Gantt chart</caption>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1019,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

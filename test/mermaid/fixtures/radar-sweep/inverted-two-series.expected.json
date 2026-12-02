@@ -1,0 +1,27 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR19's third clause, the Comparison section OMITTED on an inverted scale. AUTHORED this session as EDGE 5's source plus a second series, because both sweep witnesses (p05a, p05c) carry one series and so can never have a Comparison section: a forbidden needle on them could not redden. Recorded as a departure in docs/mermaid-item-93-fix-6-2026-09-29.md. WHAT IT PINS: two plotted series on an inverted scale, each keeping its average and extremes, a two-column Data Table, and NO Comparison, because the picture draws both series as the same circle. Bite: comparing series on an inverted scale again reddens this fixture alone.",
+  "labels": [
+    "Attack",
+    "Defence",
+    "Speed",
+    "Team A",
+    "Team B"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and two series.",
+  "shortHTML": "A radar chart with three axes and two series.",
+  "expectedSubstrings": [
+    "<p>The scale runs from 100 to 0, so every value is drawn at the scale's maximum.</p>",
+    "<li>\"Team B\", averaging 48. Highest on \"Attack\", lowest on \"Defence\".",
+    "<thead><tr><th scope=\"col\">Axis</th><th scope=\"col\">Team A</th><th scope=\"col\">Team B</th></tr></thead>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Comparison</h4>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1031,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 1
+  }
+}

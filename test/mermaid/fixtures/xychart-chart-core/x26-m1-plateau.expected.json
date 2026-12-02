@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source x26-m1-plateau in the CD-27m message of 10 November 2026). BEHAVIOUR: a line level apart from a raised stretch reads 'mostly level, apart from a raised stretch', not 'a stable trend'. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"The line series is mostly level, apart from a raised stretch.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "M-1 stable for a plateau",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"M-1 stable for a plateau\" showing \"Y\" over 12 categories. The line series peaks at 9 during four of the categories, well above its average.",
+  "shortHTML": "A line chart titled &quot;M-1 stable for a plateau&quot; showing &quot;Y&quot; over 12 categories. The line series peaks at 9 during four of the categories, well above its average.",
+  "expectedSubstrings": [
+    "<li>The line series is mostly level, apart from a raised stretch.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The line series shows a stable trend.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1319,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

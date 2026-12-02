@@ -1,0 +1,18 @@
+{
+  "note": "Exercises the happy-path and cycle detection that make this the strongest module. Baseline moved 7 August 2026 by item 11 ledger entry 4 (docs/mermaid-state-wording-2026-08-07.md): all four transition labels — submit, success, error, retry — now take arm (d) of transitionLabelPhrase and read as ', labelled \"submit\"' rather than ' when the submit'. 'success' left arm (b) because that arm now requires two or more words; the other three left the old default, which arm (d) replaces. detailedChars 3946 -> 3967; headings, list items and the short tier are unmoved, and the group membership is unchanged because this diagram declares no alias. Baseline moved again 14 August 2026 by ledger entry 7 (docs/mermaid-entry7-fix-2026-08-14.md): this is the corpus's ONLY pre-existing fixture that produces a Cycles section, and its single cycle — Failed --> Idle : retry — now reads ' via the \"<span class=\"diagram-label\">retry</span>\" transition' rather than ' via the <span class=\"diagram-label\">retry</span> action', through cycleLabelPhrase arm (c). detailedChars 3967 -> 3973 (+2 for the quotation marks, +4 for 'transition' over 'action'); headings, list items, tables and the short tier are all unmoved. The label's own case does not move here — 'retry' is already lower case — so this fixture cannot pin the case-preservation half of entry 7; state/cycle-propernoun does that, and the two other new fixtures pin the condition and unlabelled arms. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": [
+    "Idle",
+    "Processing",
+    "Done",
+    "Failed"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the Idle state and ending at the Done state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 3973,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "note": "Ruling D7c (30 Oct 2026, the Mermaid seat) POSITIVE witness, one series. A band axis, no y-axis title and ONE UNNAMED series (so XC25 supplies no descriptor) gives the merged sentence of XC22, and XC24's span is closed by a comma before `has`: `for three months, from \"Jan\" to \"Mar\", has one data series.` The y-descriptor branch keeps its full stop. Pair: bar-and-line-unnamed. Needles copied from the capture of the changed engine, not typed.",
+  "labels": [],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Fixture chart\" for three months. The highest value, 22 at \"Mar\", is 57% above the average.",
+  "shortHTML": "A bar chart titled &quot;Fixture chart&quot; for three months. The highest value, 22 at &quot;Mar&quot;, is 57% above the average.",
+  "expectedSubstrings": [
+    "<p>This bar chart titled \"Fixture chart\" for three months, from \"Jan\" to \"Mar\", has one data series.</p>",
+    "<p>Months are plotted on the x-axis, and the y-axis runs from 0 to 30.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Mar\" has one data series"
+  ],
+  "fingerprint": {
+    "detailedChars": 736,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

@@ -1,0 +1,6 @@
+flowchart TD
+    A[Start] --> B@{ shape: diam, label: "Dispatch" }
+    B --> C[Check the register]
+    B --> D[Check the ledger]
+    C --> E[End]
+    D --> E

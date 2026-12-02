@@ -1,0 +1,28 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 15 (24 November 2026; the chart-describe seat's round 15, arm cin (CD-76x, public 93355bb), synced as be8b100 (CD-79s, public c36c198), source m76-s35-15dp in the chart seat's round 15 messages (CD-77m pre-run message, 23 November 2026, and the CD-79s SYNC LANDED note, 24 November 2026)). BEHAVIOUR: an xychart bar chart whose two range ends are printed as typed, with 15 or more decimals, now reads an average one or two decimals longer than the ends, where the library at be8b100^ wrote the average with no more decimals than the ends, so it could read as one of them. Four places move together: the short sentence (plain and HTML), the detailed range sentence and the \"Average value:\" line. On the library at be8b100^ the short tier read \"A bar chart titled \"t\" showing \"Y\" for eight categories. Values range from 0.000000000005268 to 0.000000000005271 with an average of 0.00000000000527.\" and now reads \"A bar chart titled \"t\" showing \"Y\" for eight categories. Values range from 0.000000000005268 to 0.000000000005271 with an average of 0.0000000000052706.\"; the detailed range sentence read \"Values range from 0.000000000005268 to 0.000000000005271 with an average of 0.00000000000527.\" and now reads \"Values range from 0.000000000005268 to 0.000000000005271 with an average of 0.0000000000052706.\"; and the average line read \"Average value: 0.00000000000527.\" and now reads \"Average value: 0.0000000000052706.\". The whole .mmd, the before and after lines and the quoted source all came from the CD-77m message and equal the chart seat's own builders (make-reach76.mjs run unchanged, and the s36 definitions in make-reach77.mjs), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at be8b100^, checked by script not to occur in, or be a prefix of, any part of the new output (the trailing full stop is part of the check). Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round15-2026-11-24.md). 25 November 2026 (round 16, item mc: round 15's own pin): the Median value line moved when the chart-describe seat's round 16 (xychart arm mc, CD-81x, public 384ef91) was synced as public 475075a in CD-84s, having been measured on the page in CD-82m2 and agreed by the Mermaid seat (reply of 24 November 2026, Q1 and Q3). Re-baselined: the line read \"Median value: 0.00000000000527.\" and now reads \"Median value: 0.000000000005271.\", and fingerprint.detailedChars moved from 1319 to 1320 (+1). No other line, and neither short tier, moved. No needle pins that line; the character count is the only pin that moves. Both values came from the run on the synced copy, none retyped. 25 November 2026 (round 16 witnesses, docs/mermaid-chart-core-witnesses-round16-2026-11-25.md): added an expected needle for the new \"Median value:\" list item and a forbidden needle for the old one (each the whole list item: the new one verbatim from capture on a clean copy of HEAD, the old one from the library at ff49074^), so the line is pinned by its text and no longer only by the character count. Before the sync the line read \"Median value: 0.00000000000527.\" and it now reads \"Median value: 0.000000000005271.\". Nothing else in this file changed.",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for eight categories. Values range from 0.000000000005268 to 0.000000000005271 with an average of 0.0000000000052706.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for eight categories. Values range from 0.000000000005268 to 0.000000000005271 with an average of 0.0000000000052706.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from 0.000000000005268 to 0.000000000005271 with an average of 0.0000000000052706.</strong></li>",
+    "<li>Average value: 0.0000000000052706.</li>",
+    "<li>Median value: 0.000000000005271.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>Values range from 0.000000000005268 to 0.000000000005271 with an average of 0.00000000000527.</strong></li>",
+    "<li>Average value: 0.00000000000527.</li>",
+    "<li>Median value: 0.00000000000527.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1320,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

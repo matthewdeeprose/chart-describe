@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source k31-radar-series-thin-space in the CD-31m message of 11 November 2026). BEHAVIOUR: the repeat key: two radar series that differ only by a thin space carry series numbers. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"\"New York\" (series 1), averaging 2. Highest on \"C\", lowest on \"A\". || \"New York\" (series 2), averaging 2. Highest on \"A\", lowest on \"C\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. The label [\"New\u2009York\"] is not in \"labels\" because the completeness clause reads white-space-collapsed text (or, for a mark that draws nothing, the library now says 'unlabelled'). Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "New York"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and two series.",
+  "shortHTML": "A radar chart with three axes and two series.",
+  "expectedSubstrings": [
+    "<li>\"New York\" (series 1), averaging 2. Highest on \"C\", lowest on \"A\".",
+    "<li>\"New\u2009York\" (series 2), averaging 2. Highest on \"A\", lowest on \"C\"."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"New York\", averaging 2. Highest on \"C\", lowest on \"A\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 1102,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 1
+  }
+}

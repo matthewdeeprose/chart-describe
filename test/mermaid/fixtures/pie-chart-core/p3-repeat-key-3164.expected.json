@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source p3-repeat-key-3164 in the CD-26m message of 10 November 2026). BEHAVIOUR: a segment name that repeats its neighbour only by a trailing U+3164 is a repeat: each carries its declaration position and the name is narrated as written. The chart seat quoted (a labelled expectation, matched by the capture): \"Smallest segment: North (segment 2) (20, 20.0%)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "South",
+    "North"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. South is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. South is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-segment\">North\u3164 (segment 1)</span></li>",
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segment: <span class=\"diagram-segment\">North (segment 2)</span> (<span class=\"diagram-value\">20</span>, <span class=\"diagram-percentage\">20.0%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><span class=\"diagram-segment\">North</span></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2132,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

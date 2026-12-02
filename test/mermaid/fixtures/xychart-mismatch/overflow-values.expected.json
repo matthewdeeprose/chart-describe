@@ -1,0 +1,37 @@
+{
+  "note": "Rule XC20 in the OVERFLOW direction, and the corpus's answer to all five of the probe sweep's one-cause cluster at once (XP15 to XP19). The author declared three days and wrote a five-value bar series and a two-value line series. Before XC20 the module took `Math.max(labels, longest series)` and claimed FIVE shared days — a count no series has and the author never wrote — then inherited it everywhere: the count clauses, the table's row span, XC6's ordinals leaking onto a band axis, and the denominator of every statistic. Five things are pinned here and each fails differently: the DECLARED count is spoken (`over three shared days`); the mismatch is DECLARED, one sentence per affected series, with the preposition keyed to the direction; the overflow positions are addressed as POSITIONS in prose and `Position 4` in the table, never XC6's `point`, which stays reserved for range axes; the missing cells say `no value`, which is contract clause D6 (silence is indistinguishable from absence); and the cross-series mean takeaway is SUPPRESSED, because a mean over two values against a mean over five is not like for like — it had been the bolded first insight AND the short tier's second sentence. The overflow ROWS are kept: data the author wrote is never dropped. Source is probe 14a verbatim. **SHORT TIER SUPERSEDED 24 August 2026 by rule XC23(c)** (fix session 4), which replaced the enumerated mismatch takeaway with the fixed sentence in the SHORT tier only. The enumeration had no length bound — it grows with the series count and the length of the author series names — and a three-series chart measured 353 characters against contract clause C1's 250-character cap. This fixture sat at 239, eleven under, which is why the corpus did not find it. The amendment reaches TWO KEYS, `short` and `shortHTML`, and nothing else: the detailed fragment, every expected and forbidden needle, and the whole fingerprint are byte-identical, because XC23(c) is short-only. Recorded here rather than silently rewritten, per the gold targets document's amendment convention. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This combined chart titled \"Attendance against capacity\" shows \"Seats\" for three shared days. The chart has It now says: This combined chart titled \"Attendance against capacity\" shows \"Seats\" for three shared days, from \"Mon\" to \"Wed\". The chart has 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); \"The line series shows a consistently decreasing trend.\" became \"The line series falls.\", so detailedChars went 1431 to 1399 and the expectedSubstring that pinned the old line was replaced verbatim from the run; the new forbidden needle \"The line series shows a consistently decreasing trend.\" keeps the old sentence out. 11 November 2026 (CD-28s): the vendored description library moved to public 7e8533d (round 5); the summary figures are now taken over the drawn values (highest 95 at \"Tue\", lowest 70 at \"Wed\" in place of 110 and 60), one new bullet names the two values past the last label with the disclosure \"written in the code, not drawn in the picture\", and the disclosure is added to each undrawn table cell, so detailedChars went 1399 to 1594 and listItems 6 to 7, and the four expectedSubstrings that pinned the old text were replaced verbatim from the run. 12 November 2026 (CD-32s2): the vendored description library moved to public 22610a6 (round 6); the short description now says \"Two further values are written in the code and not drawn.\" after the category count, so short and shortHTML were re-recorded from the run.",
+  "labels": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Seats"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"Attendance against capacity\" showing \"Seats\" with one bar series and one line series over three shared days. Two further values are written in the code and not drawn. The chart's series have different numbers of values.",
+  "shortHTML": "A combined chart titled &quot;Attendance against capacity&quot; showing &quot;Seats&quot; with one bar series and one line series over three shared days. Two further values are written in the code and not drawn. The chart&#39;s series have different numbers of values.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This combined chart titled \"Attendance against capacity\" shows \"Seats\" for three shared days, from \"Mon\" to \"Wed\". The chart has two data series: a bar series and a line series. The bar series has five values against three declared days. The line series has two values for three declared days.</p>\n<p>Days are plotted on the x-axis, and the y-axis, \"Seats\", runs from 0 to 120.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The chart's series have different numbers of values: the bar series has five and the line series has two.</strong></li>\n<li>The bar series also holds two values past the last label: 110 and 60 (written in the code, not drawn in the picture).</li>\n<li>The line series falls.</li>\n<li>The line series peaks at 100 (\"Mon\").</li>\n<li>The line series reaches its lowest point at 90 (\"Tue\").</li>\n<li>Highest value in the bar series: 95 (\"Tue\").</li>\n<li>Lowest value in the bar series: 70 (\"Wed\").</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Attendance against capacity</caption>\n<thead><tr><th scope=\"col\">Day</th><th scope=\"col\">Bar series</th><th scope=\"col\">Line series</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Mon</th><td>80</td><td>100</td></tr>\n<tr><th scope=\"row\">Tue</th><td>95</td><td>90</td></tr>\n<tr><th scope=\"row\">Wed</th><td>70</td><td>no value</td></tr>\n<tr><th scope=\"row\">Position 4</th><td>110 (written in the code, not drawn in the picture)</td><td>no value</td></tr>\n<tr><th scope=\"row\">Position 5</th><td>60 (written in the code, not drawn in the picture)</td><td>no value</td></tr>\n</tbody>\n</table>",
+    "<p>This combined chart titled \"Attendance against capacity\" shows \"Seats\" for three shared days, from \"Mon\" to \"Wed\". The chart has two data series: a bar series and a line series. The bar series has five values against three declared days. The line series has two values for three declared days.</p>",
+    "<li><strong>The chart's series have different numbers of values: the bar series has five and the line series has two.</strong></li>",
+    "<li>Highest value in the bar series: 95 (\"Tue\").</li>",
+    "<li>Lowest value in the bar series: 70 (\"Wed\").</li>",
+    "<tr><th scope=\"row\">Position 4</th><td>110 (written in the code, not drawn in the picture)</td><td>no value</td></tr>",
+    "<tr><th scope=\"row\">Wed</th><td>70</td><td>no value</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "five shared days",
+    "the fourth point",
+    "the fifth point",
+    "shows the highest overall values",
+    "<td></td>",
+    "<th scope=\"row\">4</th>",
+    "<th scope=\"row\">5</th>",
+    "The line series shows a consistently decreasing trend."
+  ],
+  "fingerprint": {
+    "detailedChars": 1594,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

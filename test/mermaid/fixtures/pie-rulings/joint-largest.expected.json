@@ -1,0 +1,18 @@
+{
+  "note": "Pie fix session (29 October 2026), PQ2 tied arm: two slices share the top (40 and 40) and the third is smaller, so the words name both. Before the fix the stable sort named North alone as \"the largest segment\" with \"over a third\". The Largest segments line in Key Insights follows the same treatment (\"40 each, 40.0% each\"). Disjoint from all-equal: there NO slice is smaller than the top. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes. 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); the detailed text no longer carries the average segment size sentence or the Distribution Pattern section, so detailedChars went 2378 to 2164 and headings 4 to 3; the new forbidden needles \"The average segment size is\" and \"Distribution Pattern\" keep the old text out.",
+  "labels": ["Joint largest", "North", "South", "East"],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Joint largest\" showing the distribution of three categories. North and South are the joint largest segments, at 40.0% each.",
+  "shortHTML": "A pie chart titled &quot;Joint largest&quot; showing the distribution of three categories. North and South are the joint largest segments, at 40.0% each.",
+  "expectedSubstrings": [
+    "<span class=\"diagram-segment\">North</span> and <span class=\"diagram-segment\">South</span> are the joint largest segments, at <span class=\"diagram-percentage\">40.0%</span> each.</strong></li>",
+    "Largest segments: <span class=\"diagram-segment\">North</span> and <span class=\"diagram-segment\">South</span> (<span class=\"diagram-value\">40</span> each, <span class=\"diagram-percentage\">40.0%</span> each)</li>"
+  ],
+  "forbiddenSubstrings": ["North</span> is the largest segment", "Largest segment: ", "The average segment size is", "Distribution Pattern"],
+  "fingerprint": {
+    "detailedChars": 2164,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

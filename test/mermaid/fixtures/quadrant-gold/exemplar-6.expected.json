@@ -1,0 +1,33 @@
+{
+  "note": "GOLD EXEMPLAR 6 of 6 — the Q2 LENGTH-DISCIPLINE WITNESS, and the reason it carries no extra needle: the SHORT ITSELF at 227 characters is the pin. Source and short VERBATIM from the FROZEN targets document, short compared programmatically. This chart has a unique maximum of four, so rule Q2's sentence WOULD fire and would add 40 characters, taking the short to 267 — past the 250-character cap that is contract clause C1's corpus-wide value and the module's own SHORT_MAX_CHARS. Rule Q2's discipline drops the Q2 sentence rather than the opening, because the opening carries the author's 104-character title and author text is never cut. NO shortMaxChars OVERRIDE IS PRESENT OR WANTED: unlike xychart-gold/exemplar-5, whose 274-character short is all author text and could not be shortened, this short comes in under the cap by dropping GENERATOR prose. A bite that removes the discipline reddens the short baseline AND clause C1 together, at 267 characters — measured, both together, this session. Short tiers guarded by `short` and `shortHTML`, not by substrings. *** THE TWO-TIER DEFECT THIS FIXTURE ONCE PINNED IS FIXED, 1 September 2026 (session 3a), and this paragraph is the record of it. Until that fix the `shortHTML` key below carried 267 characters against a 227-character `short`: the plain tier dropped the Q2 sentence under rule Q2's length discipline and the HTML tier did not, so the two tiers disagreed about what this chart says. MECHANISM: the module narrowed `text` to the opening and then tested `text.length` a second time for the HTML tier, by which point the value was the ALREADY-NARROWED 227 and could never exceed the 250 cap; the comment beside it claimed the decision was taken on the plain length for both tiers, which was true of the variable and false of the value. HOW IT WAS FOUND, which is the part worth carrying: not by gold-compare (which compared the two tiers the gold document carries, both correct), not by contract clause C1 (which measures the plain tier), and NOT BY THIS FIXTURE — its `shortHTML` had been authored by stub-then-fill and so recorded the defect faithfully. It was found by the COLLATERAL REDDENING of bite B7, which dropped the Q2 sentence for every chart and reddened this fixture on `shorthtml-text`, something it could not have done had this tier already dropped the sentence. Stub-then-fill pins behaviour and cannot tell a defect from correct behaviour; that is its standing limit. The key now pins the FIXED tier at 277 characters, which is the 227-character plain short escaped once — ten quotation marks at five extra characters each. gold-compare.mjs gained a third column asserting that invariant directly, with a positive control that reintroduces this exact defect and reddens this exemplar alone.",
+  "labels": [
+    "Low effort",
+    "High effort",
+    "Low impact",
+    "High impact",
+    "Major projects",
+    "Quick wins",
+    "Fill-ins",
+    "Thankless tasks",
+    "Alt text",
+    "Focus order",
+    "Form labels",
+    "Error messages",
+    "Timetable rebuild",
+    "PDF archive",
+    "Icon tidy-up"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"Accessibility remediation backlog for the student records, library and timetabling systems, 2026 to 2027\" with seven points, plotting \"Low effort\" to \"High effort\" against \"Low impact\" to \"High impact\".",
+  "shortHTML": "A quadrant chart titled &quot;Accessibility remediation backlog for the student records, library and timetabling systems, 2026 to 2027&quot; with seven points, plotting &quot;Low effort&quot; to &quot;High effort&quot; against &quot;Low impact&quot; to &quot;High impact&quot;.",
+  "expectedSubstrings": [
+    "<p><strong>\"Quick wins\" (top left) holds the most points, four of the seven.</strong></p>",
+    "<caption>Data table for: Accessibility remediation backlog for the student records, library and timetabling systems, 2026 to 2027</caption>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2100,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

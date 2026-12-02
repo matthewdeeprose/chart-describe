@@ -1,0 +1,25 @@
+{
+  "note": "Register item 137, landed 30 November 2026 (docs/mermaid-item-137-land-2026-11-30.md). WHAT IT PINS: `autonumber 1.5` delivers start 1.5 and step 1. Before item 137 the word list had no entry at a fractional index, so narrationNumber returned undefined and the sentence read `from undefined.` aloud. The step of one is dropped by R18, so only the start clause stands: `from 1.5.`. The word `undefined` is forbidden in the DETAILED tier, and the needle is not a prefix of correct output (no correct sentence here contains it). Mermaid 11.17.2 accepts this source and draws the typed numbers (docs/mermaid-item-137-measure-1-2026-11-30.md, M2). Needles taken from capture.mjs --out output.",
+  "labels": [
+    "Alice",
+    "Bob",
+    "Hello",
+    "Hi"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between \"Alice\" and \"Bob\".",
+  "shortHTML": "A sequence diagram with two messages between &quot;Alice&quot; and &quot;Bob&quot;.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows two messages between two participants. Messages are numbered in the diagram from 1.5.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "undefined",
+    "from undefined"
+  ],
+  "fingerprint": {
+    "detailedChars": 313,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "1 December 2026 (journey round 3, CD-102ab JB34 and JB35). Here Lunch: followed by one space is a task Mermaid draws (its score reads as 0), so the Break band stands between the two Shift bands and they do not merge: three sections, two tasks, and the largest-section line says Shift has 1 task (JB34). The line 'Lunch: ' ends in one space. The form with nothing after the colon is rejected by Mermaid and has no fixture. The old fragment is the forbidden needle where the words changed. The short, shortHTML and coreShort below are the journey module's own output on a clean copy after the change. Measured in docs/mermaid-journey-round3-2026-12-01.md.",
+  "labels": [
+    "Open",
+    "Close",
+    "Sam"
+  ],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram showing 2 tasks across 3 sections involving Sam with satisfaction scores ranging from 3 to 4.",
+  "shortHTML": "A user journey diagram showing <span class=\"diagram-count\">2</span> tasks across <span class=\"diagram-count\">3</span> sections involving <span class=\"diagram-actors\">Sam</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 3 to 4</span>.",
+  "coreShort": "A user journey diagram showing 2 tasks across 3 sections involving Sam with satisfaction scores ranging from 3 to 4.",
+  "expectedSubstrings": [
+    "organised into <span class=\"diagram-count\">3</span> sections",
+    "<h5 class=\"journey-section-name\">Section 2: Break</h5>",
+    "<h5 class=\"journey-section-name\">Section 3: Shift</h5>",
+    "The \"<span class=\"stage-name\">Shift</span>\" section has the most steps with 1 task."
+  ],
+  "forbiddenSubstrings": [
+    "organised into <span class=\"diagram-count\">1</span> section",
+    "The \"<span class=\"stage-name\">Shift</span>\" section has the most steps with 2 tasks."
+  ],
+  "fingerprint": {
+    "detailedChars": 3920,
+    "headings": 7,
+    "listItems": 12,
+    "tables": 0
+  }
+}

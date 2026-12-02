@@ -1,0 +1,29 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 11 (16 November 2026; the chart-describe seat's round 11 (sync 85fc83d, public 183cdea), source p51-f1-tie-pair in the chart seat's round 11 combined pre-run message (15 November 2026, with its cover note of 16 November), section \"THE SENTENCES THAT MOVE, WHOLE\", tagged there \"F1\"). BEHAVIOUR: moved by F1 (\"the share from the exact whole sum\", section 3). On the library at 85fc83d^ the short tier read \"B and A are the largest segments, about equal, at 34.9% each.\" and now reads \"B and A are the largest segments, about equal, at 34.8% to 34.9% each.\"; and the detailed tier read \"B and A are the largest segments, about equal, at 34.9% each.\" and now reads \"B and A are the largest segments, about equal, at 34.8% to 34.9% each.\"; and the detailed tier read \"Largest segments: B and A (7895761595340449 and 7895761595340446, 34.9% each)\" and now reads \"Largest segments: B and A (7895761595340449 and 7895761595340446, 34.9% and 34.8%)\"; and the detailed tier read \"A: 7895761595340446 (34.9%)\" and now reads \"A: 7895761595340446 (34.8%)\". The source data line and the chart seat's before and \"becomes\" lines were taken from the message's bytes (the whole .mmd from the chart seat's CD-52m reach builder, proved against the message), and each \"becomes\" line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at 85fc83d^, checked not to be a prefix of any part of the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round11-2026-11-16.md). ROUND 14 (22 November 2026; re-baselined, the chart-describe seat's CD-74s sync, public 9f0423c): on the earlier library (public a072c52) the short tiers read \"B and A are the largest segments, about equal, at 34.8% to 34.9% each.\" and now read \"B and A are the largest segments, about equal, at 34.9% and 34.8%.\"; and the detailed item \"B and A are the largest segments, about equal, at 34.8% to 34.9% each.\" now reads \"B and A are the largest segments, about equal, at 34.9% and 34.8%.\"; and the fingerprint detailedChars read 2572 and now reads 2568; and the first expected list item read \"B and A are the largest segments, about equal, at 34.8% to 34.9% each.\" and now reads \"B and A are the largest segments, about equal, at 34.9% and 34.8%.\" (it is the same list item, taken whole from the run). It was moved by round 14 item: a named tie that prints different shares gives them in the order of the names, joined as the names are joined. The short tiers are pinned, and are re-baselined. The detailed items \"B and A are the largest segments, about equal, at 34.8% to 34.9% each.\" are pinned by an expected list item, and are re-baselined; Every moved value was re-recorded from the run on the synced copy, none retyped. ROUND 14 PINNING (24 November 2026): every moved detailed line of this fixture is already pinned by an expected needle the CD-74s sync (0105378) set, so the round 14 pinning adds no needle. The lines are from the chart seat's round 14 messages (CD-70m pre-run message and CD-71p wording message, 22 November 2026; CD-74s SYNC LANDED note) and CD-72m's sync note (.claude/measurements/cd-72m-round14-final/sync-note-lines.md), equal to the captures. Nothing else in this file was changed. Record: docs/mermaid-chart-core-witnesses-round14-2026-11-24.md.",
+  "labels": [
+    "Share test",
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of four categories. B and A are the largest segments, about equal, at 34.9% and 34.8%.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of four categories. B and A are the largest segments, about equal, at 34.9% and 34.8%.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">B</span> and <span class=\"diagram-segment\">A</span> are the largest segments, about equal, at <span class=\"diagram-percentage\">34.9%</span> and <span class=\"diagram-percentage\">34.8%</span>.</strong></li>",
+    "<li class=\"diagram-insight diagram-insight-largest\">Largest segments: <span class=\"diagram-segment\">B</span> and <span class=\"diagram-segment\">A</span> (<span class=\"diagram-value\">7895761595340449</span> and <span class=\"diagram-value\">7895761595340446</span>, <span class=\"diagram-percentage\">34.9%</span> and <span class=\"diagram-percentage\">34.8%</span>)</li>",
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">A</span>: <span class=\"diagram-value\">7895761595340446</span> (<span class=\"diagram-percentage\">34.8%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">B</span> and <span class=\"diagram-segment\">A</span> are the largest segments, about equal, at <span class=\"diagram-percentage\">34.9%</span> each.</strong></li>",
+    "<li class=\"diagram-insight diagram-insight-largest\">Largest segments: <span class=\"diagram-segment\">B</span> and <span class=\"diagram-segment\">A</span> (<span class=\"diagram-value\">7895761595340449</span> and <span class=\"diagram-value\">7895761595340446</span>, <span class=\"diagram-percentage\">34.9%</span> each)</li>",
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">A</span>: <span class=\"diagram-value\">7895761595340446</span> (<span class=\"diagram-percentage\">34.9%</span>)</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2568,
+    "headings": 3,
+    "listItems": 12,
+    "tables": 0
+  }
+}

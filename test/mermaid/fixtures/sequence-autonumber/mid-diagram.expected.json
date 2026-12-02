@@ -1,0 +1,25 @@
+{
+  "note": "THE R17 FIXTURE, MID-DIAGRAM ARM — sweep finding F5, the mirror image of F4. Added 4 September 2026, item 70 fix session. WHAT WENT WRONG: `autonumber` declared AFTER the first message. The canvas numbers messages two and three and leaves the first unnumbered; the description said `Messages are numbered in the diagram.` — true of two messages out of three, and stated as though it were true of all of them (docs/mermaid-item-70-sequence-sweep-2026-09-04.md finding F5, probe p19b). The surface delivered `visible: true` with no position at all, so no rule could see where the directive sat. R17 gives every directive an `atOrdinal` — one plus the count of arrow entries preceding it, which is the ordinal of the first message it governs — and reserves S12's three sentences for the single case where one visible directive governs from message ONE. WHY IT IS A SEPARATE FILE FROM `off-after-two`: the two cannot coexist. Three directives in one diagram would only measure which one wins, and the two arms would stop being distinguishable — the sweep hit the same wall and split its own probe for the same reason. This file has ONE directive at an ordinal past the first; its sibling has TWO. They reach the same sentence by different routes, and NEITHER PROVES THE OTHER: an implementation that checked the directive COUNT and ignored `atOrdinal` would pass the sibling and redden here, and one that checked `atOrdinal` and ignored the count would do the opposite. Short tiers guarded by `short` and `shortHTML`; verbatim from a capture.mjs run.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "One",
+    "Two",
+    "Three"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with three messages between \"Alpha\" and \"Beta\".",
+  "shortHTML": "A sequence diagram with three messages between &quot;Alpha&quot; and &quot;Beta&quot;.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows three messages between two participants. Only some messages are numbered in the diagram.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Messages are numbered in the diagram."
+  ],
+  "fingerprint": {
+    "detailedChars": 367,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

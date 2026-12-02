@@ -1,0 +1,25 @@
+{
+  "note": "GOLD EXEMPLAR 5 of 6 — a four-field flags line and a TIE on the longest task. Source, short and detailed VERBATIM from the frozen targets document; the .mmd was EXTRACTED from it programmatically. Sole witness for rule G14's tie branch: 'Research' and 'Write up' are both 5 days, so the takeaway names EVERY tied task and switches to 'The longest tasks are … each lasting 5 days'. A regression taking only the first maximum reads as an ordinary correct sentence about one task, which is why the tie needle is here and why no other fixture can redden it. It is also the corpus's cleanest witness for the FOUR-FIELD metadata shape that broke the pre-rebuild parser (`Research :done, r1, 2026-01-05, 5d`), on a chart with no sections, no milestone and no dependencies, so nothing else can be confused for the cause if it fails: gantt/build-schedule pins the same shape amid four other features at once. The Status column appears with a None row, and the Key Insights status summary matches the short's own status sentence here — unlike exemplar 2, because no critical path exists to be hoisted into the takeaway.",
+  "labels": [
+    "Research",
+    "Analysis",
+    "Write up"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Research project\" with three tasks, running from 5 January 2026 to 23 January 2026. One task is complete and one is in progress.",
+  "shortHTML": "A Gantt chart titled &quot;Research project&quot; with three tasks, running from 5 January 2026 to 23 January 2026. One task is complete and one is in progress.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This Gantt chart titled \"Research project\" shows three tasks, running from 5 January 2026 to 23 January 2026.</p>\n<h4>Schedule</h4>\n<ul>\n<li>\"Research\" runs from 5 January 2026 to 9 January 2026, lasting 5 days, and is complete.</li>\n<li>\"Analysis\" runs from 12 January 2026 to 15 January 2026, lasting 4 days, and is in progress.</li>\n<li>\"Write up\" runs from 19 January 2026 to 23 January 2026, lasting 5 days.</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>The longest tasks are \"Research\" and \"Write up\", each lasting 5 days.</strong></p>\n<p>One task is complete and one is in progress.</p>\n<p>The schedule spans 19 calendar days.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Research project</caption>\n<thead>\n<tr><th scope=\"col\">Task</th><th scope=\"col\">Start</th><th scope=\"col\">End</th><th scope=\"col\">Duration</th><th scope=\"col\">Status</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Research</th><td>5 January 2026</td><td>9 January 2026</td><td>5 days</td><td>Complete</td></tr>\n<tr><th scope=\"row\">Analysis</th><td>12 January 2026</td><td>15 January 2026</td><td>4 days</td><td>In progress</td></tr>\n<tr><th scope=\"row\">Write up</th><td>19 January 2026</td><td>23 January 2026</td><td>5 days</td><td>None</td></tr>\n</tbody>\n</table>",
+    "<p>This Gantt chart titled \"Research project\" shows three tasks, running from 5 January 2026 to 23 January 2026.</p>",
+    "<li>\"Research\" runs from 5 January 2026 to 9 January 2026, lasting 5 days, and is complete.</li>",
+    "<p><strong>The longest tasks are \"Research\" and \"Write up\", each lasting 5 days.</strong></p>",
+    "<p>One task is complete and one is in progress.</p>",
+    "<tr><th scope=\"row\">Write up</th><td>19 January 2026</td><td>23 January 2026</td><td>5 days</td><td>None</td></tr>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1284,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

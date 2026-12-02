@@ -1,0 +1,10 @@
+architecture-beta
+    group my-group(cloud)[Outer]
+    group in-1(cloud)[Inner] in my-group
+    service web-1(server)[Web] in in-1
+    service db_2(database)[Store] in my-group
+    service cache--3(disk)[Cache] in my-group
+    junction hub-a in my-group
+    web-1:R -- L:hub-a
+    hub-a:R--L:db_2
+    db_2:B -[sync]- T:cache--3

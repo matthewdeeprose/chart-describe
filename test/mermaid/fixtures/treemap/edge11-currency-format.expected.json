@@ -1,0 +1,27 @@
+{
+  "note": "ITEM 119 SESSION 5. EXTRACTED from docs/mermaid-treemap-gold-targets-2026-10-21.md (VERSION 1, FROZEN, amendment 5 applied), EDGE 11, by a script that types nothing; the module's capture agreed with those bytes on short, detailed exactly, which is the two routes to one number this fixture rests on. A currency valueFormat with values shown: the canvas prints $1e+3 for 1200 on this build (M6), so the words give the author's digits and say nothing of the format (TR1). Pins the digits.",
+  "labels": [
+    "Rent",
+    "Food"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with two items, totalling 1500.",
+  "shortHTML": "A treemap with two items, totalling 1500.",
+  "expectedSubstrings": [
+    "<p>A treemap with two items, totalling 1500. There are no groups.</p>",
+    "<li>\"Rent\", 1200 (80 per cent of the whole).</li>",
+    "<dt>Largest item</dt><dd>\"Rent\", 80 per cent of the whole</dd>",
+    "<li>\"Food\", 300 (20 per cent of the whole).</li>",
+    "<dt>Smallest item</dt><dd>\"Food\", 20 per cent of the whole</dd>",
+    "<dt>Total</dt><dd>1500</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 398,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

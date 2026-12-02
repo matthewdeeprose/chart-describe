@@ -1,0 +1,16 @@
+{
+  "note": "Item 188 round A follow-up, SA3c (22 November 2026; source e2 of the follow-up measurement). A diagram with no depth-0 marker at all: one composite, Machine, holding the start marker and the end marker. SA3b already keeps the inner start (see only-inner-start); round A's SA3 dropped the inner end, so on 77d5e56 the short read only 'starting from the Off state' and the Final States group was gone, although the overview still said 'and then to completion'. Before round A the short read 'ending at the On state' and the detailed text said 'The process can end from the On state'. SA3c restores that through the same fallback. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Machine", "Off", "On"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the Off state and ending at the On state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "The process can end from the <span class=\"diagram-state\">On</span> state."
+  ],
+  "fingerprint": {
+    "detailedChars": 2374,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

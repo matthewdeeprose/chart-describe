@@ -1,0 +1,8 @@
+stateDiagram-v2
+    state "Job Done" as jd
+    state "Send failure" as sf
+    [*] --> Draft
+    Draft --> Review : if ready
+    Review --> jd : payment occurs
+    Review --> sf : Manual override by Sam
+    jd --> [*] : Start

@@ -1,0 +1,29 @@
+{
+  "note": "EDGE FIXTURE — RULING CR15, 17 September 2026. Added 17 September 2026, register item 84 session 5, in the commit after the one that wrote CR15 into the gold's rulings log — the ordering is deliberate, because a fixture pinning an UNRULED edge pins a guess and afterwards nothing distinguishes a pinned guess from a pinned decision. WHAT IT PINS. An unlabelled birel takes THE BIREL FRAME with `unlabelled` in the label slot: `\"SOURCE\" and \"TARGET\", in both directions, unlabelled[, using TECHN]`. Both technology arms are exercised — alpha/beta carries `using gRPC`, beta/gamma carries none — and the third relationship is a LABELLED birel, so the fixture holds the ruled form against the form it is derived from in one diagram. What CR15 rejected is the unlabelled frame's `to`, which would have described with ONE direction a relationship the canvas draws with a head at EACH end; a module that fell back to it would redden the first two needles and leave the third green. THE SOURCE HAS THREE ELEMENTS RATHER THAN TWO, AND THAT IS A MEASUREMENT, NOT A FLOURISH: the first draft declared both birels between the SAME PAIR and the delivery carried only ONE relationship, the later declaration winning — so a two-element source cannot reach this edge at all, and the third element is what makes the unlabelled arm observable.",
+  "labels": [
+    "Alpha Service",
+    "Beta Service",
+    "Gamma Service"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Unlabelled Both Ways\" with three elements and three relationships.",
+  "shortHTML": "A C4 system context diagram titled &quot;Unlabelled Both Ways&quot; with three elements and three relationships.",
+  "coreShort": "A C4 system context diagram titled \"Unlabelled Both Ways\" with three elements and three relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram titled \"Unlabelled Both Ways\" with three elements and three relationships.</p>\n<p>The elements are three software systems.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Alpha Service\", a software system: Publishes reference data.</li>\n<li>\"Beta Service\", a software system: Consumes reference data.</li>\n<li>\"Gamma Service\", a software system: Mirrors reference data.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Alpha Service\" and \"Beta Service\", in both directions, unlabelled, using \"gRPC\".</li>\n<li>\"Beta Service\" and \"Gamma Service\", in both directions, unlabelled.</li>\n<li>\"Gamma Service\" and \"Alpha Service\", in both directions, \"Reconciles with\", using \"AMQP\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 system context diagram titled \"Unlabelled Both Ways\" with three elements and three relationships.</p>",
+    "<p>The elements are three software systems.</p>",
+    "<li>\"Alpha Service\", a software system: Publishes reference data.</li>",
+    "<li>\"Beta Service\", a software system: Consumes reference data.</li>",
+    "<li>\"Gamma Service\", a software system: Mirrors reference data.</li>",
+    "<li>\"Alpha Service\" and \"Beta Service\", in both directions, unlabelled, using \"gRPC\".</li>",
+    "<li>\"Beta Service\" and \"Gamma Service\", in both directions, unlabelled.</li>",
+    "<li>\"Gamma Service\" and \"Alpha Service\", in both directions, \"Reconciles with\", using \"AMQP\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 714,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

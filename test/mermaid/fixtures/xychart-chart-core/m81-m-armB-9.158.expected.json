@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 16 (25 November 2026; the chart-describe seat's round 16, arm mc (CD-81x, public 384ef91), synced as ff49074 (CD-84s, public 475075a), source m81-m-armB-9.158 in the chart seat's round 16 messages (CD-82m2 pre-run message, 24 November 2026, and the CD-84s SYNC LANDED note, 25 November 2026)). BEHAVIOUR: an xychart bar chart whose median was written a long way from the true median. Round 16, arm mc (CD-81x, public 384ef91): the \"Median value:\" line is written at the fewest decimals the magnitude rule gives, never coarser, and gains decimals while the figure is more than a twentieth of the printed range from the median. On the library at ff49074^ the median line read \"Median value: 9.\" and now reads \"Median value: 9.158.\". The whole .mmd, the before and after lines and the quoted source all came from the CD-82m2 message and equal the chart seat's own builders (make-reach76.mjs and make-reach81.mjs run unchanged, and the literals in make-reach72.mjs and make-reach82.mjs), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD and is a whole list item, and each forbidden needle is the whole list item the library printed at ff49074^ (closing tag included), checked by script not to occur in, or be a prefix of any list item of, the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round16-2026-11-25.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for five categories. Values range from 6.252 to 9.158 with an average of 8.06.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for five categories. Values range from 6.252 to 9.158 with an average of 8.06.",
+  "expectedSubstrings": [
+    "<li>Median value: 9.158.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Median value: 9.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 979,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

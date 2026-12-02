@@ -1,0 +1,28 @@
+{
+  "note": "Item 187 round A2, FA8 (CD-100a FF-2, first source), 28 November 2026. Two rows joined only by invisible links (A ~~~ C, B ~~~ D). The picture draws two separate rows with nothing between them, so the overview names two starts and two ends and no step says 'Proceed to step four'. Before the fix it read: It begins at \"One\" and ends at \"Four\". and Two. Proceed to step four. Rule R21: the invisible link orders the steps (the numbering still runs one to four) and the connection it does not draw must not be claimed. Authored from the captured output.",
+  "labels": [
+    "One",
+    "Two",
+    "Three",
+    "Four",
+    "Row1",
+    "Row2"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in two groups, from \"One\" or \"Three\" to \"Two\" or \"Four\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in two groups, from \"One\" or \"Three\" to \"Two\" or \"Four\".",
+  "expectedSubstrings": [
+    "It begins at either \"One\" or \"Three\" and ends at either \"Two\" or \"Four\".",
+    "<li><span class=\"diagram-node\">Two</span>. This path ends here.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "It begins at \"One\" and ends at \"Four\".",
+    "Proceed to step four"
+  ],
+  "fingerprint": {
+    "detailedChars": 852,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

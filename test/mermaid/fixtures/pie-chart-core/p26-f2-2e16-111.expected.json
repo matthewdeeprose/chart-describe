@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source p26-f2-2e16-111 in the CD-27m message of 10 November 2026). BEHAVIOUR: a segment above 2^53 beside three of 1: the total is exact (20000000000000004) and the share reads 'more than 99.9%', not '100.0%'. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A pie chart showing the distribution of four categories. A is the largest segment at more than 99.9%, representing over half of the total. || Key InsightsA is the largest segment at more than 99.9%, representing over half of the total.Total: 20000000000000004Largest segment: A (20000000000000000, more than 99.9%)Smallest segments: B, C, and D (1 each, less than 0.1% each)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md). ROUND 11 (16 November 2026; re-baselined, the chart-describe seat's CD-54s sync, public 183cdea): on the earlier library (public 2093432) the detailed tier read \"Total: 20000000000000004\" and now reads \"Total: 20000000000000003\". It changed by A2 (round 11): a pie in which every value is a whole number prints its written sum as the Total. Every moved value was re-recorded from the run on the synced copy, none retyped.",
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of four categories. A is the largest segment at more than 99.9%, representing over half of the total.",
+  "shortHTML": "A pie chart showing the distribution of four categories. A is the largest segment at more than 99.9%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span> is the largest segment at <span class=\"diagram-percentage\">more than 99.9%</span>, representing <span class=\"diagram-proportion\">over half</span> of the total.</strong></li>",
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">20000000000000003</span></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span> is the largest segment at <span class=\"diagram-percentage\">100.0%</span>, representing <span class=\"diagram-proportion\">over half</span> of the total.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2438,
+    "headings": 3,
+    "listItems": 12,
+    "tables": 0
+  }
+}

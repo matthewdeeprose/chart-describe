@@ -1,0 +1,20 @@
+{
+  "note": "The awkward-names case (stage 2): an aliased entity, a quoted name with a space, a self-relationship, an empty relationship label, and an entity in no relationship at all. The alias is declared on its own line because Mermaid 11.6.0 rejects an inline alias inside a relationship statement (measured, ER stage 2 iteration 3). shortHTML is asserted null: the ER module registers no generateShortHTML at all.",
+  "labels": [
+    "Person",
+    "Order Line",
+    "EMPLOYEE",
+    "DESK",
+    "ARCHIVE",
+    "label"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 5 entities and 3 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1087,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  }
+}

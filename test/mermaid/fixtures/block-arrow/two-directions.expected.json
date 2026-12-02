@@ -1,0 +1,28 @@
+{
+  "note": "R17's WITNESS — a block arrow with TWO delivered directions. Added 14 September 2026, register item 80 session 6 (fix). THE GOLD SAID THIS CASE WAS UNAUTHORABLE AND IT IS NOT. B6's two-token join was marked RETAINED AND UNREACHABLE on a 5 September measurement that `(x)` delivers `[\"x\"]` and `(y)` delivers `[\"y\"]` — one token each. That measurement was correct; the generalisation from two spellings to every spelling was not, and the comma-separated form `(right, down)` parses and delivers `[\"right\",\"down\"]` (hostile sweep P12, finding F3). R12's own re-open trigger fired, and R17 rules the join stands. THE SINGLE-TOKEN BLOCK IN THE SAME FILE IS A CONTROL, not padding: it is what makes the bite attributable, since a change that killed the block-arrow qualifier outright would redden both lines and a change that only mishandled the JOIN reddens one. THE TWO FORBIDDEN STRINGS ARE THE TWO WAYS THE JOIN CAN FAIL, and they are different failures: `<li>\"Two\".</li>` is the qualifier DROPPED, which is the reading the sweep itself recommended and the seat rejected; `<li>\"Two\", shown as an arrow pointing right.</li>` is the join TRUNCATED to its first token, which no rule proposes and which nothing else in the corpus could detect. WHAT THIS FIXTURE DOES NOT AND CANNOT PIN: the canvas draws a THREE-VERTEX TRIANGLE WITH NO HEAD for two tokens, against a one-headed shaft for `(right)` and a two-headed one for `(x)`, so the sentence R17 rules names a shape the sighted reader is not shown. That divergence is UPSTREAM, is register item 83, and no description fixture can see it — this file pins the module against the DELIVERY, which is the only thing the module can be faithful to. `columns 1` also reaches R9's inflected singular, `across one column`, a second time.",
+  "labels": [
+    "Two",
+    "One"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with two blocks in two rows across one column.",
+  "shortHTML": "A block diagram with two blocks in two rows across one column.",
+  "coreShort": "A block diagram with two blocks in two rows across one column.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows two blocks in two rows across one column.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Two\", shown as an arrow pointing right and down.</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"One\", shown as an arrow pointing right.</li>\n</ul></li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>\"Two\", shown as an arrow pointing right and down.</li>",
+    "<li>\"One\", shown as an arrow pointing right.</li>",
+    "across one column."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Two\".</li>",
+    "<li>\"Two\", shown as an arrow pointing right.</li>",
+    "across one columns"
+  ],
+  "fingerprint": {
+    "detailedChars": 283,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

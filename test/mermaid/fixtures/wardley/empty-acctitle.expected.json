@@ -1,0 +1,39 @@
+{
+  "note": "ITEM 130 SESSION 7, WF1 (sweep 6 F1). The author override in mermaid-accessibility-utils.js read an empty directive line with a gap that ran across the newline, so the NEXT source line became the aria-label (accTitle) or the detailed panel (accDescr). The gap is now spaces and tabs only and a value that trims to nothing is no override: the generated tier stands. coreShort and coreDetailed pin the GENERATED tiers. An empty accTitle: line, then the anchor line, on wardley.",
+  "labels": [
+    "Customer",
+    "Cup of tea"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map with one anchor, one component and one link.",
+  "shortHTML": "A Wardley map with one anchor, one component and one link.",
+  "coreShort": "A Wardley map with one anchor, one component and one link.",
+  "coreDetailed": "<h4>Overview</h4>\n<ul>\n<li>This Wardley map has one anchor, one component and one link.</li>\n<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>\n<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:\n<ol>\n<li>\"Genesis\", from 0 up to 25.</li>\n<li>\"Custom Built\", from 25 up to 50.</li>\n<li>\"Product\", from 50 up to 75.</li>\n<li>\"Commodity\", from 75 to 100.</li>\n</ol>\n</li>\n<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>\n</ul>\n<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Customer\"</td><td>anchor</td><td>Product</td><td>60</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Cup of tea\"</td><td>component</td><td>Product</td><td>65</td><td>80</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>\n<h4>Links</h4>\n<ol>\n<li>\"Customer\" is joined to \"Cup of tea\".</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>one</dd>\n<dt>Components</dt><dd>one</dd>\n<dt>Links</dt><dd>one</dd>\n<dt>Pipelines</dt><dd>none</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>\"Customer\" and \"Cup of tea\", with one link each</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<li>This Wardley map has one anchor, one component and one link.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Genesis\", from 0 up to 25.</li>",
+    "<li>\"Custom Built\", from 25 up to 50.</li>",
+    "<li>\"Product\", from 50 up to 75.</li>",
+    "<li>\"Commodity\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<li>\"Customer\" is joined to \"Cup of tea\".</li>",
+    "<dt>Anchors</dt><dd>one</dd>",
+    "<dt>Components</dt><dd>one</dd>",
+    "<dt>Links</dt><dd>one</dd>",
+    "<dt>Pipelines</dt><dd>none</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>\"Customer\" and \"Cup of tea\", with one link each</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "anchor Customer"
+  ],
+  "fingerprint": {
+    "detailedChars": 1539,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 1
+  }
+}

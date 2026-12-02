@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source c24-r-control-10-axes in the CD-26m message of 10 November 2026). BEHAVIOUR: a radar series average of 0.9 (one 0, nine 1s) prints as 0.9, not rounded to 1; a CD-24s control source that round 3 moved. The chart seat quoted (a labelled expectation, matched by the capture): \"\"S\", averaging 0.9. Highest on \"Axis2\", \"Axis3\", \"Axis4\", \"Axis5\", \"Axis6\", \"Axis7\", \"Axis8\", \"Axis9\" and \"Axis10\", lowest on \"Axis1\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md). 11 November 2026 (CD-28s): the vendored description library moved to public 7e8533d (round 5); a series that is highest on nine axes now says \"Highest on nine axes, lowest on \"Axis1\".\" in place of naming each axis, so detailedChars went 1368 to 1294 and the expectedSubstring that pinned the old line was replaced verbatim from the run.",
+  "labels": [
+    "Axis1",
+    "Axis10"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with 10 axes and one series.",
+  "shortHTML": "A radar chart with 10 axes and one series.",
+  "expectedSubstrings": [
+    "<li>\"S\", averaging 0.9. Highest on nine axes, lowest on \"Axis1\"."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"S\", averaging 1. Highest on \"Axis2\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1294,
+    "headings": 3,
+    "listItems": 11,
+    "tables": 1
+  }
+}

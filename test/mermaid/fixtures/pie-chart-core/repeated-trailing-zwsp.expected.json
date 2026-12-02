@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS P10 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 P10). BEHAVIOUR: a name with a trailing zero-width space is a repeat, narrated as written. The chart seat reported (a labelled expectation, matched by the capture): \"a repeat\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Trailing zero-width repeat",
+    "South"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Trailing zero-width repeat\" showing the distribution of three categories. South is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart titled &quot;Trailing zero-width repeat&quot; showing the distribution of three categories. South is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<span class=\"diagram-segment\">North\u200b (segment 1)</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-segment\">North\u200b</span>: <span class=\"diagram-value\">30</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2203,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

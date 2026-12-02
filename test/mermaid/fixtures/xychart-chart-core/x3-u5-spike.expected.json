@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-u5-spike in the CD-26m message of 10 November 2026). BEHAVIOUR: a line that is level then spikes once reads 'mostly level, apart from a large spike', not 'a stable trend'. The chart seat quoted (a labelled expectation, matched by the capture): \"The \"Load\" series is mostly level, apart from a large spike.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Spike",
+    "Load",
+    "L9"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Spike\" showing \"Y\" over 10 categories. The \"Load\" series peaks at 1000 during \"L9\", well above its average.",
+  "shortHTML": "A line chart titled &quot;Spike&quot; showing &quot;Y&quot; over 10 categories. The &quot;Load&quot; series peaks at 1000 during &quot;L9&quot;, well above its average.",
+  "expectedSubstrings": [
+    "<li>The \"Load\" series is mostly level, apart from a large spike.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The \"Load\" series shows a stable trend.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1161,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

@@ -1,0 +1,10 @@
+C4Deployment
+  Deployment_Node(f, "Fine", "Linux") {
+    Container(a, "A", "Go")
+  }
+  Deployment_Node(e, "Outer", "AWS") {
+    Deployment_Node(e, "Inner", "VM") {
+      Container(c, "C", "Go")
+      ContainerDb(d, "D", "SQL")
+    }
+  }

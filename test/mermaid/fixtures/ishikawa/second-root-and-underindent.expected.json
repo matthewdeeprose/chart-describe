@@ -1,0 +1,32 @@
+{
+  "note": "ITEM 125 SESSION 5. New. IR3: a second line at the effect's indent and a line indented less than the first category are CATEGORIES, as the canvas draws them, and the indentation that produced them is not disclosed. The rule lives in the surface; this fixture pins the reading end to end.",
+  "labels": [
+    "Slipped launch",
+    "Second root",
+    "Under-indented"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Slipped launch\" with three categories and two causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Slipped launch&quot; with three categories and two causes.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Slipped launch\" at the head of the fish. It has three categories and two causes, up to one level deep.</p>",
+    "<li>Category \"Scope\". This category has one cause, as follows.",
+    "<li>Cause \"Creep\".</li>",
+    "<li>Category \"Second root\". This category has one cause, as follows.",
+    "<li>Cause \"Hidden\".</li>",
+    "<li>Category \"Under-indented\" has no causes.</li>",
+    "<dt>Categories</dt><dd>three</dd>",
+    "<dt>Causes</dt><dd>two</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>one, in \"Scope\" and \"Second root\"</dd>",
+    "<dt>Categories with no causes</dt><dd>\"Under-indented\"</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Scope\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Creep\".</li>\n</ol>\n</li>\n<li>Category \"Second root\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Hidden\".</li>\n</ol>\n</li>\n<li>Category \"Under-indented\" has no causes.</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>three</dd>\n<dt>Causes</dt><dd>two</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>one, in \"Scope\" and \"Second root\"</dd>\n<dt>Categories with no causes</dt><dd>\"Under-indented\"</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 729,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

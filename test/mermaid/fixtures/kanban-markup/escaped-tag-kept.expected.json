@@ -1,0 +1,26 @@
+{
+  "note": "Register item 112, enact 1, iteration 5 (kanban, 23 October 2026): the negative arm. A tag the author ESCAPED (`&lt;kbd&gt;`, and `#lt;div#gt;` as Mermaid's entity form) is characters, not a tag, and is kept as written in the column, the card, the ticket and assigned, including an escaped script in assigned: the rule runs on the raw string before the decode, where a typed tag and an escaped one are different bytes. Pins only that contentTags and deleteWholeElements did not touch the escaped forms; the entity reading itself is item 82 point 2's. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Keep <kbd>x</kbd> as typed",
+    "Keep <div>y</div> too"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and one card.",
+  "shortHTML": "A Kanban board with one column and one card.",
+  "expectedSubstrings": [
+    "<p>The column is \"Keep &lt;kbd&gt;x&lt;/kbd&gt; as typed\" with one card.</p>",
+    "<li>\"Keep &lt;div&gt;y&lt;/div&gt; too\", ticket \"T&lt;var&gt;1&lt;/var&gt;\", assigned to \"Sam &lt;script&gt;w&lt;/script&gt; Kim\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Keep x as typed",
+    "Keep y too",
+    "ticket \"T1\"",
+    "Sam w Kim"
+  ],
+  "fingerprint": {
+    "detailedChars": 384,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

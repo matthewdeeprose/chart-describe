@@ -1,0 +1,22 @@
+{
+  "note": "Item 189 build 1 (21 November 2026), TL1, finding T3. Source taken byte for byte from the measurement (T3): a `%%` comment line holding a colon above one period. Mermaid reads the comment and draws nothing for it; the reader used to match it as a period named `%% Note` (`spanning from %% Note to 2020 with 2 events`). The line is now dropped. One period, so TL6 applies as well: no span clause, and the single-period wording in the detailed tier. Needles verbatim from capture.mjs output.",
+  "labels": ["A"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram with 1 event.",
+  "shortHTML": "A timeline diagram with <span class=\"timeline-events\">1</span> event.",
+  "expectedSubstrings": [
+    "with <span class=\"timeline-events\">1</span> total event.",
+    "<p>The timeline presents a single period, 2020.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "spanning from %% Note",
+    "%% Note",
+    "remember"
+  ],
+  "fingerprint": {
+    "detailedChars": 998,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 0
+  }
+}

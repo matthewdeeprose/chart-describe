@@ -1,0 +1,29 @@
+{
+  "note": "HALF OF A PAIR, AND MEANINGLESS ALONE. Added 3 September 2026, item 70 step 5. This is gold exemplar 3's source with every arrow written WITHOUT SPACES — 'C->>S:' and 'S-->>C:' where sequence-gold/exemplar-3.mmd writes 'C ->> S:' and 'S -->> C:'. Nothing else differs: the two .mmd files are four lines apart and identical everywhere else, which is what makes the comparison a controlled one. WHY IT EXISTS: the OLD sequence module read arrows with its own regex over the diagram source and decided whether a message was a 'response' by whether the author had typed a space around the arrow, so these two sources NARRATED DIFFERENTLY (grounding A4.5, docs/mermaid-item-70-sequence-grounding-2026-09-02.md) — a defect no fixture could see, because the corpus held one spelling only and a description that is self-consistently wrong looks right. The rebuilt module reads the LINETYPE integer off Mermaid's own db, where the parser has already consumed the whitespace, so spacing is invisible to narration by construction. WHAT IT PINS: every expectedSubstring below is the SAME MESSAGE SENTENCE as exemplar 3's, character for character, and so is the `short`. That identity IS the assertion. NEITHER FIXTURE PROVES IT ALONE — exemplar 3 pins the spaced form, this pins the unspaced form, and only the pair says the two agree. If a future change reintroduces a source-side arrow reader, one of the two reddens and the diff between them names the defect. The detailed fingerprints agree too, at 723 characters each. Short tiers guarded by `short` and `shortHTML`; both verbatim from a capture.mjs run, not copied across from the sibling.",
+  "labels": [
+    "Client",
+    "Server",
+    "Every five minutes",
+    "Poll for results",
+    "Results ready",
+    "Results payload",
+    "Not ready",
+    "Retry later",
+    "Stop polling"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram titled \"Polling for results\" with four messages between \"Client\" and \"Server\", including one loop and one alternative.",
+  "shortHTML": "A sequence diagram titled &quot;Polling for results&quot; with four messages between &quot;Client&quot; and &quot;Server&quot;, including one loop and one alternative.",
+  "expectedSubstrings": [
+    "<li>Loop \"Every five minutes\" begins. \"Client\" sends \"Poll for results\" to \"Server\".</li>",
+    "<li>Branch \"Results ready\" begins, the first of two alternatives. \"Server\" replies to \"Client\" with \"Results payload\".</li>",
+    "<li>Otherwise, branch \"Not ready\" begins. \"Server\" replies to \"Client\" with \"Retry later\". The alternatives end. The loop ends.</li>",
+    "<li>\"Client\" sends \"Stop polling\" to \"Server\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 723,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

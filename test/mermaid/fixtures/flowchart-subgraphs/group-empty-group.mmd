@@ -1,0 +1,11 @@
+flowchart TD
+  subgraph G1 [Left]
+    A[Alpha] --> B[Beta]
+  end
+  subgraph G2 [Right]
+    C[Gamma] --> D[Delta]
+  end
+  G1 --> E
+  E --> G2
+  subgraph E [Empty]
+  end

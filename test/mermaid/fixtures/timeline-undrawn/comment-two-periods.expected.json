@@ -1,0 +1,23 @@
+{
+  "note": "Item 189 build 1 (21 November 2026), TL1 and TL2 together: the source Matthew pastes to check the build in the app (a `%%` comment holding a colon, then `2020 : One : Two : Three` and `2021 : Four`). It must read two periods and FOUR events, run from 2020 to 2021, and say nothing of `%% Note`. HEAD read `spanning from %% Note to 2021 with 3 events`. Needles verbatim from capture.mjs output.",
+  "labels": ["One", "Two", "Three", "Four"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram spanning from 2020 to 2021 with 4 events.",
+  "shortHTML": "A timeline diagram spanning from <span class=\"timeline-start\">2020</span> to <span class=\"timeline-end\">2021</span> with <span class=\"timeline-events\">4</span> events.",
+  "expectedSubstrings": [
+    "spanning from <span class=\"timeline-start\">2020</span> to <span class=\"timeline-end\">2021</span> with <span class=\"timeline-events\">4</span> total events.",
+    "<li class=\"timeline-event\">One</li><li class=\"timeline-event\">Two</li><li class=\"timeline-event\">Three</li>",
+    "<p>The timeline progresses chronologically from 2020 to 2021,"
+  ],
+  "forbiddenSubstrings": [
+    "%% Note",
+    "remember",
+    "One : Two : Three"
+  ],
+  "fingerprint": {
+    "detailedChars": 1435,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

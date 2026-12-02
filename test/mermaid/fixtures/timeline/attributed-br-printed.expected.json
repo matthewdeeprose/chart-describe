@@ -1,0 +1,28 @@
+{
+  "note": "Register item 112, enact 3 (24 October 2026), ruling R2d, the per-form NEGATIVE arm. On timeline the canvas draws a break for the bare `<br>` only and PRINTS every other spelling, attributed ones included (measured 24 October 2026). The module passes the BR_ONLY form, which this enactment leaves unchanged, so a bare `<br>` reads as a space and `<br class='x'>`, `<br/ class=x>` and `<br class='x'/>` are read as written (entity-escaped in the list, as any printed tag is). Needles taken verbatim from capture.mjs --out output. Bound by widening BR_ONLY: the attributed events then read `Classed printed` and the forbidden strings appear. Disjoint from the two space-arm fixtures, which a widened BR_ONLY does not touch. MOVED 21 November 2026 (register item 189, build 1, ruling TL6): the source has ONE period, `2024`, and the short used to say `spanning from 2024 to 2024`. One period has no span, so the span clause is left out of the short tier and the overview and the detailed tier takes the single-period wording. The short and shortHTML now read `... with 4 events.` with no span, and the fingerprint moved 1471 to 1300 characters, all read from the gate. The break needles and the attributed-break needles are unchanged and still pass.",
+  "labels": [
+    "Bare space"
+  ],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Attributed breaks print on timeline\" with 4 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Attributed breaks print on timeline</span>\" with <span class=\"timeline-events\">4</span> events.",
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">Bare space</li>",
+    "<li class=\"timeline-event\">Classed&lt;br class=&#39;x&#39;&gt;printed</li>",
+    "<li class=\"timeline-event\">Spaced&lt;br/ class=x&gt;printed</li>",
+    "<li class=\"timeline-event\">Closed&lt;br class=&#39;x&#39;/&gt;printed</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Classed printed",
+    "Spaced printed",
+    "Closed printed",
+    "Classedprinted",
+    "Bare&lt;br"
+  ],
+  "fingerprint": {
+    "detailedChars": 1300,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

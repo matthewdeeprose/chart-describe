@@ -1,0 +1,8 @@
+erDiagram
+    ALPHA["Start<script>alert(1)</script> here"] {
+        string name "Note<style>p{}</style> text<script>alert(2)</script> end"
+    }
+    BETA["Middle<iframe src=x></iframe> step"] {
+        string name "Plain note"
+    }
+    ALPHA ||--o{ BETA : "Link<script>alert(3)</script> now"

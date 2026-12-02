@@ -1,0 +1,41 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enacted on the ER surface: a line break the picture draws is read as a space; a tag the picture prints as characters is read as written. Mermaid draws a typed `<br>` as a break and an author-escaped `&lt;br&gt;` or `#lt;br#gt;` as the characters (measured on 11.17.2, docs/mermaid-item-82-measure-2-2026-10-02.md section 3). The entity alias `Receive<br>the form`, the relationship role `Pass<br>forward` and the attribute comments `First line<br>second line` and `<br>Lead and trail<br>` carry the typed form and must narrate with one space, the edge-of-string breaks being removed with no space left. The aliases `Check&lt;br&gt;the evidence` and `File#lt;br#gt;the papers`, the role `Escaped&lt;br&gt;role` and the comment `Escaped&lt;br&gt;comment` carry the two escaped forms and must narrate as the characters, escaped once in the HTML. ER keeps the author's own spelling of a typed tag in the raw string (`<br />` and `<BR>` are not normalised), which the adapter's wider tag pattern covers; this fixture uses the plain `<br>` and the probe covered the rest. The ER short tier is counts only and the module publishes no HTML short tier, so the short-tier clash with contract clause C2 does not arise. The decision is made in the parse adapter (decodeAuthorTextBreaks) on the raw string, because after decodeAuthorText the two forms are the same four characters. Authored as predictions before any capture; needles were then taken verbatim from capture.mjs --out output. The needle sets are disjoint by design: the typed set reddens when the transform is off, the escaped set reddens when the transform also collapses the decoded form.",
+  "labels": [
+    "Receive the form",
+    "Check<br>the evidence",
+    "File<br>the papers",
+    "Pass forward",
+    "Escaped<br>role",
+    "First line second line",
+    "Lead and trail",
+    "Escaped<br>comment"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 3 entities and 2 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1176,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Receive the form: two attributes.",
+    "<li>name: string. Comment: First line second line.</li>",
+    "<li>note: string. Comment: Lead and trail.</li>",
+    "The \"Pass forward\" relationship links each Receive the form to zero or more",
+    "<li>Check&lt;br&gt;the evidence: one attribute.",
+    "<li>rating: string. Comment: Escaped&lt;br&gt;comment.</li>",
+    "<li>File&lt;br&gt;the papers: no attributes listed.</li>",
+    "The \"Escaped&lt;br&gt;role\" relationship links each Check&lt;br&gt;the evidence to zero or more"
+  ],
+  "forbiddenSubstrings": [
+    "Receive&lt;br&gt;the form",
+    "The \"Pass&lt;br&gt;forward\"",
+    "First line&lt;br&gt;second line",
+    "Check the evidence",
+    "File the papers",
+    "Escaped role",
+    "Escaped comment"
+  ]
+}

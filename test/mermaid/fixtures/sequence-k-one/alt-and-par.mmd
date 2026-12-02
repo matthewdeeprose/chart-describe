@@ -1,0 +1,10 @@
+sequenceDiagram
+    title Nightly reconciliation
+    participant J as Job
+    participant L as Ledger
+    alt Ledger reachable
+        J->>L: Reconcile balances
+    end
+    par Notify
+        J->>L: Write audit entry
+    end

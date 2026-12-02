@@ -1,0 +1,31 @@
+{
+  "note": "THE CORE-OVERRIDE PAIR for requirement - contract clause X3, which no assertion on a GENERATOR tier can see. The source is the minimal diagram with accTitle and accDescr directives, which this grammar ACCEPTS as directives (the generator's own tiers narrate one requirement, one element and one relationship, not extra boxes - unlike kanban/override, where they parse as columns). coreShort and coreDetailed are the author's own two strings, lifted by the core's raw-source route after the generator block, hand-authored here and never recorded. The generator tiers carry NO title and no accTitle text (RQ11: accTitle and accDescr are the core's). Its sibling requirement/e1-titled-minimal pins the other arm.",
+  "labels": [
+    "signin_logging",
+    "audit_service"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with one requirement, one element and one relationship.",
+  "shortHTML": "A requirement diagram with one requirement, one element and one relationship.",
+  "coreShort": "Sign-in controls",
+  "coreDetailed": "How the audit service meets the logging requirement.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with one requirement, one element and one relationship.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"signin_logging\", a requirement, id \"1\": \"the system shall log every failed sign-in attempt\". Risk high, verified by test.",
+    "<li>\"audit_service\" satisfies \"signin_logging\".</li>",
+    "<h4>Elements</h4>",
+    "<li>\"audit_service\", type \"service\".",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one high</dd>",
+    "<dt>Verification</dt><dd>one by test</dd>",
+    "<dt>Relationships</dt><dd>one satisfies</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 614,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,13 @@
+erDiagram
+    Applicant["Receive<br>the form"]
+    Panel["Check&lt;br&gt;the evidence"]
+    Record["File#lt;br#gt;the papers"]
+    Applicant ||--o{ Panel : "Pass<br>forward"
+    Panel ||--o{ Record : "Escaped&lt;br&gt;role"
+    Applicant {
+        string name "First line<br>second line"
+        string note "<br>Lead and trail<br>"
+    }
+    Panel {
+        string rating "Escaped&lt;br&gt;comment"
+    }

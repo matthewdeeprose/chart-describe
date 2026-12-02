@@ -1,0 +1,20 @@
+{
+  "note": "Item 188 round A3, SA11 (28 November 2026; finding S3-1 of the CD-102c third review, source q07). The class shorthand on a source (`Still:::notMoving --> Moving : go`) and on the start edge (`[*] --> Still:::notMoving`) styles the state and is not part of its name. The picture draws two states, Still and Moving, with the labels go and stop. At HEAD 74b64e3 the words counted four states ('with 4 states'), named Still:::notMoving and Moving:::movement as states of their own, said Still had no way out, and read '::notMoving' as the label of the start edge. The shorthand is now cut from a source name and from a target before the label split, so the short reads 'with 2 states' (pinned by the exact short below, because the substring assertions read only the detailed HTML). The forbidden needles are the shorthand spellings, neither a prefix of the correct text. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Still", "Moving"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the Still state and ending at the Moving state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "proceeds to the <span class=\"diagram-state\">Moving</span> state, labelled \"<span class=\"diagram-label\">go</span>\", and then either to the <span class=\"diagram-state\">Still</span> state, labelled \"<span class=\"diagram-label\">stop</span>\" or to completion."
+  ],
+  "forbiddenSubstrings": [
+    ":::notMoving",
+    ":::movement"
+  ],
+  "fingerprint": {
+    "detailedChars": 2858,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,18 @@
+requirementDiagram
+  requirement "Keep &lt;kbd&gt;x&lt;/kbd&gt; as typed" {
+    id: 1
+    text: "Text &lt;script&gt;w&lt;/script&gt; kept"
+    risk: low
+    verifymethod: test
+  }
+  requirement plain_req {
+    id: 2
+    text: "plain statement"
+    risk: low
+    verifymethod: test
+  }
+  element e1 {
+    type: service
+    docref: "Doc #lt;div#gt;y#lt;/div#gt; kept"
+  }
+  e1 - satisfies -> plain_req

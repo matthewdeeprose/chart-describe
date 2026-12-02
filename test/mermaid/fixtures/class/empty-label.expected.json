@@ -1,0 +1,31 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enactment 4 on the class surface: a label that draws nothing (only a break, or only spaces) is read as unlabelled, in the type's own words. Three principles, three needle sets. P2 (a label that names a shape): class qa carries a label that is only a typed break, the canvas draws a blank box and never the id, and it must read as `Unlabelled class \"qa\"` in the class list and in the relationship sentence it opens; before enactment 4 it read `: no attributes or methods listed.` and the bare id `qa`. P3 (a note): a note attached to Beta and a free note that draw nothing must read `A note on Beta is empty.` and `A note is empty.`, never `reads: .`. P1 (an optional label): the relation label of three spaces must read as no label, as the break-only label on Gamma to Delta already does, and not as `Labelled \"   \".`. A class label of only spaces is not fixtured: it parses and the render throws, so no description is ever read. The decision is made in the class module, on the delivered string, because the adapter always delivers the id when no label was written, so an empty delivered label can only mean a written label that draws nothing. The short tier carries counts only and publishes no HTML tier. Authored as predictions from the step 1 draft; needles were then taken from capture.mjs --out output. The three needle sets are disjoint, one per bite; the Gamma to Delta needle is a control that no bite reddens, because a break-only relation label was already dropped.",
+  "labels": [
+    "Beta",
+    "Gamma",
+    "Delta"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 4 classes and 3 relationships.",
+  "fingerprint": {
+    "detailedChars": 874,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Unlabelled class \"qa\": no attributes or methods listed.</li>",
+    "<li>Unlabelled class \"qa\" inherits from Beta.</li>",
+    "<li>A note on Beta is empty.</li>",
+    "<li>A note is empty.</li>",
+    "<li>Beta is associated with Gamma.</li>",
+    "<li>Gamma is associated with Delta.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>: no attributes or methods listed.</li>",
+    "<li>qa inherits from Beta.</li>",
+    "reads: .",
+    "reads:    .",
+    "Labelled \"   \""
+  ]
+}

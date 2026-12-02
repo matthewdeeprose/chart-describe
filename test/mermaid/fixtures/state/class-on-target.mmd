@@ -1,0 +1,7 @@
+stateDiagram-v2
+    classDef movement font-style:italic
+    classDef badBadEvent fill:#f00,color:white
+    [*] --> Still
+    Still --> Moving:::movement
+    Moving --> Crash:::badBadEvent
+    Crash --> [*]

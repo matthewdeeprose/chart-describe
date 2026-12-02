@@ -1,0 +1,29 @@
+{
+  "note": "GOLD EXEMPLAR 3 of 6 — a single-label x-axis, two of four quadrants labelled, an empty quadrant, and a tie. Source and short VERBATIM from the FROZEN targets document, short compared programmatically. WHAT IT PINS, above all: RULING R6 — an axis the author wrote as `x-axis Effort` with no arrow is narrated as `The x-axis is labelled \"Effort\"`, never as a left end with the right end blank, because that fabricates a polarity the author did not state. The rebuild got R6 WRONG on its first build and the frozen document caught it, so this fixture exists to stop it coming back; the Chart Construction paragraph is the needle. It also pins rule Q5's partial-label form with its colon (\"Two quadrants are labelled:\"), which differs deliberately from the four-label form's colonless one, and rule Q7 form 2, the tie. Short tiers guarded by `short` and `shortHTML`, not by substrings. REPOINTED 1 September 2026 (session 3a): the module's HTML short tier is now the plain tier escaped exactly once — `escapeText(text)` over a single composed string — rather than a second composition escaped field by field, so the two short tiers cannot disagree about what the chart says. The furniture quotation marks this module puts around author text are escaped with it, which is harmless (the figcaption sink is `innerHTML`, which decodes `&quot;` back) and is what gantt and xychart already do. gold-compare.mjs asserts the invariant `shortHTML === escapeHtml(short)` as its third column.",
+  "labels": [
+    "Effort",
+    "Low value",
+    "High value",
+    "Invest",
+    "Retire",
+    "Legacy forms",
+    "Search index",
+    "Data export",
+    "Print styles",
+    "Old banner"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"Module review priorities\" with five points, plotting \"Effort\" on the x-axis against \"Low value\" to \"High value\".",
+  "shortHTML": "A quadrant chart titled &quot;Module review priorities&quot; with five points, plotting &quot;Effort&quot; on the x-axis against &quot;Low value&quot; to &quot;High value&quot;.",
+  "expectedSubstrings": [
+    "<p><strong>\"Invest\" (top right) and \"Retire\" (bottom left) hold the most points, two each.</strong></p>",
+    "<caption>Data table for: Module review priorities</caption>",
+    "<h4>Chart Construction</h4>\n<p>This quadrant chart titled \"Module review priorities\" plots five points on two axes. The x-axis is labelled \"Effort\", and the y-axis runs from \"Low value\" at the bottom to \"High value\" at the top. Two quadrants are labelled: \"Invest\" (top right) and \"Retire\" (bottom left).</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1531,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

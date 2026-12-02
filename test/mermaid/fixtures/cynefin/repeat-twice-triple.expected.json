@@ -1,0 +1,52 @@
+{
+  "note": "ITEM 135 FIXTURES 1. New. Repeats: one pair written twice (the Overview names it (twice), the Arrows list (second)) and another written three times ((three times) against (second) and (third)), with a label on the first and the third copy of the second pair.",
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "cynefin",
+  "short": "A Cynefin diagram with three items and five arrows.",
+  "shortHTML": "A Cynefin diagram with three items and five arrows.",
+  "expectedSubstrings": [
+    "<li>This Cynefin diagram has three items and five arrows.</li>",
+    "<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>",
+    "<li>The arrows run from Complex to Chaotic (twice) and from Clear to Complicated (three times).</li>",
+    "<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>",
+    "<h5>Complex, top left</h5>",
+    "<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". One item:</p>",
+    "<li>\"A\"</li>",
+    "<h5>Complicated, top right</h5>",
+    "<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". No items.</p>",
+    "<h5>Chaotic, bottom left</h5>",
+    "<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". One item:</p>",
+    "<li>\"B\"</li>",
+    "<h5>Clear, bottom right</h5>",
+    "<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". One item:</p>",
+    "<li>\"C\"</li>",
+    "<h5>Confusion, centre</h5>",
+    "<p>Labelled \"Disorder\". No items.</p>",
+    "<li>From Complex to Chaotic, labelled \"Escalate\".</li>",
+    "<li>From Complex to Chaotic (second).</li>",
+    "<li>From Clear to Complicated, labelled \"one\".</li>",
+    "<li>From Clear to Complicated (second).</li>",
+    "<li>From Clear to Complicated, labelled \"three\" (third).</li>",
+    "<dt>Items</dt><dd>three</dd>",
+    "<dt>Arrows</dt><dd>five</dd>",
+    "<dt>Most items</dt><dd>Complex, Chaotic and Clear, with one item each</dd>",
+    "<dt>Empty domains</dt><dd>Complicated and Confusion</dd>",
+    "<h4>Overview</h4>\n<ul>\n<li>This Cynefin diagram has three items and five arrows.</li>\n<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>\n<li>The arrows run from Complex to Chaotic (twice) and from Clear to Complicated (three times).</li>\n<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>\n</ul>",
+    "<h4>Domains</h4>\n<h5>Complex, top left</h5>\n<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". One item:</p>\n<ul>\n<li>\"A\"</li>\n</ul>\n<h5>Complicated, top right</h5>\n<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". No items.</p>\n<h5>Chaotic, bottom left</h5>\n<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". One item:</p>\n<ul>\n<li>\"B\"</li>\n</ul>\n<h5>Clear, bottom right</h5>\n<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". One item:</p>\n<ul>\n<li>\"C\"</li>\n</ul>\n<h5>Confusion, centre</h5>\n<p>Labelled \"Disorder\". No items.</p>",
+    "<h4>Arrows</h4>\n<ol>\n<li>From Complex to Chaotic, labelled \"Escalate\".</li>\n<li>From Complex to Chaotic (second).</li>\n<li>From Clear to Complicated, labelled \"one\".</li>\n<li>From Clear to Complicated (second).</li>\n<li>From Clear to Complicated, labelled \"three\" (third).</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>three</dd>\n<dt>Arrows</dt><dd>five</dd>\n<dt>Most items</dt><dd>Complex, Chaotic and Clear, with one item each</dd>\n<dt>Empty domains</dt><dd>Complicated and Confusion</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "(twice) and from Clear to Complicated (twice)"
+  ],
+  "fingerprint": {
+    "detailedChars": 1901,
+    "headings": 9,
+    "listItems": 12,
+    "tables": 0
+  }
+}

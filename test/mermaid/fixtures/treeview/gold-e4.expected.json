@@ -1,0 +1,40 @@
+{
+  "note": "ITEM 122 SESSION 5. EXTRACTED from docs/mermaid-treeview-gold-targets-2026-10-24.md (VERSION 1, FROZEN) by scratch/treeview-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold E4, no acc lines in the frozen source. Indentation that differs from the drawn structure: an indented first node, an over-indent, an over-dedent and two nodes on one line; depth is the surface's, never the written indentation (TR1).",
+  "labels": [
+    "alpha",
+    "beta.txt",
+    "gamma.txt",
+    "one",
+    "two",
+    "three.txt"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with six items in three levels.",
+  "shortHTML": "A tree view with six items in three levels.",
+  "coreShort": "A tree view with six items in three levels.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>The tree view has six items in three levels: one folder and five files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>\n<h4>Tree</h4>\n<ol>\n<li>Folder \"alpha\". This folder contains two items, as follows.\n<ol>\n<li>File \"beta.txt\".</li>\n<li>File \"gamma.txt\".</li>\n</ol>\n</li>\n<li>File \"one\". This file contains one item, as follows.\n<ol>\n<li>File \"two\". This file contains one item, as follows.\n<ol>\n<li>File \"three.txt\".</li>\n</ol>\n</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>six</dd>\n<dt>Folders</dt><dd>one</dd>\n<dt>Files</dt><dd>five</dd>\n<dt>Leaves</dt><dd>three</dd>\n<dt>Deepest level</dt><dd>three, with \"three.txt\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>The tree view has six items in three levels: one folder and five files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>Folder \"alpha\". This folder contains two items, as follows.",
+    "<li>File \"beta.txt\".</li>",
+    "<li>File \"gamma.txt\".</li>",
+    "<li>File \"one\". This file contains one item, as follows.",
+    "<li>File \"two\". This file contains one item, as follows.",
+    "<li>File \"three.txt\".</li>",
+    "<dt>Items</dt><dd>six</dd>",
+    "<dt>Folders</dt><dd>one</dd>",
+    "<dt>Files</dt><dd>five</dd>",
+    "<dt>Leaves</dt><dd>three</dd>",
+    "<dt>Deepest level</dt><dd>three, with \"three.txt\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>Folder \"alpha\". This folder contains two items, as follows.\n<ol>\n<li>File \"beta.txt\".</li>\n<li>File \"gamma.txt\".</li>\n</ol>\n</li>\n<li>File \"one\". This file contains one item, as follows.\n<ol>\n<li>File \"two\". This file contains one item, as follows.\n<ol>\n<li>File \"three.txt\".</li>\n</ol>\n</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>six</dd>\n<dt>Folders</dt><dd>one</dd>\n<dt>Files</dt><dd>five</dd>\n<dt>Leaves</dt><dd>three</dd>\n<dt>Deepest level</dt><dd>three, with \"three.txt\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 783,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

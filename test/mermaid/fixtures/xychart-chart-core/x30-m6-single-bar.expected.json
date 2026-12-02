@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source x30-m6-single-bar in the CD-31m message of 11 November 2026). BEHAVIOUR: one bar series of five values over three labels: the short says 'Two further values are written in the code and not drawn.' before the range sentence. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A bar chart titled \"t\" showing \"Y\" for three categories. Two further values are written in the code and not drawn. Values range from 4 to 9 with an average of 6.33.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. The change is in the short tiers only, so this fixture carries no forbidden needle (forbiddenSubstrings reads the detailed HTML only) and its one needle is an unchanged line; the exact short and shortHTML are the pins that go red under the old library. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for three categories. Two further values are written in the code and not drawn. Values range from 4 to 9 with an average of 6.33.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for three categories. Two further values are written in the code and not drawn. Values range from 4 to 9 with an average of 6.33.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from 4 to 9 with an average of 6.33.</strong></li>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 1109,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "Two sections, a multi-event period, and a derivable span. CORRECTED 21 November 2026 (register item 189, build 1, ruling TL2): this fixture PINNED A DEFECT AS CORRECT. `2026-01 : Kickoff : Research` is one period with TWO events in Mermaid (an event begins at every colon followed by whitespace) and the picture draws five events, but the reader split at the first colon only and pinned four. It now reads five: the short and shortHTML say 5 events, and the fingerprint moved 2548 to 2577 characters and 10 to 11 list items, all read from the gate. Two needles are added for the split period.",
+  "labels": [
+    "Kickoff",
+    "Prototype",
+    "Build",
+    "Launch"
+  ],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Project\" spanning from 2026-01 to 2026-04 organised into 2 sections with 5 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Project</span>\" spanning from <span class=\"timeline-start\">2026-01</span> to <span class=\"timeline-end\">2026-04</span> organised into <span class=\"timeline-sections\">2</span> sections with <span class=\"timeline-events\">5</span> events.",
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">Kickoff</li><li class=\"timeline-event\">Research</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Kickoff : Research"
+  ],
+  "fingerprint": {
+    "detailedChars": 2577,
+    "headings": 6,
+    "listItems": 11,
+    "tables": 0
+  }
+}

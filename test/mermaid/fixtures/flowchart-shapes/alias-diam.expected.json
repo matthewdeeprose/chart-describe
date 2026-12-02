@@ -1,0 +1,27 @@
+{
+  "note": "ALIAS DIAMOND, UNLABELLED EXITS — the worse half of the § 5.2 defect. `@{ shape: diam }` arrives as the string \"diam\", so the R7 split guard (which tests `shape === \"diamond\"`) let a diamond through and the two unlabelled exits were narrated as a parallel split, which R13 forbids in terms: only diamonds are decision points and a decision is never spoken as parallel paths. The forbidden substrings are that shipped narration verbatim — the split sentence at the diamond, and the ordinary-step span that replaced the decision prefix. The expected block is the branch list a decision point with unlabelled exits takes, each item capitalised by the module's own reference phrase.",
+  "labels": [
+    "Start",
+    "Dispatch",
+    "Check the register",
+    "Check the ledger",
+    "End"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps from \"Start\" to \"End\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps from \"Start\" to \"End\", with one decision point.",
+  "expectedSubstrings": [
+    "<li>Decision point: <span class=\"diagram-decision\">Dispatch</span>\n<ul class=\"decision-paths\">\n<li>Go to step three, \"Check the register\".</li>\n<li>Go to step four, \"Check the ledger\".</li>\n</ul>\n</li>",
+    "<li><span class=\"diagram-node\">End</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "The flow splits two ways, to steps three and four; both paths rejoin at step five.",
+    "<li><span class=\"diagram-action\">Dispatch</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 946,
+    "headings": 2,
+    "listItems": 7,
+    "tables": 0
+  }
+}

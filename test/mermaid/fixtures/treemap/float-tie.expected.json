@@ -1,0 +1,35 @@
+{
+  "note": "ITEM 119 SESSION 5. A group tie that exists only if the totals are summed the way the canvas sums them. Right holds 0.1, 0.2 and 0.3: added from the LAST child to the first (as d3 does, EDGE 14) they total exactly 0.6 and tie with Left, so Left (written first) is drawn first and the Largest group line names both; added first to last they total 0.6000000000000001, Right would be drawn first and the tie would vanish. Pins the tie (TM6), TR10's trim and the adapter's sum order.",
+  "labels": [
+    "Left",
+    "w",
+    "Right",
+    "a",
+    "b",
+    "c"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with four items in two groups, totalling 1.2.",
+  "shortHTML": "A treemap with four items in two groups, totalling 1.2.",
+  "expectedSubstrings": [
+    "<p>A treemap with four items in two groups, totalling 1.2. Groups do not nest.</p>",
+    "<li>\"Left\", total 0.6 (50 per cent of the whole), one item.",
+    "<li>\"Right\", total 0.6 (50 per cent of the whole), three items.",
+    "<li>\"a\", 0.1 (17 per cent of \"Right\").</li>",
+    "<dt>Largest group</dt><dd>\"Left\" and \"Right\", 50 per cent</dd>",
+    "<dt>Total</dt><dd>1.2</dd>",
+    "<dt>Largest item</dt><dd>\"w\" in \"Left\", 50 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"a\" in \"Right\", 8 per cent of the whole</dd>",
+    "<h4>Contents</h4>\n<ol>\n<li>\"Left\", total 0.6 (50 per cent of the whole), one item.\n<ol>\n<li>\"w\", 0.6 (100 per cent of \"Left\").</li>\n</ol>\n</li>\n<li>\"Right\", total 0.6 (50 per cent of the whole), three items.\n<ol>\n<li>\"c\", 0.3 (50 per cent of \"Right\").</li>\n<li>\"b\", 0.2 (33 per cent of \"Right\").</li>\n<li>\"a\", 0.1 (17 per cent of \"Right\").</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "<dt>Largest group</dt><dd>\"Right\", 50 per cent</dd>",
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 722,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

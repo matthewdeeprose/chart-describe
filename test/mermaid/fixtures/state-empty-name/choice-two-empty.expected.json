@@ -1,0 +1,20 @@
+{
+  "note": "Empty-name fix, W-C2, 7 November 2026. Ruling M1 plus the seat's EF2: two or more empty-named choice points are numbered in declaration order, `unlabelled choice point 1` and `unlabelled choice point 2`, so the reader can tell them apart. Both are drawn and held, and both are counted (4 states). The bare phrase without a number is forbidden here: a numbered entry does not contain `point</span>`, so the needle cannot fire on correct output. Needles verbatim from capture.mjs output; the short was authored at creation.",
+  "labels": ["a", "b"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the a state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 2101,
+    "headings": 2,
+    "listItems": 1,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<span class=\"diagram-state\">unlabelled choice point 1</span>",
+    "<span class=\"diagram-state\">unlabelled choice point 2</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-state\">unlabelled choice point</span>"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source r26-f6-1e8 in the CD-27m message of 10 November 2026). BEHAVIOUR: an average of 100000000.15 keeps its second decimal. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"\"S\", averaging 100000000.15. Highest on \"Axis2\" and \"Axis4\", lowest on \"Axis1\" and \"Axis3\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "Axis1",
+    "Axis2",
+    "Axis3",
+    "Axis4",
+    "S"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with four axes and one series.",
+  "shortHTML": "A radar chart with four axes and one series.",
+  "expectedSubstrings": [
+    "<li>\"S\", averaging 100000000.15. Highest on \"Axis2\" and \"Axis4\", lowest on \"Axis1\" and \"Axis3\"."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"S\", averaging 100000000.1. Highest on \"Axis2\" and \"Axis4\", lowest on \"Axis1\" and \"Axis3\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 964,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

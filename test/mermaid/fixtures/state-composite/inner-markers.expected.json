@@ -1,0 +1,19 @@
+{
+  "note": "Item 188 round A, SA3 (22 November 2026; finding SC-3, source s28). A start or end marker drawn inside a composite belongs to that composite, but the module pushed every marker to the whole diagram's start and end lists, so the short read 'starting from the First and a states and ending at the b and Third states' for a picture whose diagram start is First and end is Third, and the detailed text listed a and b under Starting States and b under Final States. The module now counts composite depth and takes a marker for the diagram's own only at depth 0 (SA3b: when a diagram has no depth-0 start, the inner starts stand in; see state-composite/only-inner-start). This source has a depth-0 start, so the fallback does not fire here. Source s28 also declares its composite with a trailing-space capture, so SA1 acts on it too (6 states became 5). The forbidden needle is the old Initial State sentence; it is not a prefix of the correct 'The process starts in'. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["First", "Second", "Third", "a", "b"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 5 states, starting from the First state and ending at the Third state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "The process starts in the <strong><span class=\"diagram-state\">First</span></strong> state."
+  ],
+  "forbiddenSubstrings": [
+    "The process can start in any of these states:"
+  ],
+  "fingerprint": {
+    "detailedChars": 2960,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

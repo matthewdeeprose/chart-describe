@@ -1,0 +1,26 @@
+{
+  "note": "Register item 82, held empties slice, 6 October 2026. Ruling (Matthew, 2 October 2026) and the seat's mindmap form (6 October 2026) as in mindmap-empty/on-short. The ROOT draws an empty node here (`root[\"<br>\"]`, measured on 11.17.2). The root's two sentences carried its label in quotation marks, which cannot hold the phrase, so each takes a clause: the short reads `with an unlabelled node as the central concept` and the overview `centred on an unlabelled node`; the structure list and the deepest path name it in place. The square spelling is deliberate: a circle root `root((\"<br>\"))` is not caught, because the module's shape parse tries the rounded pattern before the circle one and leaves one pair of parentheses in the text (recorded under item 82, not fixed here). Authored as predictions from the step 0 draft; needles and both shorts then taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Alpha"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with an unlabelled node as the central concept containing 3 concepts organised into 2 levels. The main branches are: Alpha, Beta.",
+  "shortHTML": "A mindmap diagram with an unlabelled node as the central concept containing <span class=\"diagram-node-count\">3</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Alpha</span>, <span class=\"diagram-branch-name\">Beta</span></span>.",
+  "fingerprint": {
+    "detailedChars": 2016,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "This mindmap diagram is centred on an unlabelled node and contains 3 total concepts",
+    "<span class=\"mindmap-node-text mindmap-level-1\">An unlabelled node</span>",
+    "extends to 2 levels: an unlabelled node → Alpha",
+    "<span class=\"mindmap-topic\">Beta</span>"
+  ],
+  "forbiddenSubstrings": [
+    "centred on the concept",
+    "&quot;&lt;br&gt;&quot;",
+    "&quot;&quot;"
+  ]
+}

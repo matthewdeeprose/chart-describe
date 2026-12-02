@@ -1,0 +1,31 @@
+{
+  "note": "GOLD EXEMPLAR 2 of 6, results day and Clearing. Source verbatim from the targets document. Four decision points, three endings and no loop, group or thread - it is the corpus's only three-end diagram and therefore the sole witness for R1's three-outcome form. Its first needle pins that form AND R18's list order in one string: the three outcome names are spoken in STEP order (7, 12, 13), which is what version 3 ruled and re-derived after Session 3 found no rule saying what order they took. Its second needle pins a SILENCE - 'Applicant enters Clearing' carries no connective, because version 2's re-derivation moved it from step 7 to step 8 and made its successor the next list item. A step that says nothing is invisible to a fingerprint, so it needs an exact-bytes needle or nothing pins it.",
+  "labels": [
+    "Results released on results day",
+    "Firm offer conditions met?",
+    "Place confirmed at firm choice",
+    "Admissions team reviews the borderline case",
+    "Applicant enters Clearing",
+    "Applicant considers a change of course",
+    "Discretionary place offered?",
+    "Applicant wants to switch?",
+    "Applicant contacts universities with vacancies",
+    "Verbal offer received?",
+    "Offer added in the UCAS Hub",
+    "Applicant continues the search with other providers",
+    "Place confirmed through Clearing"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 13 steps from \"Results released on results day\" to one of three outcomes, with four decision points.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">13</span> steps from \"Results released on results day\" to one of three outcomes, with four decision points.",
+  "expectedSubstrings": [
+    "and every path ends at one of three outcomes: \"Place confirmed at firm choice\", \"Applicant continues the search with other providers\" or \"Place confirmed through Clearing\".",
+    "<li><span class=\"diagram-action\">Applicant enters Clearing</span>.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2681,
+    "headings": 2,
+    "listItems": 23,
+    "tables": 0
+  }
+}

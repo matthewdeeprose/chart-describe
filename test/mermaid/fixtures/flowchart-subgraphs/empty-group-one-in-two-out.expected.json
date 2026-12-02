@@ -1,0 +1,24 @@
+{
+  "note": "Item 187 round C, FC1 and FC2 (CD-102s, 'one in and two out'), 29 November 2026. The source is the smallest one that matches those words: A into E, E --> B and E --> C. At HEAD it read as three separate flows. FC1 makes it one flow, and FC2 tells both ways out, in the list form because there are two (the decision's wording). Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Alpha\" to \"Beta\" or \"Gamma\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Alpha\" to \"Beta\" or \"Gamma\".",
+  "expectedSubstrings": [
+    "From the group \"Empty\": Go to step two, \"Beta\". Go to step three, \"Gamma\"."
+  ],
+  "forbiddenSubstrings": [
+    "separate flows"
+  ],
+  "fingerprint": {
+    "detailedChars": 783,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

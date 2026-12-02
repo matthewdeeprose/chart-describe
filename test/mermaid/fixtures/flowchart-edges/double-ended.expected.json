@@ -1,0 +1,29 @@
+{
+  "note": "R22 double-ended edges (gold targets version 8, ruled 20 August 2026). One `o--o` and one `x--x` among ordinary arrows. Before the fix both kinds matched NEITHER branch of the edge classification and were narrated nowhere at all — the listener got two steps and no relation between them, with no signal that anything had been omitted. The expected substrings prove each edge is now narrated; the forbidden ones carry the defect, which surfaced as the edge's SOURCE being silently treated as an ending because nothing incremented its out-degree.",
+  "labels": [
+    "Open the case",
+    "Assess the risk",
+    "Consult the register",
+    "Draft the finding",
+    "Peer review the finding",
+    "Publish the finding"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 6 steps from \"Open the case\" to \"Publish the finding\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">6</span> steps from \"Open the case\" to \"Publish the finding\".",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Assess the risk</span>. Connects both ways with step three.</li>",
+    "<li><span class=\"diagram-action\">Draft the finding</span>. Connects both ways with step five.</li>",
+    "<li><span class=\"diagram-node\">Publish the finding</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><span class=\"diagram-node\">Assess the risk</span>. This path ends here.</li>",
+    "<li><span class=\"diagram-node\">Draft the finding</span>. This path ends here.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 857,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

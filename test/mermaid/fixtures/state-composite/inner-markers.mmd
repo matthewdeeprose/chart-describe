@@ -1,0 +1,10 @@
+stateDiagram-v2
+    [*] --> First
+    First --> Second
+    Second --> Third
+    state Second {
+        [*] --> a
+        a --> b
+        b --> [*]
+    }
+    Third --> [*]

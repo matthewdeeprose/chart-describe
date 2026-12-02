@@ -1,0 +1,24 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD2 (H2), CD-102t source t83. A diamond with one way to Finish and one into an empty group that leads back read as the plain step \"Ready.\"; it now reads \"Decision point: Ready\", the overview says \"including one decision point.\" and the short gains \", with one decision point\". Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Start",
+    "Ready",
+    "Finish",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Start\" to \"Finish\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Start\" to \"Finish\", with one decision point.",
+  "expectedSubstrings": [
+    "through 3 steps, including one decision point."
+  ],
+  "forbiddenSubstrings": [
+    "through 3 steps. It begins"
+  ],
+  "fingerprint": {
+    "detailedChars": 878,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "Register item 19, phase 2 (8 August 2026). This fixture pins ALL NINE class fields the item 9 adoption left undecoded, in one diagram: genericType, annotations[], methods[].name, methods[].parameters, methods[].returnType, relationships[].label, relationships[].multiplicityFrom, relationships[].multiplicityTo and notes[].text. Every one is verdict C-FULL (docs/mermaid-item19-field-capture-2026-08-08.md section 3), which is the class surface's verdict: its labels are drawn inside an HTML label subtree, so the browser resolves the author's own character references on the canvas and the description must resolve them too. Each field carries a DIFFERENT letter pair, a through r, so a reddened assertion names which field broke rather than merely that something did. THE GRAMMAR BOUNDS PHASE 1 MEASURED SHAPE THE SOURCE AND ARE NOT COSMETIC. The generic type is written without spaces (Store~a#quot;b~) because that field was measured with the space-free probe set. The relation label uses #quot; and never &quot;, which rejects there with a lexical error. Neither multiplicity nor the note carries a bare double quote, which also rejects. An author-typed &#nn; appears nowhere, per the corpus rule; the numeric placeholder class is covered by #34; on the annotation, the method parameters and the second multiplicity, which is the form that draws correctly. TWO FIELDS ARE DELIBERATELY LEFT RAW AND THIS FIXTURE WOULD NOT NOTICE IF THEY WERE DECODED, WHICH IS WHY THEY ARE RECORDED HERE INSTEAD: classes[].name is the Map key relations reference through their own raw id1/id2, and notes[].attachedTo is the key the consumer looks up in a Map built on that same raw name. classes[].namespace and the getNamespaces() Map key are likewise untouched, and class namespaces[].name is C-NONE by rejection in any case. The multiplicities are also the lookup keys into the consumer's MULTIPLICITY_PHRASES table; the join cannot break, because the transform changes only a string carrying a #...; token or the delimiter bytes and no key in that table contains either — which is exactly why this fixture's two multiplicities fall through to the spoken-as-written arm. relationships[].label is adopted C-FULL for consistency with the other eight, not because the measurement separated the candidates: C-PH and C-FULL differ only on an intact author-typed &...; and the relation-label lexer rejects one on both the bare and the quoted form, so on this field the two transforms are provably identical. The two forbiddenSubstrings are the exact delimiter sequences the named and numeric routes would deliver undecoded, and both were demonstrated to redden by a counted bite. shortHTML is asserted null: the class module registers no generateShortHTML, so null asserts the tier's ABSENCE. The labels array carries the decoded character forms, because the completeness clause compares against the detailed output's textContent.",
+  "labels": [
+    "Store",
+    "Shelf",
+    "a\"b",
+    "c \" d",
+    "e \" f",
+    "g \" h",
+    "i \" j",
+    "k \" l",
+    "m \" n",
+    "o \" p",
+    "q \" r"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 2 classes and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>Store of a&quot;b (c &quot; d): one method.",
+    "<li>public e &quot; f(g &quot; h) returns i &quot; j.</li>",
+    "Labelled \"o &quot; p\".",
+    "Each Store of a&quot;b relates to m &quot; n Shelf instances; each Shelf relates to k &quot; l Store of a&quot;b instances.",
+    "<li>A note on Shelf reads: q &quot; r.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "ﬂ°quot¶ß",
+    "ﬂ°°34¶ß"
+  ],
+  "fingerprint": {
+    "detailedChars": 908,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

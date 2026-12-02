@@ -1,0 +1,23 @@
+{
+  "note": "ITEM 110, SESSION 7b (F2, R3): a single-quoted frontmatter title with a doubled quote, a hash inside the quotes and a comment after them, matched to the canvas (titles-canvas.mjs, fixture-sq-combo). The doubled quote folds to one apostrophe, the hash is kept, the comment is dropped. The forbidden needles are the dropped comment's word and the doubled quote as it was typed.",
+  "labels": [
+    "r",
+    "e"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram titled \"it's # kept\" with one requirement, one element and one relationship.",
+  "shortHTML": "A requirement diagram titled &quot;it&#39;s # kept&quot; with one requirement, one element and one relationship.",
+  "expectedSubstrings": [
+    "<p>A requirement diagram titled \"it&#39;s # kept\" with one requirement, one element and one relationship.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "dropped",
+    "it&#39;&#39;s"
+  ],
+  "fingerprint": {
+    "detailedChars": 510,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

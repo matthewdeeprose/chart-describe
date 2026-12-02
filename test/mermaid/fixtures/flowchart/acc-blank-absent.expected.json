@@ -1,0 +1,18 @@
+{
+  "note": "ITEM 135 FIX 1. F4. An accTitle: and an accDescr: whose value is only a format character (and a word joiner) draw nothing, so they are ABSENT: the production path reads the generator's own short and detailed, never an override that would leave the diagram with no spoken name (the item 131 rule for an empty line, extended to the format-character class).",
+  "labels": [
+    "Start",
+    "End"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Start\" to \"End\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Start\" to \"End\".",
+  "coreShort": "A flowchart of 2 steps from \"Start\" to \"End\".",
+  "coreDetailed": "<section class=\"mermaid-section\">\n<h4 class=\"mermaid-details-heading\">Overview</h4>\n<p>This flowchart flows from top to bottom through 2 steps. It begins at \"Start\" and ends at \"End\". Steps follow in numbered order unless a step states otherwise.</p>\n<h4 class=\"mermaid-details-heading\">Steps</h4>\n<ol class=\"flowchart-steps\">\n<li><span class=\"diagram-action\">Start</span>.</li>\n<li><span class=\"diagram-node\">End</span>. This is the end of the process.</li>\n</ol>\n</section>",
+  "fingerprint": {
+    "detailedChars": 475,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

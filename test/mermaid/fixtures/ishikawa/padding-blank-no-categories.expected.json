@@ -1,0 +1,27 @@
+{
+  "note": "ITEM 125 SESSION 5. New, not on the brief's list. IK11's short form: a blank picture with an effect and no categories reads The effect is written ... (no category clause).",
+  "labels": [
+    "Wide and alone"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Wide and alone\" with no categories.",
+  "shortHTML": "An Ishikawa diagram of &quot;Wide and alone&quot; with no categories.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Wide and alone\" at the head of the fish. It has no categories. The effect is written in the code and not drawn in the picture.</p>",
+    "<dt>Categories</dt><dd>none</dd>",
+    "<dt>Causes</dt><dd>none</dd>",
+    "<dt>Cause levels</dt><dd>none</dd>",
+    "<dt>Most causes</dt><dd>none</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>none</dd>\n<dt>Causes</dt><dd>none</dd>\n<dt>Cause levels</dt><dd>none</dd>\n<dt>Most causes</dt><dd>none</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "every category"
+  ],
+  "fingerprint": {
+    "detailedChars": 417,
+    "headings": 2,
+    "listItems": 0,
+    "tables": 0
+  }
+}

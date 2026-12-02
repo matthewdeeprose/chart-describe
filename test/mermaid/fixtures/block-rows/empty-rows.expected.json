@@ -1,0 +1,30 @@
+{
+  "note": "THE EMPTY-ROW WITNESS, AND THE COUNT AND THE LIST ARE PINNED TOGETHER ON PURPOSE. Added 15 September 2026, register item 80 session 7, under ruling R19 (docs/mermaid-block-gold-targets-2026-09-05.md VERSION 4) on the measurement in docs/mermaid-item-80-rows-2026-09-15.md, where this source is S5 and is where the divergence between the accounts is largest — rows 1, 4 and 5 against the frozen clause's 1, 2 and 3. WHAT IT PINS. At `columns 1` with `a:3 b c` the canvas draws FIVE rows: \"A\" overflows three columns of a one-column grid, so the spill counter puts \"B\" on row four and \"C\" on row five, and ROWS TWO AND THREE RECEIVE NO CELL AT ALL. R19 narrates them in sequence as `<li>Row two: empty.</li>` and `<li>Row three: empty.</li>`, with no nested `<ul>` because there is nothing to put in one, and B1's R counts them, so BOTH TIERS read `in five rows across one column`. The two halves are pinned together because dropping either alone is the defect worth catching: a list that jumps from Row one to Row four disagrees with its own count and with the canvas, and a count of five over a list of three says the module has two answers. THE ORDINALS ARE THE OTHER THING THIS HOLDS — `Row four:` and `Row five:` only exist here, and under the frozen clause the same source narrates three rows numbered one, two and three, so the ordinals themselves are evidence about the placement rather than furniture. SINGULAR COLUMN: `across one column` is R9's inflected form, and this is the corpus's first block fixture to declare `columns 1`, so it is the first to reach it. AN EMPTY ROW IS NOT AN EMPTY SPACE and takes no B5 space sentence; the forbidden substring holds that, because a space is an authored cell the canvas draws a gap for and this is a row nothing reaches. BITES, run 15 September 2026, and TWO reach this fixture by different routes. (1) Temporarily skipping the empty-row emission in `renderRows` reddens it alone in the 218-fixture corpus: the short tier stays green at five rows while the list narrates three, which is exactly the disagreement the two-halves pinning exists to catch. (2) Temporarily restoring the frozen wrap clause in `layoutGrid` reddens it and `block-rows/wrap-spill`, and there BOTH tiers move together to three rows — so the two bites are told apart by whether `short` moves, not merely by which fixtures go red. `coreShort` and `coreDetailed` are hand-authored, equal to the generator's own tiers: block has no author-override route at all (B10), so the core path can only return the generator's text.",
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with three blocks in five rows across one column.",
+  "shortHTML": "A block diagram with three blocks in five rows across one column.",
+  "coreShort": "A block diagram with three blocks in five rows across one column.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows three blocks in five rows across one column.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"A\", spanning three columns.</li>\n</ul></li>\n<li>Row two: empty.</li>\n<li>Row three: empty.</li>\n<li>Row four:<ul>\n<li>\"B\".</li>\n</ul></li>\n<li>Row five:<ul>\n<li>\"C\".</li>\n</ul></li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This block diagram shows three blocks in five rows across one column.</p>",
+    "<li>Row one:<ul>\n<li>\"A\", spanning three columns.</li>\n</ul></li>\n<li>Row two: empty.</li>\n<li>Row three: empty.</li>",
+    "<li>Row four:<ul>\n<li>\"B\".</li>\n</ul></li>\n<li>Row five:<ul>\n<li>\"C\".</li>\n</ul></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Row two: empty.</li>\n<li>Row three:<ul>",
+    "<li>Row two:<ul>\n<li>\"B\".</li>",
+    "An empty space",
+    "in three rows across one column"
+  ],
+  "fingerprint": {
+    "detailedChars": 325,
+    "headings": 2,
+    "listItems": 8,
+    "tables": 0
+  }
+}

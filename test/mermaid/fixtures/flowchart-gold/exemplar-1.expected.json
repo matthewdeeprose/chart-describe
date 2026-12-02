@@ -1,0 +1,26 @@
+{
+  "note": "GOLD EXEMPLAR 1 of 6, the extension request - the arc's Phase 2 exit deliverable turned into a regression pin. Source extracted VERBATIM from the fenced block in docs/mermaid-flowchart-gold-targets-2026-08-16.md; short and shortHTML are the version 5 gold sentence and its live HTML sibling. Approved 16 August 2026 as perfect, so it is the corpus's cleanest R1/R2/R3/R4 case: one start, one end, one decision point whose branches rejoin. Its three needles pin, in order, R2's rejoin sentence (the only overview form that names a decision point, and one that fires ONLY when the diagram has exactly one and its branches rejoin), an R4 branch preview in raw shape, and the R3 connective on step five - a step whose successor is NOT the next list item, which is the whole reason the overview carries the convention sentence. The gold document governs the SPOKEN text; this fixture governs the bytes, spans and classes included.",
+  "labels": [
+    "Deadline at risk",
+    "Student submits the extension request form with evidence",
+    "Module leader checks the request against the criteria",
+    "Criteria met?",
+    "New deadline set and recorded",
+    "Request declined with reasons and support signposted",
+    "Student notified of the outcome"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 7 steps from \"Deadline at risk\" to \"Student notified of the outcome\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">7</span> steps from \"Deadline at risk\" to \"Student notified of the outcome\", with one decision point.",
+  "expectedSubstrings": [
+    "The decision point, \"Criteria met?\", splits the flow into two paths that rejoin at step seven.",
+    "<li>If Yes, go to step five, \"New deadline set and recorded\".</li>",
+    "<li><span class=\"diagram-action\">New deadline set and recorded</span>. Proceed to step seven.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1346,
+    "headings": 2,
+    "listItems": 9,
+    "tables": 0
+  }
+}

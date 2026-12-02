@@ -1,0 +1,29 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enactment 4 on the flowchart surface: a label that draws nothing (only a break, or only spaces) is read as unlabelled, in the type's own words. Two positions, two disjoint needle sets. Node (P2): qa carries a label that is only a typed break and qb a label of three spaces; the canvas draws a blank box for both and never the id, and each must read as `unlabelled step \"ID\"` wherever a step is named (the short tier, the overview, the step list), capitalised only where it opens the list item. Before enactment 4 the short read `from \"\" to`, the overview `It begins at \"\"`, and the steps were empty spans. Subgraph (P2): qsg has a title that is only a break and qsh a title of three spaces; each must head its group as `Unlabelled subgraph \"ID\"`, where it previously read the bare id. The decision is made in the flowchart module on the delivered label and title: a node written without a label is delivered with its id as the label, so an empty one can only be a label that draws nothing. The adapter is unchanged. Authored as predictions from the step 1 draft; needles were then taken from capture.mjs --out output. The node needles redden when the step test is removed and the subgraph needles do not, and the other way round.",
+  "labels": [
+    "Other",
+    "Tail"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in two groups, from unlabelled step \"qa\" to \"Tail\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in two groups, from unlabelled step \"qa\" to \"Tail\".",
+  "fingerprint": {
+    "detailedChars": 1093,
+    "headings": 5,
+    "listItems": 4,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "It begins at unlabelled step \"qa\" and ends at \"Tail\".",
+    "<li><span class=\"diagram-action\">Unlabelled step \"qa\"</span>.</li>",
+    "<li><span class=\"diagram-action\">Unlabelled step \"qb\"</span>. Proceed to step three.</li>",
+    "<h5 class=\"flow-heading group-heading\">Unlabelled subgraph \"qsg\"</h5>",
+    "<h5 class=\"flow-heading group-heading\">Unlabelled subgraph \"qsh\"</h5>"
+  ],
+  "forbiddenSubstrings": [
+    "It begins at \"\"",
+    "<span class=\"diagram-action\"></span>",
+    "group-heading\">qsg<",
+    "group-heading\">qsh<"
+  ]
+}

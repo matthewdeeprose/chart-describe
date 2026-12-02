@@ -1,0 +1,27 @@
+{
+  "note": "ITEM 114 SESSION 5, PR12. The same carve-out through the OTHER title route: a FRONTMATTER title 'a < b & c', drawn as 'a &lt; b &amp; c'. The surface reads the title the frontmatter reader already holds and decodes it, so the words read 'a < b & c'. EXTRACTED from the frozen gold's EDGE 17. The forbidden needle is the double escape.",
+  "labels": [
+    "a"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"a < b & c\" with one field over 8 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;a &lt; b &amp; c&quot; with one field over 8 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"a &lt; b &amp; c\" with one field over 8 bits in one row of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"a\"</td><td>bits 0 to 7</td><td>8 bits</td><td>row one</td></tr>",
+    "<li>Row one, bits 0 to 7: \"a\".</li>",
+    "<dt>Length</dt><dd>8 bits (1 byte)</dd>",
+    "<dt>Narrowest field</dt><dd>\"a\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "&amp;lt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 633,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

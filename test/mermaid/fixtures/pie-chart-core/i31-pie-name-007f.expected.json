@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source i31-pie-name-007f in the CD-31m message of 11 November 2026). BEHAVIOUR: ruling I: a segment named with U+007F, which draws nothing, reads 'Unlabelled segment 2', not an empty name. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"This pie chart shows the distribution of categories.The chart shows three categories:RealUnlabelled segment 2Other || Real: 50 (50.0%)Unlabelled segment 2: 30 (30.0%)Other: 20 (20.0%)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. The label [\"\u007f\"] is not in \"labels\" because the completeness clause reads white-space-collapsed text (or, for a mark that draws nothing, the library now says 'unlabelled'). Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "Real",
+    "Other"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. Real is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. Real is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-segment\">Unlabelled segment 2</span></li>",
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">Unlabelled segment 2</span>: <span class=\"diagram-value\">30</span> (<span class=\"diagram-percentage\">30.0%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">\u007f</span>: <span class=\"diagram-value\">30</span> (<span class=\"diagram-percentage\">30.0%</span>)</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2096,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

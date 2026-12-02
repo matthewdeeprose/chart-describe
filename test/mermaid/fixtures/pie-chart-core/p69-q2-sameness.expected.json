@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 14 (24 November 2026; the chart-describe seat's round 14 (sync 0105378, public 9f0423c), source p69-q2-sameness in the chart seat's round 14 messages (CD-70m pre-run message and CD-71p wording message, 22 November 2026; CD-74s SYNC LANDED note) and CD-72m's sync note (.claude/measurements/cd-72m-round14-final/sync-note-lines.md)). BEHAVIOUR: moved by pie, \"equal\" only for the same printed digits (CD-69p: two values read \"equal\" or \"joint\" only when they print as the same digits; otherwise \"about equal\"). On the library at 0105378^ (public a072c52) the short tier read \"Both segments are equal, at 50.0% each.\" and now reads \"Both segments are about equal, at 50.0% each.\"; and the detailed tier read \"Both segments are equal, at 50.0% each.\" and now reads \"Both segments are about equal, at 50.0% each.\". The before and after lines came from CD-72m's sync note, the whole .mmd from the chart seat's round 14 reach builder (make-reach72.mjs and its chain, by derived copies), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at 0105378^, checked by script not to occur in, or be a prefix of, any part of the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round14-2026-11-24.md).",
+  "labels": [
+    "Share test",
+    "A",
+    "B"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of two categories. Both segments are about equal, at 50.0% each.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of two categories. Both segments are about equal, at 50.0% each.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong>Both segments are about equal, at <span class=\"diagram-percentage\">50.0%</span> each.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong>Both segments are equal, at <span class=\"diagram-percentage\">50.0%</span> each.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1416,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "Register item 82, markup slice, enactment 3 (5 October 2026), block surface: a label that draws nothing after the markup rule is an EMPTY label and reads unlabelled, in the type's own words (the ruling of 2 October, enacted for a break-only label as enactment 4 and carried to a tag-only label by Matthew's ruling of 4 October). Block qa carries `<b></b>`, qb an empty anchor and qc `<u> </u>`: each is delivered as the one-space present-but-empty label (the same delivery as a5c4d26's break-only label), so the module reads `Unlabelled block \"qa\"` and not the bare id. Edge labels `<i></i>` and `<s> </s>` draw nothing and the arrows read without a label; the third edge keeps `Plain` as the control. The module trims a whitespace-only label itself, so `<u> </u>` is NOT bound by the collapse-and-trim bite on this fixture (block-markup/typed binds that rule through an image with no alt). The block short tier is count-only and carries no author label (measurement 2 section 3(c)), so contract clause C2 is not reached.",
+  "labels": [
+    "Other",
+    "Plain"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with four blocks in two rows across three columns, and three arrows.",
+  "shortHTML": "A block diagram with four blocks in two rows across three columns, and three arrows.",
+  "fingerprint": {
+    "detailedChars": 659,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Unlabelled block \"qa\", with one arrow.</li>",
+    "<li>Unlabelled block \"qb\", with one arrow.</li>",
+    "<li>Unlabelled block \"qc\", with one arrow.</li>",
+    "<li>Unlabelled block \"qa\" points to \"Other\", directly below.</li>",
+    "<li>Unlabelled block \"qb\" points to \"Other\", in the row below, to the left.</li>",
+    "to the left, labelled \"Plain\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"&lt;b&gt;&lt;/b&gt;\"",
+    "&lt;a ",
+    "&lt;u&gt;",
+    "&lt;i&gt;",
+    "&lt;s&gt;",
+    "directly below, labelled",
+    "labelled \"&lt;"
+  ]
+}

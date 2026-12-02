@@ -1,0 +1,31 @@
+{
+  "note": "ITEM 119 SESSION 5. The item 82 set in this grammar: a typed <br> and a typed <b> read as WRITTEN (the canvas prints those characters, M1), and the author's own escaped forms &lt;i&gt; and &amp; read as the name the surface delivers. Every author string is escaped once at its sink (TM10), so the HTML shows the typed forms escaped and the plain strings carry them verbatim. The words were checked against the drawn text before this file was written.",
+  "labels": [
+    "a<br>b",
+    "<b>bold</b>",
+    "&lt;i&gt;",
+    "R&amp;D"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap titled \"Markup in names\" with four items, totalling 100.",
+  "shortHTML": "A treemap titled &quot;Markup in names&quot; with four items, totalling 100.",
+  "expectedSubstrings": [
+    "<p>A treemap titled \"Markup in names\" with four items, totalling 100. There are no groups.</p>",
+    "<li>\"a&lt;br&gt;b\", 40 (40 per cent of the whole).</li>",
+    "<li>\"&lt;b&gt;bold&lt;/b&gt;\", 30 (30 per cent of the whole).</li>",
+    "<li>\"&amp;lt;i&amp;gt;\", 20 (20 per cent of the whole).</li>",
+    "<li>\"R&amp;amp;D\", 10 (10 per cent of the whole).</li>",
+    "<dt>Total</dt><dd>100</dd>",
+    "<dt>Largest item</dt><dd>\"a&lt;br&gt;b\", 40 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"R&amp;amp;D\", 10 per cent of the whole</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 577,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,7 @@
+classDiagram
+    Car *-- Engine
+    Car "1" o-- "0..*" Wheel : fitted with
+    Driver --> Car : drives
+    Car ..> Fuel
+    Car ..|> Vehicle
+    Garage -- Car

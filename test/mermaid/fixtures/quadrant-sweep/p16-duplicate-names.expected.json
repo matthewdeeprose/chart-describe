@@ -1,0 +1,24 @@
+{
+  "note": "SWEEP FINDING F5 (probe P16), RULED as R14 and minted as new rule Q15 — DUPLICATE POINT NAMES. WHAT IT PINS: the table row header `Review (first)`. Before VERSION 2 this chart produced TWO ROWS whose `<th scope=\"row\">` was the identical string `Review`, differing only in their coordinate cells, so a screen-reader user moving through the table by row header could not tell which row they were in. THE ORDINAL IS GENERATOR FURNITURE and sits OUTSIDE the escaped name, which is what keeps Q15 clear of Q10 and of ledger entry 9 (item 26, 12 August 2026 — an author's name is never inflected): qualifying is not inflecting. COVERAGE, STATED: the PROSE surface (`the first \"Review\"`, `the second \"Review\"`) is not separately needled here, because both surfaces read the one `nameOrdinal` field computed once in `narrateChart` — which is Q15's own \"computed ONCE\" clause — and the bite that disables the rule disables both. A needle on only one surface would not catch a change that broke the other alone; that is a known and deliberate limit of this pin, not an oversight. Authored 1 September 2026 by the item 69 FIX SESSION 1, which enacted the seven hostile-sweep rulings as gold VERSION 2. `short` and `shortHTML` are the gate's own reported values; the needle was extracted from the capture and asserted to occur exactly once. See docs/mermaid-item-69-quadrant-fix1-2026-09-01.md.",
+  "labels": [
+    "Duplicate names",
+    "Low",
+    "High",
+    "Down",
+    "Up",
+    "Review",
+    "Other"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"Duplicate names\" with three points, plotting \"Low\" to \"High\" against \"Down\" to \"Up\". Two of the three fall in the top left quadrant.",
+  "shortHTML": "A quadrant chart titled &quot;Duplicate names&quot; with three points, plotting &quot;Low&quot; to &quot;High&quot; against &quot;Down&quot; to &quot;Up&quot;. Two of the three fall in the top left quadrant.",
+  "expectedSubstrings": [
+    "<tr><th scope=\"row\">Review (first)</th><td>0.2</td><td>0.8</td><td>Top left</td></tr>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1267,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

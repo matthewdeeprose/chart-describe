@@ -1,0 +1,26 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold EDGE 7 (VR11). A set with an empty name reads Unlabelled circle 1 at the head of its list item and unlabelled circle 1 in running words, inside the Overview's labelled list.",
+  "labels": [
+    "Beta",
+    "In B"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with two circles, no intersections and one item.",
+  "shortHTML": "A Venn diagram with two circles, no intersections and one item.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with two circles, no intersections and one item. The two circles are labelled unlabelled circle 1 and \"Beta\".</p>",
+    "<li>Unlabelled circle 1. This circle contains no items.</li>",
+    "<li>\"Beta\". This circle contains one item, as follows.",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>none</dd>",
+    "<dt>Items</dt><dd>one</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>Unlabelled circle 1. This circle contains no items.</li>\n<li>\"Beta\". This circle contains one item, as follows.\n<ol>\n<li>\"In B\".</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 516,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

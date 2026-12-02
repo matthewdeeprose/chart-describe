@@ -1,0 +1,17 @@
+sequenceDiagram
+  title Item 82 break fixture
+  box Front<br>office
+    participant A as Receive<br>desk
+  end
+  box Escaped#lt;br#gt;box
+    participant C as Escaped#lt;br#gt;clerk
+  end
+  participant B as Records
+  participant D as Archive
+  participant E as Audit
+  A->>B: Pass<br>forward
+  B->>C: Check#lt;br#gt;the evidence
+  Note over A: File<br/>the papers
+  Note over C: Escaped#lt;br#gt;note
+  C->>D: <br>Lead and trail<BR>
+  D->>E: Done

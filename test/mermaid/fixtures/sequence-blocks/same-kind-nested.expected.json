@@ -1,0 +1,41 @@
+{
+  "note": "THE R20 FIXTURE. Added 4 September 2026, item 70 fix session. WHAT WENT WRONG: a `par` inside a `par` produced two list items both reading `The parallel sections end.`, with the openers that would disambiguate them three and four items earlier — a listener following the list in order cannot tell which one ended, and cannot scroll back through speech (docs/mermaid-item-70-sequence-sweep-2026-09-04.md finding F10, probe P03). The same holds for any block type nested in itself. It was a RULES gap rather than a module fault: rule S10 fixed one closer per block type and the module emitted it faithfully. R20 makes such a closer carry the OPENER'S label. WHAT IT PINS, and why each part is here: a LOOP inside a LOOP, where the inner and outer closers are `Loop \"Inner loop\" ends.` and `Loop \"Outer loop\" ends.` ON THE SAME ITEM and in that order — the harder half, because the db's block-end entry carries no label at all, so the label has to travel from the opener on the module's own open-block stack exactly as K does under R13; a PAR inside a PAR, which is the shape the sweep actually found and which reaches R20's plural forms `The parallel sections that began with \"...\" end.`; and A STANDALONE `opt` WITH NO SAME-KIND NEIGHBOUR, which MUST keep the plain closer `The optional section ends.` THE `opt` IS THE NEGATIVE CONTROL AND IS NOT DECORATION: a module that named every closer unconditionally would pass every other assertion in this file and redden only on that one, and it is the same property that keeps gold exemplar 3 — an `alt` inside a `loop`, which is not a same-kind relation — from moving. The forbiddenSubstrings are the unlabelled plural closers, which is what an inversion dropping R20 restores. NOTE ON DEPTH: the same-kind test runs over the WHOLE open-block stack, not its top, so it would also catch a loop inside an opt inside a loop; this fixture does not reach that shape, and the claim is made in the module's comment rather than pinned here. Short tiers guarded by `short` and `shortHTML`; expectedSubstrings verbatim from a capture.mjs run.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Outer loop",
+    "Outer work",
+    "Inner loop",
+    "Inner work",
+    "Outer parallel",
+    "Par one",
+    "Inner parallel",
+    "Nested par one",
+    "Inner second",
+    "Nested par two",
+    "Outer second",
+    "Par two",
+    "Standalone option",
+    "Optional work"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with seven messages between \"Alpha\" and \"Beta\", including two loops, one optional section and two parallel sections.",
+  "shortHTML": "A sequence diagram with seven messages between &quot;Alpha&quot; and &quot;Beta&quot;, including two loops, one optional section and two parallel sections.",
+  "expectedSubstrings": [
+    "<li>Loop \"Inner loop\" begins. \"Alpha\" sends \"Inner work\" to \"Beta\". Loop \"Inner loop\" ends. Loop \"Outer loop\" ends.</li>",
+    "<li>In parallel, section \"Inner second\" begins. \"Beta\" replies to \"Alpha\" with \"Nested par two\". The parallel sections that began with \"Inner parallel\" end.</li>",
+    "<li>In parallel, section \"Outer second\" begins. \"Beta\" replies to \"Alpha\" with \"Par two\". The parallel sections that began with \"Outer parallel\" end.</li>",
+    "<li>Optional section \"Standalone option\" begins. \"Alpha\" sends \"Optional work\" to \"Beta\". The optional section ends.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "The loop ends.",
+    "The parallel sections end.",
+    "Optional section \"Standalone option\" ends."
+  ],
+  "fingerprint": {
+    "detailedChars": 1109,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  }
+}

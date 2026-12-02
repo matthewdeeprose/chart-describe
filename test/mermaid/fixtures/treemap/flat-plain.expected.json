@@ -1,0 +1,27 @@
+{
+  "note": "ITEM 119 SESSION 5. TM1's flat form: no groups, so the short reads 'with three items, totalling 60' and the Overview says 'There are no groups.'. No tie and no zero, so nothing else is in play.",
+  "labels": [
+    "Apples",
+    "Pears",
+    "Plums"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap titled \"Fruit sold\" with three items, totalling 60.",
+  "shortHTML": "A treemap titled &quot;Fruit sold&quot; with three items, totalling 60.",
+  "expectedSubstrings": [
+    "<p>A treemap titled \"Fruit sold\" with three items, totalling 60. There are no groups.</p>",
+    "<li>\"Plums\", 10 (17 per cent of the whole).</li>",
+    "<dt>Smallest item</dt><dd>\"Plums\", 17 per cent of the whole</dd>",
+    "<dt>Total</dt><dd>60</dd>",
+    "<dt>Largest item</dt><dd>\"Apples\", 50 per cent of the whole</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 468,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "ITEM 122 SESSION 5. New. The TR14a boundary that no gold target reaches: six items at the deepest level (above five, so a count) of which five are highlighted (five or fewer, so names). Pins both sides of the five-name limit: a limit of 4 or 6, or a test of at least five, reddens it alone.",
+  "labels": [
+    "file-1.md",
+    "file-5.md",
+    "file-6.md"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with six items in one level.",
+  "shortHTML": "A tree view with six items in one level.",
+  "expectedSubstrings": [
+    "<p>The tree view has six items in one level: six files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code). Five items are highlighted.</p>",
+    "<li>File \"file-1.md\", highlighted.</li>",
+    "<li>File \"file-2.md\", highlighted.</li>",
+    "<li>File \"file-3.md\", highlighted.</li>",
+    "<li>File \"file-4.md\", highlighted.</li>",
+    "<li>File \"file-5.md\", highlighted.</li>",
+    "<li>File \"file-6.md\".</li>",
+    "<dt>Items</dt><dd>six</dd>",
+    "<dt>Folders</dt><dd>none</dd>",
+    "<dt>Files</dt><dd>six</dd>",
+    "<dt>Leaves</dt><dd>six</dd>",
+    "<dt>Deepest level</dt><dd>one, with six items</dd>",
+    "<dt>Highlighted</dt><dd>\"file-1.md\", \"file-2.md\", \"file-3.md\", \"file-4.md\" and \"file-5.md\"</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>File \"file-1.md\", highlighted.</li>\n<li>File \"file-2.md\", highlighted.</li>\n<li>File \"file-3.md\", highlighted.</li>\n<li>File \"file-4.md\", highlighted.</li>\n<li>File \"file-5.md\", highlighted.</li>\n<li>File \"file-6.md\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>six</dd>\n<dt>Folders</dt><dd>none</dd>\n<dt>Files</dt><dd>six</dd>\n<dt>Leaves</dt><dd>six</dd>\n<dt>Deepest level</dt><dd>one, with six items</dd>\n<dt>Highlighted</dt><dd>\"file-1.md\", \"file-2.md\", \"file-3.md\", \"file-4.md\" and \"file-5.md\"</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 766,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "Item 195 build 1, 21 November 2026, rule C14. The C4Deployment kind: a Deployment_Node aliased `global` blanks the picture the same way (measurement k5-deployment-node, byte for byte), so the kind word is `deployment` and nothing is listed. Values from the gate's own capture. Item 195 part 2, 29 November 2026, ruling C4P2 (CD-100b X-C1): the detailed reason sentence said \"nothing written in the code is drawn\" and now says \"no element written in the code is drawn\", because a title is drawn. Moved by hand from the gate's own value (detailedChars 206 to 209).",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 deployment diagram that draws nothing: a boundary uses the alias \"global\", which Mermaid keeps for its own outer boundary.",
+  "shortHTML": "A C4 deployment diagram that draws nothing: a boundary uses the alias &quot;global&quot;, which Mermaid keeps for its own outer boundary.",
+  "coreShort": "A C4 deployment diagram that draws nothing: a boundary uses the alias \"global\", which Mermaid keeps for its own outer boundary.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This C4 deployment diagram draws nothing. A boundary uses the alias \"global\", which Mermaid keeps for its own outer boundary, so no element written in the code is drawn in the picture.</p>",
+  "expectedSubstrings": [
+    "<p>This C4 deployment diagram draws nothing. A boundary uses the alias \"global\", which Mermaid keeps for its own outer boundary, so no element written in the code is drawn in the picture.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Inside\", a container",
+    "\"Outside\", a person",
+    "a deployment node",
+    "<h4>Elements</h4>"
+  ],
+  "fingerprint": {
+    "detailedChars": 209,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

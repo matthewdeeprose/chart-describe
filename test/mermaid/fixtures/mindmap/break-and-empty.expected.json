@@ -1,0 +1,31 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enactment 5 on mindmap, which reads the diagram SOURCE. One arm, a line break the picture draws is read as a space: the canvas breaks on every typed spelling on this type (measured 2 October 2026, measurement 2 § 3), so `Kick<br>off`, `Plan<br/>ahead`, `Wrap<br />up`, `Shout<BR>out`, a leading break, a trailing break and a run each read with one space and none at either edge; the author's own quotation marks round the label are narrated as before and the edge breaks leave no space inside them (the rule runs on the text inside the quotes). No typed spelling is printed on this type, so there is no spelling control for a transform-widening bite; the escaped forms reach the module as typed source bytes and are out of scope for this slice. THE EMPTY NODE IS NOT IN THIS FIXTURE, DELIBERATELY: a node that is only a break draws an empty node, no principle fits it (P2 needs an id and a mindmap node has none this module can narrate), so the module leaves it as typed and the plain short then carries the tag, which contract clause C2 fails (short-no-html); measured when it was added and removed. The held reading is pinned by nothing, and the emptiness test it rests on has no fixture bite for the same reason, as enactment 3 recorded for a title. The root and the overview prose are not touched. Authored as predictions from the step 1 draft; needles were then taken from capture.mjs --out output. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 3135 to 3133. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. The shape sentence in the Visual Representation section also moved, from 'The diagram uses different shapes (rounded, square)' to 'The diagram uses different shapes (circle, square)', one more character, because the root now counts as a circle. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Kick off"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Item 82 map\" containing 8 concepts organised into 2 levels. The main branches are: \"Kick off\", \"Plan ahead\", \"Wrap up\", \"Shout out\", \"Lead break\", \"Trail break\", \"Run break\".",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Item 82 map</span>\" containing <span class=\"diagram-node-count\">8</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">&quot;Kick off&quot;</span>, <span class=\"diagram-branch-name\">&quot;Plan ahead&quot;</span>, <span class=\"diagram-branch-name\">&quot;Wrap up&quot;</span>, <span class=\"diagram-branch-name\">&quot;Shout out&quot;</span>, <span class=\"diagram-branch-name\">&quot;Lead break&quot;</span>, <span class=\"diagram-branch-name\">&quot;Trail break&quot;</span>, <span class=\"diagram-branch-name\">&quot;Run break&quot;</span></span>.",
+  "fingerprint": {
+    "detailedChars": 3133,
+    "headings": 4,
+    "listItems": 18,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li><span class=\"mindmap-topic\">&quot;Kick off&quot;</span></li>",
+    "<li><span class=\"mindmap-topic\">&quot;Plan ahead&quot;</span></li>",
+    "<li><span class=\"mindmap-topic\">&quot;Wrap up&quot;</span></li>",
+    "<li><span class=\"mindmap-topic\">&quot;Shout out&quot;</span></li>",
+    "<li><span class=\"mindmap-topic\">&quot;Lead break&quot;</span></li>",
+    "<li><span class=\"mindmap-topic\">&quot;Trail break&quot;</span></li>",
+    "<li><span class=\"mindmap-topic\">&quot;Run break&quot;</span></li>",
+    "centred on the concept \"<span class=\"mindmap-root-concept\">Item 82 map</span>\" and contains 8 total concepts"
+  ],
+  "forbiddenSubstrings": [
+    "Kick&lt;br&gt;off",
+    "Run&lt;br&gt;&lt;br&gt;break",
+    "&quot; Lead break",
+    "Trail break &quot;"
+  ]
+}

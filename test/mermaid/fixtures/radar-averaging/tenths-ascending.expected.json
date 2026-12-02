@@ -1,0 +1,24 @@
+{
+  "note": "RADAR AVERAGING WITNESS W1 (6 November 2026; ruling RA1, the design seat's, on the CD-15e change to RD7). Source taken verbatim from the ruling. Values 0.2, 0.3 and 0.4: the mean is 0.3, and its whole number 0 lies below the lowest value 0.2. WHAT IT PINS: the one-decimal arm of RD7 as amended 5 November 2026, where the whole-number mean falls outside the series and the first decimal place inside it is used. The series line is taken verbatim from capture.mjs output. The forbidden needle is the old false text, which read 'averaging 0.' for this source (the old rule rounded every average to a whole number); it is the tail after 'averaging 0.' that tells it from the correct 'averaging 0.3.'. Bites: B1 (whole number only) and B0 (the pre-CD-15e radar file) redden it.",
+  "labels": [
+    "Speed",
+    "Power",
+    "Skill",
+    "S"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<li>\"S\", averaging 0.3. Highest on \"Skill\", lowest on \"Speed\"."
+  ],
+  "forbiddenSubstrings": [
+    "averaging 0. Highest"
+  ],
+  "fingerprint": {
+    "detailedChars": 781,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

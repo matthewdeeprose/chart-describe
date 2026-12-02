@@ -1,0 +1,24 @@
+{
+  "note": "Register item 82, entity slice, follow-up 2 (6 October 2026), the c4 title carve-out, option 1 (design seat, 6 October 2026). THE ACCTITLE POSITION IS LEFT ON TODAY'S READING, AND THIS FIXTURE PINS IT. An `accTitle:` line parses a typed `&amp;` `&lt;`, and on this type its text lands in getTitle()'s slot (last writer wins; getAccTitle() answers \"\"). Measured on 11.17.2: the db string here is `Tom &amp; Jerry a &lt; b`, byte-identical to the sanitised form of a bare `Tom & Jerry a < b`, and the canvas prints both the same way, so neither can say which the author meant. The module's tiers therefore keep the entity reading (`Tom &amp; Jerry a &lt; b` in the plain short, `Tom &amp;amp; Jerry a &amp;lt; b` in the HTML tiers); the forbidden needle is the resolved reading the body-title carve-out would give. coreShort and coreDetailed are authored by hand from capture: the core path's short is the author's own accTitle text, read off the raw source by clause X3, which is the author's text exactly as typed. Recorded as an upstream watch on register item 108.",
+  "labels": [
+    "Reader",
+    "Site"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Tom &amp; Jerry a &lt; b\" with two elements and one relationship.",
+  "shortHTML": "A C4 system context diagram titled &quot;Tom &amp;amp; Jerry a &amp;lt; b&quot; with two elements and one relationship.",
+  "coreShort": "Tom &amp; Jerry a &lt; b",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram titled \"Tom &amp;amp; Jerry a &amp;lt; b\" with two elements and one relationship.</p>\n<p>The elements are one person and one software system.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Reader\", a person: Reads the page.</li>\n<li>\"Site\", a software system: Serves the page.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Reader\", \"Uses\", \"Site\", using \"HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 system context diagram titled \"Tom &amp;amp; Jerry a &amp;lt; b\" with two elements and one relationship.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "titled \"Tom &amp; Jerry a &lt; b\""
+  ],
+  "fingerprint": {
+    "detailedChars": 405,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

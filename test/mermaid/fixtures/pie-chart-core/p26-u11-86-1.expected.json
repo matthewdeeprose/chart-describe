@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source p26-u11-86-1 in the CD-27m message of 10 November 2026). BEHAVIOUR: a share of 51.25% reads 51.3%, not 51.2%. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A pie chart showing the distribution of three categories. S3 is the largest segment at 51.3%, representing over half of the total. || Key InsightsS3 is the largest segment at 51.3%, representing over half of the total.Total: 168Largest segment: S3 (86.1, 51.3%)Smallest segment: S1 (6.4, 3.8%)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. S3 is the largest segment at 51.3%, representing over half of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. S3 is the largest segment at 51.3%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">S3</span> is the largest segment at <span class=\"diagram-percentage\">51.3%</span>, representing <span class=\"diagram-proportion\">over half</span> of the total.</strong></li>",
+    "<li class=\"diagram-insight diagram-insight-largest\">Largest segment: <span class=\"diagram-segment\">S3</span> (<span class=\"diagram-value\">86.1</span>, <span class=\"diagram-percentage\">51.3%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">S3</span> is the largest segment at <span class=\"diagram-percentage\">51.2%</span>, representing <span class=\"diagram-proportion\">over half</span> of the total.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2046,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

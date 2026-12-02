@@ -1,0 +1,26 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR30 on RO-12 (OR-8), witness p08a taken verbatim: ten axes, five series, so ten pairs. The Comparison is capped at six pairs in pair order (1-2, 1-3, 1-4, 1-5, 2-3, 2-4), then one closing item naming the four left out in words. The sweep measured this source's DETAILED at 4,884 characters uncapped; capped it is 4,293. Its short is 64 characters, under the 250 cap, so it carries no shortMaxChars override (the dispatch predicted none). WHAT IT PINS: the cap, the pair order at the cut, and the closing item. Also RD1's '10 axes' in digits. Bite: lifting the cap reddens this fixture alone. The forbidden needles open the first two pair sentences the cap drops.",
+  "labels": [
+    "Ten by five",
+    "Axis 1",
+    "Axis 10",
+    "Series 1",
+    "Series 5"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart titled \"Ten by five\" with 10 axes and five series.",
+  "shortHTML": "A radar chart titled &quot;Ten by five&quot; with 10 axes and five series.",
+  "expectedSubstrings": [
+    "<li>\"Series 2\" is higher than \"Series 4\" on \"Axis 2\", \"Axis 3\", \"Axis 4\", \"Axis 8\", \"Axis 9\" and \"Axis 10\", and lower on \"Axis 1\", \"Axis 5\", \"Axis 6\" and \"Axis 7\".</li>\n<li>The remaining four pairs are not listed; the data table has every value.</li>\n</ul>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Series 3\" is",
+    "<li>\"Series 4\" is"
+  ],
+  "fingerprint": {
+    "detailedChars": 4293,
+    "headings": 4,
+    "listItems": 62,
+    "tables": 1
+  }
+}

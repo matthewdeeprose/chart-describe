@@ -1,0 +1,34 @@
+{
+  "note": "GOLD EXEMPLAR 4 of 6, student complaint escalation - the R8 decision pin (variant A, headed segments; re-open trigger user feedback) and the corpus's only headed-segment diagram at h5. Source verbatim from the targets document. Its four needles pin the four things no other fixture can: the overview's group clause with the run-collapsing convention applied to TWO ungrouped runs; a group subheading joined to its own ol start attribute, which is how global numbering survives the heading breaks; the SECOND 'Ungrouped steps' heading at start=11, which exists only because version 2's renumbering moved 'Case closed' to the end and split one ungrouped run into two; and R10's double-quote branch label, whose only witness anywhere was this gold sentence until this fixture existed. Heading allocation here is h5 because the diagram has ONE component - see flowchart-two-flows/grouped for the h6 case.",
+  "labels": [
+    "Student raises a complaint",
+    "Department attempts early resolution within 21 days",
+    "Complaint resolved at this stage?",
+    "Casework team appoints an investigating officer",
+    "Investigation completed within 42 days",
+    "Complaint upheld?",
+    "Remedy offered and implemented",
+    "Student satisfied with the remedy?",
+    "Completion of Procedures letter issued",
+    "Student may take the complaint to the OIA within 12 months",
+    "Case closed",
+    "Stage 1: Early resolution",
+    "Stage 2: Formal investigation",
+    "Stage 3: External review"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 11 steps in three groups, from \"Student raises a complaint\" to \"Student may take the complaint to the OIA within 12 months\" or \"Case closed\", with three decision points.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">11</span> steps in three groups, from \"Student raises a complaint\" to \"Student may take the complaint to the OIA within 12 months\" or \"Case closed\", with three decision points.",
+  "expectedSubstrings": [
+    "The steps fall into three groups, whose names appear as headings in the list below; steps seven and eight, and step 11, sit outside the groups.",
+    "<h5 class=\"flow-heading group-heading\">Stage 2: Formal investigation</h5>\n<ol class=\"flowchart-steps\" start=\"4\">",
+    "<h5 class=\"flow-heading group-heading\">Ungrouped steps</h5>\n<ol class=\"flowchart-steps\" start=\"11\">",
+    "<li>If \"Yes, in full or in part\", go to step seven, \"Remedy offered and implemented\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2658,
+    "headings": 7,
+    "listItems": 17,
+    "tables": 0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "note": "ITEM 125 SESSION 5. New. SA1's TYPED arm: the author typed the codes &amp; and &lt;, which arrive as the SAME db bytes as the bare arm, and are read as typed (so the HTML shows &amp;amp;), escaped once. The reading follows the gold's rule (a typed &amp; reads \"&amp;\" as typed); a listener hears the code spelled out.",
+  "labels": [
+    "Entity arms",
+    "Chips"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Entity arms\" with one category and two causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Entity arms&quot; with one category and two causes.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Entity arms\" at the head of the fish. It has one category and two causes, up to one level deep.</p>",
+    "<li>Category \"Chips\". This category has two causes, as follows.",
+    "<li>Cause \"fish &amp;amp; chips &amp;lt; pie\".</li>",
+    "<li>Cause \"docs &amp;amp; &lt;i&gt;x&lt;/i&gt;\".</li>",
+    "<dt>Categories</dt><dd>one</dd>",
+    "<dt>Causes</dt><dd>two</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>two, in \"Chips\"</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Chips\". This category has two causes, as follows.\n<ol>\n<li>Cause \"fish &amp;amp; chips &amp;lt; pie\".</li>\n<li>Cause \"docs &amp;amp; &lt;i&gt;x&lt;/i&gt;\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>one</dd>\n<dt>Causes</dt><dd>two</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>two, in \"Chips\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "fish &amp; chips",
+    "docs &amp; &lt;i"
+  ],
+  "fingerprint": {
+    "detailedChars": 612,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

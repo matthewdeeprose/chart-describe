@@ -1,0 +1,21 @@
+{
+  "note": "GOLD TARGET E1 of 1 (register item 96) - the bare info source. SOURCE AND EVERY EXPECTED TIER TAKEN from docs/mermaid-info-gold-targets-2026-09-30.md (VERSION 1) and written by hand before the gate ran. An info diagram draws one SVG text, `v11.6.0` on the pinned mermaid@11.6.0, and the module reads that drawn text (ruling IS1, route c), not the db. It is also the corpus's `coreShort`/`coreDetailed` pair for info with NO author override present, on kanban e1-minimal's and radar exemplar-1's precedent: the core production path returns the generator's own tiers, so the pair pins that the core REACHES this module rather than answering the honest-unsupported fallback. Its sibling `info/acc-override` pins the X3 arm. `shortHTML` equals `short` by ruling IS3, derived as escapeHtml of it; the sentence carries no escapable character. THE FORBIDDEN NEEDLE is the escaping bite's: with the escape at entry removed and a sentinel carrying `<` planted in the read text, the detailed would carry `the Mermaid version <` raw. THIS FIXTURE MOVES WITH MERMAID: a pinned-version change moves the drawn text, and every tier here must be re-derived from the gold's rules, never re-recorded. MOVED 1 October 2026 at the pin flip to mermaid@11.17.2 (the drawn text is now `v11.17.2`, one character longer, so detailedChars 124 to 125): the version text was replaced by hand in every tier and the result checked against the gate's own value, never recorded. The first sentences of this note describe the 11.6.0 state it was written on.",
+  "labels": [],
+  "detectedType": "info",
+  "short": "A Mermaid information panel showing Mermaid version 11.17.2.",
+  "shortHTML": "A Mermaid information panel showing Mermaid version 11.17.2.",
+  "coreShort": "A Mermaid information panel showing Mermaid version 11.17.2.",
+  "coreDetailed": "<h4>Overview</h4><p>This Mermaid information panel draws one line of text, the Mermaid version 11.17.2, and nothing else.</p>",
+  "expectedSubstrings": [
+    "<p>This Mermaid information panel draws one line of text, the Mermaid version 11.17.2, and nothing else.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "the Mermaid version <"
+  ],
+  "fingerprint": {
+    "detailedChars": 125,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "note": "ITEM 125 SESSION 5. EXTRACTED from docs/mermaid-ishikawa-gold-targets-2026-10-26.md (VERSION 1, FROZEN) by scratch/ishikawa-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold EDGE 10, written by make-sources.mjs with escapes. IR6a: a category that is one zero-width space and causes of only a soft hyphen, a zero-width joiner and a word joiner, or a zero-width space, a space and a soft hyphen, are nodes the canvas draws as text that shows nothing, so they read as unlabelled (the test is /^[\\s\\p{Cf}]*$/u). The label Real cause is named. The source file holds the characters; this file holds none.",
+  "labels": [
+    "Format labels",
+    "Real cause",
+    "Plain category"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Format labels\" with two categories and four causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Format labels&quot; with two categories and four causes.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Format labels\" at the head of the fish. It has two categories and four causes, up to one level deep.</p>",
+    "<li>An unlabelled category. This category has three causes, as follows.",
+    "<li>An unlabelled cause.</li>",
+    "<li>Cause \"Real cause\".</li>",
+    "<li>Category \"Plain category\". This category has one cause, as follows.",
+    "<dt>Categories</dt><dd>two</dd>",
+    "<dt>Causes</dt><dd>four</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>three, in an unlabelled category</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>An unlabelled category. This category has three causes, as follows.\n<ol>\n<li>An unlabelled cause.</li>\n<li>An unlabelled cause.</li>\n<li>Cause \"Real cause\".</li>\n</ol>\n</li>\n<li>Category \"Plain category\". This category has one cause, as follows.\n<ol>\n<li>An unlabelled cause.</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>two</dd>\n<dt>Causes</dt><dd>four</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>three, in an unlabelled category</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 745,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

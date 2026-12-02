@@ -1,0 +1,17 @@
+{
+  "note": "UPSTREAM TRIPWIRE, NOT A BOUND ROW. REPOINTED 29 October 2026 (pie fix session): the short tiers said \"2 categories\" and now say \"two categories\" (count ruling PC), which moved detailedChars from 1961 to 1963; nothing about the title or the entity reading changed. Register item 82, entity slice, enactment 3 (6 October 2026). Ruling (Matthew, 6 October 2026), the carve-out: where what the picture prints is an entity code for a character the author typed plainly (a bare < > &), the words read the author's character and the canvas is an upstream watch. A pie TITLE is such a position: Mermaid 11.17.2 draws a title typed `Tom & Jerry < Tuffy` as the text `Tom &amp; Jerry &lt; Tuffy` (canvas read for this file, svg <text> verbatim), while the words read `Tom & Jerry < Tuffy`. The reading was already today's behaviour, so this fixture has NO inversion: nothing in the engine was changed for it and no bite reddens it. It exists so that the day Mermaid's pie canvas prints the characters, or the title route in this module changes, a person is told. A bare & ALONE in a pie title is drawn as & (measured on the git title, not on pie); the sanitiser only encodes it when the title also carries a bare <, which is why this title carries both. The title is tag-free on purpose: contract clause C2 fires on a tag in the plain short. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes.",
+  "labels": ["Tom & Jerry < Tuffy", "Plain slice", "Other slice"],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Tom & Jerry < Tuffy\" showing the distribution of two categories. Plain slice is the largest segment at 60.0%, representing over half of the total.",
+  "shortHTML": "A pie chart titled &quot;Tom &amp; Jerry &lt; Tuffy&quot; showing the distribution of two categories. Plain slice is the largest segment at 60.0%, representing over half of the total.",
+  "expectedSubstrings": [
+    "titled \"<span class=\"diagram-title\">Tom &amp; Jerry &lt; Tuffy</span>\""
+  ],
+  "forbiddenSubstrings": ["&amp;amp;", "&amp;lt;", "<b>"],
+  "fingerprint": {
+    "detailedChars": 1963,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

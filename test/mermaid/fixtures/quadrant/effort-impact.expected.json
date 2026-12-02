@@ -1,0 +1,25 @@
+{
+  "note": "REPOINTED 1 September 2026 for the gold-first rebuild of mermaid-accessibility-quadrant.js. THE OLD NOTE READ \"The only generator that emits a real data table. Also the H3 heading-level outlier.\" — BOTH HALVES ARE NOW STALE: several generators emit a data table, and the H3 outlier was closed on 2 August 2026 by register item 3, which shifted every heading one level and deleted the corpus's last ratchet entry (`quadrant/effort-impact` -> `heading-start-level`). ratchet.json has been `{}` since; verified empty again this session. WHAT IT PINS NOW: the ordinary shape of a fully-labelled quadrant chart with a title and no boundary point — rule Q1's titled opening with its point count and both axis ranges, and the four-item Quadrants list. It carries NO substring needles by design: its job is the baseline shape, and the gold fixtures next door carry the rule-by-rule needles. The short tiers are guarded by the `short` and `shortHTML` keys, not by substrings. Bite proof, 1 September 2026: altering rule Q1's opening reddens `short-text` and `shorthtml-text` here. REPOINTED 1 September 2026 (session 3a): the module's HTML short tier is now the plain tier escaped exactly once — `escapeText(text)` over a single composed string — rather than a second composition escaped field by field, so the two short tiers cannot disagree about what the chart says. The furniture quotation marks this module puts around author text are escaped with it, which is harmless (the figcaption sink is `innerHTML`, which decodes `&quot;` back) and is what gantt and xychart already do. gold-compare.mjs asserts the invariant `shortHTML === escapeHtml(short)` as its third column.",
+  "labels": [
+    "Low effort",
+    "High effort",
+    "Low impact",
+    "High impact",
+    "Do now",
+    "Plan",
+    "Drop",
+    "Quick wins",
+    "Alt text",
+    "Captions",
+    "Audit"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart titled \"Effort vs impact\" with three points, plotting \"Low effort\" to \"High effort\" against \"Low impact\" to \"High impact\".",
+  "shortHTML": "A quadrant chart titled &quot;Effort vs impact&quot; with three points, plotting &quot;Low effort&quot; to &quot;High effort&quot; against &quot;Low impact&quot; to &quot;High impact&quot;.",
+  "fingerprint": {
+    "detailedChars": 1341,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

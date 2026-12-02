@@ -1,0 +1,16 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), EDGE6, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. A titled packet with NO fields: Mermaid parses and draws an empty canvas. The sentence reads 'with no fields', and the Bit numbers sentence, the Fields table, the Rows list and the Summary are all omitted (PK2, PR13) because there is nothing for them to be true of.",
+  "labels": [],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Nothing here\" with no fields.",
+  "shortHTML": "A packet diagram titled &quot;Nothing here&quot; with no fields.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Nothing here\" with no fields.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 79,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

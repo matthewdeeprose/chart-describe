@@ -1,0 +1,8 @@
+stateDiagram-v2
+    state "Name <input value=Ann> here" as s1
+    state "Blank <input> field" as s2
+    state "Note <input value=Cy> text <input> end" as s3
+    [*] --> s1
+    s1 --> s2 : Via <input value=Bob> relay
+    s2 --> s3
+    s3 --> [*]

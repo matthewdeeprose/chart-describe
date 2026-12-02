@@ -1,0 +1,29 @@
+{
+  "note": "EDGE FIXTURE — RULING CR8, THE BOUNDARY KIND SLOT IS OPEN. Added 17 September 2026, register item 84 session 5. WHAT IT PINS, both arms of the ruling in one parse. A BARE `Boundary` IS NOT A BARE STATE: measurement S1 read its delivered token as the LOWER-CASE `\"system\"` and the canvas draws `[system]`, so it takes CR8's OPEN-SLOT arm and reads `a boundary of kind \"system\"` — NOT C5's original `a boundary containing:`, which would withhold from a listener a word the canvas puts on the screen. And an ARBITRARY third argument on an ordinary non-deployment boundary reads the same way with the author's own string verbatim and decoded: `a boundary of kind \"regulatory perimeter\"`. `\"system\"` and `\"SYSTEM\"` differ ONLY BY CASE and narrate differently — a boundary of kind \"system\" against a system boundary — which is faithful because the canvas draws them differently too, `[system]` against `[SYSTEM]`. The census's CONTRADICTION 1 attributed the open slot to deployment nodes alone; this fixture is the corpus record that it is open on an ordinary Boundary as well. Neither boundary here carries a `descr` or a `nodeType` key, so CR10's bracketed clause cannot fire on either, which is the negative half of `c4/deployment-descr`.",
+  "labels": [
+    "System One",
+    "System Two",
+    "Bare One",
+    "Custom One"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Two Boundary Spellings\" with two elements in two boundaries and one relationship.",
+  "shortHTML": "A C4 system context diagram titled &quot;Two Boundary Spellings&quot; with two elements in two boundaries and one relationship.",
+  "coreShort": "A C4 system context diagram titled \"Two Boundary Spellings\" with two elements in two boundaries and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram titled \"Two Boundary Spellings\" with two elements in two boundaries and one relationship.</p>\n<p>The elements are two software systems.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Bare One\", a boundary of kind \"system\" containing:<ul>\n<li>\"System One\", a software system: Inside the bare boundary.</li>\n</ul></li>\n<li>\"Custom One\", a boundary of kind \"regulatory perimeter\" containing:<ul>\n<li>\"System Two\", a software system: Inside the custom boundary.</li>\n</ul></li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"System One\", \"Reports to\", \"System Two\", using \"HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 system context diagram titled \"Two Boundary Spellings\" with two elements in two boundaries and one relationship.</p>",
+    "<p>The elements are two software systems.</p>",
+    "<li>\"Bare One\", a boundary of kind \"system\" containing:<ul>",
+    "<li>\"System One\", a software system: Inside the bare boundary.</li>",
+    "<li>\"Custom One\", a boundary of kind \"regulatory perimeter\" containing:<ul>",
+    "<li>\"System Two\", a software system: Inside the custom boundary.</li>",
+    "<li>\"System One\", \"Reports to\", \"System Two\", using \"HTTPS\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 613,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

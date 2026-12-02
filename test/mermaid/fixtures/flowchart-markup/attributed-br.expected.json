@@ -1,0 +1,34 @@
+{
+  "note": "Register item 112, enact 3 (24 October 2026), ruling R2d: a break tag carrying attributes, in any case, is read as the plain break tag of the same form is read at that position. Measured the same day (docs/mermaid-item-112-enact-3-2026-10-24.md): at every HTML-label position the canvas draws a break for all seven attributed spellings exactly as it does for the bare one, while the words read the two halves stuck together (`AB`), because the break rule matched only the bare forms and the content-tag rule then removed the tag as an empty content tag. Typed at all four flowchart positions: node (A `<br class='x'>`, B `<BR CLASS=x>`, C `<br class='x'/>`), pipe edge (`<br id=y>`), dash edge (`<br/ class=x>`) and subgraph title (`<br data-a='1' data-b='2'>`). Each reads as one space. Needles taken verbatim from capture.mjs --out output. Bound by the attributed alternative in the default break pattern (replaceTypedLineBreaks): reverted, the halves run together and the forbidden strings appear. Moved 30 November 2026 (item 210 round D, RD3): the overview said \"whose names appear as headings in the list below\" for its one group; it now says \"whose name appears as a heading in the list below\". Changed from the gate's reported values (detailedChars 1092 to 1093).",
+  "labels": [
+    "First part",
+    "Upper case",
+    "Close slash",
+    "Plain control"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"First part\" to \"Plain control\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"First part\" to \"Plain control\".",
+  "expectedSubstrings": [
+    "It begins at \"First part\" and ends at \"Plain control\".",
+    "<li>If Pipe edge, go to step two, \"Upper case\".</li>",
+    "<li>If Dash edge, go to step three, \"Close slash\".</li>",
+    "<h5 class=\"flow-heading group-heading\">Group title</h5>"
+  ],
+  "forbiddenSubstrings": [
+    "Firstpart",
+    "Pipeedge",
+    "Uppercase",
+    "Dashedge",
+    "Closeslash",
+    "Grouptitle",
+    "&lt;br",
+    "&lt;BR"
+  ],
+  "fingerprint": {
+    "detailedChars": 1093,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

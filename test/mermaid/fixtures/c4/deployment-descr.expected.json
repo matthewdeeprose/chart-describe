@@ -1,0 +1,29 @@
+{
+  "note": "EDGE FIXTURE — RULINGS CR10 AND CR16 IN ONE PARSE. Added 17 September 2026, register item 84 session 5, in the commit after the one that wrote CR16 into the gold's rulings log. WHAT IT PINS THAT E6 DOES NOT. E6 carries the bracketed description and is the gold's witness for CR10, but it is a three-deep chain and its two undescribed nodes are buried inside it. This source is two SIBLING nodes with the SAME technology, one declaring a fourth argument and one not, so the presence and the absence sit side by side under one parse and the only difference between them is the clause under test — `a deployment node using \"Ubuntu 22.04 LTS\" (Three machines behind a load balancer.) containing:` against `a deployment node using \"Ubuntu 22.04 LTS\" containing:`. That is CR16's arm made visible: the surface delivers `\"\"` for a declared-but-empty wrapper and `null` where the db carried no key, both falsy, and C5's bracketed clause fires on NEITHER — so the absent line here is the ruling working rather than a value going missing. The canvas agrees, drawing the description as its own text element for the described node and no such element for the bare one. NO PUNCTUATION IS ADDED INSIDE THE BRACKETS: the author's own full stop is inside them and the line ends at `containing:` with no full stop at all, per CR4. AMENDED 18 September 2026 FOR CR23, WHICH MOVED FOUR VALUES HERE - the two boundary lines, each asserted in coreDetailed and again in expectedSubstrings. The technology is now QUOTED on a boundary line as it already was on an element and a relationship line, and THE BRACKETS STAY OUTSIDE THE QUOTES, which this fixture is the only place in the corpus to show beside its own bare sibling under one parse. CR19s open question named the scope here as ONE line; it is TWO, and that correction is recorded in the golds version 3 note. detailedChars 688 -> 692, a consequence of the four moved values and not a figure typed beside them.",
+  "labels": [
+    "Service One",
+    "Service Two",
+    "Described Node",
+    "Bare Node"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 deployment diagram titled \"Two Nodes, One Described\" with two elements in two deployment nodes and one relationship.",
+  "shortHTML": "A C4 deployment diagram titled &quot;Two Nodes, One Described&quot; with two elements in two deployment nodes and one relationship.",
+  "coreShort": "A C4 deployment diagram titled \"Two Nodes, One Described\" with two elements in two deployment nodes and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 deployment diagram titled \"Two Nodes, One Described\" with two elements in two deployment nodes and one relationship.</p>\n<p>The elements are two containers.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Described Node\", a deployment node using \"Ubuntu 22.04 LTS\" (Three machines behind a load balancer.) containing:<ul>\n<li>\"Service One\", a container using \"Java\": Handles inbound requests.</li>\n</ul></li>\n<li>\"Bare Node\", a deployment node using \"Ubuntu 22.04 LTS\" containing:<ul>\n<li>\"Service Two\", a container using \"Java\": Handles outbound requests.</li>\n</ul></li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Service One\", \"Hands work to\", \"Service Two\", using \"AMQP\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 deployment diagram titled \"Two Nodes, One Described\" with two elements in two deployment nodes and one relationship.</p>",
+    "<p>The elements are two containers.</p>",
+    "<li>\"Described Node\", a deployment node using \"Ubuntu 22.04 LTS\" (Three machines behind a load balancer.) containing:<ul>",
+    "<li>\"Service One\", a container using \"Java\": Handles inbound requests.</li>",
+    "<li>\"Bare Node\", a deployment node using \"Ubuntu 22.04 LTS\" containing:<ul>",
+    "<li>\"Service Two\", a container using \"Java\": Handles outbound requests.</li>",
+    "<li>\"Service One\", \"Hands work to\", \"Service Two\", using \"AMQP\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 692,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "note": "Rule XC22's merged opener, rule XC23(a)'s trailing zeros, and the banking of probe-sweep XP34 — three things on one chart, because probe 12's source is where all three meet. XC22 retires the `is drawn` fallback: `This bar chart titled \"Unlabelled series\" is drawn.` was the weakest sentence the module could produce, standing in the most prominent position in the detailed tier and conveying nothing, since a chart being *drawn* is not news (XP23). The opener now merges with the series sentence and carries the point count, which the description had never spoken in either tier on this shape (XP24). XC23(a) turns `7.20` into `7.2` — that trailing zero is an artefact of the below-ten band's width, not a digit the data has, and a screen reader announces it as \"seven point two zero\" (XP25). AND IT BANKS XP34: no axis paragraph is emitted at all, no bound or tick or x position is invented, and `Point`/`Value` carry the table headers — XC2 and XC6 both satisfied by silence on a chart that gives them nothing to work with. The forbidden `is drawn` needle cannot occur in any correct output.",
+  "labels": [
+    "Unlabelled series"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Unlabelled series\". Values range from 4 to 11 with an average of 7.2.",
+  "shortHTML": "A bar chart titled &quot;Unlabelled series&quot;. Values range from 4 to 11 with an average of 7.2.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Unlabelled series\" has one data series of five values.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 4 to 11 with an average of 7.2.</strong></li>\n<li>Highest value: 11 (the fourth point).</li>\n<li>Lowest value: 4 (the third point).</li>\n<li>Average value: 7.2.</li>\n<li>Standard deviation: 2.56.</li>\n<li>Median value: 7.</li>\n<li>Distribution is approximately symmetric.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Unlabelled series</caption>\n<thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Value</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">1</th><td>5</td></tr>\n<tr><th scope=\"row\">2</th><td>9</td></tr>\n<tr><th scope=\"row\">3</th><td>4</td></tr>\n<tr><th scope=\"row\">4</th><td>11</td></tr>\n<tr><th scope=\"row\">5</th><td>7</td></tr>\n</tbody>\n</table>",
+    "<p>This bar chart titled \"Unlabelled series\" has one data series of five values.</p>",
+    "<li><strong>Values range from 4 to 11 with an average of 7.2.</strong></li>",
+    "<li>Average value: 7.2.</li>",
+    "<thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Value</th></tr></thead>"
+  ],
+  "forbiddenSubstrings": [
+    "is drawn",
+    "7.20",
+    "The chart has one data series.",
+    "<p>Categories",
+    "runs from"
+  ],
+  "fingerprint": {
+    "detailedChars": 847,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

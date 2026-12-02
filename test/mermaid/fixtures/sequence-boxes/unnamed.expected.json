@@ -1,0 +1,29 @@
+{
+  "note": "THE R15 FIXTURE. Added 4 September 2026, item 70 fix session, in the same change that enacted the ruling. WHAT WENT WRONG: an unnamed box — `box rgb(200,200,200)` with no title — was delivered with `name: \"\"` and narrated as `Box \"\", containing:`, an empty pair of quotation marks the canvas does not draw. Mermaid draws NO label at all for such a box; only `Named box` appears in the SVG text nodes (docs/mermaid-item-70-sequence-sweep-2026-09-04.md finding F2, probe P11). It is the same shape as the empty message text F3 and the opposite of P01's already-correct empty block condition, and it was a DOCUMENTED EDGE GAP in the gold document until the sweep reached it. WHY BOTH BOXES ARE HERE: a single-box fixture cannot tell the two forms apart, so restoring `Box \"\"` would redden a one-box fixture without proving the NAMED form still works. The named box is the control and is pinned in the same file. WHY DELTA IS OUTSIDE BOTH: `participants[].boxIndex` — the surface field this ruling introduced — must deliver null for a participant in no box and a NON-NULL index for a member of an unnamed one, and the pre-R15 `box` NAME field delivered null for BOTH (finding F12), so a fixture with no unboxed participant could not see the difference. F12 WAS LATENT AND NO NARRATION WAS WRONG ON ITS ACCOUNT: the module read `boxes[].members` and never the participant's own field. It is repaired, and pinned here, because the obvious field being silently wrong is a trap for the next consumer. WHAT IT PINS: `<li>A box, containing:` for the unnamed box with its two members nested, `<li>Box \"Named box\", containing:` for the named one, and `<li>\"Delta\".</li>` as a TOP-LEVEL item — the third being what proves membership is read from the index rather than from a name. Note that Gamma sends a message so the completeness clause has something to find for every declared participant. Short tiers guarded by `short` and `shortHTML`; expectedSubstrings verbatim from a capture.mjs run.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Delta",
+    "Named box",
+    "Start",
+    "Finish"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between \"Alpha\", \"Beta\", \"Gamma\" and \"Delta\".",
+  "shortHTML": "A sequence diagram with two messages between &quot;Alpha&quot;, &quot;Beta&quot;, &quot;Gamma&quot; and &quot;Delta&quot;.",
+  "expectedSubstrings": [
+    "<li>A box, containing:\n<ul>\n<li>\"Alpha\".</li>\n<li>\"Beta\".</li>\n</ul>\n</li>",
+    "<li>Box \"Named box\", containing:\n<ul>\n<li>\"Gamma\".</li>\n</ul>\n</li>",
+    "<li>\"Delta\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Box \"\", containing:"
+  ],
+  "fingerprint": {
+    "detailedChars": 401,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

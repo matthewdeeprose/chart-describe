@@ -1,0 +1,31 @@
+{
+  "note": "WITNESS FOR RULE XC13, the horizontal-orientation sentence, ruled on 23 August 2026 and until then un-ruled generator prose that no gold exemplar exercised (build session 2 report, section 9.1). `xychart-beta horizontal` renames every axis group in Mermaid's own render and removes the bottom-axis group entirely, so a description ignoring orientation would let a reader picture the wrong axis carrying the categories. The XC13 sentence is pinned VERBATIM, and pinned INSIDE the whole construction paragraph rather than on its own, so that moving it out of that paragraph reddens as well as rewording it. Note what the rule deliberately does NOT do: the axis NAMES are not transposed, because rule XC2 speaks the source's declarations and the author wrote `x-axis` for the categories whichever way Mermaid draws them — the paragraph needle pins that too. Secondary witnesses: three points, one below the five-point statistics gate, so `Average value:` fires (XC5, always) while standard deviation, median and the distribution sentence do not — those three are FORBIDDEN substrings, the corpus's only assertion pinning that gate's negative side; and three nominal ward names fitting no XC12 shape, so the noun falls back to categories/Category, a second witness for the fallback only exemplar-5 had. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Beds occupied by ward\" shows \"Beds\" for three categories. The chart has It now says: This bar chart titled \"Beds occupied by ward\" shows \"Beds\" for three categories, from \"Acute\" to \"Surgical\". The chart has",
+  "labels": [
+    "Beds occupied by ward",
+    "Acute",
+    "Rehab",
+    "Surgical",
+    "Beds"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Beds occupied by ward\" showing \"Beds\" for three categories. Values range from 21 to 34 with an average of 27.7.",
+  "shortHTML": "A bar chart titled &quot;Beds occupied by ward&quot; showing &quot;Beds&quot; for three categories. Values range from 21 to 34 with an average of 27.7.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Beds occupied by ward\" shows \"Beds\" for three categories, from \"Acute\" to \"Surgical\". The chart has one data series. The chart is drawn horizontally, so the x-axis runs along the side of the chart and the y-axis runs across it.</p>\n<p>Categories are plotted on the x-axis, and the y-axis, \"Beds\", runs from 0 to 40.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 21 to 34 with an average of 27.7.</strong></li>\n<li>Highest value: 34 (\"Acute\").</li>\n<li>Lowest value: 21 (\"Rehab\").</li>\n<li>Average value: 27.7.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Beds occupied by ward</caption>\n<thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Beds</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Acute</th><td>34</td></tr>\n<tr><th scope=\"row\">Rehab</th><td>21</td></tr>\n<tr><th scope=\"row\">Surgical</th><td>28</td></tr>\n</tbody>\n</table>",
+    "<p>This bar chart titled \"Beds occupied by ward\" shows \"Beds\" for three categories, from \"Acute\" to \"Surgical\". The chart has one data series. The chart is drawn horizontally, so the x-axis runs along the side of the chart and the y-axis runs across it.</p>",
+    "<li><strong>Values range from 21 to 34 with an average of 27.7.</strong></li>",
+    "<li>Average value: 27.7.</li>",
+    "<thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Beds</th></tr></thead>"
+  ],
+  "forbiddenSubstrings": [
+    "Standard deviation:",
+    "Median value:",
+    "Distribution is"
+  ],
+  "fingerprint": {
+    "detailedChars": 923,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 17 (26 November 2026; the chart-describe seat's round 17, arm f1d (CD-86x, public 08cc282), synced as 84ee6dc (CD-89s, public f8b3ef4), source m86-f1-5e25 in the chart seat's round 17 messages (CD-87m pre-run message, 25 November 2026, and the CD-89s SYNC LANDED note, 26 November 2026)). BEHAVIOUR: an xychart bar chart written with plain integer digits at 1e21 and above, with an odd count whose middle value is the highest. Round 17, arm f1d (CD-86x, public 08cc282): the \"Median value:\" line at 1e21 and above reads the typed value's own digits, as the range ends do, where before it could read the lowest value when the median was the highest. On the library at 84ee6dc^ the median line read \"Median value: 50000000000000000000000000.\" and now reads \"Median value: 50000000000000020000000000.\". Neither short tier moved. The whole .mmd, the before and after lines and the quoted source all came from the CD-87m message and equal the chart seat's own builders (make-reach87.mjs run unchanged, and make-reach72.mjs run from a mirror of the earlier parcels' folders), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD and is a whole list item, and each forbidden needle is the whole list item the library printed at 84ee6dc^ (closing tag included), checked by script not to occur in, or be a prefix of any list item of, the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round17-2026-11-26.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for five categories. Values range from 50000000000000000000000000 to 50000000000000020000000000 with an average of 50000000000000010000000000.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for five categories. Values range from 50000000000000000000000000 to 50000000000000020000000000 with an average of 50000000000000010000000000.",
+  "expectedSubstrings": [
+    "<li>Median value: 50000000000000020000000000.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Median value: 50000000000000000000000000.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1248,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

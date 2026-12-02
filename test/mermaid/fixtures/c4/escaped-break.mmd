@@ -1,0 +1,9 @@
+C4Container
+  title Item 82 break fixture
+  Person(cust, "Receive<br>desk", "Hands<br/>in forms")
+  System_Boundary(b1, "Front<br>office") {
+    Container(app, "Check#lt;br#gt;app", "Java<BR>Spring", "Escaped#lt;br#gt;descr")
+    Container(store, "Records store", "SQL#lt;br#gt;Server", "<br>Lead and trail<br>")
+  }
+  Rel(cust, app, "Pass<br>forward", "HTTPS<br />JSON")
+  Rel(app, store, "Reads#lt;br#gt;rows", "JDBC#lt;br#gt;pool")

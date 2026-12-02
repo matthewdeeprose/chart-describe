@@ -1,0 +1,14 @@
+sequenceDiagram
+    title Polling for results
+    autonumber 10 10
+    participant C as Client
+    participant S as Server
+    loop Every five minutes
+        C->>S: Poll for results
+        alt Results ready
+            S-->>C: Results payload
+        else Not ready
+            S-->>C: Retry later
+        end
+    end
+    C->>S: Stop polling

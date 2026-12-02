@@ -1,0 +1,25 @@
+{
+  "note": "Register item 82, markup enactment 1 (5 October 2026), on Matthew's rulings of 4 and 5 October 2026: formatting the picture draws (bold, italic, underline, strikethrough, colour, and from 5 October code and mark) is read as the plain text it formats, with no tags; a tag the picture prints as characters is read as written; an image is read as its alt text as written, and as nothing with no alt (I1); a link is read as its text (this pass; L2 later); a label that draws nothing after the transform is an empty label under the 2 October ruling. Decided in the parse adapter (replaceDrawnMarkup) on the RAW db string, after the break rule and before the decode, because after the decode a typed tag and an author-escaped one are the same characters. Needles taken verbatim from capture.mjs --out output. TAG-ONLY: node B is `<b></b>` and draws nothing (measurement 3 section 3.4: foreignObject height 0), so it reads in flowchart's own unlabelled form from 2 October, `Unlabelled step \"B\"`. The edge labels `<i></i>` and `<u> </u>` draw nothing, so each edge reads as if no label was written (P1): no branch list. Captured byte-identical (649 characters, same HTML) to a control with B written as spaces and no edge labels. `<u> </u>` carries an interior space on purpose: it is the only case where the whitespace collapse and trim decide the reading, because the module tests an edge label for truthiness and a lone space would narrate as a label.",
+  "labels": [
+    "Begin the check",
+    "Record the result",
+    "Close the check"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Begin the check\" to \"Close the check\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Begin the check\" to \"Close the check\".",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Unlabelled step \"B\"</span>.</li>",
+    "<li><span class=\"diagram-action\">Record the result</span>.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;b&gt;&lt;/b&gt;",
+    "decision-paths"
+  ],
+  "fingerprint": {
+    "detailedChars": 649,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

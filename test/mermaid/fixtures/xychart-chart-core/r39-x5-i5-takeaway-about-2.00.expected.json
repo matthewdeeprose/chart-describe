@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 8 (14 November 2026; the chart-describe seat's round 8 (sync 0fb2db2, public 5f4ec5f), source r39-x5-i5-takeaway-about-2.00 in the CD-39m pre-run message of 13 November 2026 (section 7, item X5)). BEHAVIOUR: X5, trailing zeros dropped from a rounded end (about 4, never about 4.00) (the takeaway sentence). On the library at 0fb2db2^ the short tier read \"The highest value, about 2.00 at \"L3\", is 50% above the average.\" and now reads \"The highest value, about 2 at \"L3\", is 50% above the average.\". The source and the chart seat's before and after lines were taken from the message's bytes and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD. The change is in the short tiers only, so this fixture carries no forbidden needle (forbiddenSubstrings reads the detailed HTML only) and its one needle is an unchanged line; the exact short and shortHTML are the pins that go red under the old library. Bound by serving the pre-round-8 library file (record: docs/mermaid-chart-core-witnesses-round8-2026-11-14.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for three categories. The highest value, about 2 at \"L3\", is 50% above the average.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for three categories. The highest value, about 2 at &quot;L3&quot;, is 50% above the average.",
+  "expectedSubstrings": [
+    "<li><strong>The highest value, 2.000001 at \"L3\", is 50% above the average.</strong></li>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 755,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

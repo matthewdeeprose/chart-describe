@@ -1,0 +1,28 @@
+{
+  "note": "GOLD EXEMPLAR 4 of 6 — a group with its own columns, and one arrow into it. Source EXTRACTED from the FROZEN targets document by gold-compare's own parser, never typed; every tier asserted BYTE-EQUAL to that document before this file was written. Added 13 September 2026, register item 80 session 5 (fixtures). WHAT IT PINS, AND IT IS THE ONLY FIXTURE THAT PINS ANY OF IT: rule B7's whole group form — the `, a group containing:` opener with its nested `<ol>` appended ON THE SAME LINE and closed `</ol></li>`, rows numbered FROM ONE INSIDE the group, and the group's OWN declared columns driving its members' layout while the root's drives everything else; rule B9's no-label fallback, where the composite's delivered label is the EMPTY STRING (not the id, not absent) and the id `server` is narrated, the one exception to ids never being spoken; and ruling R6's group clause — THE GROUP'S ARROW COUNT IS THE EDGES TOUCHING ITS OWN ID, so `a --> server` gives the group one and gives \"API\", \"Auth\" and \"Jobs\" nothing, which is what the three bare nested rows assert. The relation `, to its right` is same-grid because the group is a cell of the ROOT like any other; the cross-grid case that would take no relation is an EDGE GAP this exemplar deliberately does not reach. `coreShort` and `coreDetailed` are the gold's own bytes, hand-authored from the frozen document (B10). The expectedSubstrings are verbatim lines of the frozen DETAILED target.",
+  "labels": [
+    "Client",
+    "API",
+    "Auth",
+    "Jobs"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with five blocks in one row across two columns, and one arrow.",
+  "shortHTML": "A block diagram with five blocks in one row across two columns, and one arrow.",
+  "coreShort": "A block diagram with five blocks in one row across two columns, and one arrow.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows five blocks in one row across two columns, connected by one arrow.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Client\", with one arrow.</li>\n<li>\"server\", with one arrow, a group containing:<ol>\n<li>Row one:<ul>\n<li>\"API\".</li>\n<li>\"Auth\".</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"Jobs\".</li>\n</ul></li>\n</ol></li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"Client\" points to \"server\", to its right.</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This block diagram shows five blocks in one row across two columns, connected by one arrow.</p>",
+    "<li>\"server\", with one arrow, a group containing:<ol>",
+    "<li>\"API\".</li>",
+    "<li>\"Jobs\".</li>",
+    "</ol></li>",
+    "<li>\"Client\" points to \"server\", to its right.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 456,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  }
+}

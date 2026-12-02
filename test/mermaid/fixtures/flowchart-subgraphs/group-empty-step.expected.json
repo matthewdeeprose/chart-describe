@@ -1,0 +1,28 @@
+{
+  "note": "Item 187 round C2, FC6 (CD-102t G1a, FALSE), 29 November 2026. A group that holds steps links to an empty group, which links on to a step. At HEAD the resolver dropped the link between the group and the empty group, so the chain read as 'two separate flows', Beta read as an end and Empty as a start. FC6: a link with an empty group at either end is never dropped; the group's exit into the empty group reads as an exit to a group (FC6a), the empty group's exit reads 'proceed to step three', and the chain is one flow. Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Finish",
+    "Work",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps in one group, from \"Alpha\" to \"Finish\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps in one group, from \"Alpha\" to \"Finish\".",
+  "expectedSubstrings": [
+    "It begins at \"Alpha\" and ends at \"Finish\".",
+    "From the group \"Work\", proceed to the group \"Empty\".",
+    "From the group \"Empty\", proceed to step three, \"Finish\"."
+  ],
+  "forbiddenSubstrings": [
+    "separate flows",
+    "ends at either \"Beta\" or \"Finish\""
+  ],
+  "fingerprint": {
+    "detailedChars": 992,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 0
+  }
+}

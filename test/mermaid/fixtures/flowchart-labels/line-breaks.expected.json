@@ -1,0 +1,27 @@
+{
+  "note": "R24 line breaks in labels (gold targets version 9, ruled 20 August 2026). Four labels carrying the three spellings an author can write plus a doubled tag. Mermaid normalises every spelling to lowercase `<br>` before the adapter sees it (measured 20 August 2026), so what this fixture pins is the transform, not the parser. Step four proves the RUN-collapse: `File the<br><br>papers` must narrate with ONE space, not two, and that is pinned positively by its list item rather than by a forbidden double-space needle, because no bite of this fix could redden such a needle. Authored as a target before any output was captured.",
+  "labels": [
+    "Receive the application",
+    "Check the evidence",
+    "Record the decision and notify",
+    "File the papers"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Receive the application\" to \"File the papers\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Receive the application\" to \"File the papers\".",
+  "expectedSubstrings": [
+    "It begins at \"Receive the application\" and ends at \"File the papers\".",
+    "<li><span class=\"diagram-action\">Receive the application</span>.</li>",
+    "<li><span class=\"diagram-action\">Record the decision and notify</span>.</li>",
+    "<li><span class=\"diagram-node\">File the papers</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;br&gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 677,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

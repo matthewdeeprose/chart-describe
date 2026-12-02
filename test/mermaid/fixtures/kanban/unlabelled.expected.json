@@ -1,0 +1,26 @@
+{
+  "note": "EDGE FIXTURE for RULED EDGE 2 — an unlabelled column, an unlabelled card, and an assignee of one space. Its SOURCE, SHORT and DETAILED are the gold's own RULED EDGES text, confirmed against the capture byte for byte. WHAT IT BINDS, AND IT IS TWO RULES AT ONCE: K10's naming arm, where a whitespace-only label reads `An unlabelled column` sentence-initially in the Columns list and `an unlabelled column` mid-sentence in K4's — one builder, one case parameter, and the two needles are what stop a repair fixing one site and not the other; and K10's EMPTINESS TEST reaching K7's metadata, where an assigned of one space is NOT narrated because the canvas draws nothing for it. The forbidden `assigned to` is that second rule and nothing else: this board carries exactly one assigned field and it is the whitespace one, so the phrase appearing at all is the defect. `Real card` and `Real column` are the IN-FIXTURE POSITIVE CANARY — an ordinary label must still read as a quoted label, so a module that had started calling everything unlabelled reddens here rather than reading clean. WHITESPACE IS THE ONLY FORM THE GRAMMAR PERMITS: `y[]` and a bare `[]` are hard parse errors, measured 19 September 2026, so an empty label never arrives.",
+  "labels": [
+    "Real column",
+    "Real card",
+    "Plain"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with two columns and three cards.",
+  "shortHTML": "A Kanban board with two columns and three cards.",
+  "expectedSubstrings": [
+    "<p>From left to right, the columns are an unlabelled column with two cards and \"Real column\" with one card.</p>",
+    "<li>An unlabelled column, two cards:<ol>",
+    "<li>An unlabelled card.</li>",
+    "<li>\"Real card\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "assigned to"
+  ],
+  "fingerprint": {
+    "detailedChars": 381,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

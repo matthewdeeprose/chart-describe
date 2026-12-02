@@ -1,0 +1,29 @@
+{
+  "note": "Register item 82, entity slice, enactment 1 (6 October 2026). Ruling (Matthew, 6 October 2026): the words read the characters the picture prints, decoded once and escaped once. A state alias and a transition label are drawn into a foreignObject, which resolves the author's references and Mermaid's #name; codes alike. Canvas read on 11.17.2 for this file: aliases `Quote \"q\" and <b> tag`, `Hash <br> break and & sign`, `Coded x < y link`, `Hash #lt; once`; transitions `heart ♥ and 's`, `coded x < y link`, `numeric < sign`; two anchors, both with the text `x < y`. The module decodes with decodeAuthorTextFromSource, last after the break and markup rules, and escapes once. PLACEMENT: the plain short names the FIRST and the LAST state, so both are kept free of a tag character (s1 is plain and the final alias `Hash #lt; once` prints `#lt;` as text); a decoded `<b>` or `<br>` on either would trip contract C2 (the 2 October placement rule). The state module has no HTML short. THE ONCE NEEDLE is `Hash #lt; once` at its `<dt>`: `#35;lt;` decodes once to `#lt;`, as the canvas prints, and the forbidden `Hash &lt; once` is the double decode. THE JOIN GUARD: the linked alias s4 and the linked transition s2 to s3 both carry `#lt;` inside the anchor and both keep their anchor at their list site, because the link reader is handed the source with `fromSource`; handed the raw string, their segments read `x #lt; y`, do not join, and the list sites read with no anchor, the two forbidden anchorless forms. The overview mentions read the text, by the L2 ruling, so the anchorless transition needle is anchored on the list item's own ending. The forbidden `&amp;quot;q` is the SVG-text decode, which would print the author's `&quot;` as written.",
+  "labels": ["s1", "Hash #lt; once"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 5 states, starting from the s1 state and ending at the Hash #lt; once state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<dt><span class=\"diagram-state\">Quote &quot;q&quot; and &lt;b&gt; tag</span></dt>",
+    "<dt><span class=\"diagram-state\">Hash &lt;br&gt; break and &amp; sign</span></dt>",
+    "<dt><span class=\"diagram-state\">Coded <a href=\"https://example.org/c\">x &lt; y</a> link</span></dt>",
+    "<dt><span class=\"diagram-state\">Hash #lt; once</span></dt>",
+    "when the <span class=\"diagram-label\">heart ♥ and &#39;s</span>.</li>",
+    "labelled \"<span class=\"diagram-label\">coded <a href=\"https://example.org/t\">x &lt; y</a> link</span>\".</li>",
+    "labelled \"<span class=\"diagram-label\">numeric &lt; sign</span>\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Hash &lt; once",
+    "<dt><span class=\"diagram-state\">Coded x &lt; y link</span></dt>",
+    "labelled \"<span class=\"diagram-label\">coded x &lt; y link</span>\".</li>",
+    "&amp;quot;q",
+    "#lt;br#gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 3737,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

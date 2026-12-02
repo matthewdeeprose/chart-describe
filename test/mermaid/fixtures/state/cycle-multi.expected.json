@@ -1,0 +1,27 @@
+{
+  "note": "Item 11 ledger entry 12 (docs/mermaid-entry12-fix-2026-08-15.md). This fixture pins PRESERVED behaviour and a DECISION: the MULTI-STATE branch of identifyCycles — three or more cycling states — is closed label-free on purpose, so it keeps the \"Multiple states (…) can return to earlier states\" sentence unchanged while the two-state branch beside it gained per-state labels. The rationale is that a parenthetical list of three or more states, each carrying a quoted transition clause, is worse under a screen reader than the bare list, and no authored content is lost either way: every cycle label is still narrated in the per-state transition list through transitionLabelPhrase. Measured on this source: detailedChars 3982 before the edit and 3982 after it. ALL THREE cycle edges are deliberately LABELLED — \"Quit Game\", \"if abandoned\" and \"Reset All\", which between them would reach arms (c), (b) and (c) of cycleLabelPhrase — so this is a pin that BITES rather than a tautology: an unlabelled three-cycle source would produce the same sentence whether the branch spoke labels or not, and would pin nothing. Anyone opening this branch reddens here and must come back to the decision. \"when a game begins\" and \"when the player waits\" are non-cycle labels declared for completeness; every declared label appears verbatim in the transition list, the two bare ones through transitionLabelPhrase arm (d) as ', labelled \"…\"'. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": [
+    "Menu",
+    "Playing",
+    "Paused",
+    "Settings",
+    "when a game begins",
+    "Quit Game",
+    "when the player waits",
+    "if abandoned",
+    "when options open",
+    "Reset All"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the Menu state and ending at the Settings state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "Multiple states (<span class=\"diagram-state\">Playing</span>, <span class=\"diagram-state\">Paused</span>, and <span class=\"diagram-state\">Settings</span>) can return to earlier states, creating cycles in the process flow."
+  ],
+  "fingerprint": {
+    "detailedChars": 3982,
+    "headings": 2,
+    "listItems": 8,
+    "tables": 0
+  }
+}

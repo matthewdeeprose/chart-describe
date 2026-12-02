@@ -1,0 +1,36 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), E4, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. showBits false: eight single-bit flags tied as the narrowest field, a two-bit field and a body title. The Overview says the numbers are not drawn and the words still state every range (PK7). The only fixture of the set with showBits false, so it is the witness for the showBits sentence.",
+  "labels": [
+    "CWR",
+    "ECE",
+    "URG",
+    "ACK",
+    "PSH",
+    "RST",
+    "SYN",
+    "FIN",
+    "Mode",
+    "Reserved"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"TCP control flags\" with 10 fields over 32 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;TCP control flags&quot; with 10 fields over 32 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"TCP control flags\" with 10 fields over 32 bits in one row of 32 bits. Bit numbers are not shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"CWR\"</td><td>bit 0</td><td>1 bit</td><td>row one</td></tr>",
+    "<li>Row one, bits 0 to 31: \"CWR\", \"ECE\", \"URG\", \"ACK\", \"PSH\", \"RST\", \"SYN\", \"FIN\", \"Mode\", \"Reserved\".</li>",
+    "<dt>Length</dt><dd>32 bits (4 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>\"CWR\", \"ECE\", \"URG\", \"ACK\", \"PSH\", \"RST\", \"SYN\" and \"FIN\", 1 bit</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>",
+    "\"CWR\" and \"ECE\" and \"URG\" and \"ACK\" and \"PSH\" and \"RST\" and \"SYN\" and \"FIN\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1404,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

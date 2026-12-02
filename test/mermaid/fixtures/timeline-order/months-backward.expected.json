@@ -1,0 +1,23 @@
+{
+  "note": "Item 189 follow-up (29 November 2026), CD-100c N-T1, ruling TL7. Source taken byte for byte from msg-wave-1-CD-100.md (Message 3 of 4, N-T1): month names with no year, newest first, Mar then Feb then Jan. HEAD said `spanning from Mar to Jan` and `progresses chronologically from Mar to Jan`, which tells the reader the timeline runs forward in time when its months run backwards. The cause: the pairwise date comparison stops at the first part either label leaves out, and a year-less label has no year, so month names were never compared. TL7: a list where every label is a bare English month name or its three-letter form and no label has a year is a month list, and it reads as a forward run only when each month is later in the year than the one before. Otherwise it reads as TL4's not-forward form: the span clause leaves the short tier and the overview, and the insight says `in the order listed, from Mar to Jan`. THE BARE `from Mar to Jan` CANNOT BE A FORBIDDEN NEEDLE: it is a prefix of that correct sentence, so the forbidden strings name the two false frames. Neither forbidden frame is a prefix of correct output (checked). Needles verbatim from capture.mjs output.",
+  "labels": ["a", "b", "c"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram with 3 events.",
+  "shortHTML": "A timeline diagram with <span class=\"timeline-events\">3</span> events.",
+  "expectedSubstrings": [
+    "<h4 class=\"timeline-section-heading\">Period Sequence</h4>",
+    "<p>The timeline presents 3 periods in the order listed, from Mar to Jan.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Chronological Progression",
+    "progresses chronologically from Mar to Jan",
+    "spanning from Mar to Jan",
+    "displaying how events develop over time"
+  ],
+  "fingerprint": {
+    "detailedChars": 1397,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

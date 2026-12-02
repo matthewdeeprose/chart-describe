@@ -1,0 +1,34 @@
+{
+  "note": "ITEM 125 SESSION 7. IF1 (item 125 fix 7). A U+2029 in a whole-line comment and a U+2028 inside a label. Mermaid draws the diagram; before the fix the source reader threw on either separator (the dot in its line pattern cannot match one) and the whole description was lost. Now the reader declines and the db's strings are delivered (IK8): the label with the separator is read in full, and the second cause, which holds a bare ampersand and less-than that a reading would have taken as typed, shows the sanitiser's codes, because a separator ANYWHERE makes the reader decline. The source file holds the separators; this file holds none.",
+  "labels": [
+    "Separator effect",
+    "Separator category",
+    "second",
+    "fish"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Separator effect\" with one category and two causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Separator effect&quot; with one category and two causes.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Separator effect\" at the head of the fish. It has one category and two causes, up to one level deep.</p>",
+    "<li>Category \"Separator category\". This category has two causes, as follows.",
+    "<li>Cause \"first\u2028second\".</li>",
+    "<li>Cause \"fish &amp;amp; chips &amp;lt; pie\".</li>",
+    "<dt>Categories</dt><dd>one</dd>",
+    "<dt>Causes</dt><dd>two</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>two, in \"Separator category\"</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Separator category\". This category has two causes, as follows.\n<ol>\n<li>Cause \"first\u2028second\".</li>\n<li>Cause \"fish &amp;amp; chips &amp;lt; pie\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>one</dd>\n<dt>Causes</dt><dd>two</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>two, in \"Separator category\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "fish &amp; chips"
+  ],
+  "fingerprint": {
+    "detailedChars": 620,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

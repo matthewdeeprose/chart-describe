@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-r1-repeated-trend in the CD-26m message of 10 November 2026). BEHAVIOUR: a line that is level and then falls once says it once: the repeated 'mostly level, apart from a large fall' trend bullet is gone. The chart seat quoted (a labelled expectation, matched by the capture): \"The \"Load\" series is mostly level, apart from a large fall, with values between 5 and 9.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Repeated trend",
+    "Load",
+    "L5"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Repeated trend\" showing \"Y\" over five categories. The \"Load\" series is mostly level, apart from a large fall, with values between 5 and 9.",
+  "shortHTML": "A line chart titled &quot;Repeated trend&quot; showing &quot;Y&quot; over five categories. The &quot;Load&quot; series is mostly level, apart from a large fall, with values between 5 and 9.",
+  "expectedSubstrings": [
+    "<li><strong>The \"Load\" series is mostly level, apart from a large fall, with values between 5 and 9.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The \"Load\" series is mostly level, apart from a large fall.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 908,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 1
+  }
+}

@@ -1,0 +1,14 @@
+---
+title: Sign-in logging
+---
+requirementDiagram
+  requirement signin_logging {
+    id: 1
+    text: "the system shall log every failed sign-in attempt"
+    risk: high
+    verifymethod: test
+  }
+  element audit_service {
+    type: service
+  }
+  audit_service - satisfies -> signin_logging

@@ -1,0 +1,28 @@
+{
+  "note": "Item 187 round A, FA6 (CD-43a FC-11), 21 November 2026. Three start steps: the three-name list ends 'or \"Solo one\"' and the next clause now follows a comma, so it no longer reads as part of the last name ('\"Start three\" and every path ends at'). The name lists keep their no-serial-comma form. Authored from the captured output; the fingerprint's character count moves by one against the old text, so the harness can see the change.",
+  "labels": [
+    "Draft",
+    "Review",
+    "Launch",
+    "Monitor",
+    "Solo one",
+    "Solo two",
+    "Plan",
+    "Run"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 6 steps in two groups, from one of three starting points to one of three outcomes.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">6</span> steps in two groups, from one of three starting points to one of three outcomes.",
+  "expectedSubstrings": [
+    "It begins at one of three points: \"Draft\", \"Launch\" or \"Solo one\", and every path ends at one of three outcomes: \"Review\", \"Monitor\" or \"Solo two\"."
+  ],
+  "forbiddenSubstrings": [
+    "\"Solo one\" and every path"
+  ],
+  "fingerprint": {
+    "detailedChars": 1314,
+    "headings": 7,
+    "listItems": 6,
+    "tables": 0
+  }
+}

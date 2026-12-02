@@ -1,0 +1,29 @@
+{
+  "note": "THE CLAUSE X3 PAIR, BLOCK FORM. Added 3 September 2026, item 70 step 5. Its sibling is sequence/acctitle-accdescr: the same diagram, the same accTitle, the same two sentences — written as a multi-line `accDescr { }` block instead of a single `accDescr:` line. The generator tiers are byte-identical across the pair (both fingerprints read 314 characters), which is the point: the author override is invisible to the generator, so the ONLY key that can distinguish the two forms is `coreDetailed`. ITEM 76 IS PINNED HERE AS MEASURED, NOT AS IT OUGHT TO BE. The core's block-form regex is `code.match(/accDescr\\s*\\{([^}]*)\\}/s)` followed by a bare `.trim()`, so it captures the block's interior VERBATIM — internal newline and all — and trims only the two ends. The source's own indentation on the second line therefore SURVIVES INTO THE DELIVERED DESCRIPTION, and the pinned value below carries a newline followed by eight spaces before 'The service sends one.' That is a defect, it is item 76, and it is NOT repaired here: the value was derived by running the core's own regex over this fixture's source and confirmed against a live capture.mjs reading of getDiagramDescriptions, so the two agree. Pinning it as measured is what makes the repair visible when it lands — item 76's fix will redden exactly this key on exactly these fixtures, in every type that carries a block-form pair, and a fixture that had quietly pinned the tidy value would have hidden both the defect and its cure. WHAT ELSE IT PINS: the same two-sided X3 claim as its sibling — the core replaces both tiers, and rule S15 keeps the generator out of them, held by `short`, `shortHTML` and the forbiddenSubstring on the accTitle. Ruling R11 records why accTitle and accDescr take no transform on this surface. Core tiers hand-authored; --record-baseline never writes them.",
+  "labels": [
+    "Member",
+    "Service",
+    "Request reset link",
+    "Reset link sent"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between \"Member\" and \"Service\".",
+  "shortHTML": "A sequence diagram with two messages between &quot;Member&quot; and &quot;Service&quot;.",
+  "coreShort": "Password reset handshake",
+  "coreDetailed": "The member asks for a reset link.\n        The service sends one.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows two messages between two participants.</p>",
+    "<li>\"Member\" sends \"Request reset link\" to \"Service\".</li>",
+    "<li>\"Service\" replies to \"Member\" with \"Reset link sent\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Password reset handshake",
+    "The member asks for a reset link"
+  ],
+  "fingerprint": {
+    "detailedChars": 314,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

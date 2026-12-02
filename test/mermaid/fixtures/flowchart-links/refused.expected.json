@@ -1,0 +1,28 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 1 (5 October 2026), on Matthew's rulings of 5 and 6 October 2026: a link the picture draws is a working link in the words (L2), the anchor goes on the FIRST narration of the label in the detailed tier's own structure list (for flowchart the step list; an edge label at its single list item; a subgraph at its heading), and every other mention of that label reads the text. The parse adapter delivers segments (the plain text unchanged, plus [{ text }, { text, href }]); the href is decoded once and must equal the href attribute the canvas draws, which was read from the rendered SVG for every anchor in this fixture; admission is the kanban ticket link's test (http: or https: after resolving against document.baseURI). The anchor is written in one place, Common.renderSegmentsHtml, with no target, rel or title. No anchor ever reaches a short tier. Needles taken verbatim from capture.mjs --out output. REFUSED: an address that is not http: or https: is text (mailto:; Mermaid's own sanitiser removes a javascript: href before the adapter sees it, so that anchor arrives with no href, which is also text), an anchor with no href is text, and an anchor with an href but no text leaves no text and no anchor. The words read 'Write to the team', 'Run it', 'No address here' and 'Empty link', with no anchor anywhere.",
+  "labels": [
+    "Write to the team",
+    "Run it",
+    "No address here",
+    "Empty link"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Write to the team\" to \"Empty link\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Write to the team\" to \"Empty link\".",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Write to the team</span>.</li>",
+    "<li><span class=\"diagram-action\">Run it</span>.</li>",
+    "<li><span class=\"diagram-action\">No address here</span>.</li>",
+    "<li><span class=\"diagram-node\">Empty link</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<a href",
+    "mailto:"
+  ],
+  "fingerprint": {
+    "detailedChars": 628,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

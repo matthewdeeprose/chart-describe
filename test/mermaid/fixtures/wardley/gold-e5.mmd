@@ -1,0 +1,23 @@
+wardley-beta
+title Chip shop
+anchor Diner [0.95, 0.50]
+component "Fish & chips" [0.80, 0.55]
+component "Rock < cod" [0.60, 0.40]
+component "Say #quot;hi#quot;" [0.50, 0.70]
+component "a#b;c" [0.30, 0.20]
+component Fryer [0.60, 0.30]
+component Fryer [0.45, 0.65] (buy)
+component Oil [0.25, 0.80]
+Diner -> "Fish & chips"
+"Fish & chips" -> "Rock < cod"; cod & "batter"
+"Fish & chips" -> Fryer
+"Fish & chips" -> "Say #quot;hi#quot;"
+Fryer -> Oil
+Fryer -> "a#b;c"
+"Fish & chips" -> Ghost
+pipeline Oil {
+  component Sunflower [0.70]
+  component Beef dripping [0.30]
+}
+Sunflower -> Oil
+evolve Phantom 0.80

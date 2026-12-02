@@ -1,0 +1,10 @@
+stateDiagram-v2
+    state "Plain start" as s1
+    state "Keep &lt;kbd&gt;x&lt;/kbd&gt; as typed" as s2
+    state "Keep #lt;div#gt;y#lt;/div#gt; too" as s3
+    state "Plain end" as s4
+    [*] --> s1
+    s1 --> s2 : Pass #lt;var#gt;z#lt;/var#gt; on
+    s2 --> s3
+    s3 --> s4
+    s4 --> [*]

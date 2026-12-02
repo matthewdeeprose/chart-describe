@@ -1,0 +1,31 @@
+{
+  "note": "GOLD EXEMPLAR 6 of 6 — the digit form, a frontmatter block carrying a ticketBaseUrl, and one priority. SOURCE AND EVERY EXPECTED TIER EXTRACTED from the FROZEN gold document and confirmed against the capture byte for byte. THE SOURCE CARRIES A YAML FRONTMATTER BLOCK, so it was written with a file tool and read back rather than passed through a shell; note for whoever automates over this directory next that a scratch summariser splitting on `---` breaks on this file and on `kanban/refused-base`. WHAT IT PINS THAT NO OTHER KANBAN FIXTURE DOES: K1's and K3's DIGIT form at N of 10 or more, beside word counts in the same sentence (`three columns`, `12 cards`, `10 cards`); K5's single-family arm at P of one, where the family word stands alone with no count; and rule K15, THE LINKED TICKET, on both ticketed cards — one of which also carries a priority, so the link sits between the label and the priority phrase rather than at the end of the line. Both hrefs were read back off the rendered canvas on 20 September 2026 and equal its own xlink:href exactly; the ten Step cards carry no ticket, deliver a null ticketUrl and are not linked. NOTE FOR THE SWEEP: neither URL contains a byte escapeHtml would change, so this fixture pins the LINK FORM and says nothing about K9's escaping of an href ATTRIBUTE sink — that arm is bound by no fixture in this set.",
+  "labels": [
+    "To do",
+    "In progress",
+    "Done",
+    "Plan the next release",
+    "Write the release notes",
+    "Step A",
+    "Step J"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with three columns and 12 cards.",
+  "shortHTML": "A Kanban board with three columns and 12 cards.",
+  "expectedSubstrings": [
+    "<p>This Kanban board shows 12 cards in three columns.</p>",
+    "<p>From left to right, the columns are \"To do\" with one card, \"In progress\" with one card and \"Done\" with 10 cards.</p>",
+    "<p>One card carries a priority: very low.</p>",
+    "<li>\"Plan the next release\", <a href=\"https://example.org/browse/REL-20\">ticket \"REL-20\"</a>, very low priority.</li>",
+    "<li>\"Write the release notes\", <a href=\"https://example.org/browse/REL-19\">ticket \"REL-19\"</a>, assigned to \"Ana\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    ", and "
+  ],
+  "fingerprint": {
+    "detailedChars": 816,
+    "headings": 2,
+    "listItems": 15,
+    "tables": 0
+  }
+}

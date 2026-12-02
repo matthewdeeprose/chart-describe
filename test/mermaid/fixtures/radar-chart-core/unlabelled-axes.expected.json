@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS R3 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 R3). BEHAVIOUR: axes labelled with only a zero-width space read 'unlabelled axis N'. The chart seat reported (a labelled expectation, matched by the capture): \"unlabelled axis 1 and unlabelled axis 2\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Supplier A",
+    "Supplier B",
+    "Cost"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and two series.",
+  "shortHTML": "A radar chart with three axes and two series.",
+  "expectedSubstrings": [
+    "<p>The axes, clockwise from the top, are unlabelled axis 1, unlabelled axis 2 and \"Cost\".</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Supplier A\", averaging 5. Highest on \"\u200b\", lowest on \"\u200b\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 1263,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 1
+  }
+}

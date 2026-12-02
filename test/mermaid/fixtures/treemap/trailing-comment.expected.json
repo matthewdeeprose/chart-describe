@@ -1,0 +1,33 @@
+{
+  "note": "ITEM 119 SESSION 6b (sweep F2, ruling R2). A trailing %% comment after a leaf value, which Mermaid draws and the surface used to STOP on (the reader of the app got the generation-failed fallback). Mermaid reads the lines after a commented leaf at the SAME level as the group above (its comment swallows the line break), so Rent and Tax sit in Shop on the canvas and in the words, and the words agree with the canvas. A comment on the LAST line, on a section line, or before an indented line is a Mermaid parse error and cannot be a fixture.",
+  "labels": [
+    "Shop",
+    "Till",
+    "Stock",
+    "Rent",
+    "Tax"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with four items in one group, totalling 11.",
+  "shortHTML": "A treemap with four items in one group, totalling 11.",
+  "expectedSubstrings": [
+    "<p>A treemap with four items in one group, totalling 11. Groups do not nest.</p>",
+    "<li>\"Stock\", 5 (45 per cent of \"Shop\").</li>",
+    "<li>\"Till\", 2 (18 per cent of \"Shop\").</li>",
+    "<li>\"Rent\", 1 (9 per cent of \"Shop\").</li>",
+    "<dt>Total</dt><dd>11</dd>",
+    "<dt>Largest item</dt><dd>\"Stock\" in \"Shop\", 45 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"Rent\" in \"Shop\", 9 per cent of the whole</dd>",
+    "<h4>Contents</h4>\n<ol>\n<li>\"Shop\", total 11 (100 per cent of the whole), four items.\n<ol>\n<li>\"Stock\", 5 (45 per cent of \"Shop\").</li>\n<li>\"Tax\", 3 (27 per cent of \"Shop\").</li>\n<li>\"Till\", 2 (18 per cent of \"Shop\").</li>\n<li>\"Rent\", 1 (9 per cent of \"Shop\").</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "A description could not be generated",
+    "%%"
+  ],
+  "fingerprint": {
+    "detailedChars": 634,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

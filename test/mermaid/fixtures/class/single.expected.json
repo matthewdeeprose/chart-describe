@@ -1,0 +1,13 @@
+{
+  "note": "The no-relationships case (stage 2): one class with one attribute. Pins the singular short form, the omitted Relationships section, and that the isolated-class sentence stays silent when there is nothing to be isolated from. shortHTML is asserted null: the class module registers no generateShortHTML at all.",
+  "labels": ["Solo", "int id"],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 1 class and no relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 326,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

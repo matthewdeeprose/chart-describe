@@ -1,0 +1,19 @@
+{
+  "note": "Journey stopgap 3, JY14 (CD-102f JB17b, 29 November 2026). A frontmatter block and a title, and no task at all. Mermaid draws no task. Before this change the module read `fontSize: 16` as a task and said 'showing 1 task with a satisfaction score of 16' for a picture of none. The module now reads no task from the frontmatter, so it counts none. The wording of an empty journey ('0 tasks organised into 0 sections') is the module's existing wording and is not part of this ruling; this fixture pins it only because it is what the module says today, so a later change to that wording will move this fixture on purpose. The exact short and shortHTML are pinned. The forbidden needle is the old task line for the `fontSize` key, not a prefix of correct output.",
+  "labels": ["Empty"],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"Empty\" showing 0 tasks across 0 sections.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">Empty</span>\" showing <span class=\"diagram-count\">0</span> tasks across <span class=\"diagram-count\">0</span> sections<span class=\"diagram-scores\"></span>.",
+  "expectedSubstrings": [
+    "with <span class=\"diagram-count\">0</span> tasks organised into <span class=\"diagram-count\">0</span> sections."
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"task-name\">fontSize</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 886,
+    "headings": 4,
+    "listItems": 0,
+    "tables": 0
+  }
+}

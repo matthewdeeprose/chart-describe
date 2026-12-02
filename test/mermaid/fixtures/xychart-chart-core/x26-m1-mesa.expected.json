@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source x26-m1-mesa in the CD-27m message of 10 November 2026). BEHAVIOUR: a line level apart from a lowered stretch reads 'mostly level, apart from lowered stretches' in the short and the first insight, not 'stable'. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A line chart titled \"M-1 stable for a mesa\" showing \"Y\" over 12 categories. The line series is mostly level, apart from lowered stretches, with values between 1 and 9. || The line series is mostly level, apart from lowered stretches, with values between 1 and 9.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md). 12 November 2026 (CD-32s2): the vendored description library moved to public 22610a6 (round 6); the lowered stretch now reads \"lowered points\" in place of \"lowered stretches\", so short, shortHTML and detailedChars (1241 to 1238) were re-recorded from the run and the expectedSubstring that pinned the old line was replaced verbatim from the run.",
+  "labels": [
+    "M-1 stable for a mesa",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"M-1 stable for a mesa\" showing \"Y\" over 12 categories. The line series is mostly level, apart from lowered points, with values between 1 and 9.",
+  "shortHTML": "A line chart titled &quot;M-1 stable for a mesa&quot; showing &quot;Y&quot; over 12 categories. The line series is mostly level, apart from lowered points, with values between 1 and 9.",
+  "expectedSubstrings": [
+    "<li><strong>The line series is mostly level, apart from lowered points, with values between 1 and 9.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The line series is stable, with values between 1 and 9.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1238,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 1
+  }
+}

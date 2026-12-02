@@ -1,0 +1,24 @@
+{
+  "note": "Item 189 build 4 (architecture), rule AR2 (21 November 2026). Source written for this build, not from the measurement scratch folder: an `accDescr { ... }` block whose body is a service statement (`service z(server)[Z]`). Measured before the build: Mermaid's db holds two services and one edge, and keeps the block as the accessible description (`getAccDescription` returns `service z(server)[Z]`); the picture draws only `Hello` and `World`. The old service pattern read the block's line as a third service. WHY THIS FIXTURE EXISTS: the A3 comment fixture cannot tell AR2 from AR1, because a `%%` comment line is also cured by anchoring the statement patterns (the line starts with `%%`). A line inside an accDescr block starts with `service`, so only AR2's block removal cures it. A YAML frontmatter block and an `accTitle:` line have no such shape (a frontmatter or accTitle line never starts with a statement keyword), so their removal is pinned by AR5's cross-check and by no fixture. THE FORBIDDEN NEEDLES are the false service name span and the false count.",
+  "labels": [
+    "Hello",
+    "World"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram containing 2 services with 1 connection.",
+  "shortHTML": "An architecture diagram containing <span class=\"diagram-count\">2</span> services with <span class=\"diagram-count\">1</span> connection.",
+  "expectedSubstrings": [
+    "This architecture diagram contains <span class=\"diagram-count\">2</span> services.",
+    "<span class=\"architecture-source\">Hello</span> connects with <span class=\"architecture-target\">World</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"architecture-service-name\">Z</span>",
+    "<span class=\"diagram-count\">3</span> services"
+  ],
+  "fingerprint": {
+    "detailedChars": 2208,
+    "headings": 5,
+    "listItems": 3,
+    "tables": 0
+  }
+}

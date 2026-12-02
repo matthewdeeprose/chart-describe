@@ -1,0 +1,24 @@
+{
+  "note": "Item 187 round B3, FB6 (findings 3 and 4), 28 November 2026. CD-102q: 'Two steps, Alpha and Beta, are not connected to the others' is wrong: both link INTO the empty group, so both are connected (FB6). Empty has links in and none out, so it is the only end. FB7 (finding 4): no group holds a step, so the short has no group clause, and 'in one group' is wrong. Authored at HEAD (B1, predicted needles, HEAD pins) and REPOINTED after the edit from scratch capture-FB-edited.md, which is the authority. The predicted needle held. 29 November 2026, item 187 round C, FC1 (CD-102s): Alpha and Beta both link into the same empty group, so they are one flow. 'The diagram contains two separate flows.' and the 'Flow one' and 'Flow two' headings are gone; detailedChars was 821 and is 647, headings 4 and now 2. Alpha and Beta keep steps one and two, and the short is unchanged.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Alpha\" or \"Beta\" to \"Empty\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Alpha\" or \"Beta\" to \"Empty\".",
+  "expectedSubstrings": [
+    "It begins at either \"Alpha\" or \"Beta\" and ends at \"Empty\"."
+  ],
+  "forbiddenSubstrings": [
+    "Two steps, Alpha and Beta, are not connected",
+    "in one group"
+  ],
+  "fingerprint": {
+    "detailedChars": 647,
+    "headings": 2,
+    "listItems": 2,
+    "tables": 0
+  }
+}

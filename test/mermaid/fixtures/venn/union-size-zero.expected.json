@@ -1,0 +1,34 @@
+{
+  "note": "ITEM 121 SESSION 7. The pins are taken verbatim from capture.mjs by scratch/venn-fix-7/build-fixtures-7.mjs, which types none, after each output was read against its rule. VR19 (sweep 6 F2). A union whose OWN size is 0 and which names two live sets: the canvas holds a region of 0 x 0 for it and its item sits at y = -985, off the canvas, so the heading and the item carry the not-drawn disclosure and the item is counted in the Overview's not-drawn sentence (never listed in Not drawn). Disjoint from size-zero-union-three-way: no set is size 0 here.",
+  "labels": [
+    "A",
+    "B",
+    "In A",
+    "Off the canvas"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with two circles, one intersection and two items.",
+  "shortHTML": "A Venn diagram with two circles, one intersection and two items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with two circles, one intersection and two items. The two circles are labelled \"A\" and \"B\". One item is written in the code and not drawn in the picture.</p>",
+    "<li>\"A\". This circle contains one item, as follows.",
+    "<li>\"B\". This circle contains no items.</li>",
+    "<li>\"A\" and \"B\" (written in the code, not drawn in the picture). This intersection includes one item, as follows.",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>two</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"A\". This circle contains one item, as follows.\n<ol>\n<li>\"In A\".</li>\n</ol>\n</li>\n<li>\"B\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"A\" and \"B\" (written in the code, not drawn in the picture). This intersection includes one item, as follows.\n<ol>\n<li>\"Off the canvas\" (written in the code, not drawn in the picture).</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "\"A\" and \"B\". This intersection",
+    "<li>\"Off the canvas\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 780,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

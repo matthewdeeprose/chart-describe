@@ -1,0 +1,24 @@
+{
+  "note": "Item 187 round B3, FB6 (finding 2), 28 November 2026. CD-102q: 'One step, Finish, is not connected to the others' is wrong. Empty links OUT to Finish, so Finish is connected and not an end-and-isolated; Empty (a link out and none in) is a start, and Finish is no start (FB6, option A). Authored at HEAD (B1, predicted needles, HEAD pins) and REPOINTED after the edit from scratch capture-FB-edited.md, which is the authority. The predicted needle held. 29 November 2026, item 187 round C, FC2 (CD-102s F3): the detailed text now also says where the empty group leads, 'From the group \"Empty\", proceed to step three, \"Finish\".', after 'holds no steps'; detailedChars was 874 and is 931. Nothing else moved, and the short is unchanged.",
+  "labels": [
+    "Start",
+    "Alpha",
+    "Finish",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Start\" or \"Empty\" to \"Alpha\" or \"Finish\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Start\" or \"Empty\" to \"Alpha\" or \"Finish\".",
+  "expectedSubstrings": [
+    "It begins at either \"Start\" or \"Empty\""
+  ],
+  "forbiddenSubstrings": [
+    "One step, Finish, is not connected"
+  ],
+  "fingerprint": {
+    "detailedChars": 931,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 0
+  }
+}

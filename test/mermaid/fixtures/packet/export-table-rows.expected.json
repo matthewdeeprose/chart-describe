@@ -1,0 +1,33 @@
+{
+  "note": "ITEMS 115/120 ENACT 1. A copy of packet/e1-tcp-header. Its labels are table rows and the header row as the harness text now reads them, one line per row with ' | ' between cells; before X7 they read fused ('bits 0 to 1516 bits'). Pins ruling X7 (24 October 2026): the harness text reader shows a cell boundary and a list level. run.mjs reaches only its own text reader and the detailed HTML, not the export buttons, so the export paths themselves are bound by render-guard rows E1 to E4.",
+  "labels": [
+    "Field | Bits | Width | Row",
+    "\"Source Port\" | bits 0 to 15 | 16 bits | row one",
+    "\"Destination Port\" | bits 16 to 31 | 16 bits | row one",
+    "\"Data (variable length)\" | bits 192 to 255 | 64 bits | rows seven to eight"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"TCP Packet\" with 17 fields over 256 bits in eight rows of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;TCP Packet&quot; with 17 fields over 256 bits in eight rows of 32 bits.",
+  "coreShort": "A packet diagram titled \"TCP Packet\" with 17 fields over 256 bits in eight rows of 32 bits.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A packet diagram titled \"TCP Packet\" with 17 fields over 256 bits in eight rows of 32 bits. Bit numbers are shown.</p>\n<h4>Fields</h4>\n<table>\n<caption>Fields</caption>\n<thead>\n<tr><th scope=\"col\">Field</th><th scope=\"col\">Bits</th><th scope=\"col\">Width</th><th scope=\"col\">Row</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Source Port\"</td><td>bits 0 to 15</td><td>16 bits</td><td>row one</td></tr>\n<tr><td>\"Destination Port\"</td><td>bits 16 to 31</td><td>16 bits</td><td>row one</td></tr>\n<tr><td>\"Sequence Number\"</td><td>bits 32 to 63</td><td>32 bits</td><td>row two</td></tr>\n<tr><td>\"Acknowledgment Number\"</td><td>bits 64 to 95</td><td>32 bits</td><td>row three</td></tr>\n<tr><td>\"Data Offset\"</td><td>bits 96 to 99</td><td>4 bits</td><td>row four</td></tr>\n<tr><td>\"Reserved\"</td><td>bits 100 to 105</td><td>6 bits</td><td>row four</td></tr>\n<tr><td>\"URG\"</td><td>bit 106</td><td>1 bit</td><td>row four</td></tr>\n<tr><td>\"ACK\"</td><td>bit 107</td><td>1 bit</td><td>row four</td></tr>\n<tr><td>\"PSH\"</td><td>bit 108</td><td>1 bit</td><td>row four</td></tr>\n<tr><td>\"RST\"</td><td>bit 109</td><td>1 bit</td><td>row four</td></tr>\n<tr><td>\"SYN\"</td><td>bit 110</td><td>1 bit</td><td>row four</td></tr>\n<tr><td>\"FIN\"</td><td>bit 111</td><td>1 bit</td><td>row four</td></tr>\n<tr><td>\"Window\"</td><td>bits 112 to 127</td><td>16 bits</td><td>row four</td></tr>\n<tr><td>\"Checksum\"</td><td>bits 128 to 143</td><td>16 bits</td><td>row five</td></tr>\n<tr><td>\"Urgent Pointer\"</td><td>bits 144 to 159</td><td>16 bits</td><td>row five</td></tr>\n<tr><td>\"(Options and Padding)\"</td><td>bits 160 to 191</td><td>32 bits</td><td>row six</td></tr>\n<tr><td>\"Data (variable length)\"</td><td>bits 192 to 255</td><td>64 bits</td><td>rows seven to eight</td></tr>\n</tbody>\n</table>\n<h4>Rows</h4>\n<ol>\n<li>Row one, bits 0 to 31: \"Source Port\", \"Destination Port\".</li>\n<li>Row two, bits 32 to 63: \"Sequence Number\".</li>\n<li>Row three, bits 64 to 95: \"Acknowledgment Number\".</li>\n<li>Row four, bits 96 to 127: \"Data Offset\", \"Reserved\", \"URG\", \"ACK\", \"PSH\", \"RST\", \"SYN\", \"FIN\", \"Window\".</li>\n<li>Row five, bits 128 to 159: \"Checksum\", \"Urgent Pointer\".</li>\n<li>Row six, bits 160 to 191: \"(Options and Padding)\".</li>\n<li>Row seven, bits 192 to 223: \"Data (variable length)\" (continues).</li>\n<li>Row eight, bits 224 to 255: \"Data (variable length)\" (continued).</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Length</dt><dd>256 bits (32 bytes)</dd>\n<dt>Widest field</dt><dd>\"Data (variable length)\", 64 bits</dd>\n<dt>Narrowest field</dt><dd>\"URG\", \"ACK\", \"PSH\", \"RST\", \"SYN\" and \"FIN\", 1 bit</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"TCP Packet\" with 17 fields over 256 bits in eight rows of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"Source Port\"</td><td>bits 0 to 15</td><td>16 bits</td><td>row one</td></tr>",
+    "<li>Row eight, bits 224 to 255: \"Data (variable length)\" (continued).</li>",
+    "<li>Row seven, bits 192 to 223: \"Data (variable length)\" (continues).</li>",
+    "<dt>Length</dt><dd>256 bits (32 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>\"URG\", \"ACK\", \"PSH\", \"RST\", \"SYN\" and \"FIN\", 1 bit</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>",
+    "\"URG\" and \"ACK\" and \"PSH\" and \"RST\" and \"SYN\" and \"FIN\""
+  ],
+  "fingerprint": {
+    "detailedChars": 2589,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 1
+  }
+}

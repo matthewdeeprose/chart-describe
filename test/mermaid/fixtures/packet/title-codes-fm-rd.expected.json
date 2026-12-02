@@ -1,0 +1,23 @@
+{
+  "note": "ITEM 114 FIX 6B, R4. A FRONTMATTER title `R&D <team>`. The sanitiser removes the typed tag and writes `&amp;` for the `&`, so the canvas prints `R&amp;D ` and the title guard (source against drawn) refuses; the words used to read the code aloud (\"R ampersand amp semicolon D\"). They now read the author's `&` and keep the tag gone, as drawn: `R&D `. Sweep 6, F4. Bound by the fold in the refusal branch of resolvePacketTitle, with title-codes-body-rd.",
+  "labels": [
+    "Source",
+    "Destination"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"R&D \" with two fields over 32 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;R&amp;D &quot; with two fields over 32 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"R&amp;D \" with two fields over 32 bits in one row of 32 bits. Bit numbers are shown.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "<team>"
+  ],
+  "fingerprint": {
+    "detailedChars": 791,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

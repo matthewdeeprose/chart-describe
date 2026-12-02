@@ -1,0 +1,14 @@
+C4Deployment
+    title Live Deployment
+    Deployment_Node(plc, "Big Bank plc", "Big Bank plc data centre") {
+        Deployment_Node(server, "API Server", "Ubuntu 16.04 LTS", "A pair of load balanced servers.") {
+            Deployment_Node(tomcat, "Apache Tomcat", "Apache Tomcat 8.x") {
+                Container(api, "API Application", "Java and Spring MVC", "Provides banking functionality via a JSON API.")
+            }
+        }
+    }
+    Deployment_Node(mobile, "Customer Mobile Device", "Apple iOS or Android") {
+        Container(app, "Mobile App", "Xamarin", "Provides a limited subset of the banking functionality.")
+    }
+    Rel(app, api, "Makes API calls to", "json/HTTPS")
+    UpdateElementStyle(api, $fontColor="white", $bgColor="grey")

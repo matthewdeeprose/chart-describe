@@ -1,0 +1,32 @@
+{
+  "note": "Register item 82, markup slice, enactment 2 (5 October 2026), class surface: a label that draws nothing after the markup rule is an EMPTY label and reads unlabelled, in the type's own words (the ruling of 2 October, enacted for a break-only label as enactment 4). Matthew's ruling of 4 October gives the tag-only label the same reading, because the picture draws nothing for it. Class qa carries `<b></b>`; the relation labels `<i></i>` and `<u> </u>` draw nothing; the notes `<b></b>` and an empty anchor draw nothing. The reading is the empty-label fixture's, word for word: `Unlabelled class \"qa\"`, no label on the relations, and `A note on Beta is empty.` / `A note is empty.`. The decision is made in the class module on the delivered string, so the adapter only has to deliver an empty string. The class short tier is count-only and carries no author label, so contract clause C2 is not reached. The forbidden strings are the tags read as characters; the module trims a whitespace-only relation label itself, so `<u> </u>` is NOT bound by the collapse-and-trim bite on this fixture (class-markup/typed binds that rule through an image with no alt).",
+  "labels": [
+    "Beta",
+    "Gamma",
+    "Delta"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 4 classes and 3 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 874,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Unlabelled class \"qa\": no attributes or methods listed.</li>",
+    "<li>Unlabelled class \"qa\" inherits from Beta.</li>",
+    "<li>Gamma is associated with Delta.</li>",
+    "<li>Beta is associated with Gamma.</li>",
+    "<li>A note on Beta is empty.</li>",
+    "<li>A note is empty.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;b&gt;",
+    "&lt;i&gt;",
+    "&lt;u&gt;",
+    "&lt;a ",
+    "Labelled"
+  ]
+}

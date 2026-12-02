@@ -1,0 +1,32 @@
+{
+  "note": "ITEM 125 SESSION 7. IF3 (item 125 fix 7), the TYPED arm. A no-break space typed plainly beside a less-than arrives from the db as the code &nbsp; (the sanitiser prints it once a label holds a <) and is read as the character the author typed (Matthew's carve-out of 6 October 2026), U+00A0, never as the code spelled out. Disjoint from nbsp-code-beside-lt, whose db bytes are the same.",
+  "labels": [
+    "Space effect",
+    "Typed category",
+    "words"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Space effect\" with one category and one cause.",
+  "shortHTML": "An Ishikawa diagram of &quot;Space effect&quot; with one category and one cause.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Space effect\" at the head of the fish. It has one category and one cause, up to one level deep.</p>",
+    "<li>Category \"Typed category\". This category has one cause, as follows.",
+    "<li>Cause \"two\u00a0words &lt; pie\".</li>",
+    "<dt>Categories</dt><dd>one</dd>",
+    "<dt>Causes</dt><dd>one</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>one, in \"Typed category\"</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Typed category\". This category has one cause, as follows.\n<ol>\n<li>Cause \"two\u00a0words &lt; pie\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>one</dd>\n<dt>Causes</dt><dd>one</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>one, in \"Typed category\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;nbsp;"
+  ],
+  "fingerprint": {
+    "detailedChars": 560,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

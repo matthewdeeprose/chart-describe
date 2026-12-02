@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS X3 (7 November 2026; the chart-describe seat's CD-15 (the chart-describe core as vendored at 721f5ed), relayed in the design seat's brief of 7 November 2026, RW1 X3). BEHAVIOUR: an average that lies inside the values. The chart seat reported (a labelled expectation, matched by the capture): \"with an average of 100.7.\" SOURCE ADOPTED UNDER RW7: the brief's source was line [100.6, 100.8]; it missed because a line series prints no average at all (it prints 'rises, ranging from 100.6 to 100.8'); the sentence belongs to a bar chart. Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Average between two close values",
+    "Score",
+    "Jan",
+    "Feb"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Average between two close values\" showing \"Score\" for two months. Values range from 100.6 to 100.8 with an average of 100.7.",
+  "shortHTML": "A bar chart titled &quot;Average between two close values&quot; showing &quot;Score&quot; for two months. Values range from 100.6 to 100.8 with an average of 100.7.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from 100.6 to 100.8 with an average of 100.7.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>Values range from 100.6 to 100.8 with an average of 101.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 782,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS X9 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 X9). BEHAVIOUR: a 25-value zigzag has no clear trend. The chart seat reported (a labelled expectation, matched by the capture): \"fluctuates with no clear trend.\" SOURCE ADOPTED UNDER RW7: the brief's source was x-axis \"Step\" 1 --> 25 (a numeric range axis); it missed because a numeric x-axis prints no trend sentence at all (the short reads 'Values range from 0 to 10 with an average of 4.8'); a labelled 25-category axis prints it. Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md). 7 November 2026 (CD-20s): the vendored description library moved to public 373298b (round 3); \"The data shows a cyclic pattern with nine peaks and eight troughs.\" became \"The data rises and falls repeatedly, with nine peaks and eight troughs.\" so detailedChars went 1946 to 1951; the new forbidden needle \"The data shows a cyclic pattern\" keeps the old wording out.",
+  "labels": [
+    "Zigzag over 25 points",
+    "C1",
+    "C25"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Zigzag over 25 points\" showing \"Count\" over 25 categories. The line series peaks at 10 during \"C4\" and \"C15\", well above its average.",
+  "shortHTML": "A line chart titled &quot;Zigzag over 25 points&quot; showing &quot;Count&quot; over 25 categories. The line series peaks at 10 during &quot;C4&quot; and &quot;C15&quot;, well above its average.",
+  "expectedSubstrings": [
+    "<li>The line series fluctuates with no clear trend.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The line series shows a generally increasing trend, with fluctuations.</li>",
+    "The data shows a cyclic pattern"
+  ],
+  "fingerprint": {
+    "detailedChars": 1951,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

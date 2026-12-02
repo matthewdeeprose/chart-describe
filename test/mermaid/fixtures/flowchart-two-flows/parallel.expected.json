@@ -1,0 +1,19 @@
+{
+  "note": "Stage 3 fixture: two disconnected chains plus an isolated node. Pins per-flow H5 headings, continuous numbering across flows, and the isolated-item paragraph.",
+  "labels": [
+    "Request",
+    "Approve",
+    "Log in",
+    "Dashboard",
+    "Orphan"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps from \"Request\" or \"Log in\" to \"Approve\" or \"Dashboard\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps from \"Request\" or \"Log in\" to \"Approve\" or \"Dashboard\".",
+  "fingerprint": {
+    "detailedChars": 921,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

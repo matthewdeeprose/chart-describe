@@ -1,0 +1,47 @@
+{
+  "note": "ALL TWELVE OF B8's SPATIAL RELATION FORMS, PLUS THE SELF-EDGE, IN ONE FILE. Added 14 September 2026, register item 80 session 6 (fix). THIS WAS THE LARGEST UNPINNED SURFACE IN THE MODULE: R6 gave B8 twelve relation forms on 13 September 2026 and the six gold exemplars reach TWO of them — `, to its right` and `, in the row below, to the left` — so ten branches shipped with nothing holding them. The hostile sweep reached every one at P08 to P11 and found them all correct; this file is what stops them regressing. THE SOURCE IS P10 AND P11's 3x3 GRID WITH BOTH EDGE SETS MERGED, plus two edges those probes deliberately did not repeat: `a --> b` for `, to its right`, so the file is self-contained rather than leaning on a gold exemplar for one of the twelve, and `a --> a` for the self-edge, which is a THIRTEENTH sentence shape rather than a relation and reads `\"A\" points to itself.` with no relation at all. EVERY BRANCH OF `spatialRelation` REDDENS EXACTLY THE ARROWS IT NAMES, which is the bite, and it is why the fifteen expected substrings are written out one per edge rather than sampled: a sampled set would leave branches unbound and would look identical in the report. Note the ORDER of the fifteen is the delivery order, not a tidied one. THE TWO FORBIDDEN STRINGS ARE R5's COUNT CONVENTION INSIDE A RELATION — `two rows below`, never `2 rows below` — which is the one place in B8 where a number appears and the one place a digit could creep in unnoticed, since the surrounding sentence would still read correctly. Arrow counts are a by-product here and are not sampled by needle: `\"A\"` is an endpoint of nine edges, `\"F\"` of none, so the absent-when-zero clause fires once in the same reading.",
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with nine blocks in three rows across three columns, and 15 arrows.",
+  "shortHTML": "A block diagram with nine blocks in three rows across three columns, and 15 arrows.",
+  "coreShort": "A block diagram with nine blocks in three rows across three columns, and 15 arrows.",
+  "expectedSubstrings": [
+    "<li>\"B\" points to \"A\", to its left.</li>",
+    "<li>\"D\" points to \"A\", directly above.</li>",
+    "<li>\"A\" points to \"D\", directly below.</li>",
+    "<li>\"D\" points to \"B\", in the row above, to the right.</li>",
+    "<li>\"B\" points to \"D\", in the row below, to the left.</li>",
+    "<li>\"A\" points to \"G\", two rows below, in the same column.</li>",
+    "<li>\"G\" points to \"A\", two rows above, in the same column.</li>",
+    "<li>\"A\" points to \"H\", two rows below, to the right.</li>",
+    "<li>\"I\" points to \"B\", two rows above, to the left.</li>",
+    "<li>\"E\" points to \"A\", in the row above, to the left.</li>",
+    "<li>\"E\" points to \"I\", in the row below, to the right.</li>",
+    "<li>\"C\" points to \"G\", two rows below, to the left.</li>",
+    "<li>\"G\" points to \"C\", two rows above, to the right.</li>",
+    "<li>\"A\" points to \"B\", to its right.</li>",
+    "<li>\"A\" points to itself.</li>",
+    "<li>\"F\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "2 rows below",
+    "2 rows above",
+    "points to itself,"
+  ],
+  "fingerprint": {
+    "detailedChars": 1324,
+    "headings": 3,
+    "listItems": 27,
+    "tables": 0
+  }
+}

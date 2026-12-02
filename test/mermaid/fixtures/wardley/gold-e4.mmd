@@ -1,0 +1,21 @@
+wardley-beta
+title Energy supply
+anchor Household [0.95, 0.50]
+component Heating [0.80, 0.45]
+component Power [0.55, 0.65]
+component Storage [0.35, 0.40]
+component Grid [0.20, 0.85]
+Household -> Heating
+Heating -> Power
+Heating -> Storage
+pipeline Power {
+  component Coal [0.85]
+  component Gas [0.70]
+  component Solar [0.40]
+}
+pipeline Storage {
+  component Batteries [0.30]
+  component Pumped hydro [0.55]
+}
+Solar -> Grid
+Batteries -> Grid

@@ -1,0 +1,11 @@
+erDiagram
+    BOSS {
+        string id
+    }
+    WORKER["Do <a href='https://example.org/work'>the work</a>"] {
+        string id
+    }
+    LONELY["Stand <a href='https://example.org/alone'>alone</a>"] {
+        string id
+    }
+    BOSS ||--o{ WORKER : manages

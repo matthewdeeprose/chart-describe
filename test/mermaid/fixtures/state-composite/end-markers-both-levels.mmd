@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Idle
+    Idle --> Busy
+    Busy --> [*]
+    state Busy {
+        a --> b
+        b --> [*]
+    }

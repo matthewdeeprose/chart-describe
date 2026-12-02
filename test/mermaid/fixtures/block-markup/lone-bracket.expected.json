@@ -1,0 +1,26 @@
+{
+  "note": "Register item 112, enact 1, iteration 4 (block, 23 October 2026): a label is cut at a lone < before a letter, keeping the text before it, as the canvas draws `a` for `a<b`. At both block positions (group P) Mermaid's database step makes the same cut before the adapter sees the string, so this fixture pins the delivered reading and contentTags forced false does not redden it; the cut is bound on the surfaces whose raw string reaches the helper. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Check first",
+    "Plain beta",
+    "labelled \"Then second\""
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with two blocks in one row across two columns, and one arrow.",
+  "shortHTML": "A block diagram with two blocks in one row across two columns, and one arrow.",
+  "expectedSubstrings": [
+    "<li>\"Check first\", with one arrow.</li>",
+    "<li>\"Check first\" points to \"Plain beta\", to its right, labelled \"Then second\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "first&lt;b",
+    "second&lt;c",
+    "Then second later"
+  ],
+  "fingerprint": {
+    "detailedChars": 361,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

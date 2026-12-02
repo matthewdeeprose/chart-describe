@@ -1,0 +1,25 @@
+{
+  "note": "Item 187 round A, FA6 (CD-43a FC-11), full form, 21 November 2026. Three starts and ONE end: the comma after the three-name list is written for any three starts, not only where there are several ends, because '\"Gamma\" and ends at \"Omega\"' has the same run-on. Pins that the narrow form (three starts and more than two ends) was not taken. Authored from the captured output.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Merge",
+    "Omega"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps from one of three starting points to \"Omega\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps from one of three starting points to \"Omega\".",
+  "expectedSubstrings": [
+    "It begins at one of three points: \"Alpha\", \"Beta\" or \"Gamma\", and ends at \"Omega\"."
+  ],
+  "forbiddenSubstrings": [
+    "\"Gamma\" and ends at"
+  ],
+  "fingerprint": {
+    "detailedChars": 719,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

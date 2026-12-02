@@ -1,0 +1,26 @@
+{
+  "note": "Register item 82, held empties slice, 6 October 2026. Ruling (Matthew, 2 October 2026): a label that draws nothing (only a break, or only spaces) is read as unlabelled, in each type's own words; the seat's timeline form (6 October 2026, by delegation): an event that draws nothing reads `An empty event`, positional in the period's event list, capitalised as a list item. One period carries three events that draw an empty card (measured on 11.17.2): a break-only `<br>`, an empty event (`:` alone, which is what a spaces-only event is once the line is trimmed), and break-plus-spaces `<br>  <br>` (spaces between two breaks, because a leading or trailing space is trimmed with the line and would make it the break-only case again). Each sits between two labelled events, so every needle pins its position. The fourth form, tag-only `<b></b>`, is NOT empty on this type: timeline draws no markup, the canvas prints the characters `<b></b>`, and the words read it as written; it is the control that the emptiness test runs after the break rule only. The short is counts only and still counts all eight events. Authored as predictions from the step 0 draft; needles then taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Zq first"
+  ],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Item 82 empty events\" spanning from 2024 to 2025 with 8 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Item 82 empty events</span>\" spanning from <span class=\"timeline-start\">2024</span> to <span class=\"timeline-end\">2025</span> with <span class=\"timeline-events\">8</span> events.",
+  "fingerprint": {
+    "detailedChars": 1707,
+    "headings": 4,
+    "listItems": 10,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">Zq first</li><li class=\"timeline-event\">An empty event</li><li class=\"timeline-event\">Zq second</li>",
+    "<li class=\"timeline-event\">Zq second</li><li class=\"timeline-event\">An empty event</li><li class=\"timeline-event\">Zq third</li>",
+    "<li class=\"timeline-event\">Zq third</li><li class=\"timeline-event\">An empty event</li><li class=\"timeline-event\">&lt;b&gt;&lt;/b&gt;</li>",
+    "<li class=\"timeline-event\">Zq later</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"timeline-event\"></li>",
+    "<li class=\"timeline-event\">&lt;br&gt;</li>",
+    "<li class=\"timeline-event\">&lt;br&gt;  &lt;br&gt;</li>"
+  ]
+}

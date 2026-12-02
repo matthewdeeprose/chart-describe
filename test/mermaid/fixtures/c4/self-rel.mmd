@@ -1,0 +1,6 @@
+C4Component
+    title Two Loops
+    Component(scheduler, "Scheduler", "Quartz", "Triggers jobs on a timetable.")
+    Component(cache, "Cache", "Redis", "Holds computed results.")
+    Rel(scheduler, scheduler, "Re-queues failed jobs against itself", "In-process")
+    Rel(cache, cache, "")

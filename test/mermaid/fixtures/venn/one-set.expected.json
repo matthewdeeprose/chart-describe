@@ -1,0 +1,22 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold EDGE 2. A single set and nothing else: no title, no items, no intersections. The Largest circle row reads none; there is only one circle, and Items and Intersections read none.",
+  "labels": [],
+  "detectedType": "venn",
+  "short": "A Venn diagram with one circle, no intersections and no items.",
+  "shortHTML": "A Venn diagram with one circle, no intersections and no items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with one circle, no intersections and no items. The circle is labelled \"A\".</p>",
+    "<li>\"A\". This circle contains no items.</li>",
+    "<dt>Circles</dt><dd>one</dd>",
+    "<dt>Intersections</dt><dd>none</dd>",
+    "<dt>Items</dt><dd>none</dd>",
+    "<dt>Largest circle</dt><dd>none; there is only one circle</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"A\". This circle contains no items.</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 372,
+    "headings": 3,
+    "listItems": 1,
+    "tables": 0
+  }
+}

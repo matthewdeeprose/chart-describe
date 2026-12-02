@@ -1,0 +1,28 @@
+{
+  "note": "ITEM 114 SESSION 5. bitsPerRow 16 by DIRECTIVE alone (E3 is the frontmatter route): the width in force reaches the SHORT and the grid, and nothing crosses a row. IT IS ALSO THE SELF-CHECK ORDER GUARD, AND ITS PLACE IN THE RUN MATTERS: the harness runs a folder's fixtures in file-name order, so this one reaches the page FIRST of the packet fixtures, and the lazy packet self-check therefore starts right after a directive render has left bitsPerRow 16 in the global config. Before the self-check called mermaidAPI.reset() that marked the surface unhealthy and every packet fixture read the generation-failed fallback. Renaming this file so that another packet fixture sorts before it silently drops the guard.",
+  "labels": [
+    "Type",
+    "Code",
+    "Checksum"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Directive width\" with three fields over 32 bits in two rows of 16 bits.",
+  "shortHTML": "A packet diagram titled &quot;Directive width&quot; with three fields over 32 bits in two rows of 16 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Directive width\" with three fields over 32 bits in two rows of 16 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"Type\"</td><td>bits 0 to 7</td><td>8 bits</td><td>row one</td></tr>",
+    "<li>Row two, bits 16 to 31: \"Checksum\".</li>",
+    "<dt>Length</dt><dd>32 bits (4 bytes)</dd>",
+    "<dt>Narrowest field</dt><dd>\"Type\" and \"Code\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Fields</h4>\n<ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 881,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

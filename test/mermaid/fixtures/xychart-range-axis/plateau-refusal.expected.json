@@ -1,0 +1,30 @@
+{
+  "note": "Banks probe-sweep XP33 — rule XC6's unimodal predicate REFUSING a plateau at the peak — and carries rule XC23(a) on a line chart as a second subject. The values are [4, 9, 9, 4]: `isUnimodal` takes the FIRST index holding the maximum and then requires a strict fall from there, and at i=1 the test is `9 <= 9`, which fails. So no unimodal sentence may appear, and the forbidden needle is the exact sentence that would. XC6's exact text states the predicate as \"strictly one interior maximum, rising before it, falling after\" and the module's own comment adds \"a plateau anywhere breaks it\"; this fixture is the first thing in the repository that reddens if the implementation drifts from those words. It also pins the range-axis suppressions around it — no trend, no cyclic, no start-to-end — and XC23(a)'s `6.5` where the below-ten band would otherwise emit `6.50`. AND IT BANKS A THIRD, UNLOOKED-FOR THING: the plateau makes BOTH extremes tied, so rule XC18's comma shape fires on a RANGE axis and its ordinals hoist their article and noun — `at the second and third points`, not `the second point and the third point`. That list form was implemented in FS2 and witnessed by nothing until here. The needle self-check is what found it: this fixture was authored expecting the probe sweep's pre-XC18 `peaks at 9 (the second point)`, the check refused it, and the target was read rather than assumed.",
+  "labels": [
+    "Position",
+    "Count"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Plateau at the peak\" showing \"Count\" across \"Position\" from 0 to 10. Values range from 4 to 9 with an average of 6.5.",
+  "shortHTML": "A line chart titled &quot;Plateau at the peak&quot; showing &quot;Count&quot; across &quot;Position&quot; from 0 to 10. Values range from 4 to 9 with an average of 6.5.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This line chart titled \"Plateau at the peak\" shows \"Count\" across \"Position\". The chart has one data series.</p>\n<p>The x-axis, \"Position\", runs from 0 to 10, and the y-axis, \"Count\", runs from 0 to 12.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 4 to 9 with an average of 6.5.</strong></li>\n<li>The line series peaks at 9, at the second and third points.</li>\n<li>The line series reaches its lowest point at 4, at the first and fourth points.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Plateau at the peak</caption>\n<thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Count</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">1</th><td>4</td></tr>\n<tr><th scope=\"row\">2</th><td>9</td></tr>\n<tr><th scope=\"row\">3</th><td>9</td></tr>\n<tr><th scope=\"row\">4</th><td>4</td></tr>\n</tbody>\n</table>",
+    "<li><strong>Values range from 4 to 9 with an average of 6.5.</strong></li>",
+    "<li>The line series peaks at 9, at the second and third points.</li>",
+    "<li>The line series reaches its lowest point at 4, at the first and fourth points.</li>",
+    "<thead><tr><th scope=\"col\">Point</th><th scope=\"col\">Count</th></tr></thead>"
+  ],
+  "forbiddenSubstrings": [
+    "Values rise to a single peak",
+    "6.50",
+    "trend",
+    "cyclic",
+    "Overall increase"
+  ],
+  "fingerprint": {
+    "detailedChars": 856,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 1
+  }
+}

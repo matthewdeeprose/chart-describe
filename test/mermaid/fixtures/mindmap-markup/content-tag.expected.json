@@ -1,0 +1,36 @@
+{
+  "note": "Register item 112, enact 2 (mindmap, 23 October 2026): a tag outside the formatting list is read as the text it encloses. Measurement 1 (docs/mermaid-item-112-measure-1-2026-10-23.md): the mindmap canvas draws the inner text of kbd, var, del, div, p, abbr and q, while the narration printed the tags. The node text is group Q (the raw string reaches the adapter), so contentTags and deleteWholeElements are both true at MINDMAP_DRAWN_MARKUP. Typed: kbd in a main branch, var and del in a leaf, p and abbr in a leaf, div in a leaf, and an UNCLOSED q in a leaf. Needles taken verbatim from capture.mjs --out output. Bound by replaceDrawnMarkup's contentTags option: forced false, the tags print again. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2631 to 2630. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Press Ctrl to start",
+    "Read x and old here",
+    "Note text with abbr",
+    "go now",
+    "Open quote",
+    "Plain control"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Content tags\" containing 7 concepts organised into 3 levels. The main branches are: Press Ctrl to start, Plain control.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Content tags</span>\" containing <span class=\"diagram-node-count\">7</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Press Ctrl to start</span>, <span class=\"diagram-branch-name\">Plain control</span></span>.",
+  "expectedSubstrings": [
+    "<span class=\"mindmap-topic\">Press Ctrl to start</span> (contains 4 sub-topics)",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Read x and old here</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Note text with abbr</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">go now</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Open quote</span>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;kbd&gt;",
+    "&lt;var&gt;",
+    "&lt;del&gt;",
+    "&lt;div&gt;",
+    "&lt;p&gt;",
+    "&lt;abbr&gt;",
+    "&lt;q&gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 2630,
+    "headings": 4,
+    "listItems": 12,
+    "tables": 0
+  }
+}

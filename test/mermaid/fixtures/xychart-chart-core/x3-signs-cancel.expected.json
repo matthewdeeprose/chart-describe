@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-signs-cancel in the CD-26m message of 10 November 2026). BEHAVIOUR: values -100 and 100 plus three small ones: the short and the first insight give the range and the average (1.2), not '8233% above the average'. The chart seat quoted (a labelled expectation, matched by the capture): \"Values range from -100 to 100 with an average of 1.2.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Signs cancel",
+    "Mon",
+    "Fri"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Signs cancel\" showing \"Y\" for five days. Values range from -100 to 100 with an average of 1.2.",
+  "shortHTML": "A bar chart titled &quot;Signs cancel&quot; showing &quot;Y&quot; for five days. Values range from -100 to 100 with an average of 1.2.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from -100 to 100 with an average of 1.2.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The highest value, 100 at \"Tue\", is 8233% above the average.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 942,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

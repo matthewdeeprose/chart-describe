@@ -1,0 +1,6 @@
+flowchart TD
+    A[Start] --> B{Decide}
+    B -->|yes| C["Do <a href='https://example.org/work'>the work</a>"]
+    B -->|no| D[Skip]
+    C --> E[Finish]
+    D --> E

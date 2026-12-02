@@ -1,0 +1,36 @@
+{
+  "note": "GOLD EXEMPLAR 6 of 6 - hostile text: quote placeholders, a typed break, a tag in a name, a long text, a drawn link, a shared name, a quoted title. Source and tiers extracted from the frozen gold by script. WHAT IT PINS: RQ10 escaping in every position, a working link at the item (never at a later mention), RQ8's not-drawn disclosure on the requirement that shares an element's name and its exclusion from the counts, RQ12's long text uncut, and the quote-delimited voice's known limit with a title that itself contains quotation marks (the gold records it; this fixture does not call it a defect).",
+  "labels": [
+    "Safe",
+    "Bold name",
+    "long_req",
+    "linked_req",
+    "Shared"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram titled \"The \"audit\" trail\" with four requirements, one element and one relationship.",
+  "shortHTML": "A requirement diagram titled &quot;The &quot;audit&quot; trail&quot; with four requirements, one element and one relationship.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram titled \"The &quot;audit&quot; trail\" with four requirements, one element and one relationship.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"&quot;Safe&quot; start\", a requirement, id \"1\": \"must show &quot;ready&quot; first\". Risk high, verified by test.</li>",
+    "<li>\"Bold name\", a requirement, id \"2\": \"line one line two\". Risk low, verified by inspection.</li>",
+    "<li>\"long_req\", a requirement, id \"3\": \"a deliberately long statement that keeps going so that the wrapping on the canvas is exercised and a reader can see that the full text is carried in the words and never cut short anywhere\". Risk medium, verified by analysis.",
+    "<li>\"Shared\" satisfies \"long_req\".</li>",
+    "<li>\"linked_req\", a requirement, id \"4\": \"see <a href=\"https://example.org/spec\">the spec</a> for detail\". Risk low, verified by analysis.</li>",
+    "<li>\"Shared\" (written in the code, not drawn in the picture), a requirement, id \"5\": \"shares its name\". Risk low, verified by test.</li>",
+    "<h4>Elements</h4>",
+    "<li>\"Shared\", type \"tool\".",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one high, one medium and two low</dd>",
+    "<dt>Verification</dt><dd>one by test, two by analysis and one by inspection</dd>",
+    "<dt>Relationships</dt><dd>one satisfies</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1323,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  }
+}

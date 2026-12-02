@@ -1,0 +1,25 @@
+{
+  "note": "R15's WITNESS — a diagram with NO BLOCKS. Added 14 September 2026, register item 80 session 6 (fix). THE SOURCE IS NOT A BARE `block-beta` HEADER, and the dispatch that named this fixture said it should be: that spelling is a PARSE ERROR — \"Expecting 'SPACE_BLOCK', 'COLUMNS', 'id-block', 'block', 'NODE_ID', 'classDef', 'class', 'style', got 'EOF'\" — measured by the hostile sweep at P02a, so it reaches the core's honest generation-failed fallback and produces no tier to pin. THE CASE IS AUTHORABLE BY THREE SPELLINGS AND NOT BY THAT ONE: a lone `columns` declaration (this file), a lone `classDef`, and a lone `space` (which is the sibling `spaces-only` fixture, under R18). WHAT IT PINS. Ruling R15, 14 September 2026, which confirmed R10 once the case was measured authorable: the short reads `A block diagram with no blocks.` and the detailed an Overview ALONE. THE THREE FORBIDDEN STRINGS ARE THE DEFECT, VERBATIM — finding F1 measured the module emitting `A block diagram with zero blocks in one row across two columns.`, so `zero blocks`, `in one row` and `across two columns` are each a separate half of it, and a repair that fixed the noun while keeping the grid clause would redden on the last two alone. `<h4>Blocks</h4>` is forbidden because R10's omit-the-section half was ALREADY satisfied before the fix — `renderRows` returns an empty array and `wrapList` drops the list — so without that entry this fixture would pin only the half that was broken and say nothing about the half that was working. THE BITE: restoring the pre-R15 sentence (deleting the `facts.blocks === 0` return from `buildShortText` and `buildOverviewSentence`) reddens `short`, `shortHTML`, `coreShort`, `coreDetailed`, all four fingerprint rows and all three defect forbiddens, and reddens NOTHING in `spaces-only`'s Blocks-section guard, which is a different branch. `labels` is empty because there is nothing to declare, and C7 reports `no labels declared` rather than passing vacuously on a list it was never given.",
+  "labels": [],
+  "detectedType": "block",
+  "short": "A block diagram with no blocks.",
+  "shortHTML": "A block diagram with no blocks.",
+  "coreShort": "A block diagram with no blocks.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows no blocks.</p>",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>\n<p>This block diagram shows no blocks.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "zero blocks",
+    "in one row",
+    "across two columns",
+    "<h4>Blocks</h4>",
+    "<h4>Arrows</h4>"
+  ],
+  "fingerprint": {
+    "detailedChars": 60,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

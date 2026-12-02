@@ -1,0 +1,23 @@
+{
+  "note": "Item 189 build 4 (architecture), rule AR1, finding A2 (21 November 2026). The source is byte for byte `A2.mmd` from the item 189 measurement 1 scratch folder. A service label holds the word `group` (`Primary group of data`). The old group pattern was not anchored to the start of the line, so it read the label as a group statement: the words counted one group and one service and said `The main group is: of`. Mermaid's db holds two services, no groups and one connection. THE FORBIDDEN NEEDLE is the false group name span; the correct output has no group name. (A first draft also forbade the `architecture-structure` class; the first gate run showed the correct output carries that section even with no groups, so that needle was a prefix of correct output and was removed by hand the same day.)",
+  "labels": [
+    "Primary group of data",
+    "Store"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram containing 2 services with 1 connection.",
+  "shortHTML": "An architecture diagram containing <span class=\"diagram-count\">2</span> services with <span class=\"diagram-count\">1</span> connection.",
+  "expectedSubstrings": [
+    "<span class=\"architecture-source\">Primary group of data</span> connects to <span class=\"architecture-target\">Store</span>",
+    "This architecture diagram contains <span class=\"diagram-count\">2</span> services."
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"architecture-group-name\">"
+  ],
+  "fingerprint": {
+    "detailedChars": 2694,
+    "headings": 6,
+    "listItems": 4,
+    "tables": 0
+  }
+}

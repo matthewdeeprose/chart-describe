@@ -1,0 +1,43 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 2 (6 October 2026), class surface, on Matthew's rulings of 5 and 6 October 2026: a link the picture draws is a working link in the words (L2), the anchor goes on the FIRST narration of the label in the detailed tier's own structure list (for class the Classes list heading, and the Notes list), and every other mention of that label reads the text. The parse adapter delivers segments (the plain text unchanged, plus [{ text }, { text, href }]) nested on the class or the note; the href is decoded once and must equal the href attribute the canvas draws, which was read from the rendered SVG for every anchor of the draft (26 of 26 cells). Admission is the kanban ticket link's test (http: or https: after resolving against document.baseURI). The anchor is written in one place, Common.renderSegmentsHtml, with no target, rel or title. No anchor ever reaches a short tier (the class short is count-only). The relation label is not a site: the parser rejects every authorable anchor there. Needles taken verbatim from capture.mjs --out output. TYPED: two links in one class, a nested bold link (reads 'Bold link'), a duplicated word (only the first 'dup' is the link), an href carrying & and a space, the quote entity (&quot;, decoding once to a double quote), a relative, a protocol-relative and an upper-case-scheme address, and a note with a link on a class and a free note with a link. The overview roll-call and the relationship sentence read the text.",
+  "labels": [
+    "Read the guide and the form",
+    "Bold link",
+    "See dup and dup",
+    "Query spaced",
+    "Entity quoted",
+    "relative, network and upper",
+    "Note link here",
+    "Free note"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 6 classes and 1 relationship.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1549,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Read <a href=\"https://example.org/one\">the guide</a> and <a href=\"https://example.org/two\">the form</a>: no attributes or methods listed.</li>",
+    "<li><a href=\"https://example.org/bold\">Bold link</a>: no attributes or methods listed.</li>",
+    "<li>See <a href=\"https://example.org/dup\">dup</a> and dup: no attributes or methods listed.</li>",
+    "<li>Query <a href=\"https://example.org/a b?x=1&amp;y=2\">spaced</a>: no attributes or methods listed.</li>",
+    "<li>Entity <a href=\"https://example.org/a&quot;b\">quoted</a>: no attributes or methods listed.</li>",
+    "<li><a href=\"/relative\">relative</a>, <a href=\"//example.org/p\">network</a> and <a href=\"HTTPS://EXAMPLE.ORG/X\">upper</a>: no attributes or methods listed.</li>",
+    "<li>A note on Read the guide and the form reads: Note <a href=\"https://example.org/note\">link</a> here.</li>",
+    "<li>A note reads: <a href=\"https://example.org/free\">Free</a> note.</li>",
+    "Four classes, See dup and dup, Query spaced, Entity quoted, and relative, network and upper, are not part of any relationship.",
+    "<li>Read the guide and the form is associated with Bold link.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "&amp;quot;",
+    "<li>Read the guide and the form: no attributes",
+    "<li>See dup and dup: no attributes",
+    "reads: Note link here.",
+    "reads: Free note.",
+    "Four classes, See <a "
+  ]
+}

@@ -1,0 +1,8 @@
+stateDiagram-v2
+    state "Check first<b now" as s1
+    state "Then second<c later" as s2
+    state "Plain end" as s3
+    [*] --> s1
+    s1 --> s2 : Note third<d trailing words
+    s2 --> s3
+    s3 --> [*]

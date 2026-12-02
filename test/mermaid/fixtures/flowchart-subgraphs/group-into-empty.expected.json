@@ -1,0 +1,22 @@
+{
+  "note": "Item 187 round B, FB2, 28 November 2026. An arrow into an EMPTY group was dropped (CD-100a FF-6). It now reads as a link to the group, which the start tells with the group's name. The group's own \"holds no steps\" sentence is kept. Authored from the predicted text; the capture after the edit is the authority. 28 November 2026, item 187 round B3, FB6 and FB7 (CD-102q findings 4 and 5): Empty now has a link in and none out, so it is an END, and the group clause is dropped (no group holds a step). Before B3 the short read 'A flowchart of 2 steps in one group, from \"Start\" to \"End\".' and the detailed text was 698 characters; it now reads 'A flowchart of 2 steps from \"Start\" to \"End\" or \"Empty\".' and 705 characters (the ends clause now reads 'ends at either \"End\" or \"Empty\"'). The step numbers and the 'Go to the group \"Empty\".' line did not move.",
+  "labels": [
+    "Start",
+    "End",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Start\" to \"End\" or \"Empty\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Start\" to \"End\" or \"Empty\".",
+  "expectedSubstrings": [
+    "Go to the group \"Empty\".",
+    "The group \"Empty\" holds no steps."
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 705,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

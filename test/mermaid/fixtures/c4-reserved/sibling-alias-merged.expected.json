@@ -1,0 +1,23 @@
+{
+  "note": "Item 195 part 2, 29 November 2026, rule C14. CONTROL: two SIBLING boundaries share one alias. Mermaid merges them into one entry whose parent is the outer boundary, so the picture draws everything (measurement a08: all labels drawn) and the blank sentence must NOT appear. The words say two elements in two boundaries and list `Second` once; that matches what is drawn. Values from the gate's own capture.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram with two elements in two boundaries and no relationships.",
+  "shortHTML": "A C4 system context diagram with two elements in two boundaries and no relationships.",
+  "coreShort": "A C4 system context diagram with two elements in two boundaries and no relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram with two elements in two boundaries and no relationships.</p>\n<p>The elements are two people.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Outer\", an enterprise boundary containing:<ul>\n<li>\"Second\", a system boundary containing:<ul>\n<li>\"P\", a person.</li>\n<li>\"R\", a person.</li>\n</ul></li>\n</ul></li>\n</ul>\n<h4>Relationships</h4>\n<p>None.</p>",
+  "expectedSubstrings": [
+    "<li>\"Second\", a system boundary containing:<ul>",
+    "<li>\"R\", a person.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "draws nothing",
+    "reuses the alias"
+  ],
+  "fingerprint": {
+    "detailedChars": 381,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

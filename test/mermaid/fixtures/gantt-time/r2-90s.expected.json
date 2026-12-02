@@ -1,0 +1,21 @@
+{
+  "note": "Item 194 build 2, CD-100b R2 second source (ruling GR3 amended), 27 November 2026. A 90-second task starting at 09:00:30 read 'runs from 09:00 to 09:02 ... lasting 90 seconds', where the two ends did not add up to the stated length. The start has seconds, so both ends now carry them: 09:00:30 to 09:02:00. The dateFormat line (YYYY-MM-DD HH:mm:ss) is this fixture's own; CD-100b quotes only the task line.",
+  "labels": ["Fine"],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with one task, on 5 January 2026.",
+  "shortHTML": "A Gantt chart with one task, on 5 January 2026.",
+  "expectedSubstrings": [
+    "<li>\"Fine\" runs from 09:00:30 to 09:02:00 on 5 January 2026, lasting 90 seconds.</li>",
+    "<td>5 January 2026, 09:00:30</td><td>5 January 2026, 09:02:00</td>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Fine\" runs from 09:00 to 09:02 on 5 January 2026",
+    "<td>5 January 2026, 09:00</td><td>5 January 2026, 09:02</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 695,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

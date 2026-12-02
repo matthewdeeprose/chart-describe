@@ -1,0 +1,22 @@
+{
+  "note": "Item 194 build 2, CD-100b R2 (ruling GR3 amended), 27 November 2026. A 30-second task read '\"Ping\" runs from 10:00 to 10:00 on 5 January 2026, lasting 30 seconds.' because build 1's GR3 said seconds are never shown. GR3 now shows seconds, HH:mm:ss, on BOTH ends when either delivered end has non-zero seconds, in the sentence and in the table cells; otherwise HH:mm as before. The chained task Pong starts at 10:00:30, so it carries seconds too (GR8a: chained tasks are otherwise unchanged). Non-zero milliseconds are recorded, not rounded.",
+  "labels": ["Ping", "Pong"],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with two tasks, on 5 January 2026.",
+  "shortHTML": "A Gantt chart with two tasks, on 5 January 2026.",
+  "expectedSubstrings": [
+    "<li>\"Ping\" runs from 10:00:00 to 10:00:30 on 5 January 2026, lasting 30 seconds.</li>",
+    "<li>\"Pong\" runs from 10:00:30 to 10:02:30 on 5 January 2026, lasting 2 minutes, starting after \"Ping\".</li>",
+    "<td>5 January 2026, 10:00:00</td><td>5 January 2026, 10:00:30</td>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Ping\" runs from 10:00 to 10:00 on 5 January 2026",
+    "<td>5 January 2026, 10:00</td><td>5 January 2026, 10:00</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 922,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

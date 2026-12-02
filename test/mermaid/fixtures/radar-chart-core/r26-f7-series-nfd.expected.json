@@ -1,0 +1,26 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source r26-f7-series-nfd in the CD-27m message of 10 November 2026). BEHAVIOUR: two series names that differ only by NFC against NFD are a repeat: each carries its series number. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"\"Caf\\u00e9\" (series 1), averaging 2. Highest on \"C\", lowest on \"A\". || \"Cafe\\u0301\" (series 2), averaging 2. Highest on \"A\", lowest on \"C\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "Caf\u00e9",
+    "Cafe\u0301"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and two series.",
+  "shortHTML": "A radar chart with three axes and two series.",
+  "expectedSubstrings": [
+    "<li>\"Caf\u00e9\" (series 1), averaging 2. Highest on \"C\", lowest on \"A\".",
+    "<li>\"Cafe\u0301\" (series 2), averaging 2. Highest on \"A\", lowest on \"C\"."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Caf\u00e9\", averaging 2. Highest on \"C\", lowest on \"A\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 1081,
+    "headings": 4,
+    "listItems": 9,
+    "tables": 1
+  }
+}

@@ -1,0 +1,10 @@
+flowchart TD
+    A["Read <a href='https://example.org/one'>the guide</a> and <a href='https://example.org/two'>the form</a>"] -->|"<a href='https://example.org/go'>approved</a>"| B["<a href='https://example.org/bold'><b>Bold link</b></a>"]
+    B -- "<a href='https://example.org/dash'>rejected</a>" --> C["See <a href='https://example.org/dup'>dup</a> and dup"]
+    subgraph sg ["<a href='https://example.org/group'>Review</a> stage"]
+        C --> D["Query <a href='https://example.org/a b?x=1&y=2'>spaced</a>"]
+        D --> E["Entity <a href='https://example.org/a&quot;b'>quoted</a>"]
+        E --> F["Hash <a href='https://example.org/h#quot;q'>quoted</a>"]
+    end
+    F --> G["<a href='/relative'>relative</a>, <a href='//example.org/p'>network</a> and <a href='HTTPS://EXAMPLE.ORG/X'>upper</a>"]
+    H["<a href='https://example.org/solo'>Alone</a>"]

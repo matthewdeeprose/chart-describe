@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source x26-u3-all-equal-big in the CD-27m message of 10 November 2026). BEHAVIOUR: values of 1e15 plus a fraction: the average prints 1000000000000000.2. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"Average value: 1000000000000000.2.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "U-3 all equal, average differs from the value",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"U-3 all equal, average differs from the value\" showing \"Y\" for three categories. All three values are 1000000000000000.2.",
+  "shortHTML": "A bar chart titled &quot;U-3 all equal, average differs from the value&quot; showing &quot;Y&quot; for three categories. All three values are 1000000000000000.2.",
+  "expectedSubstrings": [
+    "<li>Average value: 1000000000000000.2.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Average value: 1000000000000000.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 796,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 1
+  }
+}

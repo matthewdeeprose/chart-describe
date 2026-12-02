@@ -1,0 +1,29 @@
+{
+  "note": "GOLD EXEMPLAR 5 of 6 — feedback turnaround by faculty. Source, short and detailed VERBATIM from the frozen targets document. The witness for rule XC8: a 274-character short tier, approved as-is on 23 August 2026, because no short-tier budget may ever cut author text. THAT LENGTH TRIPS THE CORPUS-WIDE CONTRACT CLAUSE C1 (shortMaxChars 250), and the collision was RESOLVED on 23 August 2026 by the per-fixture override carried below rather than by shortening a frozen target or by loosening the clause for the other 102 fixtures — see the rulings log in docs/mermaid-xychart-gold-targets-2026-08-23.md. Also the corpus's witness for the XC12 fallback: five faculty names fit no shape, so the noun stays 'categories'/'Category' rather than being half-guessed, and for the two-decimal branch of XC10 (8.36, magnitude below ten). D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Proportion of taught postgraduate students reporting that assessment feedback arrived within the twenty working day turnaround, by faculty\" shows \"Percentage of students agreeing\" for five categories. The chart has It now says: This bar chart titled \"Proportion of taught postgraduate students reporting that assessment feedback arrived within the twenty working day turnaround, by faculty\" shows \"Percentage of students agreeing\" for five categories, from \"Faculty of Engineering and Physical Sciences\" to \"Faculty of Medicine\". The chart has",
+  "shortMaxChars": 280,
+  "shortMaxCharsNote": "Verbatim author title of 138 chars; 274-char short approved by ruling of 23 Aug 2026 (gold targets rulings log). Cap set to 280 so generator padding would still redden.",
+  "labels": [
+    "Faculty of Engineering and Physical Sciences",
+    "Faculty of Environmental and Life Sciences",
+    "Faculty of Arts and Humanities",
+    "Faculty of Social Sciences",
+    "Faculty of Medicine",
+    "Percentage of students agreeing"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Proportion of taught postgraduate students reporting that assessment feedback arrived within the twenty working day turnaround, by faculty\" showing \"Percentage of students agreeing\" for five categories. Values range from 66 to 89 with an average of 77.6.",
+  "shortHTML": "A bar chart titled &quot;Proportion of taught postgraduate students reporting that assessment feedback arrived within the twenty working day turnaround, by faculty&quot; showing &quot;Percentage of students agreeing&quot; for five categories. Values range from 66 to 89 with an average of 77.6.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Proportion of taught postgraduate students reporting that assessment feedback arrived within the twenty working day turnaround, by faculty\" shows \"Percentage of students agreeing\" for five categories, from \"Faculty of Engineering and Physical Sciences\" to \"Faculty of Medicine\". The chart has one data series.</p>\n<p>Categories are plotted on the x-axis, and the y-axis, \"Percentage of students agreeing\", runs from 0 to 100.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 66 to 89 with an average of 77.6.</strong></li>\n<li>Highest value: 89 (\"Faculty of Medicine\").</li>\n<li>Lowest value: 66 (\"Faculty of Social Sciences\").</li>\n<li>Average value: 77.6.</li>\n<li>Standard deviation: 8.36.</li>\n<li>Median value: 78.</li>\n<li>Distribution is approximately symmetric.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Proportion of taught postgraduate students reporting that assessment feedback arrived within the twenty working day turnaround, by faculty</caption>\n<thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Percentage of students agreeing</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Faculty of Engineering and Physical Sciences</th><td>78</td></tr>\n<tr><th scope=\"row\">Faculty of Environmental and Life Sciences</th><td>71</td></tr>\n<tr><th scope=\"row\">Faculty of Arts and Humanities</th><td>84</td></tr>\n<tr><th scope=\"row\">Faculty of Social Sciences</th><td>66</td></tr>\n<tr><th scope=\"row\">Faculty of Medicine</th><td>89</td></tr>\n</tbody>\n</table>",
+    "<li><strong>Values range from 66 to 89 with an average of 77.6.</strong></li>",
+    "<li>Standard deviation: 8.36.</li>",
+    "<caption>Data table for: Proportion of taught postgraduate students reporting that assessment feedback arrived within the twenty working day turnaround, by faculty</caption>",
+    "<tr><th scope=\"row\">Faculty of Medicine</th><td>89</td></tr>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1551,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

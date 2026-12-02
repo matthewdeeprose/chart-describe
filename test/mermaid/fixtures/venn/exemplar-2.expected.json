@@ -1,0 +1,35 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold E2. Two circles of sizes 30 and 10 (so every circle carries a size clause and the Largest circle row names Students), one labelled union, an item in each circle and one in the overlap.",
+  "labels": [
+    "Students",
+    "Staff",
+    "Both roles",
+    "Undergraduates",
+    "Postgraduates",
+    "Lecturers",
+    "Teaching assistants"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with two circles, one intersection and four items.",
+  "shortHTML": "A Venn diagram with two circles, one intersection and four items.",
+  "coreShort": "A Venn diagram with two circles, one intersection and four items.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A Venn diagram with two circles, one intersection and four items. The two circles are labelled \"Students\" and \"Staff\".</p>\n<h4>Circles</h4>\n<ol>\n<li>\"Students\", size 30. This circle contains two items, as follows.\n<ol>\n<li>\"Undergraduates\".</li>\n<li>\"Postgraduates\".</li>\n</ol>\n</li>\n<li>\"Staff\", size 10. This circle contains one item, as follows.\n<ol>\n<li>\"Lecturers\".</li>\n</ol>\n</li>\n</ol>\n<h4>Intersections</h4>\n<ol>\n<li>\"Students\" and \"Staff\", labelled \"Both roles\". This intersection includes one item, as follows.\n<ol>\n<li>\"Teaching assistants\".</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Circles</dt><dd>two</dd>\n<dt>Intersections</dt><dd>one</dd>\n<dt>Items</dt><dd>four</dd>\n<dt>Largest circle</dt><dd>\"Students\", size 30</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with two circles, one intersection and four items. The two circles are labelled \"Students\" and \"Staff\".</p>",
+    "<li>\"Students\", size 30. This circle contains two items, as follows.",
+    "<li>\"Staff\", size 10. This circle contains one item, as follows.",
+    "<li>\"Students\" and \"Staff\", labelled \"Both roles\". This intersection includes one item, as follows.",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>four</dd>",
+    "<dt>Largest circle</dt><dd>\"Students\", size 30</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Students\", size 30. This circle contains two items, as follows.\n<ol>\n<li>\"Undergraduates\".</li>\n<li>\"Postgraduates\".</li>\n</ol>\n</li>\n<li>\"Staff\", size 10. This circle contains one item, as follows.\n<ol>\n<li>\"Lecturers\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Students\" and \"Staff\", labelled \"Both roles\". This intersection includes one item, as follows.\n<ol>\n<li>\"Teaching assistants\".</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 769,
+    "headings": 4,
+    "listItems": 7,
+    "tables": 0
+  }
+}

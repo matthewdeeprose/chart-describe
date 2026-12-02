@@ -1,0 +1,28 @@
+{
+  "note": "ITEM 119 SESSION 5. A value typed 1_000, which Mermaid stores and draws as 1 (M5). The words carry the stored value and ONE bracket, the share first and then a semicolon and what was typed (TR14). E6 carries the same form among ten groups; this is the minimal source.",
+  "labels": [
+    "Shop",
+    "Till",
+    "Stock"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with two items in one group, totalling 5.",
+  "shortHTML": "A treemap with two items in one group, totalling 5.",
+  "expectedSubstrings": [
+    "<p>A treemap with two items in one group, totalling 5. Groups do not nest.</p>",
+    "<li>\"Till\", 1 (20 per cent of \"Shop\"; written as \"1_000\" in the code).</li>",
+    "<dt>Smallest item</dt><dd>\"Till\" in \"Shop\", 20 per cent of the whole</dd>",
+    "<dt>Total</dt><dd>5</dd>",
+    "<dt>Largest item</dt><dd>\"Stock\" in \"Shop\", 80 per cent of the whole</dd>",
+    "<h4>Contents</h4>\n<ol>\n<li>\"Shop\", total 5 (100 per cent of the whole), two items.\n<ol>\n<li>\"Stock\", 4 (80 per cent of \"Shop\").</li>\n<li>\"Till\", 1 (20 per cent of \"Shop\"; written as \"1_000\" in the code).</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 576,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

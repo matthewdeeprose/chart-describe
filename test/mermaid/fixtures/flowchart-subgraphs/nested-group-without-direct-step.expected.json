@@ -1,0 +1,25 @@
+{
+  "note": "Item 187 round A, FA3 boundary guard, 21 November 2026. A group that holds only another group (Outer holds Inner, which holds steps one and two) is NOT empty: the steps inside the inner group are its own, so FA3's sentence must not fire. This pins the recursive reading of 'holds no steps'. It pins the short and the fingerprint only; it does not pin the open nesting gap (register item 32, FC-8: Outer has no heading and the picture draws two nested clusters), which is out of scope for round A and which this fixture neither endorses nor fixes. Item 187 round B2 (FA9d), 28 November 2026: detailedChars moved from 968 to 997, from the gate's own reported value. Before, the overview read 'The steps fall into two groups, whose names appear as headings in the list below', which promised a heading for Outer; Outer has none, so the clause now names both groups and one sentence says that Inner appears as a heading. The short and the pinned heading are unchanged.",
+  "labels": [
+    "One",
+    "Two",
+    "Three",
+    "Four",
+    "Inner"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in two groups, from \"One\" or \"Three\" to \"Two\" or \"Four\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in two groups, from \"One\" or \"Three\" to \"Two\" or \"Four\".",
+  "expectedSubstrings": [
+    "<h6 class=\"flow-heading group-heading\">Inner</h6>"
+  ],
+  "forbiddenSubstrings": [
+    "holds no steps"
+  ],
+  "fingerprint": {
+    "detailedChars": 997,
+    "headings": 5,
+    "listItems": 4,
+    "tables": 0
+  }
+}

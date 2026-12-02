@@ -1,0 +1,21 @@
+{
+  "note": "Item 11 ledger entry 7 (docs/mermaid-entry7-fix-2026-08-14.md). identifyCycles narrated a single cycle as \" via the <label> action\" and lower-cased the WHOLE label on the way, so this diagram read \"via the tom &amp; jerry action\" — measured before the fix. cycleLabelPhrase arm (c) now quotes the label VERBATIM, which is entry 4's principle applied to the cycle sentence: proper nouns live in an arm that never touches case. The expectedSubstring carries the closing \", allowing the process to restart.\" deliberately, so it pins the wording of the whole clause and not merely the label; the straight quotes and the word \"transition\" are generator-authored furniture and sit OUTSIDE the span, which is what the substring's shape asserts. \"transition\" replaces \"action\" in the same change. No forbiddenSubstrings are authored: the old lower-cased form cannot contain this string, so the expectation breaks by itself if the behaviour returns and a bite ceremony is owed nothing. The ampersand is here for the case-preservation pin, NOT as an escaping fixture — escaping is state-escaping/hostile's job — but it does mean this fixture would also redden on an escape-then-transform swap. The labels array carries the RAW label deliberately: the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again. shortHTML is null, pinning the state module's deliberate absence of that tier. This diagram's cycle edge is the ONLY one, so it exercises the single-cycle branch; the two-state and multi-state branches speak no labels at all, by existing design, and are untouched by entry 7.",
+  "labels": [
+    "Draft",
+    "Review",
+    "submit",
+    "Tom & Jerry"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the Draft state and ending at the Review state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "via the \"<span class=\"diagram-label\">Tom &amp; Jerry</span>\" transition, allowing the process to restart."
+  ],
+  "fingerprint": {
+    "detailedChars": 2899,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

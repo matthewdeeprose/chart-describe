@@ -1,0 +1,33 @@
+{
+  "note": "GOLD EXEMPLAR 6 of 6 — C4Deployment. Source EXTRACTED from the FROZEN targets document by gold-compare's own parser regexes, never typed; every tier asserted BYTE-EQUAL to the document before this file was written. Added 17 September 2026, register item 84 session 5 (fixtures). WHAT IT PINS THAT NO OTHER GOLD FIXTURE DOES: CR10's BRACKETED DESCR — `API Server` carries a fourth argument the canvas draws as its own text element, and the target line carrying it is THE ONE LINE IN THE WHOLE GOLD THAT NO GENERATOR COULD EMIT until the surface grew its sixth boundary key. This fixture is what makes that key's removal visible: revert it and this row reddens. C1's `deployment nodes` substitution for `boundaries`, which fires on this kind alone. C5's deployment form at THREE LEVELS, including the case where the author has put a place name rather than a technology in the slot — `using \"Big Bank plc data centre\"` reads oddly and IS FAITHFUL, the canvas bracketing it identically to every other one. CR3's dead family proved as an absence: the four deployment nodes are BOUNDARIES and are not counted in N, so the breakdown reads `two containers` and never mentions them. And C12's never-narrated list: the source declares an UpdateElementStyle and the detailed output has no Styling section and no mention of it, which the fingerprint's heading count of 3 holds against a would-be 4. `coreShort` and `coreDetailed` are MEASURED and asserted equal to the gold's tiers — see exemplar 1's note. AMENDED 18 September 2026 FOR CR23, WHICH MOVED EIGHT VALUES HERE - the four boundary lines, each asserted in coreDetailed and again in expectedSubstrings. A deployment nodes technology is now QUOTED like every other, so all four read `using \"...\"`; the bracketed description on `API Server` STAYS OUTSIDE THE QUOTES, CR10s brackets untouched, and that line is the only one in the gold that can show the two fields side by side. THE QUOTES ALSO MAKE THIS EXEMPLARS ODDITY EASIER TO HEAR rather than harder: the author put a place name in the technology slot, and the marks now tell a listener where the authors own words start and stop. detailedChars 958 -> 966, four lines at two characters each, which is the same arithmetic gold-compare reported as its delta before the module moved.",
+  "labels": [
+    "API Application",
+    "Mobile App",
+    "Big Bank plc",
+    "API Server",
+    "Apache Tomcat",
+    "Customer Mobile Device"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 deployment diagram titled \"Live Deployment\" with two elements in four deployment nodes and one relationship.",
+  "shortHTML": "A C4 deployment diagram titled &quot;Live Deployment&quot; with two elements in four deployment nodes and one relationship.",
+  "coreShort": "A C4 deployment diagram titled \"Live Deployment\" with two elements in four deployment nodes and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 deployment diagram titled \"Live Deployment\" with two elements in four deployment nodes and one relationship.</p>\n<p>The elements are two containers.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Big Bank plc\", a deployment node using \"Big Bank plc data centre\" containing:<ul>\n<li>\"API Server\", a deployment node using \"Ubuntu 16.04 LTS\" (A pair of load balanced servers.) containing:<ul>\n<li>\"Apache Tomcat\", a deployment node using \"Apache Tomcat 8.x\" containing:<ul>\n<li>\"API Application\", a container using \"Java and Spring MVC\": Provides banking functionality via a JSON API.</li>\n</ul></li>\n</ul></li>\n</ul></li>\n<li>\"Customer Mobile Device\", a deployment node using \"Apple iOS or Android\" containing:<ul>\n<li>\"Mobile App\", a container using \"Xamarin\": Provides a limited subset of the banking functionality.</li>\n</ul></li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Mobile App\", \"Makes API calls to\", \"API Application\", using \"json/HTTPS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 deployment diagram titled \"Live Deployment\" with two elements in four deployment nodes and one relationship.</p>",
+    "<p>The elements are two containers.</p>",
+    "<li>\"Big Bank plc\", a deployment node using \"Big Bank plc data centre\" containing:<ul>",
+    "<li>\"API Server\", a deployment node using \"Ubuntu 16.04 LTS\" (A pair of load balanced servers.) containing:<ul>",
+    "<li>\"Apache Tomcat\", a deployment node using \"Apache Tomcat 8.x\" containing:<ul>",
+    "<li>\"API Application\", a container using \"Java and Spring MVC\": Provides banking functionality via a JSON API.</li>",
+    "<li>\"Customer Mobile Device\", a deployment node using \"Apple iOS or Android\" containing:<ul>",
+    "<li>\"Mobile App\", a container using \"Xamarin\": Provides a limited subset of the banking functionality.</li>",
+    "<li>\"Mobile App\", \"Makes API calls to\", \"API Application\", using \"json/HTTPS\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 966,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "ITEM 119 SESSION 5. A non-zero item whose share rounds to 0 reads 'under 1 per cent' (TR8), in the Contents and as the Smallest item. No share here rounds to 100, so this fixture and share-over-99 are disjoint.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Speck"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with three items, totalling 100.1.",
+  "shortHTML": "A treemap with three items, totalling 100.1.",
+  "expectedSubstrings": [
+    "<p>A treemap with three items, totalling 100.1. There are no groups.</p>",
+    "<li>\"Speck\", 0.1 (under 1 per cent of the whole).</li>",
+    "<dt>Smallest item</dt><dd>\"Speck\", under 1 per cent of the whole</dd>",
+    "<dt>Total</dt><dd>100.1</dd>",
+    "<dt>Largest item</dt><dd>\"Alpha\", 60 per cent of the whole</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Speck\", 0.1 (0 per cent of the whole)",
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 462,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

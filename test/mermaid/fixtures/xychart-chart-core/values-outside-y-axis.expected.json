@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS X11 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 X11). BEHAVIOUR: values outside the declared y-axis range. The chart seat reported (a labelled expectation, matched by the capture): \"Some values lie outside the y-axis range.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Values beyond the y-axis",
+    "Count",
+    "Jan",
+    "May"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Values beyond the y-axis\" showing \"Count\" for five months. The highest value, 170 at \"May\", is 89% above the average.",
+  "shortHTML": "A bar chart titled &quot;Values beyond the y-axis&quot; showing &quot;Count&quot; for five months. The highest value, 170 at &quot;May&quot;, is 89% above the average.",
+  "expectedSubstrings": [
+    "Some values lie outside the y-axis range.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Count\", runs from 0 to 100.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1042,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

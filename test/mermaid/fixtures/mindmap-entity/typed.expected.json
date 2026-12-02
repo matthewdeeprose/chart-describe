@@ -1,0 +1,36 @@
+{
+  "note": "Register item 82, entity slice, enactment 1 (6 October 2026). Ruling (Matthew, 6 October 2026): the words read the characters the picture prints, decoded once and escaped once. A mindmap node is drawn into a foreignObject, which resolves the author's references and Mermaid's #name; codes alike. Canvas read on 11.17.2 for this file: `Quote \"q\" and <b> tag`, `Hash <br> break and & sign`, `Heart ♥ and apostrophe 's`, `Hash #lt; once`, `Named x < y link`, `Coded x < y link`, and two anchors, both with the text `x < y`. The module decodes with decodeAuthorTextFromSource, last on the raw string, and escapes once. EVERY ENTITY LABEL IS A LEVEL-3 LEAF, so neither the plain short nor shortHTML carries one: a decoded `<b>` or `<br>` on the short path would trip contract C2 (the 2 October placement rule). The author's quotation marks round a `a[\"...\"]` node are kept as plain text, as before. THE ONCE NEEDLE is `Hash #lt; once`: `#35;lt;` decodes once to `#lt;`, as the canvas prints, and the forbidden `Hash &lt; once` is the double decode. THE JOIN GUARD: both linked labels carry entity text inside the anchor and both keep their anchor, because the link reader is handed the source with `fromSource`. The `#lt;` one (`Coded`) is the discriminating case: handed the raw string without the encode, its segments read `x #lt; y`, do not join, and the node reads with no anchor, which is the forbidden `Coded x &lt; y link` form. The `&lt;` one joins on either route and is kept as the positive pair. The forbidden `&amp;quot;q` is the SVG-text decode (decodeSourcePlaceholders), which would print the author's `&quot;` as written. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 3203 to 3201. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. The shape sentence in the Visual Representation section also moved, from 'The diagram uses different shapes (rounded, square)' to 'The diagram uses different shapes (circle, square)', one more character, because the root now counts as a circle. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Entity nodes",
+    "Main branch",
+    "Quote \"q\" and <b> tag",
+    "Hash <br> break and & sign",
+    "Heart ♥ and apostrophe 's",
+    "Hash #lt; once",
+    "Named x < y link",
+    "Coded x < y link"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Entity nodes\" containing 9 concepts organised into 3 levels. The main branches are: Main branch, Linked branch.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Entity nodes</span>\" containing <span class=\"diagram-node-count\">9</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Main branch</span>, <span class=\"diagram-branch-name\">Linked branch</span></span>.",
+  "expectedSubstrings": [
+    "level-3\">&quot;Quote &quot;q&quot; and &lt;b&gt; tag&quot;</span>",
+    "level-3\">Hash &lt;br&gt; break and &amp; sign</span>",
+    "level-3\">Heart ♥ and apostrophe &#39;s</span>",
+    "level-3\">Hash #lt; once</span>",
+    "&quot;Named <a href=\"https://example.org/n\">x &lt; y</a> link&quot;",
+    "&quot;Coded <a href=\"https://example.org/c\">x &lt; y</a> link&quot;"
+  ],
+  "forbiddenSubstrings": [
+    "Hash &lt; once",
+    "level-3\">&quot;Coded x &lt; y link&quot;</span>",
+    "#lt;br#gt;",
+    "&amp;quot;q"
+  ],
+  "fingerprint": {
+    "detailedChars": 3201,
+    "headings": 4,
+    "listItems": 14,
+    "tables": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "Register item 82, entity slice, enactment 1 (6 October 2026): the carve-out witness on a mindmap node. Ruling (Matthew, 6 October 2026): where the picture prints an entity code for a character the author typed plainly, the words read the author's character. On a mindmap node the carve-out is not reached: the foreignObject canvas prints a bare & < > as typed (read on 11.17.2 for this file: `Tom & Jerry`, `Marks < 40 and > 10`), and the full decode leaves a bare character alone, so the words read the author's character, escaped once. Both labels are level-3 leaves, off the short path. The forbidden `Tom &amp;amp; Jerry` is the literal entity-printing reading, reddened by the bite that reads a bare character as a title canvas prints it. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2182 to 2181. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Bare characters",
+    "Main branch",
+    "Tom & Jerry",
+    "Marks < 40 and > 10"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Bare characters\" containing 4 concepts organised into 3 levels. The main branches are: Main branch.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Bare characters</span>\" containing <span class=\"diagram-node-count\">4</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Main branch</span></span>.",
+  "expectedSubstrings": [
+    "level-3\">Tom &amp; Jerry</span>",
+    "level-3\">Marks &lt; 40 and &gt; 10</span>"
+  ],
+  "forbiddenSubstrings": [
+    "Tom &amp;amp; Jerry"
+  ],
+  "fingerprint": {
+    "detailedChars": 2181,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  }
+}

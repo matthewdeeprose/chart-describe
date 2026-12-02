@@ -1,0 +1,12 @@
+stateDiagram-v2
+    state "Plain start" as s1
+    state "Open <a href='https://example.org/a b?x=1&y=2'>the page</a> now" as s2
+    state "Two: <a href='https://example.org'>one</a> and <a href='/rel&quot;ative'>two</a>" as s3
+    state "<a href='HTTPS://EXAMPLE.ORG/X'><b>bold link</b></a> first" as s4
+    state "Plain end" as s5
+    [*] --> s1 : Begin <a href='https://example.org/init'>here</a>
+    s1 --> s2 : Quote <a href='https://example.org/a#quot;b'>q</a> mark
+    s2 --> s3 : Protocol <a href='//example.org/p'>relative</a>
+    s3 --> s4 : <a href='https://example.org/all'>Start</a>
+    s4 --> s5 : When <a href='https://example.org/w'>ready</a> now
+    s5 --> [*]

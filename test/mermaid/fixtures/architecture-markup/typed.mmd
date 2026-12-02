@@ -1,0 +1,10 @@
+architecture-beta
+    group g1(cloud)[**Bold** group]
+    group g2(cloud)[_Slanted_ group]
+    service s1(server)[*Italic* and _italic_] in g1
+    service s2(server)[Tag <b>kept</b> here] in g1
+    service s3(server)[<a href="https://example.org">link</a> as written] in g2
+    service s4(server)[<img src="x" alt="a picture"> as written] in g2
+    service s5(server)[snake_case_id and a*b*c] in g2
+    service s6(server)[Code `tick` kept] in g2
+    s1:R -- L:s3

@@ -1,0 +1,26 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source x26-rg2-same-average in the CD-27m message of 10 November 2026). BEHAVIOUR: two series whose averages differ by 0.75 are no longer called 'the same average': the series with the higher values is named. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A combined chart titled \"RG-2 means 0.75 apart called the same\" showing \"Y\" with one bar series and one line series over eight shared categories. The \"A\" series shows the highest overall values. || The \"A\" series shows the highest overall values.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "RG-2 means 0.75 apart called the same",
+    "L1",
+    "L2",
+    "L3",
+    "A",
+    "B"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"RG-2 means 0.75 apart called the same\" showing \"Y\" with one bar series and one line series over eight shared categories. The \"A\" series shows the highest overall values.",
+  "shortHTML": "A combined chart titled &quot;RG-2 means 0.75 apart called the same&quot; showing &quot;Y&quot; with one bar series and one line series over eight shared categories. The &quot;A&quot; series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<li><strong>The \"A\" series shows the highest overall values.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The series have the same average.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1463,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

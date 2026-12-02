@@ -1,0 +1,26 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - the CONTROL for ruling RR25, witness p09a taken verbatim. {2, 3} and {1.5, 3.5} each have a mean of exactly 2.5 in binary, and each read 'averaging 3' before the fix (the sweep's confirmed-good 12); this fixture pins that the RR25 tolerance keeps that existing behaviour. It also pins RD14 on two axes with no tie. Its bite is not the float revert, which leaves it green by design: rounding a detected half towards zero reddens it, and both float fixtures, together. 7 November 2026 (CD-20s): the vendored description library moved to public 373298b (round 3); the average of 2 and 3 is now printed as \"averaging 2.5\" in place of \"averaging 3\", so detailedChars went 965 to 967 and the expectedSubstring that pinned the old line was replaced verbatim from the run; the forbidden needle \"averaging 2.\" was replaced by \"\"Two and three\", averaging 3.\" because it is a prefix of the new \"averaging 2.5\" and would have failed on correct text.",
+  "labels": [
+    "A",
+    "B",
+    "Two and three",
+    "Half points"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with two axes and two series.",
+  "shortHTML": "A radar chart with two axes and two series.",
+  "expectedSubstrings": [
+    "<li>\"Two and three\", averaging 2.5. Highest on \"B\", lowest on \"A\".",
+    "<li>\"Half points\", averaging 3. Highest on \"B\", lowest on \"A\".",
+    "<li>\"Two and three\" is higher than \"Half points\" on \"A\", and lower on \"B\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Two and three\", averaging 3."
+  ],
+  "fingerprint": {
+    "detailedChars": 967,
+    "headings": 4,
+    "listItems": 7,
+    "tables": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS X15 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 X15). BEHAVIOUR: a label with a trailing space repeats its neighbour and carries its position. The chart seat reported (a labelled expectation, matched by the capture): \"\"Autumn \" (the second position)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Autumn with a trailing space",
+    "Spring",
+    "Winter"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Autumn with a trailing space\" showing \"Count\" for four categories. The highest value, 9 at \"Autumn \" (the second position), is 140% above the average.",
+  "shortHTML": "A bar chart titled &quot;Autumn with a trailing space&quot; showing &quot;Count&quot; for four categories. The highest value, 9 at &quot;Autumn &quot; (the second position), is 140% above the average.",
+  "expectedSubstrings": [
+    "<li><strong>The highest value, 9 at \"Autumn \" (the second position), is 140% above the average.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Highest value: 9 (\"Autumn \").</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 952,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

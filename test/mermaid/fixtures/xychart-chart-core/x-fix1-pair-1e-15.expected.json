@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source x-fix1-pair-1e-15 in the message of 9 November 2026). BEHAVIOUR: two values near 1e-15 print as positional digits with a full average, not '1e-15 to 2e-15 with an average of 0'. The chart seat quoted (a labelled expectation, matched by the capture): \"Values range from 0.000000000000001 to 0.000000000000002 with an average of 0.0000000000000015.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md). ROUND 8 (14 November 2026; the chart-describe seat's CD-40s sync, public 5f4ec5f): the short tiers read \"Values range from about 0.000000000000001 to about 0.000000000000002 with an average of 0.0000000000000015.\" on the earlier library (public 8ac6c92) and now read \"Values range from 0.000000000000001 to 0.000000000000002 with an average of 0.0000000000000015.\". It changed because an end printed exactly as its typed digits no longer carries \"about\", in the two-significant-figure branch too (round 8, C1b). The detailed tier, the needles and the fingerprint do not move; short and shortHTML were re-recorded from the run on the synced copy, none retyped. 14 November 2026 (item 181): checked against the run; the round 8 sync (0fb2db2, public 5f4ec5f) moved short and shortHTML from \"Values range from about 0.000000000000001 to about 0.000000000000002 with an average of 0.0000000000000015.\" to \"Values range from 0.000000000000001 to 0.000000000000002 with an average of 0.0000000000000015.\" because an end printed exactly as its typed digits no longer carries \"about\" (condition C1b, item X6 of the chart seat's CD-39m message of 13 November 2026).",
+  "labels": [
+    "fix 1 tiny pair",
+    "L1",
+    "L2"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"fix 1 tiny pair\" showing \"Y\" for two categories. Values range from 0.000000000000001 to 0.000000000000002 with an average of 0.0000000000000015.",
+  "shortHTML": "A bar chart titled &quot;fix 1 tiny pair&quot; showing &quot;Y&quot; for two categories. Values range from 0.000000000000001 to 0.000000000000002 with an average of 0.0000000000000015.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from 0.000000000000001 to 0.000000000000002 with an average of 0.0000000000000015.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>Values range from 1e-15 to 2e-15 with an average of 0.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 826,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

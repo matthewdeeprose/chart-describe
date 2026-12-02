@@ -1,0 +1,40 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold E3. Frontmatter title; the one three-way union Core team with Mermaid drawing three pairs the author never wrote (the derived pairs, VR12) and the mirror disclosure after each.",
+  "labels": [
+    "Design",
+    "Code",
+    "Research",
+    "Core team",
+    "Sketching",
+    "Testing",
+    "Interviews",
+    "Planning"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram titled \"Shared skills\" with three circles, four intersections and four items.",
+  "shortHTML": "A Venn diagram titled &quot;Shared skills&quot; with three circles, four intersections and four items.",
+  "coreShort": "A Venn diagram titled \"Shared skills\" with three circles, four intersections and four items.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A Venn diagram titled \"Shared skills\" with three circles, four intersections and four items. The three circles are labelled \"Design\", \"Code\" and \"Research\". Three intersections are drawn in the picture and not written in the code.</p>\n<h4>Circles</h4>\n<ol>\n<li>\"Design\". This circle contains one item, as follows.\n<ol>\n<li>\"Sketching\".</li>\n</ol>\n</li>\n<li>\"Code\". This circle contains one item, as follows.\n<ol>\n<li>\"Testing\".</li>\n</ol>\n</li>\n<li>\"Research\". This circle contains one item, as follows.\n<ol>\n<li>\"Interviews\".</li>\n</ol>\n</li>\n</ol>\n<h4>Intersections</h4>\n<ol>\n<li>\"Design\" and \"Code\" and \"Research\", labelled \"Core team\". This intersection includes one item, as follows.\n<ol>\n<li>\"Planning\".</li>\n</ol>\n</li>\n<li>\"Design\" and \"Code\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n<li>\"Design\" and \"Research\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n<li>\"Code\" and \"Research\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Circles</dt><dd>three</dd>\n<dt>Intersections</dt><dd>four</dd>\n<dt>Items</dt><dd>four</dd>\n<dt>Largest circle</dt><dd>none; every circle has the same size</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>A Venn diagram titled \"Shared skills\" with three circles, four intersections and four items. The three circles are labelled \"Design\", \"Code\" and \"Research\". Three intersections are drawn in the picture and not written in the code.</p>",
+    "<li>\"Design\". This circle contains one item, as follows.",
+    "<li>\"Code\". This circle contains one item, as follows.",
+    "<li>\"Research\". This circle contains one item, as follows.",
+    "<li>\"Design\" and \"Code\" and \"Research\", labelled \"Core team\". This intersection includes one item, as follows.",
+    "<li>\"Design\" and \"Code\" (drawn in the picture, not written in the code). This intersection includes no items.</li>",
+    "<li>\"Design\" and \"Research\" (drawn in the picture, not written in the code). This intersection includes no items.</li>",
+    "<li>\"Code\" and \"Research\" (drawn in the picture, not written in the code). This intersection includes no items.</li>",
+    "<dt>Circles</dt><dd>three</dd>",
+    "<dt>Intersections</dt><dd>four</dd>",
+    "<dt>Items</dt><dd>four</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Design\". This circle contains one item, as follows.\n<ol>\n<li>\"Sketching\".</li>\n</ol>\n</li>\n<li>\"Code\". This circle contains one item, as follows.\n<ol>\n<li>\"Testing\".</li>\n</ol>\n</li>\n<li>\"Research\". This circle contains one item, as follows.\n<ol>\n<li>\"Interviews\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Design\" and \"Code\" and \"Research\", labelled \"Core team\". This intersection includes one item, as follows.\n<ol>\n<li>\"Planning\".</li>\n</ol>\n</li>\n<li>\"Design\" and \"Code\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n<li>\"Design\" and \"Research\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n<li>\"Code\" and \"Research\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1296,
+    "headings": 4,
+    "listItems": 11,
+    "tables": 0
+  }
+}

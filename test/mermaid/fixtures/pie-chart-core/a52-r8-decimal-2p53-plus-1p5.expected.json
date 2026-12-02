@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 11 (16 November 2026; the chart-describe seat's round 11 (sync 85fc83d, public 183cdea), source a52-r8-decimal-2p53-plus-1p5 in the chart seat's round 11 combined pre-run message (15 November 2026, with its cover note of 16 November), section \"THE SENTENCES THAT MOVE, WHOLE\", tagged there \"R8\" under \"R8: sources that move over ALL\"). BEHAVIOUR: moved by R8 (cover note, update 2: \"a pie total above 9007199254740992 (2^53) is led by 'about' when the printed digits are not the exact sum of the values as written\"). On the library at 85fc83d^ the detailed tier read \"Total: 9007199254740994\" and now reads \"Total: about 9007199254740994\". The source data line and the chart seat's before and \"becomes\" lines were taken from the message's bytes (the whole .mmd from the chart seat's CD-52m reach builder, proved against the message), and each \"becomes\" line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at 85fc83d^, checked not to be a prefix of any part of the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round11-2026-11-16.md).",
+  "labels": [
+    "Share test",
+    "A",
+    "B"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of two categories. A is the largest segment at more than 99.9%, representing over half of the total.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of two categories. A is the largest segment at more than 99.9%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">about 9007199254740994</span></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">9007199254740994</span></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1974,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

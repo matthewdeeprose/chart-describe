@@ -1,0 +1,24 @@
+{
+  "note": "RULE G14's ALL-MILESTONE WITNESS, minted 30 August 2026 — the sweep's own p14 (docs/mermaid-gantt-probe-sweep-2026-08-30.md finding F7), verbatim. G14 says the takeaway comes first, bolded; on a chart of nothing but milestones there was NO <strong> anywhere in the section, because `longestTasks` excludes milestones — correctly, a point has no length — so it returned an empty list, `buildTakeaway` returned \"\" and the caller pushed nothing. The reader lost the section's lead on exactly the chart whose shape is most worth stating. The takeaway is now the whole-chart fact, counted through the shared countWord helper so it reads \"All three\" here and \"All 12\" from ten. THE PER-MILESTONE SENTENCES STILL FOLLOW, unchanged, which is why the first forbidden needle is the OLD shape — Key Insights opening on a milestone sentence rather than on the takeaway — and not the milestone sentence itself. A ONE-TASK MILESTONE CHART IS DELIBERATELY OUT OF SCOPE and keeps today's silence: \"All one tasks are milestones\" is ungrammatical and would fail contract clause C8's word branch, the ruling gives no singular form, and minting one would be inventing a rule rather than enacting one.",
+  "labels": [
+    "Kickoff",
+    "Midpoint",
+    "Delivery"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Every task a milestone\" with three tasks, three of them milestones, running from 5 January 2026 to 19 January 2026.",
+  "shortHTML": "A Gantt chart titled &quot;Every task a milestone&quot; with three tasks, three of them milestones, running from 5 January 2026 to 19 January 2026.",
+  "expectedSubstrings": [
+    "<p><strong>All three tasks are milestones.</strong></p>",
+    "<h4>Key Insights</h4>\n<p><strong>All three tasks are milestones.</strong></p>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Key Insights</h4>\n<p>\"Kickoff\" is a milestone on 5 January 2026.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1274,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

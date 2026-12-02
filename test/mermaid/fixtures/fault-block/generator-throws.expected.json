@@ -1,0 +1,19 @@
+{
+  "note": "Fault-injection fixture, register item 89, 22 September 2026: the BLOCK generator is stubbed to throw so the core's generation-failed fallback (contract clause X2) is the output under test. It binds the bare `block` row in UNSUPPORTED_HUMAN_NAMES; without that row both tiers say \"a diagram\". The generation-failed message deliberately makes no content claims, so labels is empty. WHICH TIER GUARDS WHAT: forbiddenSubstrings and expectedSubstrings read the DETAILED HTML only, so they guard the detailed tier; the SHORT tier is guarded by the `short` baseline key and by nothing else, a substring assertion being unable to reach it. No `shortHTML` key: under generator-throw the HTML short tier is preempted twice and the captured value is always null, measured on fault-pie when the key was added.",
+  "inject": "generator-throw",
+  "labels": [],
+  "detectedType": "block",
+  "short": "A block diagram. A description could not be generated for this diagram.",
+  "expectedSubstrings": [
+    "<p>This is a block diagram. A description could not be generated for it on this occasion, so no account of its contents can be given here.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<p>This is a diagram. A description could not be generated for it on this occasion, so no account of its contents can be given here.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 457,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

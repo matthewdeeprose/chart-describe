@@ -1,0 +1,7 @@
+flowchart TD
+  S[Start] --> A[Alpha]
+  S --> B[Beta]
+  S -->|via| G
+  subgraph G [Pair]
+    C[Gamma] --> F[Delta]
+  end

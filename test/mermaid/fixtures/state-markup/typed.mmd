@@ -1,0 +1,26 @@
+stateDiagram-v2
+    state "<b>Bold</b> start" as s1
+    state "<i>x</i> and <u>x</u> and <s>x</s>" as s2
+    state "<B>upper</B> and <strong>s</strong> and <em>e</em>" as s3
+    state "<b>unclosed" as s4
+    state "<b><i>nested</i></b> pair" as s5
+    state "<a href='https://example.org'>link</a> text" as s6
+    state "<img src='x' alt='a picture'> here" as s7
+    state "<img src='x'> no alt" as s8
+    state "<span style='color:red'>red</span> and plain" as s9
+    state "**bold** and _italic_ and `tick`" as s10
+    state "snake_case_id and a*b*c" as s11
+    state "Plain end" as s12
+    [*] --> s1
+    s1 --> s2 : <b>bold</b>
+    s2 --> s3 : <i>x</i> and <u>x</u> and <s>x</s>
+    s3 --> s4 : <a href="https://example.org">link</a> text
+    s4 --> s5 : <img src="x" alt="a picture"> here
+    s5 --> s6 : <img src="x"> no alt
+    s6 --> s7 : <span style="color:red">red</span> and plain
+    s7 --> s8 : **bold** and _italic_ and `tick`
+    s8 --> s9 : <b><i>nested</i></b> pair
+    s9 --> s10 : <B>upper</B> and <strong>s</strong> and <em>e</em>
+    s10 --> s11 : snake_case_id and a*b*c
+    s11 --> s12 : <b>unclosed
+    s12 --> [*]

@@ -1,0 +1,8 @@
+flowchart TD
+    A([Deadline at risk]) --> B[Student submits the extension request form with evidence]
+    B --> C[Module leader checks the request against the criteria]
+    C --> D{Criteria met?}
+    D -->|Yes| E[New deadline set and recorded]
+    D -->|No| F[Request declined with reasons and support signposted]
+    E --> G([Student notified of the outcome])
+    F --> G

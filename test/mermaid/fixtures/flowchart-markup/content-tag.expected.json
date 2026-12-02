@@ -1,0 +1,29 @@
+{
+  "note": "Register item 112, enact 1, iteration 2 (flowchart, 23 October 2026): a tag outside the formatting list is read as the text it encloses. Measurement 1 (docs/mermaid-item-112-measure-1-2026-10-23.md): at all four flowchart positions Mermaid's sanitiser keeps kbd, var, del, div, p and the other content tags as elements and the canvas draws their inner text, while the narration used to print them as characters. Group P: the string reaching the adapter has been through Mermaid's database step. Typed `kbd` on node A, `div` on the pipe edge, `var` and `del` on node B, `p` on node C. Each reads as its inner text. Needles taken verbatim from capture.mjs --out output. Bound by replaceDrawnMarkup's contentTags option: forced false, the tags are printed again and every forbidden string appears.",
+  "labels": [
+    "Press Ctrl to start",
+    "Read x and old here",
+    "Finish the form"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Press Ctrl to start\" to \"Finish the form\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Press Ctrl to start\" to \"Finish the form\".",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Press Ctrl to start</span>.",
+    "<li>If go now, go to step two, \"Read x and old here\".</li>",
+    "<li><span class=\"diagram-node\">Finish the form</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;kbd&gt;",
+    "&lt;div&gt;",
+    "&lt;var&gt;",
+    "&lt;del&gt;",
+    "&lt;p&gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 687,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

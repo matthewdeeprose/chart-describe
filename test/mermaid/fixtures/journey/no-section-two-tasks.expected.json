@@ -1,0 +1,20 @@
+{
+  "note": "Journey stopgap 3, JY17 (CD-102f JB20, 29 November 2026). Two tasks and no section line at all. Mermaid draws two tasks in no band. The module's short and overview already carried no section clause here (stopgap 2) and still do: with no section, 'all of them before the first section' would only repeat the count, so JY16 adds nothing. What changes is the Visual Representation section, which said 'each task is represented as a step within its section' about a picture with no section; it is now left out. The 'most steps' insight is unchanged (none, because there is no named section to compare). The exact short and shortHTML are pinned. The forbidden needle is the Visual Representation sentence, which the old module wrote and the new one cannot.",
+  "labels": ["O1", "O2", "Me", "You"],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"Only\" showing 2 tasks involving Me and You with satisfaction scores ranging from 3 to 5.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">Only</span>\" showing <span class=\"diagram-count\">2</span> tasks involving <span class=\"diagram-actors\">Me and You</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 3 to 5</span>.",
+  "expectedSubstrings": [
+    "shows the steps taken to complete a process with <span class=\"diagram-count\">2</span> tasks. Tasks are rated",
+    "<h5 class=\"journey-section-name\">Before the first section:</h5>"
+  ],
+  "forbiddenSubstrings": [
+    "represented as a step within its section"
+  ],
+  "fingerprint": {
+    "detailedChars": 3079,
+    "headings": 4,
+    "listItems": 10,
+    "tables": 0
+  }
+}

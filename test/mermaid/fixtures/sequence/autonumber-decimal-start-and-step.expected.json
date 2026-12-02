@@ -1,0 +1,25 @@
+{
+  "note": "Register item 137, landed 30 November 2026 (docs/mermaid-item-137-land-2026-11-30.md). WHAT IT PINS: `autonumber 1.5 0.5` delivers start 1.5 and step 0.5, both fractional, so both clauses stand. Before item 137 both read `undefined` (`from undefined in steps of undefined.`). The word `undefined` is forbidden in the DETAILED tier, and the needle is not a prefix of correct output (no correct sentence here contains it). Mermaid 11.17.2 accepts this source and draws the typed numbers (docs/mermaid-item-137-measure-1-2026-11-30.md, M2). Needles taken from capture.mjs --out output.",
+  "labels": [
+    "Alice",
+    "Bob",
+    "Hello",
+    "Hi"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between \"Alice\" and \"Bob\".",
+  "shortHTML": "A sequence diagram with two messages between &quot;Alice&quot; and &quot;Bob&quot;.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows two messages between two participants. Messages are numbered in the diagram from 1.5 in steps of 0.5.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "undefined",
+    "from undefined in steps of undefined"
+  ],
+  "fingerprint": {
+    "detailedChars": 329,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

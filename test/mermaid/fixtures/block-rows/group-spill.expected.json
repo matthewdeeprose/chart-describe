@@ -1,0 +1,29 @@
+{
+  "note": "THE R19 WITNESS INSIDE A GROUP, AND THE ONE THAT PINS THE CURSOR RESET. Added 15 September 2026, register item 80 session 7, under ruling R19 (docs/mermaid-block-gold-targets-2026-09-05.md VERSION 4) on the measurement in docs/mermaid-item-80-rows-2026-09-15.md, where this source is S8 and is the one out-of-sample cell that discriminated: account C was fitted to the 19 cells readable at that session's first iteration and then tested UNCHANGED on the six that became readable at its second, \"Y\" among them, and it is the cell the sweep's cells-spill account gets wrong. WHAT IT PINS. A `columns 2` group holding `x:3 y` puts \"X\" on row one at column one, overflowing a two-column grid, and \"Y\" on ROW TWO AT COLUMN ONE — not column two. That is the cursor reset: the three columns \"X\" spilled into are not charged to \"Y\". It also pins that a group's grid runs the same arithmetic on its OWN declared C rather than the root's, and that the root grid is unaffected — the group and \"Z\" are one root row of two cells. THE ARROW IS WHAT PINS THE COLUMN, and without it this fixture would assert nothing R19 is about: the row list narrates rows and cell order only, so \"Y\" at 2,1 and \"Y\" at 2,2 produce BYTE-IDENTICAL text. B8's spatial relation reads the columns, so `x --> y` gives `, directly below` under R19 and `, in the row below, to the right` under cells-spill. A ROW-ONLY FIXTURE HERE WOULD HAVE BEEN GREEN UNDER BOTH AND WOULD HAVE LOOKED LIKE COVERAGE. BITE, run 15 September 2026: temporarily removing the cursor reset from `layoutGrid` reddens THIS fixture and nothing else in the 218-fixture corpus. It does not redden `block-rows/wrap-spill`, whose own columns the reset does not decide, and it is a DIFFERENT red set from the frozen-wrap-clause bite, which reddens `wrap-spill` and `empty-rows` and leaves this one green — the frozen clause happens to lay this group out the same way R19 does, by a different route. Three fixtures were written rather than one precisely because no single bite reddens all three, and a fixture whose guard no inversion reaches is not proving what it claims. `coreShort` and `coreDetailed` are hand-authored, equal to the generator's own tiers: block has no author-override route at all (B10), so the core path can only return the generator's text.",
+  "labels": [
+    "Group",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with four blocks in one row across two columns, and one arrow.",
+  "shortHTML": "A block diagram with four blocks in one row across two columns, and one arrow.",
+  "coreShort": "A block diagram with four blocks in one row across two columns, and one arrow.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows four blocks in one row across two columns, connected by one arrow.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Group\", a group containing:<ol>\n<li>Row one:<ul>\n<li>\"X\", spanning three columns, with one arrow.</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"Y\", with one arrow.</li>\n</ul></li>\n</ol></li>\n<li>\"Z\".</li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"X\" points to \"Y\", directly below.</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This block diagram shows four blocks in one row across two columns, connected by one arrow.</p>",
+    "<li>Row one:<ul>\n<li>\"X\", spanning three columns, with one arrow.</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"Y\", with one arrow.</li>\n</ul></li>",
+    "<li>\"X\" points to \"Y\", directly below.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"X\" points to \"Y\", in the row below, to the right.</li>",
+    "in two rows across two columns"
+  ],
+  "fingerprint": {
+    "detailedChars": 444,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

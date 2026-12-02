@@ -1,0 +1,21 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source x30-u10-range in the CD-31m message of 11 November 2026). BEHAVIOUR: the low end of a range prints in full, 'from 1.0049999 to 1.005', in place of 'about 1.00'. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A bar chart titled \"t\" showing \"Y\" for two categories. Values range from 1.0049999 to 1.005 with an average of 1.00499995.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. The change is in the short tiers only, so this fixture carries no forbidden needle (forbiddenSubstrings reads the detailed HTML only) and its one needle is an unchanged line; the exact short and shortHTML are the pins that go red under the old library. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for two categories. Values range from 1.0049999 to 1.005 with an average of 1.00499995.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for two categories. Values range from 1.0049999 to 1.005 with an average of 1.00499995.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from 1.0049999 to 1.005 with an average of 1.00499995.</strong></li>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 722,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

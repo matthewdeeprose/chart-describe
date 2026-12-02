@@ -1,0 +1,8 @@
+C4Context
+  Person(z, "Beside")
+  System(y, "Other")
+  Enterprise_Boundary(e, "Outer") {
+    System_Boundary(e, "Inner") {
+      Rel(z, y, "uses")
+    }
+  }

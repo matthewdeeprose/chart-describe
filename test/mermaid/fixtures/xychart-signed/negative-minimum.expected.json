@@ -1,0 +1,31 @@
+{
+  "note": "Rule XC19's sign guard, and the probe sweep's second-worst finding. Mean 28, minimum -10, so `min/mean` is -0.357 and the below-average branch fired with `Math.round((1 - -0.357) * 100)` = 136: the plain short tier read `The lowest value, -10 at \"Arts\", is 136% below the average.` A reader takes \"N% below the average\" as a proportion of the average and therefore capped at 100, and 136% below 28 cannot be reconciled with anything else in the description (XP12). The figure exceeds 100 PRECISELY when the minimum and the mean have opposite signs, which is the guard. The takeaway falls through to the range form and NOTHING ELSE MOVES — `Lowest value: -10 (\"Arts\")` still names the outlier, so the guard removes a false quantity rather than the fact. Its pair is `below-average-positive-minimum`, which proves the guard does not over-suppress; NEITHER FIXTURE IS SUFFICIENT ALONE. Source is probe 5b verbatim. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Budget variance by faculty\" shows \"Variance (thousands)\" for five categories. The chart has It now says: This bar chart titled \"Budget variance by faculty\" shows \"Variance (thousands)\" for five categories, from \"Arts\" to \"Law\". The chart has",
+  "labels": [
+    "Arts",
+    "Science",
+    "Medicine",
+    "Engineering",
+    "Law",
+    "Variance (thousands)"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Budget variance by faculty\" showing \"Variance (thousands)\" for five categories. Values range from -10 to 40 with an average of 28.",
+  "shortHTML": "A bar chart titled &quot;Budget variance by faculty&quot; showing &quot;Variance (thousands)&quot; for five categories. Values range from -10 to 40 with an average of 28.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Budget variance by faculty\" shows \"Variance (thousands)\" for five categories, from \"Arts\" to \"Law\". The chart has one data series.</p>\n<p>Categories are plotted on the x-axis, and the y-axis, \"Variance (thousands)\", runs from -20 to 50.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from -10 to 40 with an average of 28.</strong></li>\n<li>Highest value: 40 (\"Medicine\").</li>\n<li>Lowest value: -10 (\"Arts\").</li>\n<li>Average value: 28.</li>\n<li>Standard deviation: 19.1.</li>\n<li>Median value: 37.</li>\n<li>Distribution is negatively skewed (left-tailed).</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Budget variance by faculty</caption>\n<thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Variance (thousands)</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Arts</th><td>-10</td></tr>\n<tr><th scope=\"row\">Science</th><td>35</td></tr>\n<tr><th scope=\"row\">Medicine</th><td>40</td></tr>\n<tr><th scope=\"row\">Engineering</th><td>38</td></tr>\n<tr><th scope=\"row\">Law</th><td>37</td></tr>\n</tbody>\n</table>",
+    "<li><strong>Values range from -10 to 40 with an average of 28.</strong></li>",
+    "<li>Lowest value: -10 (\"Arts\").</li>",
+    "<li>Highest value: 40 (\"Medicine\").</li>"
+  ],
+  "forbiddenSubstrings": [
+    "136%",
+    "below the average",
+    "above the average"
+  ],
+  "fingerprint": {
+    "detailedChars": 1085,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "note": "R21 invisible links (gold targets version 8, ruled 20 August 2026). An invisible `~~~` link joins two runs — steps one and two, steps three and four — that share no other edge, so before the fix a thread formed and an association clause was spoken, and after it the four steps read as one sequence. No corpus fixture delivered stroke === \"invisible\" before this one, so nothing could tell R21's implementation from a no-op. The forbidden substrings carry the two halves of the defect: the R12 association clause and the R19 thread clause. Deliberately a SEPARATE fixture from double-ended, because one diagram carrying both changes could pass on one and hide the other. REPOINTED 28 November 2026 (item 187 round A2, FA8, CD-100a FF-2): this fixture pinned a defect as correct. It said the four steps 'read as one sequence', with one start (Collect the forms) and one end (Record the totals), and that Check the forms is not an ending. That broke R21's own words, because the invisible link draws nothing and the picture shows two separate runs (steps one and two, steps three and four). FA8 changed it: the link still orders the steps, so the numbering stays one to four, but it is not a connection, so the overview now names two starts and two ends and steps two and four each say 'This path ends here.'",
+  "labels": [
+    "Collect the forms",
+    "Check the forms",
+    "Open the ledger",
+    "Record the totals"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Collect the forms\" or \"Open the ledger\" to \"Check the forms\" or \"Record the totals\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Collect the forms\" or \"Open the ledger\" to \"Check the forms\" or \"Record the totals\".",
+  "expectedSubstrings": [
+    "It begins at either \"Collect the forms\" or \"Open the ledger\" and ends at either \"Check the forms\" or \"Record the totals\".",
+    "<li><span class=\"diagram-node\">Check the forms</span>. This path ends here.</li>",
+    "<li><span class=\"diagram-node\">Record the totals</span>. This path ends here.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "It is also linked to",
+    "open link joins",
+    "It begins at \"Collect the forms\" and ends at \"Record the totals\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 715,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 2 (6 October 2026), class surface, on Matthew's rulings of 5 and 6 October 2026 (see class-links/typed for the rule and the admission test). REFUSED: an address that is not http: or https: is text (mailto: on a class label and on a note; Mermaid's own sanitiser removes a javascript: href before the adapter sees it, so that anchor arrives with no href, which is also text), an anchor with no href is text on a class label and on a note, and an anchor with an href but no text leaves no text and no anchor. The words read 'Write to the team', 'Run it', 'No address here', 'Empty link', 'Mail the team now' and 'No address note', with no anchor anywhere. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Write to the team",
+    "Run it",
+    "No address here",
+    "Empty link",
+    "Mail the team now",
+    "No address note"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 4 classes and no relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 696,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Write to the team: no attributes or methods listed.</li>",
+    "<li>Run it: no attributes or methods listed.</li>",
+    "<li>No address here: no attributes or methods listed.</li>",
+    "<li>Empty link: no attributes or methods listed.</li>",
+    "<li>A note on Write to the team reads: Mail the team now.</li>",
+    "<li>A note reads: No address note.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<a href",
+    "mailto:"
+  ]
+}

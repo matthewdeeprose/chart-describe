@@ -1,0 +1,19 @@
+flowchart TD
+    A([Monitoring alert or user report received]) --> B>Incident record created in the service desk tool]
+    B --> C{Priority assessment}
+    C -->|"P1 #quot;major incident#quot;"| D[[Invoke the major incident procedure]]
+    C -->|P2 high| E[Assign to the second line resolver group]
+    C -->|P3 or P4 standard| F[Queue for response within agreed service levels]
+    D ==> G[Major incident manager convenes the bridge call and starts stakeholder communications]
+    G --> H[(Known error database)]
+    H -.->|Workaround found| I[Apply the workaround and monitor service health]
+    H -.->|No match| J[Escalate to third line engineering for root cause work]
+    E --> K{Resolved within the service level target?}
+    F --> K
+    I --> K
+    J --> K
+    K -->|Yes| L([Service restored and closure confirmed with the user])
+    K -->|No| M>Service level breach recorded]
+    M --> J
+    L --- N[Problem management reviews recurring incidents each month]
+    N ---> O((Continual improvement))

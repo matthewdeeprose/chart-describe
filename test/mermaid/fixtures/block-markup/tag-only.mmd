@@ -1,0 +1,7 @@
+block-beta
+    columns 3
+    qa["<b></b>"] qb["<a href='https://example.org'></a>"] qc["<u> </u>"]
+    qd["Other"]
+    qa -- "<i></i>" --> qd
+    qb -- "<s> </s>" --> qd
+    qc -- "Plain" --> qd

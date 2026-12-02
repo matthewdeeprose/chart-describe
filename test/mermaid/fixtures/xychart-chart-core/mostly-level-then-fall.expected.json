@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS X8 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 X8). BEHAVIOUR: a level series with one large fall. The chart seat reported (a labelled expectation, matched by the capture): \"is mostly level, apart from a large fall\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md). 7 November 2026 (CD-20s): the vendored description library moved to public 373298b (round 3); the bullet \"The line series is mostly level, apart from a large fall.\" is no longer printed (the opening line still says it, with the range), so detailedChars went 1047 to 980 and listItems 5 to 4, and the expectedSubstring that pinned the dropped bullet was replaced by the opening line, verbatim from the run; the new forbidden needle \"The line series is mostly level, apart from a large fall.\" keeps the dropped bullet out.",
+  "labels": [
+    "Level then a fall",
+    "Mon",
+    "Fri"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Level then a fall\" showing \"Count\" over five days. The line series is mostly level, apart from a large fall, with values between 0 and 100.",
+  "shortHTML": "A line chart titled &quot;Level then a fall&quot; showing &quot;Count&quot; over five days. The line series is mostly level, apart from a large fall, with values between 0 and 100.",
+  "expectedSubstrings": [
+    "<li><strong>The line series is mostly level, apart from a large fall, with values between 0 and 100.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The line series shows a stable trend.</li>",
+    "<li><strong>The line series is stable, with values between 0 and 100.</strong></li>",
+    "The line series is mostly level, apart from a large fall."
+  ],
+  "fingerprint": {
+    "detailedChars": 980,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "note": "GOLD EXEMPLAR 2 of 6 - Mermaid's own documentation example, verbatim, with the documentation's four-space indent kept on every line, untitled. Source and tiers extracted from the frozen gold by script. It is the corpus's untitled requirement source with a relationship: the short has no title clause (title null), so a regression in the plain case cannot hide behind a hand-built exemplar. shortHTML equals short because the short carries no author text.",
+  "labels": [
+    "test_req",
+    "test_entity"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with one requirement, one element and one relationship.",
+  "shortHTML": "A requirement diagram with one requirement, one element and one relationship.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with one requirement, one element and one relationship.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"test_req\", a requirement, id \"1\": \"the test text.\". Risk high, verified by test.",
+    "<li>\"test_entity\" satisfies \"test_req\".</li>",
+    "<h4>Elements</h4>",
+    "<li>\"test_entity\", type \"simulation\".",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one high</dd>",
+    "<dt>Verification</dt><dd>one by test</dd>",
+    "<dt>Relationships</dt><dd>one satisfies</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 558,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

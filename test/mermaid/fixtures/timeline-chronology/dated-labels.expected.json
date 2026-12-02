@@ -1,0 +1,25 @@
+{
+  "note": "Item 65, case A: every period label is date-like, so the chronological claim is sound and the section is unchanged by the fix. It pins the sentence the fix deliberately did NOT touch, so case A cannot break silently — the item 64 case-A gap is the precedent, closed in the same session this time. The three labels are chosen to exercise the three predicate branches the existing timeline corpus leaves untested: a YEAR RANGE with a hyphen, a full ISO YYYY-MM-DD, and a MONTH NAME with a year. The pre-existing fixtures cover only bare years (timeline/single-section) and YYYY-MM (timeline/project, timeline-escaping/hostile), so without this one three of the predicate's forms would be asserted by nothing — inverting per predicate rather than per instrument. It carries no forbiddenSubstrings: the case-B phrasing is forbidden on the two case-B fixtures, where a bite reddens it, and an entry no bite reaches is decoration.",
+  "labels": [
+    "Funding rounds",
+    "2019-2021",
+    "2022-03-14",
+    "January 2024",
+    "Seed grant",
+    "Main award",
+    "Renewal"
+  ],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Funding rounds\" spanning from 2019-2021 to January 2024 with 3 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Funding rounds</span>\" spanning from <span class=\"timeline-start\">2019-2021</span> to <span class=\"timeline-end\">January 2024</span> with <span class=\"timeline-events\">3</span> events.",
+  "expectedSubstrings": [
+    "<h4 class=\"timeline-section-heading\">Chronological Progression</h4>",
+    "<p>The timeline progresses chronologically from 2019-2021 to January 2024,"
+  ],
+  "fingerprint": {
+    "detailedChars": 1674,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

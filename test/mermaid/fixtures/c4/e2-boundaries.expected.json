@@ -1,0 +1,36 @@
+{
+  "note": "GOLD EXEMPLAR 2 of 6 — C4Context, nested boundaries and externals. Source EXTRACTED from the FROZEN targets document by gold-compare's own parser regexes, never typed; every tier asserted BYTE-EQUAL to the document before this file was written. Added 17 September 2026, register item 84 session 5 (fixtures). WHAT IT PINS THAT NO OTHER GOLD FIXTURE DOES: CR2's SEMICOLON ARM — the only one of the six to reach it, both family parts carrying an external count of their own, so every join becomes a semicolon and the final join `; and`. CR7's `an enterprise boundary`, the article agreeing with the word that follows it rather than with the rule's own `a KIND`. CR3's counting of the db and queue variants WITHIN their base family, three software systems out of a database system, a queue system and an external system. C5's two boundary kinds NESTED, reconstructed from parentBoundary because the delivery is a flat list, and CR11's first-descendant ordering, which puts the bank boundary third — that is DECLARATION order and is NOT canvas order, the canvas drawing Clearing House before Ledger Store. And C6's two non-plain relationship forms: the BIREL, and the rel_b whose ENDPOINTS ARE SWAPPED because the canvas draws its one head at the source, a swap read at the markers rather than inherited from the census. `coreShort` and `coreDetailed` are MEASURED and asserted equal to the gold's tiers — see exemplar 1's note for why that is an assertion here and not a copy.",
+  "labels": [
+    "Retail Customer",
+    "External Auditor",
+    "Ledger Store",
+    "Event Queue",
+    "Clearing House",
+    "Big Bank plc",
+    "Core Banking"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Banking Context With Boundaries\" with five elements in two boundaries and two relationships.",
+  "shortHTML": "A C4 system context diagram titled &quot;Banking Context With Boundaries&quot; with five elements in two boundaries and two relationships.",
+  "coreShort": "A C4 system context diagram titled \"Banking Context With Boundaries\" with five elements in two boundaries and two relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram titled \"Banking Context With Boundaries\" with five elements in two boundaries and two relationships.</p>\n<p>The elements are two people, one of them external; and three software systems, one of them external.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Retail Customer\", a person: Holds a current account.</li>\n<li>\"External Auditor\", a person, external: Reviews bank records.</li>\n<li>\"Big Bank plc\", an enterprise boundary containing:<ul>\n<li>\"Core Banking\", a system boundary containing:<ul>\n<li>\"Ledger Store\", a database system: Holds every posted transaction.</li>\n<li>\"Event Queue\", a queue system: Carries settlement events.</li>\n</ul></li>\n</ul></li>\n<li>\"Clearing House\", a software system, external: Settles interbank payments.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Ledger Store\" and \"Event Queue\", in both directions, \"Exchanges postings with\", using \"AMQP\".</li>\n<li>\"Ledger Store\", \"Confirms settlement to\", \"Clearing House\", using \"SWIFT\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 system context diagram titled \"Banking Context With Boundaries\" with five elements in two boundaries and two relationships.</p>",
+    "<p>The elements are two people, one of them external; and three software systems, one of them external.</p>",
+    "<li>\"Retail Customer\", a person: Holds a current account.</li>",
+    "<li>\"External Auditor\", a person, external: Reviews bank records.</li>",
+    "<li>\"Big Bank plc\", an enterprise boundary containing:<ul>",
+    "<li>\"Core Banking\", a system boundary containing:<ul>",
+    "<li>\"Ledger Store\", a database system: Holds every posted transaction.</li>",
+    "<li>\"Event Queue\", a queue system: Carries settlement events.</li>",
+    "<li>\"Clearing House\", a software system, external: Settles interbank payments.</li>",
+    "<li>\"Ledger Store\" and \"Event Queue\", in both directions, \"Exchanges postings with\", using \"AMQP\".</li>",
+    "<li>\"Ledger Store\", \"Confirms settlement to\", \"Clearing House\", using \"SWIFT\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1008,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  }
+}

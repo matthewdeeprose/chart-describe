@@ -1,0 +1,17 @@
+{
+  "note": "ITEM 135 FIX 1. F3. Two accTitle: lines and two accDescr: lines: Mermaid draws the LAST of each as the svg's title and desc (measured on every type that draws the directive), so the author's override on the production path is the LAST line too: the words follow the picture.",
+  "labels": [
+    "Routine"
+  ],
+  "detectedType": "cynefin",
+  "short": "A Cynefin diagram with one item.",
+  "shortHTML": "A Cynefin diagram with one item.",
+  "coreShort": "Second title",
+  "coreDetailed": "Second description",
+  "fingerprint": {
+    "detailedChars": 1445,
+    "headings": 8,
+    "listItems": 4,
+    "tables": 0
+  }
+}

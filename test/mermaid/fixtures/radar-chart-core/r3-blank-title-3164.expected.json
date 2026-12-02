@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source r3-blank-title-3164 in the CD-26m message of 10 November 2026). BEHAVIOUR: a radar title made only of U+3164 reads as no title, in the short, the opening paragraph and the table caption. The chart seat quoted (a labelled expectation, matched by the capture): \"(short) A radar chart with three axes and one series.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<p>This radar chart plots one series across three axes.</p>",
+    "<caption>Data table for this radar chart</caption>"
+  ],
+  "forbiddenSubstrings": [
+    "<caption>Data table for: \u3164</caption>"
+  ],
+  "fingerprint": {
+    "detailedChars": 721,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

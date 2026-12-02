@@ -1,0 +1,38 @@
+{
+  "note": "ITEM 121 SESSION 7. The pins are taken verbatim from capture.mjs by scratch/venn-fix-7/build-fixtures-7.mjs, which types none, after each output was read against its rule. VR18 (sweep 6 F1). A union of three naming a set of size 0: the canvas draws no region that names Gamma, so the adapter derives the one pair among the live sets (Alpha and Beta) and none naming Gamma, and the declared union reads with the not-drawn disclosure beside it. Before VR18 the module refused (STOP) and the reader got 'A description could not be generated'. The two arms are the derived pair (present once, the other two FORBIDDEN) and the disclosed union and its item (VR13), disjoint from union-size-zero.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "In A",
+    "Live pair",
+    "All three"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with three circles, two intersections and three items.",
+  "shortHTML": "A Venn diagram with three circles, two intersections and three items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with three circles, two intersections and three items. The three circles are labelled \"Alpha\", \"Beta\" and \"Gamma\". One intersection is drawn in the picture and not written in the code. One item is written in the code and not drawn in the picture.</p>",
+    "<li>\"Alpha\", size 10. This circle contains one item, as follows.",
+    "<li>\"Beta\", size 10. This circle contains no items.</li>",
+    "<li>\"Gamma\", size 0 (written in the code, not drawn in the picture). This circle contains no items.</li>",
+    "<li>\"Alpha\" and \"Beta\" and \"Gamma\" (written in the code, not drawn in the picture). This intersection includes one item, as follows.",
+    "<li>\"Alpha\" and \"Beta\" (drawn in the picture, not written in the code). This intersection includes one item, as follows.",
+    "<dt>Circles</dt><dd>three</dd>",
+    "<dt>Intersections</dt><dd>two</dd>",
+    "<dt>Items</dt><dd>three</dd>",
+    "<dt>Largest circle</dt><dd>\"Alpha\" and \"Beta\", size 10</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Alpha\", size 10. This circle contains one item, as follows.\n<ol>\n<li>\"In A\".</li>\n</ol>\n</li>\n<li>\"Beta\", size 10. This circle contains no items.</li>\n<li>\"Gamma\", size 0 (written in the code, not drawn in the picture). This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Alpha\" and \"Beta\" and \"Gamma\" (written in the code, not drawn in the picture). This intersection includes one item, as follows.\n<ol>\n<li>\"All three\" (written in the code, not drawn in the picture).</li>\n</ol>\n</li>\n<li>\"Alpha\" and \"Beta\" (drawn in the picture, not written in the code). This intersection includes one item, as follows.\n<ol>\n<li>\"Live pair\".</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Alpha\" and \"Gamma\" (drawn in the picture",
+    "\"Beta\" and \"Gamma\" (drawn in the picture"
+  ],
+  "fingerprint": {
+    "detailedChars": 1172,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  }
+}

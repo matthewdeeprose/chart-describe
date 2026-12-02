@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source k31-xy-category-double-space in the CD-31m message of 11 November 2026). BEHAVIOUR: the repeat key: two xychart categories that differ only in the number of spaces are a repeat, told apart as 'the first position' and 'the second position', with position numbers in the table. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A bar chart titled \"t\" showing \"Y\" for three categories. The highest value, 9 at \"Late Autumn\" (the second position), is 125% above the average. || This bar chart titled \"t\" shows \"Y\" for three categories, from \"Late Autumn\" (the first position) to \"Spring\". The chart has one data series.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. The label [\"Late  Autumn\"] is not in \"labels\" because the completeness clause reads white-space-collapsed text (or, for a mark that draws nothing, the library now says 'unlabelled'). Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "t",
+    "Late Autumn",
+    "Spring"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for three categories. The highest value, 9 at \"Late  Autumn\" (the second position), is 125% above the average.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for three categories. The highest value, 9 at &quot;Late  Autumn&quot; (the second position), is 125% above the average.",
+  "expectedSubstrings": [
+    "<p>This bar chart titled \"t\" shows \"Y\" for three categories, from \"Late Autumn\" (the first position) to \"Spring\". The chart has one data series.</p>",
+    "<li><strong>The highest value, 9 at \"Late  Autumn\" (the second position), is 125% above the average.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<p>This bar chart titled \"t\" shows \"Y\" for three categories, from \"Late Autumn\" to \"Spring\". The chart has one data series.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 898,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

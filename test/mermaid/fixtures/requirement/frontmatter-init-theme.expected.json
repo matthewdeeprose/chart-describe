@@ -1,0 +1,29 @@
+{
+  "note": "A frontmatter title PLUS the theme's init directive - item 85's path. The block `---` title `---` then `%%{init: {'theme': 'forest'}}%%` is the shape item 85 found destroyed on render for flowchart; here it pins that the title still reaches the generator and the short names it. The generator tiers are hand-checked against E1's: identical apart from the title text.",
+  "labels": [
+    "signin_logging",
+    "audit_service"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram titled \"Themed controls\" with one requirement, one element and one relationship.",
+  "shortHTML": "A requirement diagram titled &quot;Themed controls&quot; with one requirement, one element and one relationship.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram titled \"Themed controls\" with one requirement, one element and one relationship.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"signin_logging\", a requirement, id \"1\": \"the system shall log every failed sign-in attempt\". Risk high, verified by test.",
+    "<li>\"audit_service\" satisfies \"signin_logging\".</li>",
+    "<h4>Elements</h4>",
+    "<li>\"audit_service\", type \"service\".",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one high</dd>",
+    "<dt>Verification</dt><dd>one by test</dd>",
+    "<dt>Relationships</dt><dd>one satisfies</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 639,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "note": "Item 67, 28 August 2026. The case-A precedent for this item, on the pattern set by items 64 and 65: the fix removed a title source, so the surviving one needs a fixture of its own or the titled branch could break silently. A real state-diagram title is authored in YAML frontmatter — verified by rendering, 28 August 2026: a frontmatter title draws a <text class=\"statediagramTitleText\"> and produces no <title> element, while a bare `title X` body line is not state syntax and draws nothing at all. This fixture's body is byte-identical to state/acctitle-only's, so the two shorts differ ONLY by the ' titled \"...\"' clause and their detailed fingerprints match exactly (3104 chars, 2 headings, 5 list items) — the title is narrated in the short tier and nowhere else. It carries no accTitle on purpose, keeping it a clean guard on the titled branch. NOTE that this fixture would have passed against the pre-fix module too, for the wrong reason: with no <title> element present, extractTitleFromSVG fell through to its geometric guess, sorted the SVG's <text> elements by y and returned the topmost — which happened to be the drawn title caption. It was right by accident. The bite that proves it binds is therefore an inversion of the source read, not a comparison with the pre-fix module; see the item 67 report. shortHTML is an explicit null, pinning the state module's deliberate absence of an HTML short tier.",
+  "labels": ["Reported", "Triaged", "InProgress", "Closed"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram titled \"Accessibility issue lifecycle\" showing a lifecycle with 4 states, starting from the Reported state and ending at the Closed state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 3104,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "note": "ITEM 122 SESSION 5. New. TR1: an indented first node, an over-dedent, an over-indent and two nodes on one line, none disclosed. The depths were checked against the canvas label x (20, 20, 35, 35, 20, 35, 50) before the fixture was written.",
+  "labels": [
+    "top",
+    "mid.txt",
+    "deep",
+    "leaf.txt",
+    "x",
+    "y",
+    "z.txt"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with seven items in three levels.",
+  "shortHTML": "A tree view with seven items in three levels.",
+  "expectedSubstrings": [
+    "<p>The tree view has seven items in three levels: two folders and five files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>Empty folder \"top\".</li>",
+    "<li>File \"mid.txt\". This file contains two items, as follows.",
+    "<li>Empty folder \"deep\".</li>",
+    "<li>File \"leaf.txt\".</li>",
+    "<li>File \"x\". This file contains one item, as follows.",
+    "<li>File \"y\". This file contains one item, as follows.",
+    "<li>File \"z.txt\".</li>",
+    "<dt>Items</dt><dd>seven</dd>",
+    "<dt>Folders</dt><dd>two</dd>",
+    "<dt>Files</dt><dd>five</dd>",
+    "<dt>Leaves</dt><dd>four</dd>",
+    "<dt>Deepest level</dt><dd>three, with \"z.txt\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>Empty folder \"top\".</li>\n<li>File \"mid.txt\". This file contains two items, as follows.\n<ol>\n<li>Empty folder \"deep\".</li>\n<li>File \"leaf.txt\".</li>\n</ol>\n</li>\n<li>File \"x\". This file contains one item, as follows.\n<ol>\n<li>File \"y\". This file contains one item, as follows.\n<ol>\n<li>File \"z.txt\".</li>\n</ol>\n</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>seven</dd>\n<dt>Folders</dt><dd>two</dd>\n<dt>Files</dt><dd>five</dd>\n<dt>Leaves</dt><dd>four</dd>\n<dt>Deepest level</dt><dd>three, with \"z.txt\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 805,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 0
+  }
+}

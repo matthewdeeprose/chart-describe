@@ -1,0 +1,25 @@
+{
+  "note": "Item 187 round C (CD-102s F8, words-only shape), 29 November 2026. The source is the smallest one that matches the words: Start --> Finish, Start --> E1, E1 --> E2, three empty groups One, Two and Three. THIS PINS A KNOWN, FAR-FETCHED LIMIT, NOT A CORRECT READING (seat ruling FC4f): a link between two empty groups is dropped by the group-endpoint resolver, so 'One' reads as an end and 'Two' as unlinked, and FC1 does not reach it. It goes to the flowchart known-issues item. Pinned from scratch capture-DRAFT.md (the edited module); it is green at HEAD as well, because FC1 to FC3 do not touch it. 29 November 2026, item 187 round C2, FC6 (CD-102t): THE PIN WAS REPOINTED because the limit is cured. A link between two empty groups is now kept, so 'One' leads to 'Two' (the overview ends at 'Finish' or 'Two', not 'Finish' or 'One'), the group paragraph gains 'From the group \"One\", proceed to the group \"Two\".', the short reads 'to \"Finish\" or \"Two\"', and detailedChars was 795 and is 845. Step numbers do not move.",
+  "labels": [
+    "Start",
+    "Finish",
+    "One",
+    "Two",
+    "Three"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 2 steps from \"Start\" to \"Finish\" or \"Two\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">2</span> steps from \"Start\" to \"Finish\" or \"Two\".",
+  "expectedSubstrings": [
+    "The group \"One\" holds no steps. From the group \"One\", proceed to the group \"Two\". The group \"Two\" holds no steps. The group \"Three\" holds no steps."
+  ],
+  "forbiddenSubstrings": [
+    "ends at either \"Finish\" or \"One\""
+  ],
+  "fingerprint": {
+    "detailedChars": 845,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

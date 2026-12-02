@@ -1,0 +1,24 @@
+{
+  "note": "Item 195 part 2, 29 November 2026, rule C14 (rulings C4P1, C4P2). The CD-100b X-C2 source, byte for byte from msg-wave-1-CD-100.md: a System_Boundary that reuses the alias of the Enterprise_Boundary holding it. Mermaid's db reuses the one entry and sets its parent to itself, the renderer reaches nothing from the root, and the picture draws no text and no rectangle (measured, docs/mermaid-item-195-part-2-2026-11-29.md, source a01). The old words said `with one element in one boundary` and listed the person. Values from the gate's own capture, never --record-baseline.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram that draws nothing: a boundary reuses the alias \"e\" of the boundary that holds it.",
+  "shortHTML": "A C4 system context diagram that draws nothing: a boundary reuses the alias &quot;e&quot; of the boundary that holds it.",
+  "coreShort": "A C4 system context diagram that draws nothing: a boundary reuses the alias \"e\" of the boundary that holds it.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This C4 system context diagram draws nothing. A boundary reuses the alias \"e\" of the boundary that holds it, so no element written in the code is drawn in the picture.</p>",
+  "expectedSubstrings": [
+    "<p>This C4 system context diagram draws nothing. A boundary reuses the alias \"e\" of the boundary that holds it, so no element written in the code is drawn in the picture.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "with one element in one boundary",
+    "\"P\", a person",
+    "<h4>Elements</h4>",
+    "The elements are"
+  ],
+  "fingerprint": {
+    "detailedChars": 192,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

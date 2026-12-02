@@ -1,0 +1,27 @@
+{
+  "note": "Item 210 round D, 30 November 2026. RD1 (H1) and RD3, CD-102u source u80. A group with one unlabelled and one labelled exit to steps read \"From the group \"Review\": Go to step three, \"Alpha\". If b, go to step four, \"Beta\".\" with no split lead; it now reads \"From the group \"Review\", the flow splits two ways.\" then the same two ways. RD3: the overview clause for one headed group reads \"whose name appears as a heading in the list below\" (it read \"whose names appear as headings in the list below\"). Source copied byte for byte from the chart seat's file. Authored from the captured output of the edited module (scratch/round-D-build-1/capture-NEW.md), which is the authority; the bite for each ruling shows it red with that ruling reverted.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Review",
+    "Gamma",
+    "Delta"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Gamma\" to \"Alpha\" or \"Beta\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Gamma\" to \"Alpha\" or \"Beta\".",
+  "expectedSubstrings": [
+    "From the group \"Review\", the flow splits two ways. Go to step three, \"Alpha\". If b, go to step four, \"Beta\".",
+    "whose name appears as a heading in the list below"
+  ],
+  "forbiddenSubstrings": [
+    "From the group \"Review\": Go to step three",
+    "whose names appear as headings in the list below"
+  ],
+  "fingerprint": {
+    "detailedChars": 1008,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

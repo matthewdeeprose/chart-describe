@@ -1,0 +1,18 @@
+{
+  "note": "UPSTREAM TRIPWIRE, NOT A BOUND ROW. Register item 82, entity slice, enactment 3 (6 October 2026). Ruling (Matthew, 6 October 2026), the carve-out: where what the picture prints is an entity code for a character the author typed plainly (a bare < > &), the words read the author's character and the canvas is an upstream watch. An xychart CATEGORY is such a position: Mermaid 11.17.2 draws `Fish & chips < 40` as the text `Fish &amp; chips &lt; 40` and `Marks < 40` as `Marks &lt; 40` (canvas read for this file, svg <text> verbatim), while the words read the author's characters. The reading was already today's behaviour, so this fixture has NO inversion: nothing in the engine was changed for it and no bite reddens it. It exists so that the day Mermaid's xychart canvas prints the characters, or the category route in the adapter changes, a person is told. A bare & ALONE in a category is drawn as & (measured on `Pass & merit` in xychart-escaping/hostile-labels), and the sanitiser only encodes it when the same label also carries a bare <, which is why the first category carries both. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Marks and grades\" shows \"Candidates\" for three categories. The chart has It now says: This bar chart titled \"Marks and grades\" shows \"Candidates\" for three categories, from \"Fish &amp; chips &lt; 40\" to \"Distinction\". The chart has",
+  "labels": ["Fish & chips < 40", "Marks < 40", "Distinction"],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Marks and grades\" showing \"Candidates\" for three categories. Values range from 18 to 42 with an average of 28.3.",
+  "shortHTML": "A bar chart titled &quot;Marks and grades&quot; showing &quot;Candidates&quot; for three categories. Values range from 18 to 42 with an average of 28.3.",
+  "expectedSubstrings": [
+    "<tr><th scope=\"row\">Fish &amp; chips &lt; 40</th><td>42</td></tr>",
+    "<tr><th scope=\"row\">Marks &lt; 40</th><td>18</td></tr>"
+  ],
+  "forbiddenSubstrings": ["&amp;amp;", "&amp;lt;", "<b>"],
+  "fingerprint": {
+    "detailedChars": 899,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

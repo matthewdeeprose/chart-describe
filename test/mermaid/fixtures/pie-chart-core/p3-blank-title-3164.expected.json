@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source p3-blank-title-3164 in the CD-26m message of 10 November 2026). BEHAVIOUR: a pie title made only of U+3164 reads as no title, in the short and in the opening paragraph. The chart seat quoted (a labelled expectation, matched by the capture): \"(short) A pie chart showing the distribution of two categories. Dogs is the largest segment at 70.0%, representing over half of the total.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Cats",
+    "Dogs"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of two categories. Dogs is the largest segment at 70.0%, representing over half of the total.",
+  "shortHTML": "A pie chart showing the distribution of two categories. Dogs is the largest segment at 70.0%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<p>This pie chart shows the distribution of categories.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<p>This pie chart titled \"<span class=\"diagram-title\">\u3164</span>\" shows the distribution of categories.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1843,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

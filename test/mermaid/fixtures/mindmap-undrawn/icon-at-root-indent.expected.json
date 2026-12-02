@@ -1,0 +1,18 @@
+{
+  "note": "Item 189 build 2 (mindmap), 21 November 2026, ruling MM2; finding M4 (CD-44b), source M4 of the measurement (byte for byte): an `::icon(...)` line at the ROOT's own indent, between the root and its child. It decorates Root and is not a node at any indent. Before the ruling it was read as a second node at the root's indent, which popped the root off the stack and made the module fall over: 'central concept \"Unknown\" containing 0 concepts organised into 0 levels'; Mermaid draws 2 nodes (Root, A). Needles and both shorts taken verbatim from capture.mjs output.",
+  "labels": ["Root", "A"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Root\" containing 2 concepts organised into 2 levels. The main branches are: A.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Root</span>\" containing <span class=\"diagram-node-count\">2</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">A</span></span>.",
+  "fingerprint": {
+    "detailedChars": 1791,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "and contains 2 total concepts organised into 2 levels.</p>",
+    "<ul class=\"mindmap-main-topics\"><li><span class=\"mindmap-topic\">A</span></li></ul>"
+  ],
+  "forbiddenSubstrings": ["Unknown", "Icon: home", "could not be parsed"]
+}

@@ -1,0 +1,36 @@
+{
+  "note": "ITEM 122 SESSION 7 (the treeView fix). New. TF1, the BARE arm: a bare & beside a tag in a description. Mermaid's sanitiser writes &amp; for it and the canvas prints that code, so the db string reads &amp;; the author typed &, so the words read & (escaped once in the HTML). Disjoint from description-typed-ampersand, which holds the same db bytes with a TYPED &amp;.",
+  "labels": [
+    "docs",
+    "guide.md",
+    "index.md",
+    "the docs & <i>more</i> too"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with three items in two levels.",
+  "shortHTML": "A tree view with three items in two levels.",
+  "expectedSubstrings": [
+    "<p>The tree view has three items in two levels: one folder and two files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>Folder \"docs\". This folder contains two items, as follows.",
+    "<li>File \"guide.md\", described as \"the docs &amp; &lt;i&gt;more&lt;/i&gt; too\".</li>",
+    "<li>File \"index.md\".</li>",
+    "<dt>Items</dt><dd>three</dd>",
+    "<dt>Folders</dt><dd>one</dd>",
+    "<dt>Files</dt><dd>two</dd>",
+    "<dt>Leaves</dt><dd>two</dd>",
+    "<dt>Deepest level</dt><dd>two, with \"guide.md\" and \"index.md\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>one</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>Folder \"docs\". This folder contains two items, as follows.\n<ol>\n<li>File \"guide.md\", described as \"the docs &amp; &lt;i&gt;more&lt;/i&gt; too\".</li>\n<li>File \"index.md\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>three</dd>\n<dt>Folders</dt><dd>one</dd>\n<dt>Files</dt><dd>two</dd>\n<dt>Leaves</dt><dd>two</dd>\n<dt>Deepest level</dt><dd>two, with \"guide.md\" and \"index.md\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>one</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;"
+  ],
+  "fingerprint": {
+    "detailedChars": 674,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

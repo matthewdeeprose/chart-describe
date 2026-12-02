@@ -1,0 +1,26 @@
+{
+  "note": "CHART-CORE WITNESS X6 (7 November 2026; the chart-describe seat's CD-15 (the chart-describe core as vendored at 721f5ed), relayed in the design seat's brief of 7 November 2026, RW1 X6). BEHAVIOUR: a flat top counts as one peak. The chart seat reported (a labelled expectation, matched by the capture): \"a cyclic pattern with three peaks and two troughs.\" The second needle is a CD-16 noun sentence (the label noun in place of 'points') that this source also reaches; it is what keeps the fixture red when only the CD-15 file is restored in front of CD-16. Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md). 7 November 2026 (CD-20s): the vendored description library moved to public 373298b (round 3); \"The data shows a cyclic pattern with three peaks and two troughs.\" became \"The data rises and falls repeatedly, with three peaks and two troughs.\" and the bullet \"The line series fluctuates with no clear trend.\" is no longer printed (the opening already says it), so detailedChars went 1277 to 1225 and listItems 5 to 4, and the expectedSubstring that pinned the old sentence was replaced verbatim from the run; the new forbidden needle \"The data shows a cyclic pattern\" keeps the old wording out. 11 November 2026 (CD-28s): the vendored description library moved to public 7e8533d (round 5); the opening sentence now reads \"The line series fluctuates with no clear trend\" in place of \"is fluctuating with no clear trend\", so short, shortHTML and detailedChars (1225 to 1221) were re-recorded from the run.",
+  "labels": [
+    "Flat-topped peaks",
+    "Count",
+    "Jan",
+    "Oct"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Flat-topped peaks\" showing \"Count\" over 10 months. The line series fluctuates with no clear trend, with values between 1 and 5.",
+  "shortHTML": "A line chart titled &quot;Flat-topped peaks&quot; showing &quot;Count&quot; over 10 months. The line series fluctuates with no clear trend, with values between 1 and 5.",
+  "expectedSubstrings": [
+    "<li>The data rises and falls repeatedly, with three peaks and two troughs.</li>",
+    "<li>The line series peaks at 5, at six of the months.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The line series peaks at 5, at six points.</li>",
+    "The data shows a cyclic pattern"
+  ],
+  "fingerprint": {
+    "detailedChars": 1221,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

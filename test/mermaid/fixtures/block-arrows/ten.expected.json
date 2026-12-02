@@ -1,0 +1,37 @@
+{
+  "note": "R5's COUNT CONVENTION AT THE DIGIT THRESHOLD, on all three surfaces at once. Added 14 September 2026, register item 80 session 6 (fix), pinning hostile sweep P17. R5 rules one to nine as words and 10 and above as digits, on both tiers and for every count; gold exemplar E6 reaches the threshold for the BLOCK count at 10 blocks and for nothing else. This source reaches it for the ARROW count in three separate places that are three separate code paths — the short tier's `, and 10 arrows`, the overview's `connected by 10 arrows`, and B6's per-block qualifier `, with 10 arrows` — beside `, with one arrow` ten times, so the word branch and the digit branch are both live in one reading and a change that broke either is visible. THE FORBIDDEN STRINGS ARE THE WORD FORM WHERE THE DIGIT BELONGS, one per surface, so a regression that reached only the qualifier would not hide behind a green overview. `with 1 arrow` is forbidden separately because it is the OTHER failure — the digit form where the word belongs — and because contract clause C8, which exists to catch `1 <plural>`, cannot see `1 arrow`: the noun is singular and the clause is right not to fire. NOTE WHY C8 DOES NOT FIRE ON `10 arrows` EITHER: its digit branch requires the `1` to be followed by whitespace, and here it is followed by `0`. So this fixture is pinning something no contract clause covers, which is why it is worth a file. The eleven blocks also give a three-row grid with an uneven last row, and the Arrows list runs through five relation forms as a by-product — those are pinned properly by `block-relations/every-form` and are not restated in the needles here.",
+  "labels": [
+    "Hub",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with 11 blocks in three rows across four columns, and 10 arrows.",
+  "shortHTML": "A block diagram with 11 blocks in three rows across four columns, and 10 arrows.",
+  "coreShort": "A block diagram with 11 blocks in three rows across four columns, and 10 arrows.",
+  "expectedSubstrings": [
+    "<p>This block diagram shows 11 blocks in three rows across four columns, connected by 10 arrows.</p>",
+    "<li>\"Hub\", with 10 arrows.</li>",
+    "<li>\"S1\", with one arrow.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "with ten arrows",
+    "connected by ten arrows",
+    "and ten arrows",
+    "with 1 arrow"
+  ],
+  "fingerprint": {
+    "detailedChars": 1154,
+    "headings": 3,
+    "listItems": 24,
+    "tables": 0
+  }
+}

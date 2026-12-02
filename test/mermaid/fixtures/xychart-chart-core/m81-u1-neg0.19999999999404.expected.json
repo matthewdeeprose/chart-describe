@@ -1,0 +1,26 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 16 (25 November 2026; the chart-describe seat's round 16, arm uc (CD-81x, public 384ef91), synced as ff49074 (CD-84s, public 475075a), source m81-u1-neg0.19999999999404 in the chart seat's round 16 messages (CD-82m2 pre-run message, 24 November 2026, and the CD-84s SYNC LANDED note, 25 November 2026)). BEHAVIOUR: an xychart bar chart where the average sits beside range ends typed to 15 or more significant figures. Round 16, arm uc (CD-81x, public 384ef91): the average is written from the exact digits and \"strictly between the ends\" is judged on the decimal text, so the average no longer reads through a double (the last digit moves) or one decimal longer than it needs to be. On the library at ff49074^ the short tier read \"A bar chart titled \"t\" showing \"Y\" for e...99999403997. (156 characters in all)\" and now reads \"A bar chart titled \"t\" showing \"Y\" for e...99999403998. (156 characters in all)\"; the detailed range sentence read \"Values range from -0.19999999999404 to -...99999403997. (99 characters in all)\" and now reads \"Values range from -0.19999999999404 to -...99999403998. (99 characters in all)\"; the average line read \"Average value: -0.19999999999403997.\" and now reads \"Average value: -0.19999999999403998.\". The whole .mmd, the before and after lines and the quoted source all came from the CD-82m2 message and equal the chart seat's own builders (make-reach76.mjs and make-reach81.mjs run unchanged, and the literals in make-reach72.mjs and make-reach82.mjs), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD and is a whole list item, and each forbidden needle is the whole list item the library printed at ff49074^ (closing tag included), checked by script not to occur in, or be a prefix of any list item of, the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round16-2026-11-25.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for eight categories. Values range from -0.19999999999404 to -0.1999999999940399 with an average of -0.19999999999403998.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for eight categories. Values range from -0.19999999999404 to -0.1999999999940399 with an average of -0.19999999999403998.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from -0.19999999999404 to -0.1999999999940399 with an average of -0.19999999999403998.</strong></li>",
+    "<li>Average value: -0.19999999999403998.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>Values range from -0.19999999999404 to -0.1999999999940399 with an average of -0.19999999999403997.</strong></li>",
+    "<li>Average value: -0.19999999999403997.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1351,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

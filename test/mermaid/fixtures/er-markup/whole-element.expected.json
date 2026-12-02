@@ -1,0 +1,33 @@
+{
+  "note": "Register item 112, enact 1, iteration 6 (er, 23 October 2026): script, style and iframe carry nothing into the words. All three ER positions are group Q: the raw string reaches the adapter, where `Note<style>p{}</style> text<script>alert(2)</script> end` would be read with `p{}` and `alert(2)` before this change, and now reads `Note text end` by deleteWholeElements. The alias (`Start<script>alert(1)</script> here`, `Middle<iframe src=x></iframe> step`) and the relationship label (`Link<script>alert(3)</script> now`) are bound the same way. Needles taken verbatim from capture.mjs --out output. Bound by replaceDrawnMarkup's deleteWholeElements option: forced false, every forbidden string appears.",
+  "labels": [
+    "Start here",
+    "Middle step",
+    "Note text end",
+    "Link now"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 2 entities and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>Start here: one attribute.",
+    "<li>name: string. Comment: Note text end.</li>",
+    "<li>Middle step: one attribute.",
+    "<li>The \"Link now\" relationship links each Start here to zero or more Middle step records; each Middle step is linked to exactly one Start here record.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "alert(1)",
+    "alert(2)",
+    "alert(3)",
+    "p{}",
+    "&lt;script",
+    "&lt;style",
+    "&lt;iframe"
+  ],
+  "fingerprint": {
+    "detailedChars": 744,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

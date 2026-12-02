@@ -1,0 +1,53 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enacted on the c4 surface: a line break the picture draws is read as a space; a tag the picture prints as characters is read as written. Measured on 11.17.2 (docs/mermaid-item-82-enact-3-2026-10-02.md section 1): on an element's label, description and technology, a boundary's label, and a relationship's label and technology the canvas draws every typed spelling as a break and draws `#lt;br#gt;` as the characters. The person `Receive<br>desk` with description `Hands<br/>in forms`, the boundary `Front<br>office`, the technology `Java<BR>Spring`, the edge-break description `<br>Lead and trail<br>`, and the relationship `Pass<br>forward` with technology `HTTPS<br />JSON` carry typed forms and must narrate with one space, the edge breaks removed with no space left. The container `Check#lt;br#gt;app` with description `Escaped#lt;br#gt;descr`, the technology `SQL#lt;br#gt;Server` and the relationship `Reads#lt;br#gt;rows` with technology `JDBC#lt;br#gt;pool` carry the escaped form and must narrate as the characters, escaped once in the HTML. THE TITLE CARRIES NO BREAK, ON PURPOSE: the canvas prints a typed tag in the title, so it reads `<br>` as written, and the plain short quotes the title, where a `<br>` fails contract clause C2; the adapter's break self-check pins the title instead. `&lt;br&gt;` is not used: on element positions the canvas prints it as the characters while the module receives the entity text, a decode question older than item 82 that no bite here can redden. A relationship description is not drawn by the canvas and is not exercised. The decision is made in the parse adapter (decodePlaceholdersBreaks via c4WrappedTextBreaks) on the raw string. Authored as predictions before any capture; needles were then taken verbatim from capture.mjs --out output, split so that no needle spans a typed and an escaped position. The needle sets are disjoint by design: the typed set reddens when the transform is off, the escaped set reddens when the transform also collapses the decoded form.",
+  "labels": [
+    "Receive desk",
+    "Hands in forms",
+    "Front office",
+    "Check<br>app",
+    "Java Spring",
+    "Escaped<br>descr",
+    "Records store",
+    "SQL<br>Server",
+    "Lead and trail",
+    "Pass forward",
+    "HTTPS JSON",
+    "Reads<br>rows",
+    "JDBC<br>pool"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 container diagram titled \"Item 82 break fixture\" with three elements in one boundary and two relationships.",
+  "shortHTML": "A C4 container diagram titled &quot;Item 82 break fixture&quot; with three elements in one boundary and two relationships.",
+  "fingerprint": {
+    "detailedChars": 724,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"Receive desk\", a person: Hands in forms.</li>",
+    "<li>\"Front office\", a system boundary containing:<ul>",
+    "a container using \"Java Spring\":",
+    ": Lead and trail.</li>",
+    "<li>\"Receive desk\", \"Pass forward\", ",
+    "using \"HTTPS JSON\".</li>",
+    "<li>\"Check&lt;br&gt;app\", a container using ",
+    ": Escaped&lt;br&gt;descr.</li>",
+    "a container using \"SQL&lt;br&gt;Server\":",
+    "<li>\"Check&lt;br&gt;app\", \"Reads&lt;br&gt;rows\", \"Records store\", using \"JDBC&lt;br&gt;pool\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Receive&lt;br&gt;desk",
+    "Hands&lt;br/&gt;in forms",
+    "Front&lt;br&gt;office",
+    "Java&lt;BR&gt;Spring",
+    "&lt;br&gt;Lead and trail",
+    "Pass&lt;br&gt;forward",
+    "HTTPS&lt;br /&gt;JSON",
+    "Check app",
+    "Escaped descr",
+    "SQL Server",
+    "Reads rows",
+    "JDBC pool"
+  ]
+}

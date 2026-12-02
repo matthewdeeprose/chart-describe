@@ -1,0 +1,27 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold E5. One circle: no Intersections section, and the Largest circle row reads none; there is only one circle. Item o2 has no label and is drawn, and quoted, as its id.",
+  "labels": [
+    "Only one",
+    "Alpha"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with one circle, no intersections and two items.",
+  "shortHTML": "A Venn diagram with one circle, no intersections and two items.",
+  "coreShort": "A Venn diagram with one circle, no intersections and two items.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A Venn diagram with one circle, no intersections and two items. The circle is labelled \"Only one\".</p>\n<h4>Circles</h4>\n<ol>\n<li>\"Only one\". This circle contains two items, as follows.\n<ol>\n<li>\"Alpha\".</li>\n<li>\"o2\".</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Circles</dt><dd>one</dd>\n<dt>Intersections</dt><dd>none</dd>\n<dt>Items</dt><dd>two</dd>\n<dt>Largest circle</dt><dd>none; there is only one circle</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with one circle, no intersections and two items. The circle is labelled \"Only one\".</p>",
+    "<li>\"Only one\". This circle contains two items, as follows.",
+    "<dt>Circles</dt><dd>one</dd>",
+    "<dt>Intersections</dt><dd>none</dd>",
+    "<dt>Items</dt><dd>two</dd>",
+    "<dt>Largest circle</dt><dd>none; there is only one circle</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Only one\". This circle contains two items, as follows.\n<ol>\n<li>\"Alpha\".</li>\n<li>\"o2\".</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 444,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

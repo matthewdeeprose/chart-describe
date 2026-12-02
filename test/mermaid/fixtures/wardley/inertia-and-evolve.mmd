@@ -1,0 +1,17 @@
+wardley-beta
+title Change and inertia
+anchor Team [0.95, 0.50]
+component Process [0.80, 0.30] inertia
+component Tooling [0.65, 0.40]
+component Fleet [0.50, 0.55]
+Team -> Process
+Process -> Tooling
+Tooling -> Fleet
+evolve Process 0.60
+evolve Fleet 0.90
+pipeline Fleet {
+  component Scooters [0.05]
+  component Vans [0.45]
+  component Bikes [0.65]
+}
+note "Mind the gap" [0.07, 0.60]

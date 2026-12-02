@@ -1,0 +1,29 @@
+{
+  "note": "Rule XC17's single-value form on a LINE series, and the corpus's answer to the probe sweep's worst finding. Before it, `analyseTrend` returned the TRENDS.UNKNOWN SENTINEL below two values and `buildTakeaway` interpolated it raw, so the plain short tier — the SVG aria-label and the visible figcaption — read \"The line series is unknown, with values between 42 and 42.\" TREND_CLAUSE guarded the same value correctly two functions away, which is why the defect survived: the module already knew the string was unspeakable in one place and spoke it in another (XP8). The fixture also pins XP6's singular noun (`over one category`, not `over one categories`) and XP9's collapsed range. The forbidden needle `is unknown` is the sharpest in the corpus: it cannot occur in any correct output, so any revert of the XC17 guard reddens it. Source is probe 3a verbatim. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This line chart titled \"Applications received\" shows \"Applications\" over one category. The chart has It now says: This line chart titled \"Applications received\" shows \"Applications\" over one category, \"Total\". The chart has",
+  "labels": [
+    "Total",
+    "Applications"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Applications received\" showing \"Applications\" over one category. The chart has a single value, 42, at \"Total\".",
+  "shortHTML": "A line chart titled &quot;Applications received&quot; showing &quot;Applications&quot; over one category. The chart has a single value, 42, at &quot;Total&quot;.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This line chart titled \"Applications received\" shows \"Applications\" over one category, \"Total\". The chart has one data series.</p>\n<p>Categories are plotted on the x-axis, and the y-axis, \"Applications\", runs from 0 to 100.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The chart has a single value, 42, at \"Total\".</strong></li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Applications received</caption>\n<thead><tr><th scope=\"col\">Category</th><th scope=\"col\">Applications</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Total</th><td>42</td></tr>\n</tbody>\n</table>",
+    "<p>This line chart titled \"Applications received\" shows \"Applications\" over one category, \"Total\". The chart has one data series.</p>",
+    "<li><strong>The chart has a single value, 42, at \"Total\".</strong></li>",
+    "<h4>Key Insights</h4>\n<ul>\n<li><strong>The chart has a single value, 42, at \"Total\".</strong></li>\n</ul>"
+  ],
+  "forbiddenSubstrings": [
+    "is unknown",
+    "Values range from 42 to 42",
+    "one categories",
+    "peaks at 42",
+    "reaches its lowest point"
+  ],
+  "fingerprint": {
+    "detailedChars": 608,
+    "headings": 3,
+    "listItems": 1,
+    "tables": 1
+  }
+}

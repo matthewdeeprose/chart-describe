@@ -1,0 +1,30 @@
+{
+  "note": "Item 187 round C2, FC6 (CD-102t G1d, FALSE), 29 November 2026. Two groups that hold steps, joined through an empty group. At HEAD both links to and from the empty group were dropped, so the diagram read as 'two separate flows' with Beta and Gamma as an end and a start. FC6: both links are kept, as an exit to a group and an exit from an empty group into a group (FC6a), and the diagram is one flow from Alpha to Delta. Step numbers do not move. Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Delta",
+    "Left",
+    "Right",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in two groups, from \"Alpha\" to \"Delta\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in two groups, from \"Alpha\" to \"Delta\".",
+  "expectedSubstrings": [
+    "It begins at \"Alpha\" and ends at \"Delta\".",
+    "From the group \"Left\", proceed to the group \"Empty\".",
+    "From the group \"Empty\", proceed to the group \"Right\"."
+  ],
+  "forbiddenSubstrings": [
+    "separate flows",
+    "begins at either \"Alpha\" or \"Gamma\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1015,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

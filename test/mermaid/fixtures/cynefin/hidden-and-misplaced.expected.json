@@ -1,0 +1,50 @@
+{
+  "note": "ITEM 135 FIXTURES 1. New. Both Overview disclosure items together, in the rule's order (hidden before misplaced): two items in Confusion are written in the code, and one item in Complex is drawn in the Chaotic region. 10 items in digits, a tie for most items.",
+  "labels": [
+    "x5",
+    "c5"
+  ],
+  "detectedType": "cynefin",
+  "short": "A Cynefin diagram with 10 items.",
+  "shortHTML": "A Cynefin diagram with 10 items.",
+  "expectedSubstrings": [
+    "<li>This Cynefin diagram has 10 items.</li>",
+    "<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>",
+    "<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>",
+    "<li>Two items in Confusion are written in the code, not drawn in the picture.</li>",
+    "<li>One item is drawn outside its own domain in the picture.</li>",
+    "<h5>Complex, top left</h5>",
+    "<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". Five items:</p>",
+    "<li>\"x1\"</li>",
+    "<li>\"x2\"</li>",
+    "<li>\"x3\"</li>",
+    "<li>\"x4\"</li>",
+    "<li>\"x5\" (drawn in the Chaotic region of the picture)</li>",
+    "<h5>Complicated, top right</h5>",
+    "<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". No items.</p>",
+    "<h5>Chaotic, bottom left</h5>",
+    "<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". No items.</p>",
+    "<h5>Clear, bottom right</h5>",
+    "<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". No items.</p>",
+    "<h5>Confusion, centre</h5>",
+    "<p>Labelled \"Disorder\". Five items:</p>",
+    "<li>\"c1\"</li>",
+    "<li>\"c2\"</li>",
+    "<li>\"c3\"</li>",
+    "<li>\"c4\" (written in the code, not drawn in the picture)</li>",
+    "<li>\"c5\" (written in the code, not drawn in the picture)</li>",
+    "<dt>Items</dt><dd>10</dd>",
+    "<dt>Arrows</dt><dd>none</dd>",
+    "<dt>Most items</dt><dd>Complex and Confusion, with five items each</dd>",
+    "<dt>Empty domains</dt><dd>Complicated, Chaotic and Clear</dd>",
+    "<h4>Overview</h4>\n<ul>\n<li>This Cynefin diagram has 10 items.</li>\n<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>\n<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>\n<li>Two items in Confusion are written in the code, not drawn in the picture.</li>\n<li>One item is drawn outside its own domain in the picture.</li>\n</ul>",
+    "<h4>Domains</h4>\n<h5>Complex, top left</h5>\n<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". Five items:</p>\n<ul>\n<li>\"x1\"</li>\n<li>\"x2\"</li>\n<li>\"x3\"</li>\n<li>\"x4\"</li>\n<li>\"x5\" (drawn in the Chaotic region of the picture)</li>\n</ul>\n<h5>Complicated, top right</h5>\n<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". No items.</p>\n<h5>Chaotic, bottom left</h5>\n<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". No items.</p>\n<h5>Clear, bottom right</h5>\n<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". No items.</p>\n<h5>Confusion, centre</h5>\n<p>Labelled \"Disorder\". Five items:</p>\n<ul>\n<li>\"c1\"</li>\n<li>\"c2\"</li>\n<li>\"c3\"</li>\n<li>\"c4\" (written in the code, not drawn in the picture)</li>\n<li>\"c5\" (written in the code, not drawn in the picture)</li>\n</ul>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>10</dd>\n<dt>Arrows</dt><dd>none</dd>\n<dt>Most items</dt><dd>Complex and Confusion, with five items each</dd>\n<dt>Empty domains</dt><dd>Complicated, Chaotic and Clear</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1880,
+    "headings": 8,
+    "listItems": 15,
+    "tables": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - rulings RR20 and RR23 together, on a source AUTHORED this session because the sweep has no witness reaching both clamped sentences at once: an author max of 60 below the 80, an author min of 20 above the 10. WHAT IT PINS: RD4's order, above before below, each in its singular form, and RR23's 'at the scale's maximum'. Disjoint from below-minimum: swapping the two sentences reddens this fixture alone, and dropping the capitalisation of a plural count reddens that one alone. The forbidden needle is the scale paragraph with the below sentence missing.",
+  "labels": [
+    "Above and below",
+    "Attack",
+    "Defence",
+    "Speed",
+    "Team A"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart titled \"Above and below\" with three axes and one series.",
+  "shortHTML": "A radar chart titled &quot;Above and below&quot; with three axes and one series.",
+  "expectedSubstrings": [
+    "<p>The scale runs from 20 to 60. One value is above 60 and is drawn at the scale's maximum. One value is below 20 and is drawn at the centre.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<p>The scale runs from 20 to 60. One value is above 60 and is drawn at the scale's maximum.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 902,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

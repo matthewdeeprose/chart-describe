@@ -1,0 +1,24 @@
+{
+  "note": "Item 189 build 4 (architecture), rule AR2, finding A3 (21 November 2026). The source is byte for byte `A3.mmd` from the item 189 measurement 1 scratch folder. A `%%` comment line holds a service statement (`%% comment with service z(server)[Z]`). The old service pattern was not anchored, so it read the comment as a third service: the words counted three services and listed `Z (server)`. Mermaid's db holds two services and one connection. THE FORBIDDEN NEEDLE is the false service name span; the correct output has no service named Z.",
+  "labels": [
+    "Hello",
+    "World"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram containing 2 services with 1 connection.",
+  "shortHTML": "An architecture diagram containing <span class=\"diagram-count\">2</span> services with <span class=\"diagram-count\">1</span> connection.",
+  "expectedSubstrings": [
+    "This architecture diagram contains <span class=\"diagram-count\">2</span> services.",
+    "<span class=\"architecture-source\">Hello</span> connects with <span class=\"architecture-target\">World</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"architecture-service-name\">Z</span>",
+    "<span class=\"diagram-count\">3</span> services"
+  ],
+  "fingerprint": {
+    "detailedChars": 2208,
+    "headings": 5,
+    "listItems": 3,
+    "tables": 0
+  }
+}

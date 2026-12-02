@@ -1,0 +1,27 @@
+{
+  "note": "ITEM 114 SESSION 5. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md (VERSION 1, FROZEN), EDGE7, by a script that types nothing; the module's capture agreed with those bytes exactly, which is the two routes to one number this fixture rests on. One field of ONE bit: the singular agrees everywhere (1 bit, bit 0, the Summary's three rows naming the same field). Clause C8 forced the agreement; the forbidden needles are the spelling it refuses.",
+  "labels": [
+    "Only"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram with one field over 1 bit in one row of 32 bits.",
+  "shortHTML": "A packet diagram with one field over 1 bit in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram with one field over 1 bit in one row of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"Only\"</td><td>bit 0</td><td>1 bit</td><td>row one</td></tr>",
+    "<li>Row one, bit 0: \"Only\".</li>",
+    "<dt>Length</dt><dd>1 bit</dd>",
+    "<dt>Narrowest field</dt><dd>\"Only\", 1 bit</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "1 bits",
+    "<h4>Fields</h4>\n<ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 593,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

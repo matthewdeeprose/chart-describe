@@ -1,0 +1,45 @@
+{
+  "note": "ITEM 122 SESSION 5. EXTRACTED from docs/mermaid-treeview-gold-targets-2026-10-24.md (VERSION 1, FROZEN) by scratch/treeview-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold E6, no acc lines in the frozen source. Twelve siblings: digits from 10 (TR10), no cap (TR11), the empty folders kind left out (TR13b), two highlights named, and the Deepest level row giving a count above five (TR14a).",
+  "labels": [
+    "chapter-01.md",
+    "chapter-12.md"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with 12 items in one level.",
+  "shortHTML": "A tree view with 12 items in one level.",
+  "coreShort": "A tree view with 12 items in one level.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>The tree view has 12 items in one level: 12 files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code). Two items are highlighted.</p>\n<h4>Tree</h4>\n<ol>\n<li>File \"chapter-01.md\".</li>\n<li>File \"chapter-02.md\", highlighted.</li>\n<li>File \"chapter-03.md\".</li>\n<li>File \"chapter-04.md\".</li>\n<li>File \"chapter-05.md\".</li>\n<li>File \"chapter-06.md\".</li>\n<li>File \"chapter-07.md\", highlighted.</li>\n<li>File \"chapter-08.md\".</li>\n<li>File \"chapter-09.md\".</li>\n<li>File \"chapter-10.md\".</li>\n<li>File \"chapter-11.md\".</li>\n<li>File \"chapter-12.md\".</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>12</dd>\n<dt>Folders</dt><dd>none</dd>\n<dt>Files</dt><dd>12</dd>\n<dt>Leaves</dt><dd>12</dd>\n<dt>Deepest level</dt><dd>one, with 12 items</dd>\n<dt>Highlighted</dt><dd>\"chapter-02.md\" and \"chapter-07.md\"</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>The tree view has 12 items in one level: 12 files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code). Two items are highlighted.</p>",
+    "<li>File \"chapter-01.md\".</li>",
+    "<li>File \"chapter-02.md\", highlighted.</li>",
+    "<li>File \"chapter-03.md\".</li>",
+    "<li>File \"chapter-04.md\".</li>",
+    "<li>File \"chapter-05.md\".</li>",
+    "<li>File \"chapter-06.md\".</li>",
+    "<li>File \"chapter-07.md\", highlighted.</li>",
+    "<li>File \"chapter-08.md\".</li>",
+    "<li>File \"chapter-09.md\".</li>",
+    "<li>File \"chapter-10.md\".</li>",
+    "<li>File \"chapter-11.md\".</li>",
+    "<li>File \"chapter-12.md\".</li>",
+    "<dt>Items</dt><dd>12</dd>",
+    "<dt>Folders</dt><dd>none</dd>",
+    "<dt>Files</dt><dd>12</dd>",
+    "<dt>Leaves</dt><dd>12</dd>",
+    "<dt>Deepest level</dt><dd>one, with 12 items</dd>",
+    "<dt>Highlighted</dt><dd>\"chapter-02.md\" and \"chapter-07.md\"</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>File \"chapter-01.md\".</li>\n<li>File \"chapter-02.md\", highlighted.</li>\n<li>File \"chapter-03.md\".</li>\n<li>File \"chapter-04.md\".</li>\n<li>File \"chapter-05.md\".</li>\n<li>File \"chapter-06.md\".</li>\n<li>File \"chapter-07.md\", highlighted.</li>\n<li>File \"chapter-08.md\".</li>\n<li>File \"chapter-09.md\".</li>\n<li>File \"chapter-10.md\".</li>\n<li>File \"chapter-11.md\".</li>\n<li>File \"chapter-12.md\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>12</dd>\n<dt>Folders</dt><dd>none</dd>\n<dt>Files</dt><dd>12</dd>\n<dt>Leaves</dt><dd>12</dd>\n<dt>Deepest level</dt><dd>one, with 12 items</dd>\n<dt>Highlighted</dt><dd>\"chapter-02.md\" and \"chapter-07.md\"</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "no folders"
+  ],
+  "fingerprint": {
+    "detailedChars": 899,
+    "headings": 3,
+    "listItems": 12,
+    "tables": 0
+  }
+}

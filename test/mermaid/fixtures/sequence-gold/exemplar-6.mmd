@@ -1,0 +1,19 @@
+sequenceDiagram
+    title Incident bridge
+    actor L as Lead
+    participant Ops as Operations
+    participant Net as Network
+    participant Db as Database
+    participant App as Application
+    participant Comms as Communications
+    links Comms: {"Status page": "https://status.example.org"}
+    L<<->>Ops: Open bridge
+    Note left of L: Lead chairs the call
+    Ops->>Net: Check links
+    Net--xOps: No response
+    Ops->>Db: Check replication
+    Db-->>Ops: Lag of two minutes
+    Ops<<-->>App: Compare error rates
+    Note right of Comms: Drafts the status update
+    L->>Comms: Publish update
+    Note over Comms: Posted to the status page

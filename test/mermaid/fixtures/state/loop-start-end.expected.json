@@ -1,0 +1,16 @@
+{
+  "note": "Item 188 round A3, SA12 (28 November 2026; finding S3-3 of the CD-102c third review, source n30). Round A2's SA9 dropped 'and ending at the X state' whenever the only start was the only end, which was right for a composite and left a plain loop that ends where it began without its end in the short. SA12 amends it: when the only start and the only end are the same state the short reads 'starting from and ending at the A state.', for every such diagram, composite or not. With several starts or ends the clause is unchanged. The detailed tier still says 'The process can end from the A state.', pinned below so the two tiers cannot drift apart. The old A2 form is excluded by the exact short. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["A", "B"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from and ending at the A state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "The process can end from the <span class=\"diagram-state\">A</span> state."
+  ],
+  "fingerprint": {
+    "detailedChars": 2549,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

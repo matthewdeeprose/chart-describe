@@ -1,0 +1,7 @@
+C4Context
+    title Duplicate Labels
+    System(first, "Payments", "The first one.")
+    System(second, "Payments", "The second one.")
+    System(unique, "Settlements", "A label no other element carries.")
+    Rel(first, second, "Replicates to", "TCP")
+    Rel(second, unique, "Reports to", "TCP")

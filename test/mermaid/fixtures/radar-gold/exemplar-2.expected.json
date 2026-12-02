@@ -1,0 +1,30 @@
+{
+  "note": "GOLD EXEMPLAR 2 of 6 (register item 93) - the representative chart: five axes, two series, an author max and min. SOURCE AND EVERY EXPECTED TIER TAKEN from the FROZEN gold document (VERSION 2) and written by hand before the gate ran. WHAT IT PINS THAT NO OTHER RADAR FIXTURE DOES: RD4's AUTHOR branch with no clipping (the bare range sentence), RD3's five-axis join, and RD14's MIXED form, a pair higher on some axes and lower on the rest. The forbidden needle is the higher-only sentence a comparison that lost its lower list would end on, so a bite on the mixed arm reddens it; that arm's bite and the collapse arm's (exemplar 4) redden disjoint fixture sets.",
+  "labels": [
+    "Module feedback, semester one",
+    "Clarity",
+    "Pace",
+    "Workload",
+    "Support",
+    "Materials",
+    "Lecture",
+    "Seminar"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart titled \"Module feedback, semester one\" with five axes and two series.",
+  "shortHTML": "A radar chart titled &quot;Module feedback, semester one&quot; with five axes and two series.",
+  "expectedSubstrings": [
+    "<p>The scale runs from 0 to 100.</p>",
+    "<p>The axes, clockwise from the top, are \"Clarity\", \"Pace\", \"Workload\", \"Support\" and \"Materials\".</p>",
+    "<li>\"Lecture\" is higher than \"Seminar\" on \"Clarity\" and \"Materials\", and lower on \"Pace\", \"Workload\" and \"Support\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "on \"Clarity\" and \"Materials\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1443,
+    "headings": 4,
+    "listItems": 13,
+    "tables": 1
+  }
+}

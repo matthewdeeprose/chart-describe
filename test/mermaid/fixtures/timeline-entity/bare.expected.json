@@ -1,0 +1,24 @@
+{
+  "note": "Register item 82, entity slice, enactment 1 (6 October 2026): the carve-out witness. Ruling (Matthew, 6 October 2026): where the picture prints an entity code for a character the author typed plainly, the words read the author's character and the canvas behaviour is an upstream watch. On a timeline EVENT the carve-out is not reached: the canvas prints a bare & < > as typed (read on 11.17.2 for this file: `Tom & Jerry`, `Marks < 40 and >10`), so the words and the picture already agree and the decode leaves the event alone. This file pins that a bare character is read as the author's character, escaped once. It moves under no bite of the decode itself (decode off, twice, absent); the forbidden `Tom &amp;amp; Jerry` is the LITERAL reading the ruling would give where a canvas prints a bare & as `&amp;` (the timeline title does, measurement § 1), and the bite that reads the event that way reddens it.",
+  "labels": [
+    "Bare characters",
+    "Tom & Jerry",
+    "Marks < 40 and > 10"
+  ],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Bare characters\" spanning from 2024 to 2025 with 2 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Bare characters</span>\" spanning from <span class=\"timeline-start\">2024</span> to <span class=\"timeline-end\">2025</span> with <span class=\"timeline-events\">2</span> events.",
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">Tom &amp; Jerry</li>",
+    "<li class=\"timeline-event\">Marks &lt; 40 and &gt; 10</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Tom &amp;amp; Jerry"
+  ],
+  "fingerprint": {
+    "detailedChars": 1456,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

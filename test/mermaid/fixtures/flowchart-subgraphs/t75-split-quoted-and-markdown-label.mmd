@@ -1,0 +1,7 @@
+flowchart TD
+  S[Start] -->|"if left"| A[Alpha]
+  S -->|"`**right**`"| B[Beta]
+  S -->|"or up"| G
+  subgraph G [Pair]
+    C[Gamma] --> F[Delta]
+  end

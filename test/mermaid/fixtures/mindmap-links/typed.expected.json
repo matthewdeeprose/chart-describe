@@ -1,0 +1,46 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 4 (6 October 2026), mindmap surface, on Matthew's rulings of 5 October 2026: a link the picture draws on a mindmap node is a working link in the words. The anchor is written ONCE, at the node's own tree item in Complete Mindmap Structure; the overview, the insights and both short tiers read the text. Only an http or https address resolving against the page is a link (relative and protocol-relative included); the href is decoded once (the `&quot;` in `e` becomes a double quote, which the helper then escapes once, so `&amp;quot;` is forbidden) and no target, rel or title is written. Segments nest inside the author's own quotation marks, which stay plain text (`c` opens with a link and `f` is only one, so the quotes sit outside the anchor); the unquoted node carries none. The linked nodes sit on LEAVES, below the main branches the short names, and author no anchor in either short tier. Needles taken verbatim from capture.mjs --out output. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 3448 to 3446. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. The shape sentence in the Visual Representation section also moved, from 'The diagram uses different shapes (rounded, square)' to 'The diagram uses different shapes (circle, square)', one more character, because the root now counts as a circle. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Links typed",
+    "Typed branch",
+    "Open the page now",
+    "Two: one and two",
+    "bold link first",
+    "Protocol relative",
+    "Quote q mark",
+    "whole",
+    "Plain unquoted node",
+    "Plain branch"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Links typed\" containing 10 concepts organised into 3 levels. The main branches are: Typed branch, Plain branch.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Links typed</span>\" containing <span class=\"diagram-node-count\">10</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Typed branch</span>, <span class=\"diagram-branch-name\">Plain branch</span></span>.",
+  "fingerprint": {
+    "detailedChars": 3446,
+    "headings": 4,
+    "listItems": 15,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;Open <a href=\"https://example.org/a b?x=1&amp;y=2\">the page</a> now&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;Two: <a href=\"https://example.org\">one</a> and <a href=\"/relative\">two</a>&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;<a href=\"HTTPS://EXAMPLE.ORG/X\">bold link</a> first&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;Protocol <a href=\"//example.org/p\">relative</a>&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;Quote <a href=\"https://example.org/a&quot;b\">q</a> mark&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;<a href=\"https://example.org/all\">whole</a>&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Plain <a href=\"https://example.org/u\">unquoted</a> node</span>",
+    "Links typed → Typed branch → &quot;Open the page now&quot;"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;a",
+    "level-3\">&quot;Open the page now",
+    "level-3\">&quot;Two: one and two",
+    "level-3\">Plain unquoted node",
+    "<a href=\"https://example.org/a b?x=1&y=2\"",
+    "&amp;quot;",
+    "<a href=\"https://example.org/all\"></a>",
+    "target=",
+    "rel=",
+    "title="
+  ]
+}

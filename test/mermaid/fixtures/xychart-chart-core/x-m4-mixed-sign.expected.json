@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source x-m4-mixed-sign in the message of 9 November 2026). BEHAVIOUR: a series that runs from -50 to 100 reads as a range with an average of 10, not 'the highest value is 900% above the average'. The chart seat quoted (a labelled expectation, matched by the capture): \"(short) A bar chart titled \"M4\" showing \"Y\" for five categories. Values range from -50 to 100 with an average of 10.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md).",
+  "labels": [
+    "M4",
+    "L1",
+    "L5"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"M4\" showing \"Y\" for five categories. Values range from -50 to 100 with an average of 10.",
+  "shortHTML": "A bar chart titled &quot;M4&quot; showing &quot;Y&quot; for five categories. Values range from -50 to 100 with an average of 10.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from -50 to 100 with an average of 10.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The highest value, 100 at \"L2\", is 900% above the average.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 945,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

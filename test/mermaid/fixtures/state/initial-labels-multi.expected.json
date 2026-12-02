@@ -1,0 +1,23 @@
+{
+  "note": "Ledger item 11 entries 8 and 10 (docs/mermaid-state-initial-labels-2026-08-13.md). Two labelled edges out of [*], which is the case no fixture in the corpus reached before. It pins two things at once. Entry 8: each item of the multi-initial Initial State list now carries the label of ITS OWN edge, so a fixture with two branches cannot be satisfied by narrating one label twice — the two expectedSubstrings name different states and different labels. Entry 10: the `short` key pins the plural arm of the initial clause, which emitted an empty article and read \"starting from  Draft and Imported states\" — a double space and no article — until 13 August 2026. The exact `short` assertion is the ONLY guard on that string: forbiddenSubstrings are compared against the raw DETAILED html, and \"starting from\" occurs in the short tier alone, so a forbidden entry for the double space would have passed by construction and is deliberately not authored here. The Process Overview still follows initialStates[0] only, BY DECISION — this fixture's overview names Draft and not Imported, and that is the pinned intent, not an oversight. Both labels open with a condition word and take arm (a) of transitionLabelPhrase. Labels are grammar-safe on purpose; escaping is state-escaping/hostile's job.",
+  "labels": [
+    "Draft",
+    "Imported",
+    "Review",
+    "if ready",
+    "when restored"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 3 states, starting from the Draft and Imported states and ending at the Review state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li><strong><span class=\"diagram-state\">Draft</span></strong> <span class=\"diagram-label\">if ready</span></li>",
+    "<li><strong><span class=\"diagram-state\">Imported</span></strong> <span class=\"diagram-label\">when restored</span></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2615,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

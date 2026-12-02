@@ -1,0 +1,7 @@
+block-beta
+    columns 2
+    a["Write to <a href='mailto:a@example.org'>the team</a>"] b["<a href='javascript:alert(1)'>Run it</a>"]
+    c["<a>No address</a> here"] d["Empty <a href='https://example.org'></a>link"]
+    a -- "Mail <a href='mailto:a@example.org'>the team</a> now" --> b
+    c -- "<a>No address</a> edge" --> d
+    b -- "<a href='https://example.org'></a>" --> c

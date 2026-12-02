@@ -1,0 +1,25 @@
+{
+  "note": "Item 187 round A2, FA8 (CD-100a FF-2, second source), 28 November 2026. Two separate flows joined by one invisible link (B ~~~ C). The picture draws two flows, so the overview names two starts and two ends. Before the fix it read: It begins at \"First flow\" and ends at \"Second end\". The invisible link still keeps the four steps in one numbered list (R21). Authored from the captured output.",
+  "labels": [
+    "First flow",
+    "First end",
+    "Second flow",
+    "Second end"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"First flow\" or \"Second flow\" to \"First end\" or \"Second end\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"First flow\" or \"Second flow\" to \"First end\" or \"Second end\".",
+  "expectedSubstrings": [
+    "It begins at either \"First flow\" or \"Second flow\" and ends at either \"First end\" or \"Second end\".",
+    "<li><span class=\"diagram-node\">First end</span>. This path ends here.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "It begins at \"First flow\" and ends at \"Second end\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 667,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

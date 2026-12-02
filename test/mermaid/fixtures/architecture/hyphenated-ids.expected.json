@@ -1,0 +1,27 @@
+{
+  "note": "Item 189 build 4 (architecture), ruling AR7 (design seat, 21 November 2026). Source written for this build from the a-1 finding of the AR5 cross-check: a group, a nested group, three services, a junction and three edges, every id holding a hyphen (`my-group`, `in-1`, `web-1`, `cache--3`, `hub-a`) or an underscore (`db_2`). Mermaid accepts an id of letters, digits, underscore and a hyphen between word characters (measured, 14 sources, id-chars.out.json) and holds 3 services, 3 edges (the last titled `sync`) and the junction. The old patterns read an id as `\\w+`, so each hyphenated id was cut at its hyphen: `web-1` became `web`, `hub-a` became `hub`, and an edge naming one was lost. The picture draws Web, Store, Cache, Outer, Inner and the edge text `sync`. The junction path prints no edge label (item 190, not built). THE FORBIDDEN NEEDLE is the junction heading with the cut id; it is not a prefix of correct output, which has `hub-a` there.",
+  "labels": [
+    "Web",
+    "Store",
+    "Cache",
+    "Outer",
+    "Inner"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram containing 3 services organised into 2 groups with 3 connections and 1 junction. The main group is: Outer.",
+  "shortHTML": "An architecture diagram containing <span class=\"diagram-count\">3</span> services organised into <span class=\"diagram-count\">2</span> groups with <span class=\"diagram-count\">3</span> connections and <span class=\"diagram-count\">1</span> junction. The main group is: <span class=\"architecture-main-groups\"><span class=\"architecture-group-name\">Outer</span></span>.",
+  "expectedSubstrings": [
+    "<h6>Primary Junction (hub-a)</h6>",
+    "<span class=\"architecture-service-name\">Web</span> (server) - connected from the right side of the service to the left side of the junction",
+    "<span class=\"architecture-service-name\">Store</span> (database) - connected from the right side of the junction to the left side of the service"
+  ],
+  "forbiddenSubstrings": [
+    "Primary Junction (hub)"
+  ],
+  "fingerprint": {
+    "detailedChars": 4734,
+    "headings": 8,
+    "listItems": 12,
+    "tables": 0
+  }
+}

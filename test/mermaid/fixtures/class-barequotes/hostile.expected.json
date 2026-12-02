@@ -1,0 +1,21 @@
+{
+  "note": "The corpus's FIRST fixture carrying author-typed BARE double quotes, added 12 August 2026 under the ban narrowing on item 18's closed entry. The corpus-wide ban existed because a bare quote would pin silent truncation as correct output; the bare-quote matrix (docs/mermaid-item18-matrix-2026-08-11.md) proved that true on five ER variants and nowhere else, so a fixture pinning FAITHFUL delivery is a legitimate regression guard rather than a pinned defect. Class is the surface that takes a bare quote most freely - ten of seventeen variants deliver it intact - and the two pinned here are matrix section 1.3's methods[].name and relationships[].label (bare), both measured FAITHFUL for the probe string say \"stop\" now. THE BAN REMAINS IN FORCE for ER entity-name and relationship-role fields, in both the bare and the quoted author form; do not copy this fixture's pattern onto an ER diagram. What this pins is two things at once, and they fail independently: DELIVERY (the parse hands over the whole string, so a regression to Mermaid's ER-style truncation would shorten the method name or the label) and ESCAPING (Common.escapeHtml maps the double quote to &quot;, so a regression there would either emit a raw quote into the description HTML or double-escape it to &amp;quot;). Both expectedSubstrings therefore carry the escaped author text inside the generator's own surrounding furniture, quoted verbatim from a verified live capture rather than composed by hand. Note the relationship line contains RAW double quotes as well: those are the generator's own furniture around the label and are correct - only the AUTHOR's quotes are escaped, and the two are distinguished by position, not by counting. The invariants were verified on the capture before these strings were authored: both passages present, no &amp;quot; anywhere, and stripping tags and decoding entities from each passage yields exactly say \"stop\" now. The labels array carries the RAW author form deliberately, matching class-escaping's convention, because the completeness clause compares against the detailed output's decoded textContent - so it is a SECOND, independent guard on faithful delivery. shortHTML is asserted null: the class module registers no generateShortHTML, so null asserts the tier's ABSENCE rather than the value of that field. There are deliberately NO forbiddenSubstrings - no honest bite reddens one here, and a forbidden entry no bite can redden is decoration. Bite proof for the escaping half, with the reddened list and the SHA256 restore, is in docs/mermaid-item18-fixture-2026-08-12.md. This fixture converts item 18's re-measure trigger from a manual task into a standing gate assertion for the class rows; the five ER rows and the sankey C1 control remain manual on any Mermaid upgrade.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "say \"stop\" now"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 2 classes and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>public say &quot;stop&quot; now(intx) returns Strng.</li>",
+    "<li>Alpha is associated with Beta. Labelled \"say &quot;stop&quot; now\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 590,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

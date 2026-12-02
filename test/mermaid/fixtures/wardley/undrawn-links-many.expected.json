@@ -1,0 +1,57 @@
+{
+  "note": "ITEM 130 SESSION 5. New. MQ6's plural form: three links are not drawn (two name an undeclared node, one joins a pipeline variant to its own parent), so the Overview says Three more links are written in the code, not drawn in the picture. Disjoint from undrawn-links-one.",
+  "labels": [
+    "Several lost links",
+    "Phantom",
+    "Gas"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map titled \"Several lost links\" with one anchor, five components and two links.",
+  "shortHTML": "A Wardley map titled &quot;Several lost links&quot; with one anchor, five components and two links.",
+  "expectedSubstrings": [
+    "<p>This Wardley map is titled \"Several lost links\".</p>",
+    "<li>It has one anchor, five components and two links.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Genesis\", from 0 up to 25.</li>",
+    "<li>\"Custom Built\", from 25 up to 50.</li>",
+    "<li>\"Product\", from 50 up to 75.</li>",
+    "<li>\"Commodity\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<li>The components include one pipeline, \"Power\", with two variants.</li>",
+    "<li>Three more links are written in the code, not drawn in the picture.</li>",
+    "<tr><td>\"Shopper\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Basket\"</td><td>component</td><td>Product</td><td>50</td><td>70</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Till\"</td><td>component</td><td>Product</td><td>70</td><td>40</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Power\"</td><td>pipeline</td><td>Custom Built</td><td>40</td><td>23</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Gas\"</td><td>pipeline variant</td><td>Genesis</td><td>20</td><td>20</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Mains\"</td><td>pipeline variant</td><td>Product</td><td>60</td><td>20</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<li>\"Shopper\" is joined to \"Basket\".</li>",
+    "<li>\"Basket\" is joined to \"Till\".</li>",
+    "<li>\"Till\" is joined to \"Ghost\" (written in the code, not drawn in the picture).</li>",
+    "<li>\"Phantom\" is joined to \"Basket\" (written in the code, not drawn in the picture).</li>",
+    "<li>\"Gas\" is joined to \"Power\" (written in the code, not drawn in the picture).</li>",
+    "<li>Pipeline \"Power\" spans its variants from evolution 20 to evolution 60: \"Gas\" and \"Mains\".</li>",
+    "<dt>Anchors</dt><dd>one</dd>",
+    "<dt>Components</dt><dd>five</dd>",
+    "<dt>Links</dt><dd>two</dd>",
+    "<dt>Pipelines</dt><dd>one</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>\"Basket\", with two links</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Shopper\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Basket\"</td><td>component</td><td>Product</td><td>50</td><td>70</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Till\"</td><td>component</td><td>Product</td><td>70</td><td>40</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Power\"</td><td>pipeline</td><td>Custom Built</td><td>40</td><td>23</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Gas\"</td><td>pipeline variant</td><td>Genesis</td><td>20</td><td>20</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Mains\"</td><td>pipeline variant</td><td>Product</td><td>60</td><td>20</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Links</h4>\n<ol>\n<li>\"Shopper\" is joined to \"Basket\".</li>\n<li>\"Basket\" is joined to \"Till\".</li>\n<li>\"Till\" is joined to \"Ghost\" (written in the code, not drawn in the picture).</li>\n<li>\"Phantom\" is joined to \"Basket\" (written in the code, not drawn in the picture).</li>\n<li>\"Gas\" is joined to \"Power\" (written in the code, not drawn in the picture).</li>\n</ol>",
+    "<h4>Pipelines</h4>\n<ol>\n<li>Pipeline \"Power\" spans its variants from evolution 20 to evolution 60: \"Gas\" and \"Mains\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>one</dd>\n<dt>Components</dt><dd>five</dd>\n<dt>Links</dt><dd>two</dd>\n<dt>Pipelines</dt><dd>one</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>\"Basket\", with two links</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "One more link",
+    "link are written"
+  ],
+  "fingerprint": {
+    "detailedChars": 2622,
+    "headings": 5,
+    "listItems": 16,
+    "tables": 1
+  }
+}

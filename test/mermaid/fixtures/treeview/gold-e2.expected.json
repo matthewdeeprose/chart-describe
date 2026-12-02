@@ -1,0 +1,46 @@
+{
+  "note": "ITEM 122 SESSION 5. EXTRACTED from docs/mermaid-treeview-gold-targets-2026-10-24.md (VERSION 1, FROZEN) by scratch/treeview-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold E2, no acc lines in the frozen source. No title, four levels, an empty folder (TR3) and a file with children (MQ2); the default showIcons writes no icons sentence (TR13a).",
+  "labels": [
+    "app",
+    "src",
+    "components",
+    "Button.js",
+    "Card.js",
+    "index.js",
+    "assets",
+    "README.md",
+    "notes.txt"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with nine items in four levels.",
+  "shortHTML": "A tree view with nine items in four levels.",
+  "coreShort": "A tree view with nine items in four levels.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>The tree view has nine items in four levels: four folders and five files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>\n<h4>Tree</h4>\n<ol>\n<li>Folder \"app\". This folder contains three items, as follows.\n<ol>\n<li>Folder \"src\". This folder contains two items, as follows.\n<ol>\n<li>Folder \"components\". This folder contains two items, as follows.\n<ol>\n<li>File \"Button.js\".</li>\n<li>File \"Card.js\".</li>\n</ol>\n</li>\n<li>File \"index.js\".</li>\n</ol>\n</li>\n<li>Empty folder \"assets\".</li>\n<li>File \"README.md\". This file contains one item, as follows.\n<ol>\n<li>File \"notes.txt\".</li>\n</ol>\n</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>nine</dd>\n<dt>Folders</dt><dd>four</dd>\n<dt>Files</dt><dd>five</dd>\n<dt>Leaves</dt><dd>five</dd>\n<dt>Deepest level</dt><dd>four, with \"Button.js\" and \"Card.js\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>The tree view has nine items in four levels: four folders and five files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>Folder \"app\". This folder contains three items, as follows.",
+    "<li>Folder \"src\". This folder contains two items, as follows.",
+    "<li>Folder \"components\". This folder contains two items, as follows.",
+    "<li>File \"Button.js\".</li>",
+    "<li>File \"Card.js\".</li>",
+    "<li>File \"index.js\".</li>",
+    "<li>Empty folder \"assets\".</li>",
+    "<li>File \"README.md\". This file contains one item, as follows.",
+    "<li>File \"notes.txt\".</li>",
+    "<dt>Items</dt><dd>nine</dd>",
+    "<dt>Folders</dt><dd>four</dd>",
+    "<dt>Files</dt><dd>five</dd>",
+    "<dt>Leaves</dt><dd>five</dd>",
+    "<dt>Deepest level</dt><dd>four, with \"Button.js\" and \"Card.js\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>Folder \"app\". This folder contains three items, as follows.\n<ol>\n<li>Folder \"src\". This folder contains two items, as follows.\n<ol>\n<li>Folder \"components\". This folder contains two items, as follows.\n<ol>\n<li>File \"Button.js\".</li>\n<li>File \"Card.js\".</li>\n</ol>\n</li>\n<li>File \"index.js\".</li>\n</ol>\n</li>\n<li>Empty folder \"assets\".</li>\n<li>File \"README.md\". This file contains one item, as follows.\n<ol>\n<li>File \"notes.txt\".</li>\n</ol>\n</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>nine</dd>\n<dt>Folders</dt><dd>four</dd>\n<dt>Files</dt><dd>five</dd>\n<dt>Leaves</dt><dd>five</dd>\n<dt>Deepest level</dt><dd>four, with \"Button.js\" and \"Card.js\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 953,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "Ledger item 11 entry 8 (docs/mermaid-state-initial-labels-2026-08-13.md; measurement docs/mermaid-ledger-grounding-2026-08-13.md Part A). A label on an edge OUT OF [*] reached no description tier at all while the rendered canvas showed it — the parser stored the [*] edges under the [*] key and nothing in the module ever read that key. This fixture pins both narration sites that now do: the singular Initial State dd sentence, and the Process Overview opening. Both strings carry the diagram-label span, because the haystack is the RAW detailed HTML and the span always sits between the wording and the label — the same span-aware rule state/labelled-transitions records for its forbidden strings. The third expectedSubstring is a REGRESSION GUARD on the direction that was measured NOT defective: a label on an edge INTO [*] was already narrated, at the per-state list and in the overview, and this change must not disturb it. Labels are deliberately grammar-safe (no ampersand, tag, quote or numeral) — escaping is state-escaping/hostile's job, not this one's. Both labels open with a condition word, so both take arm (a) of transitionLabelPhrase and are spoken as written with the first character lowered; the other three arms are pinned by state/labelled-transitions and are not re-pinned here. shortHTML is null, pinning the module's deliberate absence of that tier.",
+  "labels": [
+    "Draft",
+    "Review",
+    "if ready",
+    "when approved"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the Draft state and ending at the Review state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "The process starts in the <strong><span class=\"diagram-state\">Draft</span></strong> state <span class=\"diagram-label\">if ready</span>.",
+    "begins in the <span class=\"diagram-state\">Draft</span> state <span class=\"diagram-label\">if ready</span>, proceeds to",
+    "Transitions to the <strong>final state</strong> <span class=\"diagram-label\">when approved</span>."
+  ],
+  "fingerprint": {
+    "detailedChars": 2370,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

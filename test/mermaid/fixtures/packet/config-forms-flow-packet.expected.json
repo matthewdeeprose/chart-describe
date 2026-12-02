@@ -1,0 +1,26 @@
+{
+  "note": "ITEM 114 FIX 6B, R3. A flow-style `packet: {bitsPerRow: 16, showBits: false}` under a block `config:`. Two rows of 16 with no bit numbers drawn (canvas, 16 October 2026). Bound by the inline-packet flow branch.",
+  "labels": [
+    "Type",
+    "Code",
+    "Checksum"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Flow packet block\" with three fields over 32 bits in two rows of 16 bits.",
+  "shortHTML": "A packet diagram titled &quot;Flow packet block&quot; with three fields over 32 bits in two rows of 16 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Flow packet block\" with three fields over 32 bits in two rows of 16 bits. Bit numbers are not shown.</p>",
+    "<li>Row one, bits 0 to 15: \"Type\", \"Code\" (continues).</li>"
+  ],
+  "forbiddenSubstrings": [
+    "one row of 32 bits",
+    "Bit numbers are shown",
+    "could not be generated"
+  ],
+  "fingerprint": {
+    "detailedChars": 927,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

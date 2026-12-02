@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-median-precision in the CD-26m message of 10 November 2026). BEHAVIOUR: five values 100.6 to 100.68: the average, the median and the range line print at their own precision (100.64), not rounded to 100.6 and 101. The chart seat quoted (a labelled expectation, matched by the capture): \"Median value: 100.64.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Median",
+    "L1",
+    "L5"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Median\" showing \"Y\" for five categories. Values range from 100.6 to 100.68 with an average of 100.64.",
+  "shortHTML": "A bar chart titled &quot;Median&quot; showing &quot;Y&quot; for five categories. Values range from 100.6 to 100.68 with an average of 100.64.",
+  "expectedSubstrings": [
+    "<li>Median value: 100.64.</li>",
+    "<li>Average value: 100.64.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Median value: 101.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 976,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

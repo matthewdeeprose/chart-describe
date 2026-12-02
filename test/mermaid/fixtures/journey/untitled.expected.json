@@ -1,0 +1,17 @@
+{
+  "note": "Item 189 build 3, JY5 (CD-44b J7). A journey with no title in the source gets no 'titled ...' clause in the short tiers, and no fallback title is ever invented: the picture draws no title either. Before this build the short said 'titled \"User Journey\"', a title nobody wrote and the picture does not show. The detailed tier already left the clause out. The short and shortHTML keys are the only guards on the short tiers; the forbiddenSubstrings here guard the detailed tier. 29 November 2026 (journey stopgap 2, JY12): detailedChars moved from 2423 to 2345, 78 fewer, because the detailed tier's Visual Representation paragraph no longer says 'The actors involved in each task are listed alongside the task name.' (the picture draws a coloured dot on each task and lists the actor names once, in a key, so the sentence was false). Nothing else in this fixture moved.",
+  "labels": ["Wake", "Me"],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram showing 1 task across 1 section involving Me with a satisfaction score of 5.",
+  "shortHTML": "A user journey diagram showing <span class=\"diagram-count\">1</span> task across <span class=\"diagram-count\">1</span> section involving <span class=\"diagram-actors\">Me</span><span class=\"diagram-scores\"> with a satisfaction score of 5</span>.",
+  "expectedSubstrings": [
+    "This user journey diagram shows the steps taken to complete a process"
+  ],
+  "forbiddenSubstrings": ["titled", "User Journey\"", "colour-coded"],
+  "fingerprint": {
+    "detailedChars": 2345,
+    "headings": 5,
+    "listItems": 6,
+    "tables": 0
+  }
+}

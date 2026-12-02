@@ -1,0 +1,34 @@
+{
+  "note": "ITEM 122 SESSION 5. New. TR5: an empty label, a blank label and a lone slash read as unlabelled, and a lone slash that holds an item reads An unlabelled folder with its count. No id and no number is written. Both forms are bound separately by unlabelled-file-only and unlabelled-folder-only.",
+  "labels": [
+    "inner.txt"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with five items in two levels.",
+  "shortHTML": "A tree view with five items in two levels.",
+  "expectedSubstrings": [
+    "<p>The tree view has five items in two levels: two folders and three files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>An unlabelled file.</li>",
+    "<li>An unlabelled empty folder.</li>",
+    "<li>An unlabelled folder. This folder contains one item, as follows.",
+    "<li>File \"inner.txt\".</li>",
+    "<dt>Items</dt><dd>five</dd>",
+    "<dt>Folders</dt><dd>two</dd>",
+    "<dt>Files</dt><dd>three</dd>",
+    "<dt>Leaves</dt><dd>four</dd>",
+    "<dt>Deepest level</dt><dd>two, with \"inner.txt\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>An unlabelled file.</li>\n<li>An unlabelled file.</li>\n<li>An unlabelled empty folder.</li>\n<li>An unlabelled folder. This folder contains one item, as follows.\n<ol>\n<li>File \"inner.txt\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>five</dd>\n<dt>Folders</dt><dd>two</dd>\n<dt>Files</dt><dd>three</dd>\n<dt>Leaves</dt><dd>four</dd>\n<dt>Deepest level</dt><dd>two, with \"inner.txt\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "\"\""
+  ],
+  "fingerprint": {
+    "detailedChars": 682,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

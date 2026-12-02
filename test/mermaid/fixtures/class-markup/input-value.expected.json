@@ -1,0 +1,27 @@
+{
+  "note": "Register item 112, enact 1, iteration 3 (class, 23 October 2026), R2c: an input tag reads as its value attribute's text, and as nothing when it has none. Measurement 1 section 5: Mermaid keeps the input and the canvas draws a text box at every class position, so the words read the value it carries (the drawn control is item 107's). `<input value=Ann>` on Alpha, `<input>` with no value on Beta, `<input value=Bob>` on the relation, and both forms in the note. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Name Ann here",
+    "Blank field",
+    "Labelled \"Via Bob relay\"",
+    "Note Cy text end"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 2 classes and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>Name Ann here: no attributes or methods listed.</li>",
+    "<li>Blank field: no attributes or methods listed.</li>",
+    "<li>Name Ann here is associated with Blank field. Labelled \"Via Bob relay\".</li>",
+    "<li>A note on Name Ann here reads: Note Cy text end.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;input"
+  ],
+  "fingerprint": {
+    "detailedChars": 720,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

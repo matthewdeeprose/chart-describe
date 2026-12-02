@@ -1,0 +1,38 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enactment 5 on architecture, which reads the diagram SOURCE. ARM A, a line break the picture draws is read as a space: the canvas breaks on `<br>`, `<br/>` and `<br />` on a group title and a service title (measured 2 October 2026, measurement 2 § 3), so `Edge<br>tier`, `Front<br/>door` and `Lead<br />gap` each read with one space. CONTROL, a break the picture prints is read as written: `<BR>` is drawn as characters on this type, so `Keep<BR>tag` keeps its tag, escaped once for the HTML tier. ARM B, principle P2, a label that names a shape that draws nothing is read as `unlabelled <noun> \"ID\"`: a group titled `<br>` and a group titled three spaces, and a service titled `<br>` and a service titled three spaces, all draw the shape with no title text (never the id), and each reads as an unlabelled group or service with its id quoted, capitalised where it opens a list line and lower case in the middle of a sentence (the parent group of a service, and the target of a connection). The three-space titles are written with spaces between the brackets, so keep them if the file is edited. The break-only P2 needles depend on the transform, so a bite that switches the transform off reddens them as well as ARM A; the spaces-only needles are the control for that bite, and the break-spelling needles are the control for the emptiness-test bite. The diagram title is not narrowed. Authored as predictions from the step 1 draft; needles were then taken from capture.mjs --out output.",
+  "labels": [
+    "Edge tier"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram containing 5 services organised into 3 groups with 2 connections. The main groups are: Edge tier, unlabelled group \"blank\", unlabelled group \"bare\".",
+  "shortHTML": "An architecture diagram containing <span class=\"diagram-count\">5</span> services organised into <span class=\"diagram-count\">3</span> groups with <span class=\"diagram-count\">2</span> connections. The main groups are: <span class=\"architecture-main-groups\"><span class=\"architecture-group-name\">Edge tier</span>, <span class=\"architecture-group-name\">unlabelled group \"blank\"</span>, <span class=\"architecture-group-name\">unlabelled group \"bare\"</span></span>.",
+  "fingerprint": {
+    "detailedChars": 4758,
+    "headings": 5,
+    "listItems": 14,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<span class=\"architecture-group-name\">Edge tier</span>",
+    "<span class=\"architecture-service-name\">Front door</span>",
+    "<span class=\"architecture-service-name\">Lead gap</span>",
+    "<span class=\"architecture-service-name\">Keep&lt;BR&gt;tag</span>",
+    "<span class=\"architecture-group-name\">Unlabelled group \"blank\"</span>",
+    "<span class=\"architecture-service-name\">Unlabelled service \"nothing\"</span>",
+    "<span class=\"architecture-group-name\">Unlabelled group \"bare\"</span>",
+    "<span class=\"architecture-service-name\">Unlabelled service \"plain\"</span>",
+    "in <span class=\"architecture-parent-group\">unlabelled group \"blank\"</span>",
+    "connects with <span class=\"architecture-target\">unlabelled service \"nothing\"</span>",
+    "This architecture is organised into <span class=\"diagram-count\">3</span> groups."
+  ],
+  "forbiddenSubstrings": [
+    "Edge&lt;br&gt;tier",
+    "Front&lt;br/&gt;door",
+    "Lead&lt;br /&gt;gap",
+    "Keep tag",
+    "<span class=\"architecture-group-name\">&lt;br&gt;</span>",
+    "<span class=\"architecture-group-name\"></span>",
+    "<span class=\"architecture-service-name\"></span>",
+    "<span class=\"architecture-group-name\">   </span>"
+  ]
+}

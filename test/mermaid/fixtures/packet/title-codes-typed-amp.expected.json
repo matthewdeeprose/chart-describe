@@ -1,0 +1,23 @@
+{
+  "note": "ITEM 114 FIX 6B, R4. The EXEMPTION to the fold: the author TYPED the code, `title x &amp; y <team>`, beside a tag the sanitiser removes. The canvas prints the five characters `&amp;` for the typed code and would print the same five for a bare `&`, so the drawn string cannot tell the two apart and the words keep it as drawn (`x &amp; y `, escaped once at the sink). Folding it would narrate an `&` the author did not write. Bound by the typed-code test in the refusal branch of resolvePacketTitle.",
+  "labels": [
+    "Source",
+    "Destination"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"x &amp; y \" with two fields over 32 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;x &amp;amp; y &quot; with two fields over 32 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"x &amp;amp; y \" with two fields over 32 bits in one row of 32 bits. Bit numbers are shown.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "titled \"x & y \"",
+    "<team>"
+  ],
+  "fingerprint": {
+    "detailedChars": 797,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

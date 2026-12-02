@@ -1,0 +1,38 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enacted on the class surface: a line break the picture draws is read as a space; a tag the picture prints as characters is read as written. Mermaid draws a typed `<br>` as a break and an author-escaped `&lt;br&gt;` or `#lt;br#gt;` as the characters (measured on 11.17.2, docs/mermaid-item-82-measure-2-2026-10-02.md section 3). The class `Receive<br>the form`, the relation label `Pass<br>forward` and the notes `First line<br>second line` and `<br>Lead and trail<br>` carry the typed form and must narrate with one space, the edge-of-string breaks being removed with no space left. The classes `Check&lt;br&gt;the evidence` and `File#lt;br#gt;the papers` and the note `Escaped&lt;br&gt;note` carry the two escaped forms and must narrate as the characters, escaped once in the HTML. The relation label has no escaped twin because the relation lexer rejects an entity in a quoted label. The decision is made in the parse adapter (decodeAuthorTextBreaks) on the raw string, because after decodeAuthorText the two forms are the same four characters. The class short tier is counts only and the module publishes no HTML short tier, so the short-tier clash with contract clause C2 does not arise here. Authored as predictions before any capture; needles were then taken verbatim from capture.mjs --out output. The needle sets are disjoint by design: the typed set reddens when the transform is off, the escaped set reddens when the transform also collapses the decoded form.",
+  "labels": [
+    "Receive the form",
+    "Check<br>the evidence",
+    "File<br>the papers",
+    "Pass forward",
+    "First line second line",
+    "Escaped<br>note",
+    "Lead and trail"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 3 classes and 2 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1036,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Receive the form: no attributes or methods listed.</li>",
+    "Labelled \"Pass forward\".</li>",
+    "<li>A note on Receive the form reads: First line second line.</li>",
+    "<li>A note reads: Lead and trail.</li>",
+    "<li>Check&lt;br&gt;the evidence: no attributes or methods listed.</li>",
+    "<li>File&lt;br&gt;the papers: no attributes or methods listed.</li>",
+    "reads: Escaped&lt;br&gt;note.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Receive&lt;br&gt;the form",
+    "Pass&lt;br&gt;forward",
+    "First line&lt;br&gt;second line",
+    "Check the evidence",
+    "File the papers",
+    "Escaped note"
+  ]
+}

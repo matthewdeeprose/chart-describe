@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS X5 (7 November 2026; the chart-describe seat's CD-15 (the chart-describe core as vendored at 721f5ed), relayed in the design seat's brief of 7 November 2026, RW1 X5). BEHAVIOUR: two series tied for the highest average. The chart seat reported (a labelled expectation, matched by the capture): \"... series and the ... series show the highest overall values.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "North",
+    "South",
+    "West"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Two series tied for the highest average\" showing \"Count\" over three months. The \"North\" series and the \"South\" series show the highest overall values.",
+  "shortHTML": "A line chart titled &quot;Two series tied for the highest average&quot; showing &quot;Count&quot; over three months. The &quot;North&quot; series and the &quot;South&quot; series show the highest overall values.",
+  "expectedSubstrings": [
+    "<li><strong>The \"North\" series and the \"South\" series show the highest overall values.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The \"North\" series shows the highest overall values.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1303,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 1
+  }
+}

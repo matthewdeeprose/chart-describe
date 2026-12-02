@@ -1,0 +1,6 @@
+flowchart TD
+  subgraph G [Review]
+    A[Alpha] --> B[Beta]
+  end
+  G -->|"if approved"| T[Publish]
+  G -->|"if rejected, now"| U[Rework]

@@ -1,0 +1,21 @@
+{
+  "note": "Item 63. Both relationship roles are PARTICIPLES, not finite verbs, which is the shape the old frame read as ungrammatical: 'Each DATASET deposited in exactly one REPOSITORY record' asserts nothing, because a participle cannot carry the sentence. The new frame quotes the label as a label and supplies its own verb ('links'), so the author's text is never inflected, conjugated or transformed (item 26 / ledger entry 9). The two forbiddenSubstrings pin the OLD frame in both directions and are reddenable: they were taken from the pre-fix rendered output, not typed from prose, so they carry its capitalisation - the first typed pair used a lower-case 'each' and matched nothing even against the old code. The article in the frame is the invariant 'The', so no a/an is ever selected against author text (C9). shortHTML is asserted null: the ER module registers no generateShortHTML at all.",
+  "labels": ["DATASET", "REPOSITORY", "PROJECT", "FUNDER"],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 4 entities and 2 relationships.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "The \"deposited in\" relationship links each DATASET to exactly one REPOSITORY record;",
+    "The \"supported by\" relationship links each PROJECT to zero or more FUNDER records;"
+  ],
+  "forbiddenSubstrings": [
+    "Each DATASET deposited in",
+    "Each PROJECT supported by"
+  ],
+  "fingerprint": {
+    "detailedChars": 816,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "note": "Register item 82, entity slice, enactment 1 (6 October 2026): AN UPSTREAM TRIPWIRE, NOT A BOUND FIXTURE. Ruling (Matthew, 6 October 2026): where the state transition grammar cuts a label at a semicolon, the words read the cut text as drawn, and the cut is an upstream watch. Mermaid's state grammar ends a statement at a `;`; its encode turns its own #name; codes into placeholders first, so only an author's named reference or a plain `;` cuts. Canvas read on 11.17.2 for this file: the three labels draw `a <`, `quote \"` and `before`, and the text after each cut is drawn as STRAY STATES (`;`, `b`, `;q\"`, `mark`, `after`), which the words do not narrate. The module cuts the label where the grammar does and decodes the surviving text (`a &lt` reads `a <`, `quote &quot` reads `quote \"`). The three expected needles pin that reading AS DRAWN. THIS FILE HAS NO INVERSION and is not counted as bound: the cut is Mermaid's behaviour, and the file exists to redden if a Mermaid upgrade stops cutting (the canvas would then draw the whole label and these needles would describe a picture that no longer exists). Re-measure the canvas before repointing it.",
+  "labels": ["s1", "s4"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the s1 state and ending at the s4 state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "labelled \"<span class=\"diagram-label\">a &lt;</span>\".</li>",
+    "labelled \"<span class=\"diagram-label\">quote &quot;</span>\".</li>",
+    "labelled \"<span class=\"diagram-label\">before</span>\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2979,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

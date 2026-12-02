@@ -1,0 +1,23 @@
+{
+  "note": "Item 189 build 4 (architecture), rule AR1, finding A1 (21 November 2026). The source is byte for byte `A1.mmd` from the item 189 measurement 1 scratch folder. A service label holds the word `title` (`Web title page`). The old title pattern was not anchored to the start of the line and ran first, so it read the label as a title statement and the words said `titled \"page]\"`, dropped that service from the list and counted one service. Mermaid's db holds two services, one connection and no title, and the picture draws no title. THE FORBIDDEN NEEDLE is the false title span; the correct output contains no `diagram-title` span at all, so it cannot be a prefix of correct output.",
+  "labels": [
+    "Web title page",
+    "Store"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram containing 2 services with 1 connection.",
+  "shortHTML": "An architecture diagram containing <span class=\"diagram-count\">2</span> services with <span class=\"diagram-count\">1</span> connection.",
+  "expectedSubstrings": [
+    "<span class=\"architecture-source\">Web title page</span> connects with <span class=\"architecture-target\">Store</span>",
+    "This architecture diagram contains <span class=\"diagram-count\">2</span> services."
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-title\">page]</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2336,
+    "headings": 5,
+    "listItems": 3,
+    "tables": 0
+  }
+}

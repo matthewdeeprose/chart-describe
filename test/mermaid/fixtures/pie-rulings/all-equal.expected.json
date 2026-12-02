@@ -1,0 +1,17 @@
+{
+  "note": "Pie fix session (29 October 2026), PQ2 all-equal arm: four slices of 25 read \"All four segments are equal, at 25.0% each.\" Before the fix Q1 was named the largest and Q4 the smallest, both at 25.0%. With every slice equal there is no largest or smallest, so the Key Insights carry neither a Largest nor a Smallest line (the primary insight has said it). Disjoint from joint-largest: there a smaller slice exists. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes. 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); the detailed text no longer carries the average segment size sentence or the Distribution Pattern section, so detailedChars went 2008 to 1794 and headings 4 to 3; the new forbidden needles \"The average segment size is\" and \"Distribution Pattern\" keep the old text out.",
+  "labels": ["All equal", "Q1", "Q2", "Q3", "Q4"],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"All equal\" showing the distribution of four categories. All four segments are equal, at 25.0% each.",
+  "shortHTML": "A pie chart titled &quot;All equal&quot; showing the distribution of four categories. All four segments are equal, at 25.0% each.",
+  "expectedSubstrings": [
+    "All four segments are equal, at <span class=\"diagram-percentage\">25.0%</span> each.</strong></li>"
+  ],
+  "forbiddenSubstrings": ["is the largest segment", "Smallest segment", "Largest segment", "The average segment size is", "Distribution Pattern"],
+  "fingerprint": {
+    "detailedChars": 1794,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

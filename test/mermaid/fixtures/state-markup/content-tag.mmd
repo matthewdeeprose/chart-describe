@@ -1,0 +1,10 @@
+stateDiagram-v2
+    state "Press <kbd>Ctrl</kbd> to start" as s1
+    state "Read <var>x</var> and <del>old</del> here" as s2
+    state "Note <p>text</p> with <abbr>abbr</abbr>" as s3
+    state "Open <q>quote" as s4
+    [*] --> s1
+    s1 --> s2 : <div>go</div> now
+    s2 --> s3 : <kbd>Ctrl</kbd> then <var>y</var>
+    s3 --> s4
+    s4 --> [*]

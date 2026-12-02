@@ -1,0 +1,18 @@
+requirementDiagram
+  requirement "Press <kbd>Ctrl</kbd> start" {
+    id: 1
+    text: "Read <var>x</var> and <del>old</del> here"
+    risk: low
+    verifymethod: test
+  }
+  requirement plain_req {
+    id: 2
+    text: "plain statement"
+    risk: low
+    verifymethod: test
+  }
+  element e1 {
+    type: service
+    docref: "See <div>guide</div> now"
+  }
+  e1 - satisfies -> plain_req

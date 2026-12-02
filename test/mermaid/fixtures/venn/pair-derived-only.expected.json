@@ -1,0 +1,42 @@
+{
+  "note": "ITEM 121 SESSION 5. New. The derived arm of VR12 ALONE: a three-way union draws three pairs the author never wrote, and every item is placed. The drawn-in-the-picture sentence is present and the written-in-the-code sentence, the Not drawn section and its disclosure are FORBIDDEN. Disjoint from pair-not-drawn-only.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "First",
+    "Second",
+    "Third",
+    "Centre"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram titled \"Derived pairs only\" with three circles, four intersections and four items.",
+  "shortHTML": "A Venn diagram titled &quot;Derived pairs only&quot; with three circles, four intersections and four items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram titled \"Derived pairs only\" with three circles, four intersections and four items. The three circles are labelled \"Alpha\", \"Beta\" and \"Gamma\". Three intersections are drawn in the picture and not written in the code.</p>",
+    "<li>\"Alpha\". This circle contains one item, as follows.",
+    "<li>\"Beta\". This circle contains one item, as follows.",
+    "<li>\"Gamma\". This circle contains one item, as follows.",
+    "<li>\"Alpha\" and \"Beta\" and \"Gamma\". This intersection includes one item, as follows.",
+    "<li>\"Alpha\" and \"Beta\" (drawn in the picture, not written in the code). This intersection includes no items.</li>",
+    "<li>\"Alpha\" and \"Gamma\" (drawn in the picture, not written in the code). This intersection includes no items.</li>",
+    "<li>\"Beta\" and \"Gamma\" (drawn in the picture, not written in the code). This intersection includes no items.</li>",
+    "<dt>Circles</dt><dd>three</dd>",
+    "<dt>Intersections</dt><dd>four</dd>",
+    "<dt>Items</dt><dd>four</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Alpha\". This circle contains one item, as follows.\n<ol>\n<li>\"First\".</li>\n</ol>\n</li>\n<li>\"Beta\". This circle contains one item, as follows.\n<ol>\n<li>\"Second\".</li>\n</ol>\n</li>\n<li>\"Gamma\". This circle contains one item, as follows.\n<ol>\n<li>\"Third\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Alpha\" and \"Beta\" and \"Gamma\". This intersection includes one item, as follows.\n<ol>\n<li>\"Centre\".</li>\n</ol>\n</li>\n<li>\"Alpha\" and \"Beta\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n<li>\"Alpha\" and \"Gamma\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n<li>\"Beta\" and \"Gamma\" (drawn in the picture, not written in the code). This intersection includes no items.</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "written in the code and not drawn in the picture",
+    "<h4>Not drawn</h4>",
+    "(written in the code, not drawn in the picture)"
+  ],
+  "fingerprint": {
+    "detailedChars": 1247,
+    "headings": 4,
+    "listItems": 11,
+    "tables": 0
+  }
+}

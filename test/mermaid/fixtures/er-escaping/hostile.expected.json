@@ -1,0 +1,21 @@
+{
+  "note": "Escaping-adoption fixture for the ER module, adapter-backed batch (6 August 2026). Two entity ALIASES, two attribute COMMENTS and one relationship ROLE carry an ampersand or HTML tag characters; the adapter delivers all of them completely raw (adapter-four capture report § 2.1), so this module has no upstream sanitisation to hide behind. Entity NAMES, attribute NAMES and attribute TYPES cannot carry either character — Mermaid's ER grammar rejects them (capture report § 1.1) — so the escaping at those sites is defensive and is not exercised here. The five expectedSubstrings were DERIVED from the pre-adoption capture (capture report § 2.3) by the fixed entity transformation (& to &amp;, < to &lt;, > to &gt;), stated in the batch brief before the adoption was written, and never edited afterwards. The FIFTH pinned the pluralisation transform until 12 August 2026, when register item 26 deleted it: author names are never inflected, and the plural now lands on the generator's own noun ('&lt;b&gt;bold&lt;/b&gt; records'). It now pins that the noun follows the ESCAPED name and is never escaped itself, so an entity-terminated name is left intact rather than appended to. The relationship role is verb-shaped ('chases & catches') on the capture report § 2.4 authoring note: the role is narrated as the sentence's verb, so a noun-shaped role pins a sentence no reviewer can check by eye. The PLAIN short is count-only on EVERY branch of generateShortDescription (er.js:261-288), so contract clause C2 passes structurally rather than by fixture design, and the short below is the pre-adoption capture verbatim — any difference in it would be a defect. shortHTML is asserted null: the ER module registers no generateShortHTML at all. The labels array carries the RAW labels deliberately — the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again. REPOINTED 5 October 2026 (register item 82, markup enactment 2, ER): entity ORDER's alias and its attribute comment, both `<b>bold</b>`, were pinned as the escaped characters `&lt;b&gt;bold&lt;/b&gt;` at four sites (the entity list, the comment, and both mentions in the relationship sentence), i.e. the words read the tag aloud. The picture draws that text as the word bold in bold, and Matthew's ruling of 4 October 2026 (formatting the picture draws is read as the plain text it formats, with no tags) calls that reading a defect, so each now reads `bold`, its label entry is `bold`, and the detailed length falls from 818 to 742 (four sites, 19 characters each). The ampersand in Tom & Jerry still pins escaping. The forbidden `<b>` was REMOVED: the tag no longer reaches the module from any position this source authors, so no bite can redden it, and an unreddenable forbidden entry comes out. The tag-character escaping witness now lives in er-markup/escaped, whose author-escaped labels reach the module as the characters `<b>x</b>`.",
+  "labels": ["Tom & Jerry", "bold", "name", "qty"],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 2 entities and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>Tom &amp; Jerry: one attribute.",
+    "<li>bold: one attribute.",
+    "Comment: Tom &amp; Jerry.",
+    "Comment: bold.",
+    "The \"chases &amp; catches\" relationship links each Tom &amp; Jerry to zero or more bold records; each bold is linked to exactly one Tom &amp; Jerry record."
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 742,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

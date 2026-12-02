@@ -1,0 +1,18 @@
+{
+  "note": "Multiple actors and a satisfaction range. 21 November 2026 (item 189 build 3, JY4): detailedChars moved from 5785 to 5652, 133 fewer, because the detailed tier's Visual Representation paragraph no longer says 'Tasks are colour-coded according to their satisfaction score, with higher scores typically shown in deeper/brighter colours.' (the picture fills every task rectangle the same colour, so the sentence was false). Nothing else in this fixture moved. 29 November 2026 (journey stopgap 2, JY12): detailedChars moved from 5652 to 5574, 78 fewer, because the detailed tier's Visual Representation paragraph no longer says 'The actors involved in each task are listed alongside the task name.' (the picture draws a coloured dot on each task and lists the actor names once, in a key, so the sentence was false). Nothing else in this fixture moved.",
+  "labels": [
+    "Find course",
+    "Submit form",
+    "Receive offer",
+    "Accept"
+  ],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"Enrolment\" showing 4 tasks across 2 sections involving Student and Admin with satisfaction scores ranging from 3 to 5.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">Enrolment</span>\" showing <span class=\"diagram-count\">4</span> tasks across <span class=\"diagram-count\">2</span> sections involving <span class=\"diagram-actors\">Student and Admin</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 3 to 5</span>.",
+  "fingerprint": {
+    "detailedChars": 5574,
+    "headings": 6,
+    "listItems": 19,
+    "tables": 0
+  }
+}

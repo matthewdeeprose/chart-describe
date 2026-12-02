@@ -1,0 +1,21 @@
+{
+  "note": "Item 189 build 1b (21 November 2026), TL1b, the NEGATIVE arm: a form Mermaid does not treat as a comment is left alone. `2020 : A %% note`: Mermaid 11.17.2's event rule runs to the end of the line, so its db delivers the event `A %% note` whole, comment text and all, and the canvas prints it. The reader keeps it. Dropping the text after `%%` here would say less than the picture draws. Needles verbatim from capture.mjs output. The forbidden `<li class=\"timeline-event\">A</li>` is not a prefix of the correct `<li class=\"timeline-event\">A %% note</li>`, because the closing tag differs.",
+  "labels": ["A", "B"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram spanning from 2020 to 2021 with 2 events.",
+  "shortHTML": "A timeline diagram spanning from <span class=\"timeline-start\">2020</span> to <span class=\"timeline-end\">2021</span> with <span class=\"timeline-events\">2</span> events.",
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">A %% note</li>",
+    "<li class=\"timeline-event\">B</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"timeline-event\">A</li>",
+    "<span class=\"timeline-events\">3</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1366,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

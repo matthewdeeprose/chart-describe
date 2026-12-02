@@ -1,0 +1,17 @@
+---
+title: Tea shop
+---
+wardley-beta
+accTitle: Tea shop map for screen readers
+accDescr: A small map of making tea.
+anchor Customer [0.95, 0.60]
+component Cup of tea [0.80, 0.65] (build)
+component Kettle [0.40, 0.35] (market) inertia
+component Power [0.20, 0.70]
+Customer -> Cup of tea
+Cup of tea --> Kettle; boils water
+evolve Kettle 0.75
+pipeline Power {
+  component Gas [0.20]
+  component Mains [0.60]
+}

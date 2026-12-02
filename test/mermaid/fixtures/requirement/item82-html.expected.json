@@ -1,0 +1,35 @@
+{
+  "note": "THE ITEM 82 SET for requirement: a typed <br> in a name and a text (reads as a space), an escaped break and a typed tag via the #lt; placeholders (printed as the literal characters, escaped once as &lt;b&gt;), #quot;, a working link in a requirement NAME and in an element DOCUMENT REFERENCE written through renderSegmentsHtml at the item and read as plain text at the later mention, and a tag-only name that reads 'Unlabelled requirement 2' at the head of its item and lower case mid-sentence in a relationship line (RR6). The forbidden needle <b> is reddened by the escape-off bite. A link in an ELEMENT NAME was deliberately absent here while the words dropped it (session 6); it was fixed in session 7b (item 110, F0) and is pinned by requirement/element-link.",
+  "labels": [
+    "Line break named",
+    "Unlabelled requirement 2",
+    "Plain element"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with two requirements, one element and two relationships.",
+  "shortHTML": "A requirement diagram with two requirements, one element and two relationships.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with two requirements, one element and two relationships.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"Line break <a href=\"https://example.org/r\">named</a>\", a requirement, id \"1\": \"first second, bold, &lt;b&gt; typed and &quot;quoted&quot;\". Risk low, verified by test.",
+    "<li>unlabelled requirement 2 derives \"Line break named\".</li>",
+    "<li>Unlabelled requirement 2, a requirement, id \"2\": \"tag only name\". Risk medium, verified by analysis.",
+    "<li>\"Plain element\" satisfies unlabelled requirement 2.</li>",
+    "<h4>Elements</h4>",
+    "<li>\"Plain element\", type \"doc type\", document reference \"ref <a href=\"https://example.org/e\">one</a>\".",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one medium and one low</dd>",
+    "<dt>Verification</dt><dd>one by test and one by analysis</dd>",
+    "<dt>Relationships</dt><dd>one derives and one satisfies</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<b>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1041,
+    "headings": 4,
+    "listItems": 7,
+    "tables": 0
+  }
+}

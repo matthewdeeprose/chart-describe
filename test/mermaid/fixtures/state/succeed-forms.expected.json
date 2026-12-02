@@ -1,0 +1,19 @@
+{
+  "note": "Item 188 round A2, SA7 (27 November 2026; finding SS-5 of the CD-100a second review). The completion list had success, successful and successfully but no form of the verb, so `Succeeded`, `Succeeds` and `Succeed` were filed under 'Operational States'. SA7 adds succeed, succeeds and succeeded; all three now sit under 'Completion States: States representing successful completion of the process.'. Nothing else was added to the lists. The forbidden needle is the Operational group heading taken verbatim from the capture at HEAD 37af70b; the correct output has no Operational group (Job is the start state). shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Job", "Succeeded", "Succeeds", "Succeed"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the Job state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<dt class=\"state-group-heading\">Completion States</dt>"
+  ],
+  "forbiddenSubstrings": [
+    "<dt class=\"state-group-heading\">Operational States</dt>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2325,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

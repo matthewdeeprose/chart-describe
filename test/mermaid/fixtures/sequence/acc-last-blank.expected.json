@@ -1,0 +1,19 @@
+{
+  "note": "ITEM 135 FIX 1. F3 with F4. A real accTitle: and accDescr: followed by a blank one of each: the LAST line decides, it draws nothing, so it is absent. The earlier real lines do not come back, because Mermaid draws the last.",
+  "labels": [
+    "Alice",
+    "Bob",
+    "Hello"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with one message between \"Alice\" and \"Bob\".",
+  "shortHTML": "A sequence diagram with one message between &quot;Alice&quot; and &quot;Bob&quot;.",
+  "coreShort": "A sequence diagram with one message between \"Alice\" and \"Bob\".",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This sequence diagram shows one message between two participants.</p>\n<h4>Participants</h4>\n<ul>\n<li>\"Alice\".</li>\n<li>\"Bob\".</li>\n</ul>\n<h4>Messages</h4>\n<ol>\n<li>\"Alice\" sends \"Hello\" to \"Bob\".</li>\n</ol>",
+  "fingerprint": {
+    "detailedChars": 227,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

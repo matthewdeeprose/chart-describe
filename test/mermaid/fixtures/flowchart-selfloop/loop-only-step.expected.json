@@ -1,0 +1,24 @@
+{
+  "note": "Item 187 round A, FA4 (CD-43a FC-5) and FA5 (FC-6a), 21 November 2026. A step whose only way on is a loop to itself is not told it is the end of the process: its item reads 'Retry. This step can repeat itself.' (the item still says it repeats), with no ending sentence. FA5: the only start is also the only end, so the short names neither ('from \"Retry\" to \"Retry\"' read as a loop the picture shows as a single arrow) and the detailed overview keeps only 'It begins at \"Retry\".'. Overview 'ends at' for such a step is round B's question and is not changed here; here the overview no longer says it. Authored from the captured output.",
+  "labels": [
+    "Retry"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 1 step, with one step that can repeat.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">1</span> step, with one step that can repeat.",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-action\">Retry</span>. This step can repeat itself.</li>",
+    "It begins at \"Retry\". There is one step that can repeat."
+  ],
+  "forbiddenSubstrings": [
+    "This is the end of the process",
+    "ends at \"Retry\"",
+    "to \"Retry\""
+  ],
+  "fingerprint": {
+    "detailedChars": 440,
+    "headings": 2,
+    "listItems": 1,
+    "tables": 0
+  }
+}

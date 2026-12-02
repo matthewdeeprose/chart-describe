@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source p-rg1-half-of-max in the message of 9 November 2026). BEHAVIOUR: two values near the largest double: the total prints as digits, not 'Infinity'. The chart seat quoted (a labelled expectation, matched by the capture): \"Total: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md). ROUND 11 (16 November 2026; re-baselined, the chart-describe seat's CD-54s sync, public 183cdea): on the earlier library (public 2093432) the detailed tier read \"Total: 17976931348623157... (zeros cut in this note only; the needle carries the whole literal)\" and now reads \"Total: about 17976931348623157... (zeros cut in this note only; the needle carries the whole literal)\"; and the fingerprint detailedChars read 2231 and now reads 2237. It changed by R8 (round 11): a Total above 2^53 that is not the sum of the values as written is now printed after \"about\". Every moved value was re-recorded from the run on the synced copy, none retyped. The Mermaid seat asked for this to be recorded (CD-54s reply, 16 November 2026): each value line prints the shortest form of the held half, 8988465674311579 followed by zeros, so two of them make 17976931348623158 followed by zeros, while the Total prints 17976931348623157 followed by zeros, a one-digit gap in the 17th place; \"about\" covers it, and it is the recorded held-value limit above 1e21, where the value lines print held doubles, not a defect.",
+  "labels": [
+    "A",
+    "B"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of two categories. Both segments are equal, at 50.0% each.",
+  "shortHTML": "A pie chart showing the distribution of two categories. Both segments are equal, at 50.0% each.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">about 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</span></li>"
+  ],
+  "forbiddenSubstrings": [
+    "Total: <span class=\"diagram-value\">Infinity</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2237,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

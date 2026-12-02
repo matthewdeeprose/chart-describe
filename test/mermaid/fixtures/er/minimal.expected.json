@@ -1,0 +1,13 @@
+{
+  "note": "The floor case (stage 2): one relationship, no attributes, no direction statement. Pins the singular 'and 1 relationship' short form. shortHTML is asserted null: the ER module registers no generateShortHTML at all.",
+  "labels": ["TEACHER", "MODULE"],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 2 entities and 1 relationship.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 574,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

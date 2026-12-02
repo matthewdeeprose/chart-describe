@@ -1,0 +1,18 @@
+requirementDiagram
+  requirement "Name <input value=Ann> here" {
+    id: 1
+    text: "Text <input value=Cy> then <input> end"
+    risk: low
+    verifymethod: test
+  }
+  requirement plain_req {
+    id: 2
+    text: "plain statement"
+    risk: low
+    verifymethod: test
+  }
+  element e1 {
+    type: service
+    docref: "Via <input value=Bob> relay"
+  }
+  e1 - satisfies -> plain_req

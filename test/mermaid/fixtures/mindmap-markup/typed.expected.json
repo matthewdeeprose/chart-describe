@@ -1,0 +1,53 @@
+{
+  "note": "Register item 82, markup slice, enactment 4 (5 October 2026), mindmap surface: formatting the picture draws is read as the plain text it formats. Mindmap's canvas draws formatting tags (every case, nested and unclosed included), an image (read as its alt text as written, nothing when it has none), a link (read as its text) and markdown emphasis, and PRINTS backticks, so the markup rule runs with tags and emphasis on and codespan off: `**bold** and _italic_` reads `bold and italic` and a code span keeps its backticks. Single-quoted attributes are used because a double quote inside a quoted node would end it. The tags sit on LEAVES except one main branch (`<b>Bold</b> branch`), which reaches the plain short as plain text: the short names main branches, so the plain-text reading is pinned there and contract clause C2 is satisfied. The rule runs on the RAW source after the break rule, where a typed tag and an author-escaped one are still different strings; the escaped forms are in mindmap-markup/escaped, which carries no typed tag. A node that is only tags is a HELD position and is not in this file. REPOINTED at item 82, L2 enactment 4 (6 October 2026): the link node `a[...]` is now a working link in the words, once, at its tree item (`link` is the anchor, ` text` plain), 34 characters longer than the plain reading; the other markup readings are unchanged. The labels array carries the plain readings the detailed text must contain. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 3747 to 3745. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. The shape sentence in the Visual Representation section also moved, from 'The diagram uses different shapes (rounded, square)' to 'The diagram uses different shapes (circle, square)', one more character, because the root now counts as a circle. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Typed markup",
+    "Bold branch",
+    "x and x and x",
+    "upper and s and e",
+    "unclosed",
+    "nested pair",
+    "link text",
+    "a picture here",
+    "no alt",
+    "red and plain",
+    "Emphasis branch",
+    "bold and italic and `tick`",
+    "snake_case_id and abc",
+    "Plain control"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Typed markup\" containing 14 concepts organised into 3 levels. The main branches are: Bold branch, Emphasis branch, Plain control.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Typed markup</span>\" containing <span class=\"diagram-node-count\">14</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Bold branch</span>, <span class=\"diagram-branch-name\">Emphasis branch</span>, <span class=\"diagram-branch-name\">Plain control</span></span>.",
+  "expectedSubstrings": [
+    "<span class=\"mindmap-node-text mindmap-level-2\">Bold branch</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">x and x and x</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">upper and s and e</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">unclosed</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">nested pair</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;<a href=\"https://example.org\">link</a> text&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;a picture here&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;no alt&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;red and plain&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">bold and italic and `tick`</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">snake_case_id and abc</span>",
+    "Typed markup → Bold branch → x and x and x"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;b&gt;",
+    "&lt;i&gt;x",
+    "&lt;strong&gt;",
+    "&lt;em&gt;",
+    "&lt;span",
+    "&lt;a href",
+    "&lt;img",
+    "&quot; no alt",
+    "bold and _italic_"
+  ],
+  "fingerprint": {
+    "detailedChars": 3745,
+    "headings": 4,
+    "listItems": 20,
+    "tables": 0
+  }
+}

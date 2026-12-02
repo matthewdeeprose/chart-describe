@@ -1,0 +1,13 @@
+stateDiagram-v2
+    state "Open<br>case" as s1
+    [*] --> s1
+    s1 --> s2 : Send<br>on
+    s2 --> s3 : Pass<br/>it
+    s3 --> s4 : Check<br />twice
+    s4 --> s5 : Shout<BR>out
+    s5 --> s6 : <br>Lead break
+    s6 --> s7 : Trail break<br>
+    s7 --> s8 : Run<br><br>break
+    s8 --> s9 : <br>
+    s9 --> s10 :    
+    s10 --> [*]

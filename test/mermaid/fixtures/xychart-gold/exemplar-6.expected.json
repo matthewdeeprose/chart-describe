@@ -1,0 +1,28 @@
+{
+  "note": "GOLD EXEMPLAR 6 of 6 — widening participation intake. Source, short and detailed VERBATIM from the frozen targets document AS AMENDED on 23 August 2026. The `Median value: 164.` needle pins that amendment: the target read 159, which is the mean of the middle pair in SOURCE order (141 and 176); the median of the sorted six values is 164, and the row's own skew call is 'approximately symmetric' only at 164 — at 158.5 the same test fires 'positively skewed', contradicting the next line. It is also the DECLARED-RANGE witness: the y-axis is spoken as 'runs from 0 to 250', the author's declaration, where Mermaid's own top tick reads 240. And it is the AUTHOR-OVERRIDE apparatus: its accTitle and accDescr win downstream at the core (measured, shortIsAuthorText true), while the generator's own tiers — the ones pinned here — are produced unchanged. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This bar chart titled \"Widening participation intake, five year trend\" shows \"Students admitted\" for six years. The chart has It now says: This bar chart titled \"Widening participation intake, five year trend\" shows \"Students admitted\" for six years, from \"2020-21\" to \"2025-26\". The chart has",
+  "labels": [
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26",
+    "Students admitted"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Widening participation intake, five year trend\" showing \"Students admitted\" for six years. Values range from 118 to 214 with an average of 166.",
+  "shortHTML": "A bar chart titled &quot;Widening participation intake, five year trend&quot; showing &quot;Students admitted&quot; for six years. Values range from 118 to 214 with an average of 166.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This bar chart titled \"Widening participation intake, five year trend\" shows \"Students admitted\" for six years, from \"2020-21\" to \"2025-26\". The chart has one data series.</p>\n<p>Years are plotted on the x-axis, and the y-axis, \"Students admitted\", runs from 0 to 250.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>Values range from 118 to 214 with an average of 166.</strong></li>\n<li>Highest value: 214 (\"2025-26\").</li>\n<li>Lowest value: 118 (\"2020-21\").</li>\n<li>Average value: 166.</li>\n<li>Standard deviation: 32.6.</li>\n<li>Median value: 164.</li>\n<li>Distribution is approximately symmetric.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Widening participation intake, five year trend</caption>\n<thead><tr><th scope=\"col\">Year</th><th scope=\"col\">Students admitted</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">2020-21</th><td>118</td></tr>\n<tr><th scope=\"row\">2021-22</th><td>152</td></tr>\n<tr><th scope=\"row\">2022-23</th><td>141</td></tr>\n<tr><th scope=\"row\">2023-24</th><td>176</td></tr>\n<tr><th scope=\"row\">2024-25</th><td>195</td></tr>\n<tr><th scope=\"row\">2025-26</th><td>214</td></tr>\n</tbody>\n</table>",
+    "<li><strong>Values range from 118 to 214 with an average of 166.</strong></li>",
+    "<li>Median value: 164.</li>",
+    "<caption>Data table for: Widening participation intake, five year trend</caption>",
+    "<tr><th scope=\"row\">2022-23</th><td>141</td></tr>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1162,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

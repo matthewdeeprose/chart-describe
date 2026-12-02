@@ -1,0 +1,31 @@
+{
+  "note": "WITNESS FOR RULE XC15, ruled 23 August 2026 and enacted 24 August 2026: a series name never replaces the kind, it joins it. BEFORE THIS the composition clause read `a series named \"Actual intake\" and a series named \"Forecast\"`, and because every insight label and every column header uses the name alone, NOTHING IN THE WHOLE DETAILED DESCRIPTION SAID WHICH SERIES WAS DRAWN AS BARS — a sighted reader had the shapes, this reader had neither the shapes nor the words for them (probe sweep XP1, work register item 49). The whole construction paragraph is pinned as one needle so that moving the clause reddens as well as rewording it. The FORBIDDEN `a series named \"` is the sharpest assertion here: it is the exact old shape, it cannot occur in correct output (which reads `a bar series named \"`), and it reddens on any revert to name-replaces-kind. SECOND WITNESS, for the XP2 no-change ruling of 24 August 2026: the SHORT tier still counts by kind and carries no names at all (`with one bar series and one line series`), because a caption naming every series stops being a caption — the exact short is pinned, so an over-eager alignment of the two tiers reddens. NO ORDINAL NEEDLE IS POSSIBLE HERE and none is claimed: each kind appears once, so the within-kind ordinals have nothing to number. `xychart-same-kind/unnamed-siblings` carries that half. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This combined chart titled \"Actual intake against forecast, BSc Nursing\" shows \"Students\" for three shared years. The chart has It now says: This combined chart titled \"Actual intake against forecast, BSc Nursing\" shows \"Students\" for three shared years, from \"2023\" to \"2025\". The chart has 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); \"The \"Forecast\" series shows a consistently increasing trend.\" became \"The \"Forecast\" series rises.\", so detailedChars went 1236 to 1204 and the expectedSubstring that pinned the old line was replaced verbatim from the run; the new forbidden needle \"The \"Forecast\" series shows a consistently increasing trend.\" keeps the old sentence out.",
+  "labels": [
+    "Actual intake against forecast, BSc Nursing",
+    "2023",
+    "2024",
+    "2025",
+    "Students",
+    "Actual intake",
+    "Forecast"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"Actual intake against forecast, BSc Nursing\" showing \"Students\" with one bar series and one line series over three shared years. The \"Actual intake\" series shows the highest overall values.",
+  "shortHTML": "A combined chart titled &quot;Actual intake against forecast, BSc Nursing&quot; showing &quot;Students&quot; with one bar series and one line series over three shared years. The &quot;Actual intake&quot; series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This combined chart titled \"Actual intake against forecast, BSc Nursing\" shows \"Students\" for three shared years, from \"2023\" to \"2025\". The chart has two data series: a bar series named \"Actual intake\" and a line series named \"Forecast\".</p>\n<p>Years are plotted on the x-axis, and the y-axis, \"Students\", runs from 0 to 500.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The \"Actual intake\" series shows the highest overall values.</strong></li>\n<li>The \"Forecast\" series rises.</li>\n<li>The \"Forecast\" series peaks at 210 (\"2025\").</li>\n<li>The \"Forecast\" series reaches its lowest point at 180 (\"2023\").</li>\n<li>Highest value in the \"Actual intake\" series: 450 (\"2025\").</li>\n<li>Lowest value in the \"Actual intake\" series: 400 (\"2023\").</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Actual intake against forecast, BSc Nursing</caption>\n<thead><tr><th scope=\"col\">Year</th><th scope=\"col\">Actual intake</th><th scope=\"col\">Forecast</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">2023</th><td>400</td><td>180</td></tr>\n<tr><th scope=\"row\">2024</th><td>420</td><td>200</td></tr>\n<tr><th scope=\"row\">2025</th><td>450</td><td>210</td></tr>\n</tbody>\n</table>",
+    "<p>This combined chart titled \"Actual intake against forecast, BSc Nursing\" shows \"Students\" for three shared years, from \"2023\" to \"2025\". The chart has two data series: a bar series named \"Actual intake\" and a line series named \"Forecast\".</p>",
+    "<li>Highest value in the \"Actual intake\" series: 450 (\"2025\").</li>",
+    "<thead><tr><th scope=\"col\">Year</th><th scope=\"col\">Actual intake</th><th scope=\"col\">Forecast</th></tr></thead>"
+  ],
+  "forbiddenSubstrings": [
+    "a series named \"",
+    "The \"Forecast\" series shows a consistently increasing trend."
+  ],
+  "fingerprint": {
+    "detailedChars": 1204,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 1
+  }
+}

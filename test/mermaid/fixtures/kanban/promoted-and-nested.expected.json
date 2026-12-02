@@ -1,0 +1,27 @@
+{
+  "note": "EDGE FIXTURE for the two arms of rule K11 the fixtures session listed BOUND BY NOTHING and the hostile sweep's P06 confirmed good: a card written BEFORE ANY COLUMN is delivered, drawn and narrated as a COLUMN, and a card written UNDER A CARD is delivered, drawn and narrated as a SIBLING in the same column. SOURCE WRITTEN THIS SESSION, EXPECTED TIERS DERIVED BY HAND and only then compared with the capture. THE RAW DB IS WHAT MAKES BOTH ARMS MEASURABLE, and it was read before the expectation was written: the promoted node arrives with `shape: kanbanSection` and takes ITS OWN LABEL as its id, so it is a column by the surface's own discriminator and not by a guess; and the nested node arrives with `level: 6` against its sibling's `4` while BOTH carry `parentId: todo`, so the db has already flattened it and `level` is the only trace of the author's indentation. Ruling KS1 forbids reading `level` for exactly this reason. The promoted column is also an EMPTY column mid-expectation, so K6's no-cards arm (a full stop, no nested list) is pinned here a third time. A NOTE FOR WHOEVER INVERTS IT: the bite the sweep proposed — a positional walk in place of the id filter — DOES NOT REDDEN THIS FIXTURE, measured 21 September 2026, because on this source the walk and the filter agree; the inversion that binds the nesting arm is one that treats `level` as structure. See docs/mermaid-item-88-fix-7-2026-09-21.md.",
+  "labels": [
+    "Card before any column",
+    "To do",
+    "Level one",
+    "Level two"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with two columns and two cards.",
+  "shortHTML": "A Kanban board with two columns and two cards.",
+  "expectedSubstrings": [
+    "<p>From left to right, the columns are \"Card before any column\" with no cards and \"To do\" with two cards.</p>",
+    "<li>\"Card before any column\", no cards.</li>",
+    "<li>\"To do\", two cards:<ol>",
+    "<li>\"Level two\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"To do\", one card:<ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 340,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

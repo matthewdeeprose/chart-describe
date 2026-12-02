@@ -1,0 +1,41 @@
+{
+  "note": "Register item 82, markup slice, enactment 4 (5 October 2026), architecture surface: the one SVG-text sink where the two readings DIFFER. Architecture's canvas DRAWS markdown emphasis and PRINTS every tag, image and link as characters (measurement 3 § 3.2), so the markup rule runs with tags OFF, emphasis on and codespan off: `**Bold** group` reads `Bold group` and `*Italic* and _italic_` reads `Italic and italic`, while `<b>kept</b>`, a link and an image are read AS WRITTEN (escaped once at the sink, so they are spoken as the characters the picture shows). A code span is also read as written: the picture drops its text altogether, which is an edge recorded for the owner and not changed here. The tag-bearing text sits on SERVICES only, because the plain short names the groups and prints them raw, so a printed tag on a group would put a `<` in the plain short and trip contract clause C2; the groups carry the emphasis forms, so the short pins the plain reading (`Bold group, Slanted group`). Intraword `snake_case_id` and `a*b*c` follow CommonMark (`snake_case_id and abc`). The escaped forms are in architecture-markup/escaped, which carries no typed tag. The labels array carries the raw labels the detailed text must contain.",
+  "labels": [
+    "Bold group",
+    "Slanted group",
+    "Italic and italic",
+    "Tag <b>kept</b> here",
+    "<a href=\"https://example.org\">link</a> as written",
+    "<img src=\"x\" alt=\"a picture\"> as written",
+    "snake_case_id and abc",
+    "Code `tick` kept"
+  ],
+  "detectedType": "architecture-beta",
+  "short": "An architecture diagram containing 6 services organised into 2 groups with 1 connection. The main groups are: Bold group, Slanted group.",
+  "shortHTML": "An architecture diagram containing <span class=\"diagram-count\">6</span> services organised into <span class=\"diagram-count\">2</span> groups with <span class=\"diagram-count\">1</span> connection. The main groups are: <span class=\"architecture-main-groups\"><span class=\"architecture-group-name\">Bold group</span>, <span class=\"architecture-group-name\">Slanted group</span></span>.",
+  "expectedSubstrings": [
+    "<span class=\"architecture-group-name\">Bold group</span>",
+    "<span class=\"architecture-group-name\">Slanted group</span>",
+    "<span class=\"architecture-service-name\">Italic and italic</span>",
+    "<span class=\"architecture-service-name\">Tag &lt;b&gt;kept&lt;/b&gt; here</span>",
+    "<span class=\"architecture-service-name\">&lt;a href=&quot;https://example.org&quot;&gt;link&lt;/a&gt; as written</span>",
+    "<span class=\"architecture-service-name\">&lt;img src=&quot;x&quot; alt=&quot;a picture&quot;&gt; as written</span>",
+    "<span class=\"architecture-service-name\">snake_case_id and abc</span>",
+    "<span class=\"architecture-service-name\">Code `tick` kept</span>"
+  ],
+  "forbiddenSubstrings": [
+    "Tag kept here",
+    "link as written",
+    "a picture as written",
+    "**Bold** group",
+    "_Slanted_ group",
+    "*Italic* and _italic_",
+    "Code tick kept"
+  ],
+  "fingerprint": {
+    "detailedChars": 5226,
+    "headings": 5,
+    "listItems": 15,
+    "tables": 0
+  }
+}

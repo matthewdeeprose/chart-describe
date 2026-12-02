@@ -1,0 +1,27 @@
+{
+  "note": "ITEM 125 SESSION 5. EXTRACTED from docs/mermaid-ishikawa-gold-targets-2026-10-26.md (VERSION 1, FROZEN) by scratch/ishikawa-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold EDGE 1. An effect and nothing else: the short has no cause clause, the Overview reads It has no categories., the Categories section is omitted (IR4) and the Summary is kept with none on every row.",
+  "labels": [
+    "Lonely effect"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Lonely effect\" with no categories.",
+  "shortHTML": "An Ishikawa diagram of &quot;Lonely effect&quot; with no categories.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Lonely effect\" at the head of the fish. It has no categories.</p>",
+    "<dt>Categories</dt><dd>none</dd>",
+    "<dt>Causes</dt><dd>none</dd>",
+    "<dt>Cause levels</dt><dd>none</dd>",
+    "<dt>Most causes</dt><dd>none</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>none</dd>\n<dt>Causes</dt><dd>none</dd>\n<dt>Cause levels</dt><dd>none</dd>\n<dt>Most causes</dt><dd>none</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "<h4>Categories</h4>"
+  ],
+  "fingerprint": {
+    "detailedChars": 352,
+    "headings": 2,
+    "listItems": 0,
+    "tables": 0
+  }
+}

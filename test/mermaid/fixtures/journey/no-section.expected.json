@@ -1,0 +1,21 @@
+{
+  "note": "Journey stopgap 2, JY11 (CD-100d JB1b, 29 November 2026). A journey with a task and no section line at all. Mermaid 11.17.2 draws the task (Solo), no band, no section label, and the actor key Me (measured with render-parts.mjs). Before this change the module dropped it and said 'showing 0 tasks across 0 sections' (detailed: '0</span> tasks organised into 0</span> sections'), while the picture draws a task. The module now counts it and, with no named section to count, writes no section clause: the short reads 'showing 1 task involving Me ...' and the detailed overview ends '... with 1 task.' The detailed tier lists the task under 'Before the first section:'. The exact short and shortHTML are pinned. The forbidden needle is the old detailed count ('0</span> tasks organised'), which is not a prefix of the correct '1</span> task.'. The old short-tier sentence ('showing 0 tasks') is guarded by the exact short and shortHTML pins, because forbiddenSubstrings check the detailed tier only. Journey stopgap 3, JY17 (29 November 2026): the Visual Representation section said 'each task is represented as a step within its section' about a picture with no section. It is now left out, because the sentence is true only when every task sits in a section: detailedChars 2136 to 1914, headings 5 to 4. The short and the overview are unchanged (with no section, 'all of them before the first section' would only repeat the count).",
+  "labels": ["Solo", "Me"],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"T\" showing 1 task involving Me with a satisfaction score of 3.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">T</span>\" showing <span class=\"diagram-count\">1</span> task involving <span class=\"diagram-actors\">Me</span><span class=\"diagram-scores\"> with a satisfaction score of 3</span>.",
+  "expectedSubstrings": [
+    "shows the steps taken to complete a process with <span class=\"diagram-count\">1</span> task. All tasks",
+    "<h5 class=\"journey-section-name\">Before the first section:</h5>",
+    "<span class=\"task-name\">Solo</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-count\">0</span> tasks organised"
+  ],
+  "fingerprint": {
+    "detailedChars": 1914,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

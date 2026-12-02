@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 14 (24 November 2026; the chart-describe seat's round 14 (sync 0105378, public 9f0423c), source s35-pie-43 in the chart seat's round 14 messages (CD-70m pre-run message and CD-71p wording message, 22 November 2026; CD-74s SYNC LANDED note) and CD-72m's sync note (.claude/measurements/cd-72m-round14-final/sync-note-lines.md)). BEHAVIOUR: moved by pie, shares from the printed digits (CD-69p: a pie with any decimal value reads every share from the digits the values print as). On the library at 0105378^ (public a072c52) the detailed tier read \"Smallest segment: A (322301379892749.3, 43.6%)\" and now reads \"Smallest segment: A (322301379892749.3, 43.5%)\"; and the detailed tier read \"A: 322301379892749.3 (43.6%)\" and now reads \"A: 322301379892749.3 (43.5%)\". The before and after lines came from CD-72m's sync note, the whole .mmd from the chart seat's round 14 reach builder (make-reach72.mjs and its chain, by derived copies), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at 0105378^, checked by script not to occur in, or be a prefix of, any part of the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round14-2026-11-24.md).",
+  "labels": [
+    "Share test",
+    "A",
+    "B"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of two categories. B is the largest segment at 56.5%, representing over half of the total.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of two categories. B is the largest segment at 56.5%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segment: <span class=\"diagram-segment\">A</span> (<span class=\"diagram-value\">322301379892749.3</span>, <span class=\"diagram-percentage\">43.5%</span>)</li>",
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">A</span>: <span class=\"diagram-value\">322301379892749.3</span> (<span class=\"diagram-percentage\">43.5%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-smallest\">Smallest segment: <span class=\"diagram-segment\">A</span> (<span class=\"diagram-value\">322301379892749.3</span>, <span class=\"diagram-percentage\">43.6%</span>)</li>",
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">A</span>: <span class=\"diagram-value\">322301379892749.3</span> (<span class=\"diagram-percentage\">43.6%</span>)</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1951,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

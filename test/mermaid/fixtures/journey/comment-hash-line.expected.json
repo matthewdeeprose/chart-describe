@@ -1,0 +1,20 @@
+{
+  "note": "Journey stopgap 3, JY15 (CD-102f JB18b, 29 November 2026). A line starting # inside a section. Mermaid's journey lexer reads `#[^\\n]*` as a comment, so the picture draws two tasks (A and B). Before this change `# note: 4: You` was read as a third task with the actor You. The module now drops a line whose first non-space character is #. The exact short and shortHTML are pinned. The forbidden needle is the old task line for `# note`, not a prefix of correct output.",
+  "labels": ["A", "B", "Me"],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram showing 2 tasks across 1 section involving Me with satisfaction scores ranging from 3 to 5.",
+  "shortHTML": "A user journey diagram showing <span class=\"diagram-count\">2</span> tasks across <span class=\"diagram-count\">1</span> section involving <span class=\"diagram-actors\">Me</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 3 to 5</span>.",
+  "expectedSubstrings": [
+    "with <span class=\"diagram-count\">2</span> tasks organised into <span class=\"diagram-count\">1</span> section.",
+    "<span class=\"task-name\">B</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"task-name\"># note</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 3602,
+    "headings": 5,
+    "listItems": 12,
+    "tables": 0
+  }
+}

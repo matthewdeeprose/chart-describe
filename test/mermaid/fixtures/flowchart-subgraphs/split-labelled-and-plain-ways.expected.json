@@ -1,0 +1,27 @@
+{
+  "note": "Item 187 round C2, FC7 (CD-102t G3), 29 November 2026. A plain step has one labelled way ('a') and two unlabelled ways on. At HEAD it read as a branch list under 'Start.' with no 'splits' sentence, and the overview and short said nothing of a split. FC7 (extends FC4): a step that is not a decision and has more than one way on, at least one labelled and at least one not, is a split in the conditional form: 'The flow splits three ways.' over the list, the overview 'At step one the flow splits into three paths.' (no 'parallel') and the short 'with a three-way split'. A step whose ways are all labelled, and every decision, read as before. Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module.",
+  "labels": [
+    "Start",
+    "Alpha",
+    "Beta",
+    "Gamma"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Start\" to one of three outcomes, with a three-way split.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Start\" to one of three outcomes, with a three-way split.",
+  "expectedSubstrings": [
+    "The flow splits three ways.",
+    "If a, go to step two, \"Alpha\".",
+    "At step one the flow splits into three paths."
+  ],
+  "forbiddenSubstrings": [
+    "parallel paths",
+    "splits two ways"
+  ],
+  "fingerprint": {
+    "detailedChars": 881,
+    "headings": 2,
+    "listItems": 7,
+    "tables": 0
+  }
+}

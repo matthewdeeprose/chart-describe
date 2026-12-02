@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS P9 (7 November 2026; the chart-describe seat's CD-16 round 2 (sync 17582ec), relayed in the design seat's brief of 7 November 2026, RW1 P9). BEHAVIOUR: a name with a trailing space is a repeat, narrated as written. The chart seat reported (a labelled expectation, matched by the capture): \"a repeat, (segment 1) on the first\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Trailing space repeat",
+    "South"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Trailing space repeat\" showing the distribution of three categories. South is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart titled &quot;Trailing space repeat&quot; showing the distribution of three categories. South is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<span class=\"diagram-segment\">North  (segment 1)</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-segment\">North </span>: <span class=\"diagram-value\">30</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2198,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

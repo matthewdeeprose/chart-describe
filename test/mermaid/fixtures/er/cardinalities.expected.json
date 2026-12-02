@@ -1,0 +1,13 @@
+{
+  "note": "The cardinality sweep (stage 2): all four reachable cardinality enums across three relationships, a quoted multi-word role, and the one non-identifying connector. Pins the crossed cardA/cardB convention end to end — a flip would invert every clause here. shortHTML is asserted null: the ER module registers no generateShortHTML at all.",
+  "labels": ["LIBRARY", "BOOK", "SHELF", "MEMBER"],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 4 entities and 3 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 946,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 0
+  }
+}

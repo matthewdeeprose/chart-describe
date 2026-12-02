@@ -1,0 +1,21 @@
+{
+  "note": "Item 187 round C, FC2 (CD-102s F3), 29 November 2026. CD-102s: Empty is named as a start and 'holds no steps', but nothing says it leads to Beta. FC2: an empty group with a link out tells where it leads, on its own line, in round B's group-exit form with the step reference. Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module.",
+  "labels": [
+    "Start",
+    "Alpha",
+    "Beta",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Start\" or \"Empty\" to \"Beta\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Start\" or \"Empty\" to \"Beta\".",
+  "expectedSubstrings": [
+    "The group \"Empty\" holds no steps. From the group \"Empty\", proceed to step three, \"Beta\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 725,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

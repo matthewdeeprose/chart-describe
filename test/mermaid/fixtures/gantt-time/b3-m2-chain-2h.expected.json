@@ -1,0 +1,27 @@
+{
+  "note": "Item 194 build 3, CD-102a M2 (a task chained on a whole-day task, 2h form; the GR8a residual closed), ruling GR11, 28 November 2026. The words must not depend on the reader's time zone. Mermaid delivers a start written as a date with no time, under a dateFormat that has a time, as midnight UTC, and every end derived from it as local arithmetic on that instant (scratch/item194-build-3, Part A1), so the module read invented times. Before the fix, in Europe/London: \"Next\" runs from 01:00 to 03:00 on 19 October 2026, lasting 2 hours, starting after \"Whole day\". The wall-clock function now rebuilds such a task from its declarations. THIS FIXTURE BITES ONLY WHEN THE HARNESS PAGE'S TIME ZONE HAS A CLOCK CHANGE NEAR THE DATE. run.mjs's page reads Europe/London on this machine (offset -60 minutes on 29 March and 18 October 2026, 0 on 25 October), measured 28 November 2026 with scratch/item194-build-3/page-zone.mjs; on a UTC machine this row passes with or without the fix. The seven-zone matrix (scratch/item194-build-3/zone-matrix.mjs) is the instrument that does not depend on the machine.",
+  "labels": [
+    "Whole day",
+    "Next"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with two tasks, running from 18 October 2026 to 19 October 2026.",
+  "shortHTML": "A Gantt chart with two tasks, running from 18 October 2026 to 19 October 2026.",
+  "expectedSubstrings": [
+    "<li>\"Whole day\" runs on 18 October 2026, lasting 1 day.</li>",
+    "<li>\"Next\" runs from 00:00 to 02:00 on 19 October 2026, lasting 2 hours, starting after \"Whole day\".</li>",
+    "<tr><th scope=\"row\">Whole day</th><td>18 October 2026</td><td>18 October 2026</td><td>1 day</td></tr>",
+    "<tr><th scope=\"row\">Next</th><td>19 October 2026, 00:00</td><td>19 October 2026, 02:00</td><td>2 hours</td></tr>",
+    "<p>The schedule spans two calendar days.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "from 01:00 to 03:00 on 19 October 2026",
+    "19 October 2026, 01:00"
+  ],
+  "fingerprint": {
+    "detailedChars": 903,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

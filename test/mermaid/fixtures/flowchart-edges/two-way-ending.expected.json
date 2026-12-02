@@ -1,0 +1,28 @@
+{
+  "note": "R23 two-way endings (gold targets version 9, ruled 20 August 2026). The target of the `<-->` is step three, and it has NO other ordering exit — which is exactly the shape flowchart-edges/double-ended does NOT carry, since both of that fixture's two-way targets already had an ordinary arrow leaving them and its assertions therefore do not move under R23. This fixture is the witness R23 needed. Step four is a real ending, so the diagram is not left ending-free and the sole-ending sentence is exercised alongside. Authored as a target before any output was captured.",
+  "labels": [
+    "Log the query",
+    "Assign a handler",
+    "Consult the archive",
+    "Send the answer"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Log the query\" to \"Send the answer\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Log the query\" to \"Send the answer\".",
+  "expectedSubstrings": [
+    "It begins at \"Log the query\" and ends at \"Send the answer\".",
+    "<li>Connects both ways with step three, \"Consult the archive\".</li>",
+    "<li><span class=\"diagram-action\">Consult the archive</span>.</li>",
+    "<li><span class=\"diagram-node\">Send the answer</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><span class=\"diagram-node\">Consult the archive</span>. This path ends here.</li>",
+    "and ends at either \"Consult the archive\" or \"Send the answer\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 792,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "note": "The primary ER regression case (stage 2): attribute blocks with keys and a comment, a parameterised type, and an entity that appears only as a relationship endpoint. shortHTML is asserted null: the ER module registers no generateShortHTML at all.",
+  "labels": [
+    "CUSTOMER",
+    "ORDER",
+    "LINE_ITEM",
+    "name",
+    "address",
+    "custNumber",
+    "orderNumber"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 3 entities and 2 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 988,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  }
+}

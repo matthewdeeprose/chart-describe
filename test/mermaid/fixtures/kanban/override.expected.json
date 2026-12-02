@@ -1,0 +1,25 @@
+{
+  "note": "THE CORE-OVERRIDE PAIR for kanban — contract clause X3, which no assertion on a GENERATOR tier can see. The source is gold exemplar 1 with two lines added, `accTitle: My board` and `accDescr: What it shows.`, and its generator text HAS NO GOLD SOURCE: every byte below was DERIVED BY HAND from rules K1 to K12 before anything was run, and then compared with the capture, which agreed on all five values. A difference would have been a STOP. `coreShort` and `coreDetailed` are the author's own two strings, lifted onto the tiers by the core's raw-source route in mermaid-accessibility-utils.js, after the generator block and without consulting the engine. Its sibling `kanban/e1-minimal` pins the other arm, where no override is present and the core returns the generator's own tiers. WHY THE GENERATOR TIERS NARRATE FOUR COLUMNS, AND WHY THAT IS NOT A DEFECT OF OURS: on this grammar `accTitle:` and `accDescr:` are not directives at all — they parse as ordinary bare-text COLUMNS, measured 21 September 2026, and Mermaid's own canvas DRAWS them as two empty columns. The description therefore says what the picture shows, which is the whole of rule K2 and is faithful; the board the author wrote has gained two columns that are not theirs, in the picture and in the words alike, and there is no signal to the author that it has happened. That is REGISTER ITEM 81, a fallback-path question and not a kanban one, and the generator is not the place to fix it. THIS FIXTURE IS EXPECTED TO FLIP if a Mermaid upgrade ever makes the kanban grammar accept the two directives: the column count would fall to two and every tier below would move. Re-derive it from the rules at that point rather than re-recording it.",
+  "labels": [
+    "To do",
+    "Done",
+    "Write the report",
+    "Book the room"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with four columns and two cards.",
+  "shortHTML": "A Kanban board with four columns and two cards.",
+  "coreShort": "My board",
+  "coreDetailed": "What it shows.",
+  "expectedSubstrings": [
+    "<p>From left to right, the columns are \"accTitle: My board\" with no cards, \"accDescr: What it shows.\" with no cards, \"To do\" with one card and \"Done\" with one card.</p>",
+    "<li>\"accTitle: My board\", no cards.</li>",
+    "<li>\"accDescr: What it shows.\", no cards.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 490,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

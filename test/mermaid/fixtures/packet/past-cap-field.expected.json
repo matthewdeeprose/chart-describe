@@ -1,0 +1,30 @@
+{
+  "note": "ITEM 114 FIX 6B, R9. A field wholly PAST the 10000-row cap: Head (rows 1-4), Body (crossing the cap, drawn to row 10000) and Tail (bits 10004 to 10007, no row drawn). Mermaid draws 10000 rects and none for Tail. Before: the Row cell read 'rows 10005 to 10000', the short counted three fields over 10008 bits, and the Summary named Tail beside Head as narrowest (sweep 6, F7). Now Tail's Row cell reads '(written in the code, not drawn in the picture)' and Tail is left out of the field count, the bit total and the Summary; Body, which the cap cuts part-way, is still drawn and counted (PR7). THE SOURCE is not the sweep's p11d (three fields at 32 bits a row, 154 s to render) but the smallest one that reaches the cap: bitsPerRow 1 and showBits false, 10000 one-bit rows, captured in about 10 s, so it fits the gate where EDGE 14 did not. The Rows list holds 10000 items by design (PR8), so the fingerprint is large.",
+  "labels": [
+    "Head",
+    "Body",
+    "Tail"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Past the cap\" with two fields over 10004 bits in 10000 rows of 1 bit.",
+  "shortHTML": "A packet diagram titled &quot;Past the cap&quot; with two fields over 10004 bits in 10000 rows of 1 bit.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Past the cap\" with two fields over 10004 bits in 10000 rows of 1 bit. Bit numbers are not shown. Only the first 10000 rows are drawn.</p>",
+    "<tr><td>\"Body\"</td><td>bits 4 to 10003</td><td>10000 bits</td><td>rows five to 10000</td></tr>",
+    "<tr><td>\"Tail\"</td><td>bits 10004 to 10007</td><td>4 bits</td><td>(written in the code, not drawn in the picture)</td></tr>",
+    "<dt>Length</dt><dd>10004 bits</dd>",
+    "<dt>Narrowest field</dt><dd>\"Head\", 4 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "rows 10005 to 10000",
+    "three fields",
+    "10008 bits",
+    "\"Head\" and \"Tail\""
+  ],
+  "fingerprint": {
+    "detailedChars": 628645,
+    "headings": 4,
+    "listItems": 10000,
+    "tables": 1
+  }
+}

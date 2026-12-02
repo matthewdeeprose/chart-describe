@@ -1,0 +1,29 @@
+{
+  "note": "ITEM 122 SESSION 7 (the treeView fix). New. TF4: a YAML block-scalar frontmatter title holds a line break. A line break reads as one space in every tier (the plain short included), so the aria-label holds none. The db's rawTitle keeps it.",
+  "labels": [
+    "First line Second line",
+    "readme.md"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view titled \"First line Second line\" with one item in one level.",
+  "shortHTML": "A tree view titled &quot;First line Second line&quot; with one item in one level.",
+  "expectedSubstrings": [
+    "<p>The tree view is titled \"First line Second line\" (written in the code, not drawn in the picture). The tree view has one item in one level: one file. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>File \"readme.md\".</li>",
+    "<dt>Items</dt><dd>one</dd>",
+    "<dt>Folders</dt><dd>none</dd>",
+    "<dt>Files</dt><dd>one</dd>",
+    "<dt>Leaves</dt><dd>one</dd>",
+    "<dt>Deepest level</dt><dd>one, with \"readme.md\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>File \"readme.md\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>one</dd>\n<dt>Folders</dt><dd>none</dd>\n<dt>Files</dt><dd>one</dd>\n<dt>Leaves</dt><dd>one</dd>\n<dt>Deepest level</dt><dd>one, with \"readme.md\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "fingerprint": {
+    "detailedChars": 574,
+    "headings": 3,
+    "listItems": 1,
+    "tables": 0
+  }
+}

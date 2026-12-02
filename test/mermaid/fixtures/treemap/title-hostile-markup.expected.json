@@ -1,0 +1,32 @@
+{
+  "note": "ITEM 119 SESSION 6b (sweep F7 and F8, rulings R7 and R8). A frontmatter title carrying typed tags, an ampersand and the code #quot;. The canvas prints the tags as characters (so the plain short states what the picture shows, TM10, and carries a tag, which clause C2 refuses: KNOWN, not reworded, by the per-fixture exemption with its mandatory note, as packet EDGE 15 did, PR11) and prints the code #quot; literally in a frontmatter title, where the words read it as the quotation mark the author meant (R8: the decode stays, and the body route draws a quotation mark itself). The HTML tiers escape the tags once and nothing is live (sweep P15, 0 executions).",
+  "labels": [
+    "Shop",
+    "Till",
+    "Stock"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap titled \"<b>Bold</b> & <i>it</i> \"x\"\" with two items in one group, totalling 4.",
+  "shortHTML": "A treemap titled &quot;&lt;b&gt;Bold&lt;/b&gt; &amp; &lt;i&gt;it&lt;/i&gt; &quot;x&quot;&quot; with two items in one group, totalling 4.",
+  "expectedSubstrings": [
+    "<p>A treemap titled \"&lt;b&gt;Bold&lt;/b&gt; &amp; &lt;i&gt;it&lt;/i&gt; &quot;x&quot;\" with two items in one group, totalling 4. Groups do not nest.</p>",
+    "<li>\"Till\", 3 (75 per cent of \"Shop\").</li>",
+    "<li>\"Stock\", 1 (25 per cent of \"Shop\").</li>",
+    "<dt>Total</dt><dd>4</dd>",
+    "<dt>Largest item</dt><dd>\"Till\" in \"Shop\", 75 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"Stock\" in \"Shop\", 25 per cent of the whole</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "<b>",
+    "#quot;",
+    "A description could not be generated"
+  ],
+  "fingerprint": {
+    "detailedChars": 619,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  },
+  "shortNoHtmlExempt": true,
+  "shortNoHtmlExemptNote": "The title is the author's own typed tags, and the canvas prints those characters, so the plain short states what the picture shows (TM10, packet PR11); stripping the tags was rejected as reading text the canvas does not draw. The exemption is for this fixture only."
+}

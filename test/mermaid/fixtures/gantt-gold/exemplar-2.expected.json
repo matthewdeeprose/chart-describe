@@ -1,0 +1,31 @@
+{
+  "note": "GOLD EXEMPLAR 2 of 6 — sections, all three status flags and a milestone. Source, short and detailed VERBATIM from the frozen targets document; the .mmd was EXTRACTED from it programmatically. This is the corpus's richest gantt chart and the sole witness for four rules. Rule G14's MERGED takeaway: 'Keyboard testing' is both the critical-path task and the longest, and the merge exists so the two claims are made once rather than twice — the needle pinning it is the strong sentence, and no other fixture can redden it. Rule G3's sectioned Schedule, with a <p>In the \"…\" section:</p> introducing each <ul>. Rule G11's full six-column table, the only fixture carrying BOTH optional columns, with a Status cell per flag and the milestone's 0 days / Milestone row. And rule G14's ORDER, in which the Key Insights status summary deliberately omits the critical path because the takeaway has already said it — the summary needle reads 'One task is complete and one is in progress' where the SHORT tier's own status sentence names all three. That short/detailed divergence is intentional and is guarded by the exact-match `short` key, not by a forbidden needle: forbiddenSubstrings searches the RAW DETAILED HTML only (run.mjs), so a short-tier claim cannot be forbidden here. It is also the corpus's second carrier of rule G2's status sentence, whose 'one is' phrasing is why 'is' sits in contract.config.json's pluralExceptions.",
+  "labels": [
+    "Collect page list",
+    "Set up testing tools",
+    "Keyboard testing",
+    "Report published",
+    "Preparation",
+    "Testing"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"Module accessibility audit\" with four tasks in two sections, one of them a milestone, running from 1 April 2026 to 14 April 2026. One task is complete, one is in progress and one is on the critical path.",
+  "shortHTML": "A Gantt chart titled &quot;Module accessibility audit&quot; with four tasks in two sections, one of them a milestone, running from 1 April 2026 to 14 April 2026. One task is complete, one is in progress and one is on the critical path.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This Gantt chart titled \"Module accessibility audit\" shows four tasks in two sections, one of them a milestone, running from 1 April 2026 to 14 April 2026.</p>\n<h4>Schedule</h4>\n<p>In the \"Preparation\" section:</p>\n<ul>\n<li>\"Collect page list\" runs from 1 April 2026 to 3 April 2026, lasting 3 days, and is complete.</li>\n<li>\"Set up testing tools\" runs from 6 April 2026 to 7 April 2026, lasting 2 days, and is in progress.</li>\n</ul>\n<p>In the \"Testing\" section:</p>\n<ul>\n<li>\"Keyboard testing\" runs from 8 April 2026 to 11 April 2026, lasting 4 days, and is on the critical path.</li>\n<li>\"Report published\" is a milestone on 14 April 2026.</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>\"Keyboard testing\", the longest task at 4 days, is on the critical path.</strong></p>\n<p>\"Report published\" is a milestone on 14 April 2026.</p>\n<p>One task is complete and one is in progress.</p>\n<p>The schedule spans 14 calendar days.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Module accessibility audit</caption>\n<thead>\n<tr><th scope=\"col\">Task</th><th scope=\"col\">Section</th><th scope=\"col\">Start</th><th scope=\"col\">End</th><th scope=\"col\">Duration</th><th scope=\"col\">Status</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Collect page list</th><td>Preparation</td><td>1 April 2026</td><td>3 April 2026</td><td>3 days</td><td>Complete</td></tr>\n<tr><th scope=\"row\">Set up testing tools</th><td>Preparation</td><td>6 April 2026</td><td>7 April 2026</td><td>2 days</td><td>In progress</td></tr>\n<tr><th scope=\"row\">Keyboard testing</th><td>Testing</td><td>8 April 2026</td><td>11 April 2026</td><td>4 days</td><td>On the critical path</td></tr>\n<tr><th scope=\"row\">Report published</th><td>Testing</td><td>14 April 2026</td><td>14 April 2026</td><td>0 days</td><td>Milestone</td></tr>\n</tbody>\n</table>",
+    "<p>This Gantt chart titled \"Module accessibility audit\" shows four tasks in two sections, one of them a milestone, running from 1 April 2026 to 14 April 2026.</p>",
+    "<p>In the \"Testing\" section:</p>",
+    "<li>\"Collect page list\" runs from 1 April 2026 to 3 April 2026, lasting 3 days, and is complete.</li>",
+    "<li>\"Report published\" is a milestone on 14 April 2026.</li>",
+    "<p><strong>\"Keyboard testing\", the longest task at 4 days, is on the critical path.</strong></p>",
+    "<p>One task is complete and one is in progress.</p>",
+    "<tr><th scope=\"row\">Keyboard testing</th><td>Testing</td><td>8 April 2026</td><td>11 April 2026</td><td>4 days</td><td>On the critical path</td></tr>",
+    "<tr><th scope=\"row\">Report published</th><td>Testing</td><td>14 April 2026</td><td>14 April 2026</td><td>0 days</td><td>Milestone</td></tr>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1841,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

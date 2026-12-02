@@ -1,0 +1,23 @@
+{
+  "note": "Item 189 build 1 (21 November 2026), TL5, finding T6. Source taken byte for byte from the measurement (T6): a title and no periods. HEAD's detailed tier still closed with a `Chronological Progression` section reading `progresses chronologically from the beginning to the end`, because an empty list satisfied the old `every` test vacuously (its own comment called that deliberate). A timeline with no periods now has no insight section at all. The short tier is unchanged. Needles verbatim from capture.mjs output.",
+  "labels": ["Only a title"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Only a title\" with 0 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Only a title</span>\" with <span class=\"timeline-events\">0</span> events.",
+  "expectedSubstrings": [
+    "titled \"<span class=\"diagram-title\">Only a title</span>\" with <span class=\"timeline-events\">0</span> total events."
+  ],
+  "forbiddenSubstrings": [
+    "Chronological Progression",
+    "progresses chronologically",
+    "from the beginning to the end",
+    "Period Sequence",
+    "timeline-insights"
+  ],
+  "fingerprint": {
+    "detailedChars": 673,
+    "headings": 3,
+    "listItems": 0,
+    "tables": 0
+  }
+}

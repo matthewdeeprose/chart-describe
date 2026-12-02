@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS, ROUNDS 9 AND 10 (15 November 2026; the chart-describe seat's rounds 9 and 10 with S-5 and S-6 (sync ee58cc2, public 2093432), source r41-line-up-0.0832-0.08349 in the CD-46m pre-run message of 14 November 2026 (section 8; moved by: round 9)). BEHAVIOUR: round 9 (CD-46m section 1): the rounded end of a range is written to at least as many decimals as the typed end, and to enough decimals that it lies on the far side of the typed end (the decimals form the owner ruled, not the significant-figures form). On the library at ee58cc2^ the short tier read \"The line series shows a consistently increasing trend, ranging from 0.0832 to about 0.083.\" and now reads \"The line series shows a consistently increasing trend, ranging from 0.0832 to about 0.0835.\". The source and the chart seat's before and after lines were taken from the message's bytes and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD. The change is in the short tiers only, so this fixture carries no forbidden needle (forbiddenSubstrings reads the detailed HTML only) and its one needle is an unchanged line; the exact short and shortHTML are the pins that go red under the old library. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round9-10-2026-11-15.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"t\" showing \"Y\" over four categories. The line series shows a consistently increasing trend, ranging from 0.0832 to about 0.0835.",
+  "shortHTML": "A line chart titled &quot;t&quot; showing &quot;Y&quot; over four categories. The line series shows a consistently increasing trend, ranging from 0.0832 to about 0.0835.",
+  "expectedSubstrings": [
+    "<li><strong>The line series shows a consistently increasing trend, ranging from 0.0832 to 0.08349.</strong></li>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 842,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 1
+  }
+}

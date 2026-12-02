@@ -1,0 +1,25 @@
+{
+  "note": "Register item 82, markup slice, enactment 4 (5 October 2026), state surface: the file carries no typed tag on purpose, so a bite that stops the markup rule reading typed tags reddens state-markup/typed and not this file (the disjoint pair). `&lt;b&gt;` (an HTML character reference) and `#lt;i#gt;` (Mermaid's own escape) are tags the AUTHOR ESCAPED on two aliases, and `#lt;b#gt;` on a transition label (the parser rejects `&lt;` there, so only the placeholder form can be authored); the picture prints them as characters. This file pins ONLY that the rule did not touch them: the forbidden strings are the stripped readings, which is what the rule would produce if it ran AFTER an entity decode, where an escaped tag and a typed one become the same string. What the words DO say of the escaped form today is the entity text itself (`&lt;b&gt;` spoken as an entity, while the picture prints `<b>`), which is item 82 point 2's known mismatch and is left for that ruling; it is deliberately not an expected substring, because a fixture must not pin a defect. The escaped aliases sit on the two MIDDLE states, which the plain short does not name (it names the first and the last), so contract clause C2 is not reached; the state module has no HTML short. REPOINTED 6 October 2026 (register item 82, entity slice, enactment 1): the sentences above about what the words say describe the reading before this date. It was wrong under Matthew's ruling of 6 October 2026 (the words read the characters the picture prints, decoded once and escaped once): the canvas prints `<b>escaped</b> state`, `<i>placeholder</i> state` and `<b>placeholder</b> label`, and the words read the entity text. The alias name and the transition label now take decodeAuthorTextFromSource after the markup rule, so all three read the tag characters, pinned at their list sites by three expected substrings; the fingerprint moved 3256 to 3192. The forbidden stripped readings still hold, because the decode runs after the markup rule.",
+  "labels": ["Plain start", "Plain end"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the Plain start state and ending at the Plain end state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<span class=\"diagram-state\">Plain start</span>",
+    "<span class=\"diagram-state\">Plain end</span>",
+    "<dt><span class=\"diagram-state\">&lt;b&gt;escaped&lt;/b&gt; state</span></dt>",
+    "<dt><span class=\"diagram-state\">&lt;i&gt;placeholder&lt;/i&gt; state</span></dt>",
+    "labelled \"<span class=\"diagram-label\">&lt;b&gt;placeholder&lt;/b&gt; label</span>\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "diagram-state\">escaped state</span>",
+    "diagram-state\">placeholder state</span>",
+    "diagram-label\">placeholder label</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 3192,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

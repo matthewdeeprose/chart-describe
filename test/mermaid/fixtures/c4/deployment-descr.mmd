@@ -1,0 +1,9 @@
+C4Deployment
+    title Two Nodes, One Described
+    Deployment_Node(described, "Described Node", "Ubuntu 22.04 LTS", "Three machines behind a load balancer.") {
+        Container(one, "Service One", "Java", "Handles inbound requests.")
+    }
+    Deployment_Node(bare, "Bare Node", "Ubuntu 22.04 LTS") {
+        Container(two, "Service Two", "Java", "Handles outbound requests.")
+    }
+    Rel(one, two, "Hands work to", "AMQP")

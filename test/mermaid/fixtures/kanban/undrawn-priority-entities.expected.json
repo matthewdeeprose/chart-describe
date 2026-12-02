@@ -1,0 +1,29 @@
+{
+  "note": "EDGE FIXTURE for ruling KS9 of 21 September 2026, which settled the hostile sweep's finding F1 and amends KS3. SOURCE WRITTEN THIS SESSION around the sweep's own P08g construct, EXPECTED TIERS DERIVED BY HAND and only then compared with the capture. CARD a IS F1 ITSELF: before KS9 an undrawn priority was read out carrying Mermaid's private placeholder sentinels and the author's undecoded entities, so a listener was given machine tokens — `A&amp;amp;B <sentinel>quot<sentinel>c…` where the author had typed `A&amp;B #quot;c#quot; &lt;d&gt;`. KS3 had ruled no transform on this field, reasoning that it is never drawn as text so there is no drawn string for a transform to agree with; the reasoning was sound and the premise under it was false, because the db does not hold the author's string either. CARDS b AND c ARE THE PAIR THAT IS THE WHOLE OF KS9 AND NEITHER WORKS ALONE: they deliver the IDENTICAL `priority` string `High` and are narrated DIFFERENTLY, because the renderer compares the RAW bytes and `H#105;gh` — which decodes to the exact string `High` — draws its mark with a computed `stroke: none` while a plain `High` draws `rgb(255, 165, 0)`. Both strokes were read off this fixture's own canvas. So the decode destroys the distinction and the surface delivers `priorityDrawn` beside the value; a generator that took its drawn test from the delivered string would narrate an invisible mark as a drawn one, which is what the first forbidden needle is. K5 is exercised on both sentences at once here — the single-family first sentence with no count, and the second sentence CARRYING `more` because P is not zero.",
+  "labels": [
+    "Work",
+    "Entities",
+    "Reads like High",
+    "Really High"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and three cards.",
+  "shortHTML": "A Kanban board with one column and three cards.",
+  "expectedSubstrings": [
+    "<p>One card carries a priority: high.</p>",
+    "<p>Two more cards have a priority in the code that the picture does not draw.</p>",
+    "<li>\"Entities\", priority \"A&amp;B &quot;c&quot; &lt;d&gt;\" (written in the code, not drawn in the picture).</li>",
+    "<li>\"Reads like High\", priority \"High\" (written in the code, not drawn in the picture).</li>",
+    "<li>\"Really High\", high priority.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Reads like High\", high priority.</li>",
+    "A&amp;amp;B"
+  ],
+  "fingerprint": {
+    "detailedChars": 558,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

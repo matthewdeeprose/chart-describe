@@ -1,0 +1,31 @@
+{
+  "note": "ITEM 121 SESSION 7. The pins are taken verbatim from capture.mjs by scratch/venn-fix-7/build-fixtures-7.mjs, which types none, after each output was read against its rule. VR15 witness (gold VN9). Sizes whose String() form is exponent notation (1e-7 and 1e+21) read as positional digits through the ONE shared writer, MermaidAccessibilityCommon.positionalDigits, which the treemap module also calls. The move changed no byte: this pin was taken after it and equals what the module wrote before it (positional-equiv.mjs). A bite on the shared writer reddens this fixture and the treemap fixtures that carry exponent-form values, which is how the sharing is witnessed.",
+  "labels": [
+    "Tiny",
+    "Huge"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with two circles, no intersections and no items.",
+  "shortHTML": "A Venn diagram with two circles, no intersections and no items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with two circles, no intersections and no items. The two circles are labelled \"Tiny\" and \"Huge\".</p>",
+    "<li>\"Tiny\", size 0.0000001. This circle contains no items.</li>",
+    "<li>\"Huge\", size 1000000000000000000000. This circle contains no items.</li>",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>none</dd>",
+    "<dt>Items</dt><dd>none</dd>",
+    "<dt>Largest circle</dt><dd>\"Huge\", size 1000000000000000000000</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Tiny\", size 0.0000001. This circle contains no items.</li>\n<li>\"Huge\", size 1000000000000000000000. This circle contains no items.</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "e+21",
+    "e-7",
+    "1e21"
+  ],
+  "fingerprint": {
+    "detailedChars": 494,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

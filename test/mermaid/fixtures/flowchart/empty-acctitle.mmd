@@ -1,0 +1,5 @@
+graph TB
+    accTitle:
+    fetch[Fetch record] --> validate{Valid?}
+    validate -->|Yes| publish[Publish record]
+    validate -->|No| reject[Reject with error]

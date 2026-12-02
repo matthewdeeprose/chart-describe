@@ -1,0 +1,15 @@
+{
+  "note": "Singular-agreement fixture for the timeline module, pinning ledger item 11 entry 1. ONE section deliberately, holding two time periods with one event each: the SECTION count is the only singular one, so this fixture isolates the structure-list intro sentence at timeline.js:438 without also moving the event count. Before the fix that sentence was a hard-coded plural — \"the following sections:\" — and it was invisible to contract clause C8 by construction, because the noun follows no interpolated count and the `\\b1\\s+([a-z]+s)\\b` regex cannot see it. Hence the substring pair: expectedSubstrings pins the corrected singular, forbiddenSubstrings pins the absence of the old plural. Both directions were proved to redden by a counted textual revert of the ternary with a SHA256-verified restore. The event count stays 2 on purpose, so the section arm and the event arm cannot mask one another.",
+  "labels": ["Early Days", "LinkedIn founded", "Facebook launched"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"History of Social Media\" spanning from 2002 to 2004 organised into 1 section with 2 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">History of Social Media</span>\" spanning from <span class=\"timeline-start\">2002</span> to <span class=\"timeline-end\">2004</span> organised into <span class=\"timeline-sections\">1</span> section with <span class=\"timeline-events\">2</span> events.",
+  "expectedSubstrings": ["divided into the following section:"],
+  "forbiddenSubstrings": ["following sections:"],
+  "fingerprint": {
+    "detailedChars": 1836,
+    "headings": 5,
+    "listItems": 5,
+    "tables": 0
+  }
+}

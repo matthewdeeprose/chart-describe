@@ -1,0 +1,38 @@
+{
+  "note": "GOLD EXEMPLAR 6 of 6, IT major incident management - the most demanding of the six, and the only diagram carrying an open-link thread. Source verbatim from the targets document. Its first needle pins R19's thread clause joined to R6's loop clause in one sentence, which is the exact line Session 4 reported unimplemented and Session 5 built; note that the clause names the thread ONCE and attaches it at the step where its open link joins. The second pins R10's single-quote form and the OQ4 escape-once decision together: the author's P1 label carries real double quotes, so it is wrapped in SINGLE quotes and its own quotes escape to &quot; exactly once. The third pins R12's association sentence sitting AFTER the step's flow sentences. The fourth pins R9 AND R25 together - 'Known error database' is not a diamond, so it takes a branch list with NO 'Decision point:' prefix, and it IS a cylinder, so it takes R25's 'Datastore: ' prefix in that same position. Re-derived at gold version 10, 21 August 2026; the prefix is the only change to this exemplar. forbiddenSubstrings catches the double-escape in the same place: '&amp;quot;' is what a second escaping pass would emit, and it was demonstrated to redden by a counted bite.",
+  "labels": [
+    "Monitoring alert or user report received",
+    "Incident record created in the service desk tool",
+    "Priority assessment",
+    "Invoke the major incident procedure",
+    "Assign to the second line resolver group",
+    "Queue for response within agreed service levels",
+    "Major incident manager convenes the bridge call and starts stakeholder communications",
+    "Known error database",
+    "Apply the workaround and monitor service health",
+    "Escalate to third line engineering for root cause work",
+    "Resolved within the service level target?",
+    "Service restored and closure confirmed with the user",
+    "Service level breach recorded",
+    "Problem management reviews recurring incidents each month",
+    "Continual improvement"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 15 steps from \"Monitoring alert or user report received\" to \"Service restored and closure confirmed with the user\", with two decision points, one loop and a linked follow-on thread.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">15</span> steps from \"Monitoring alert or user report received\" to \"Service restored and closure confirmed with the user\", with two decision points, one loop and a linked follow-on thread.",
+  "expectedSubstrings": [
+    "One loop returns the flow from step 13 to step 10, and an open link joins step 12 to a final two-step thread, steps 14 and 15, ending at \"Continual improvement\".",
+    "<li>If 'P1 &quot;major incident&quot;', go to step four, \"Invoke the major incident procedure\".</li>",
+    ". This path ends here. It is also linked to step 14, \"Problem management reviews recurring incidents each month\".</li>",
+    "<li>Datastore: <span class=\"diagram-action\">Known error database</span>.\n<ul class=\"decision-paths\">"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;quot;"
+  ],
+  "fingerprint": {
+    "detailedChars": 2995,
+    "headings": 2,
+    "listItems": 22,
+    "tables": 0
+  }
+}

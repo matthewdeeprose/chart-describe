@@ -1,0 +1,20 @@
+{
+  "note": "Ruling D7c (30 Oct 2026, the Mermaid seat) positive witness, ONE declared category. A band axis with one label, no y-axis title and one unnamed series gives the merged sentence with the one-category span, closed by a comma before `has`: `for one month, \"Jan\", has one data series.` Pairs: one-unnamed-series and bar-and-line-unnamed. Needles copied from the capture of the changed engine, not typed.",
+  "labels": [],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Fixture chart\" for one month. The chart has a single value, 8, at \"Jan\".",
+  "shortHTML": "A bar chart titled &quot;Fixture chart&quot; for one month. The chart has a single value, 8, at &quot;Jan&quot;.",
+  "expectedSubstrings": [
+    "<p>This bar chart titled \"Fixture chart\" for one month, \"Jan\", has one data series.</p>",
+    "<p>Months are plotted on the x-axis, and the y-axis runs from 0 to 30.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Jan\" has one data series"
+  ],
+  "fingerprint": {
+    "detailedChars": 543,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 1
+  }
+}

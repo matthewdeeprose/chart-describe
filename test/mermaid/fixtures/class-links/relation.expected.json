@@ -1,0 +1,29 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 3 (6 October 2026), class surface, the relation label (departure 1 of enactment 2), on Matthew's rulings of 5 and 6 October 2026 (see class-links/typed for the rule and the admission test). The parser accepts only the relative (/x) and protocol-relative (//x) anchors on a relation label (measurement section 1: 10 of 13 forms are rejected there, mailto: and https: among them), and the canvas draws those as working links, so the Labelled sentence, the label's only site, writes them as anchors. TYPED AND REFUSED IN ONE FIXTURE: a relative link with leading text, a protocol-relative link beside a second relative one, an anchor with no href (the one authorable refusal, read as its text with no anchor) and a plain label. Every href was read against the canvas for the draft cells. The refused https form cannot be authored here, so the adapter's own self-check proves its rejection at parse with a relative-form positive control. No anchor reaches a short tier. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Open the guide",
+    "Network and second",
+    "No address here",
+    "Plain label"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 4 classes and 4 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 897,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Alpha is associated with Beta. Labelled \"Open <a href=\"/relative\">the guide</a>\".</li>",
+    "<li>Beta is associated with Gamma. Labelled \"<a href=\"//example.org/p\">Network</a> and <a href=\"/second?x=1&amp;y=2\">second</a>\".</li>",
+    "<li>Gamma is associated with Delta. Labelled \"No address here\".</li>",
+    "<li>Alpha is associated with Gamma. Labelled \"Plain label\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Labelled \"Open the guide\"",
+    "Labelled \"Network and second\"",
+    "&amp;amp;"
+  ]
+}

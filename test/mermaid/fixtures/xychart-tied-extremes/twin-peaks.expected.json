@@ -1,0 +1,36 @@
+{
+  "note": "Rule XC18 in BOTH renderings that meet a tie on this chart — the peaks-significantly takeaway (the short tier, so the aria-label and the figcaption) and the peak insight. Two months hold 48; before XC18 the description named February alone, under a singular verb and the word \"significantly\", two lines above a cyclic sentence counting TWO peaks. That self-contradiction inside one insight list is the evidence XP11 was a defect and not a preference: `countPeaksAndTroughs` and `computeStatistics.maxIndex` answered different questions and nothing reconciled them. THE LOWEST IS UNIQUE AND BYTE-UNCHANGED, deliberately — it is this fixture's own control that XC18 fires on a tie and not merely on any extreme, and `reaches its lowest point at 10 (\"Jan\")` keeps the parenthetical shape while the tied peak takes the comma shape. Source is probe 15b verbatim. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This line chart titled \"Twin peaks in enquiries\" shows \"Enquiries\" over seven months. The chart has It now says: This line chart titled \"Twin peaks in enquiries\" shows \"Enquiries\" over seven months, from \"Jan\" to \"Jul\". The chart has 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); the headline \"peaks significantly at 48 during \"Feb\" and \"May\"\" became \"peaks at 48 during \"Feb\" and \"May\", well above its average\", so short, shortHTML and detailedChars (1226 to 1236) were re-recorded and the two expectedSubstrings that pinned the old headline were replaced verbatim from the run; the new forbidden needle \"The line series peaks significantly at 48 during \"Feb\" and \"May\".\" keeps the old sentence out. 7 November 2026 (CD-20s): the vendored description library moved to public 373298b (round 3); \"The data shows a cyclic pattern with two peaks and two troughs.\" became \"The data rises and falls repeatedly, with two peaks and two troughs.\" so detailedChars went 1236 to 1241 and the two expectedSubstrings that pinned the old sentence were replaced verbatim from the run; the new forbidden needle \"The data shows a cyclic pattern\" keeps the old wording out.",
+  "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Enquiries"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Twin peaks in enquiries\" showing \"Enquiries\" over seven months. The line series peaks at 48 during \"Feb\" and \"May\", well above its average.",
+  "shortHTML": "A line chart titled &quot;Twin peaks in enquiries&quot; showing &quot;Enquiries&quot; over seven months. The line series peaks at 48 during &quot;Feb&quot; and &quot;May&quot;, well above its average.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This line chart titled \"Twin peaks in enquiries\" shows \"Enquiries\" over seven months, from \"Jan\" to \"Jul\". The chart has one data series.</p>\n<p>Months are plotted on the x-axis, and the y-axis, \"Enquiries\", runs from 0 to 60.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The line series peaks at 48 during \"Feb\" and \"May\", well above its average.</strong></li>\n<li>The line series shows a generally increasing trend, with fluctuations.</li>\n<li>The line series peaks at 48, at \"Feb\" and \"May\".</li>\n<li>The line series reaches its lowest point at 10 (\"Jan\").</li>\n<li>The data rises and falls repeatedly, with two peaks and two troughs.</li>\n<li>Overall increase of 300.0% from start to end.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Twin peaks in enquiries</caption>\n<thead><tr><th scope=\"col\">Month</th><th scope=\"col\">Enquiries</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Jan</th><td>10</td></tr>\n<tr><th scope=\"row\">Feb</th><td>48</td></tr>\n<tr><th scope=\"row\">Mar</th><td>12</td></tr>\n<tr><th scope=\"row\">Apr</th><td>30</td></tr>\n<tr><th scope=\"row\">May</th><td>48</td></tr>\n<tr><th scope=\"row\">Jun</th><td>14</td></tr>\n<tr><th scope=\"row\">Jul</th><td>40</td></tr>\n</tbody>\n</table>",
+    "<li><strong>The line series peaks at 48 during \"Feb\" and \"May\", well above its average.</strong></li>",
+    "<li>The line series peaks at 48, at \"Feb\" and \"May\".</li>",
+    "<li>The line series reaches its lowest point at 10 (\"Jan\").</li>",
+    "<li>The data rises and falls repeatedly, with two peaks and two troughs.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "peaks significantly at 48 during \"Feb\".",
+    "peaks at 48 (\"Feb\")",
+    "peaks at 48 (\"May\")",
+    "The line series peaks significantly at 48 during \"Feb\" and \"May\".",
+    "The data shows a cyclic pattern"
+  ],
+  "fingerprint": {
+    "detailedChars": 1241,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "THE FIRST X3 GATE ON THE QUADRANT TYPE, 1 September 2026, following the gantt and git precedents of 30 August 2026. Contract clause X3 — the author's accTitle and accDescr overriding the CORE PRODUCTION PATH — is a behaviour of mermaid-accessibility-utils.js applied in the core AFTER the generator block, so it reaches every type identically; this fixture and quadrant/accdescr-block take the quadrant type's coverage from nothing to both directive forms. THE CHART IS GOLD EXEMPLAR 1's, UNCHANGED, with the two directives spliced in above the axes in the one-line colon form — proved byte-identical to exemplar-1's source by the writer script, deliberately, so the generator halves can be compared against a frozen target rather than against themselves. `short`, `shortHTML` and the whole detailed fragment below are BYTE-IDENTICAL to quadrant-gold/exemplar-1's, and the fingerprint agrees at 1157 chars. THAT IDENTITY IS RULE Q13: the generator never reads accTitle or accDescr, so a chart carrying them must narrate exactly as the same chart without them. `coreShort` pins the accTitle string and `coreDetailed` the accDescr string, which is where the override actually lands. NO forbiddenSubstrings: the whole-fragment expectedSubstring already reddens on ANY intrusion of the accTitle or accDescr into the detailed tier, which is strictly stronger than forbidding one string. The short tiers are guarded by `short` and `shortHTML`, never by a substring. REPOINTED 1 September 2026 (session 3a): the module's HTML short tier is now the plain tier escaped exactly once — `escapeText(text)` over a single composed string — rather than a second composition escaped field by field, so the two short tiers cannot disagree about what the chart says. The furniture quotation marks this module puts around author text are escaped with it, which is harmless (the figcaption sink is `innerHTML`, which decodes `&quot;` back) and is what gantt and xychart already do. gold-compare.mjs asserts the invariant `shortHTML === escapeHtml(short)` as its third column.",
+  "labels": [
+    "Low cost",
+    "High cost",
+    "Low benefit",
+    "High benefit",
+    "Quick win",
+    "Long haul"
+  ],
+  "detectedType": "quadrantChart",
+  "short": "A quadrant chart with two points, plotting \"Low cost\" to \"High cost\" against \"Low benefit\" to \"High benefit\".",
+  "shortHTML": "A quadrant chart with two points, plotting &quot;Low cost&quot; to &quot;High cost&quot; against &quot;Low benefit&quot; to &quot;High benefit&quot;.",
+  "coreShort": "Cost and benefit of two options",
+  "coreDetailed": "Quick win is low cost and high benefit; Long haul is high cost and low benefit.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This quadrant chart plots two points on two axes. The x-axis runs from \"Low cost\" on the left to \"High cost\" on the right, and the y-axis runs from \"Low benefit\" at the bottom to \"High benefit\" at the top. The quadrants are not labelled.</p>\n<h4>Quadrants</h4>\n<ul>\n<li>The top left quadrant holds one point: \"Quick win\".</li>\n<li>The top right quadrant holds no points.</li>\n<li>The bottom left quadrant holds no points.</li>\n<li>The bottom right quadrant holds one point: \"Long haul\".</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>No quadrant holds more than one point.</strong></p>\n<p>Two quadrants hold no points: the top right quadrant and the bottom left quadrant.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for this quadrant chart</caption>\n<thead>\n<tr><th scope=\"col\">Point</th><th scope=\"col\">X (Low cost to High cost)</th><th scope=\"col\">Y (Low benefit to High benefit)</th><th scope=\"col\">Quadrant</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Quick win</th><td>0.2</td><td>0.8</td><td>Top left</td></tr>\n<tr><th scope=\"row\">Long haul</th><td>0.8</td><td>0.3</td><td>Bottom right</td></tr>\n</tbody>\n</table>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1157,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

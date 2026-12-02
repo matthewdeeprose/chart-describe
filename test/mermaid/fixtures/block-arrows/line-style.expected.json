@@ -1,0 +1,30 @@
+{
+  "note": "Written 30 September 2026 against the 11.17.2 arm and entered the corpus at the pin flip from 11.6.0 to 11.17.2 on 1 October 2026 (register item 99). On 11.6.0 every one of these spellings delivered a start of arrow_open and an end head and drew one end head, so the expected sentences below could not be met there. Baselines are verbatim from the 11.17.2 arm of the worktree proof in docs/mermaid-upgrade-block-arrows-enact-2026-09-30.md. R23, line style, after the decoration and before the label. Four single-headed links: dotted, thick, dotted with a circle end, and dotted with a label. The third and fourth pin the order NAME, RELATION, DECORATION, LINE STYLE, LABEL, which no other fixture can tell from its reverse. Every link is end-head-only, so reverting the head test to end-only leaves this fixture green.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Delta"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with four blocks in two rows across two columns, and four arrows.",
+  "shortHTML": "A block diagram with four blocks in two rows across two columns, and four arrows.",
+  "coreShort": "A block diagram with four blocks in two rows across two columns, and four arrows.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows four blocks in two rows across two columns, connected by four arrows.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"Alpha\", with two arrows.</li>\n<li>\"Beta\", with two arrows.</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"Gamma\", with two arrows.</li>\n<li>\"Delta\", with two arrows.</li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>\"Alpha\" points to \"Beta\", to its right, on a dotted line.</li>\n<li>\"Gamma\" points to \"Delta\", to its right, on a thick line.</li>\n<li>\"Alpha\" points to \"Gamma\", directly below, marked with a circle, on a dotted line.</li>\n<li>\"Beta\" points to \"Delta\", directly below, on a dotted line, labelled \"L\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>\"Alpha\" points to \"Beta\", to its right, on a dotted line.</li>",
+    "<li>\"Gamma\" points to \"Delta\", to its right, on a thick line.</li>",
+    "<li>\"Alpha\" points to \"Gamma\", directly below, marked with a circle, on a dotted line.</li>",
+    "<li>\"Beta\" points to \"Delta\", directly below, on a dotted line, labelled \"L\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "labelled \"L\", on a dotted line",
+    "on a dotted line, marked with a circle"
+  ],
+  "fingerprint": {
+    "detailedChars": 677,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "note": "Item 194 build 4, CD-102i F1 (a false unit word) and RG1 (the half year's end), ruling GR15 and GR16, 28 November 2026. The words must not depend on the reader's time zone. Mermaid reads M as months and y as years (case-sensitive, measured in the bundle), and the wall clock is carried as numbers, so a clock-change gap cannot move a date (scratch/item194-build-4, Part A1). Before the fix, In Europe/London: \"Quarter\" lasting 3 minutes, and \"Half year\" runs from 00:00 on 1 April 2026 to 01:00 on 1 October 2026, lasting 6 minutes; the schedule runs to 1 October 2026 and spans 274 calendar days. THIS FIXTURE BITES IN THE HARNESS PAGE'S OWN ZONE: run.mjs's page reads Europe/London on this machine (measured 28 November 2026 with scratch/item194-build-3/page-zone.mjs), and the wrong words below are what the module at HEAD read there. The seven-zone matrix (scratch/item194-build-4/zone-matrix.mjs) covers the other zones.",
+  "labels": [
+    "Quarter",
+    "Half year"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with two tasks, running from 1 January 2026 to 30 September 2026.",
+  "shortHTML": "A Gantt chart with two tasks, running from 1 January 2026 to 30 September 2026.",
+  "expectedSubstrings": [
+    "<li>\"Quarter\" runs from 1 January 2026 to 31 March 2026, lasting 3 months.</li>",
+    "<li>\"Half year\" runs from 1 April 2026 to 30 September 2026, lasting 6 months.</li>",
+    "<tr><th scope=\"row\">Quarter</th><td>1 January 2026</td><td>31 March 2026</td><td>3 months</td></tr>",
+    "<tr><th scope=\"row\">Half year</th><td>1 April 2026</td><td>30 September 2026</td><td>6 months</td></tr>",
+    "<p>The schedule spans 273 calendar days.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "lasting 3 minutes",
+    "lasting 6 minutes",
+    "01:00 on 1 October 2026",
+    "to 1 October 2026",
+    "274 calendar days"
+  ],
+  "fingerprint": {
+    "detailedChars": 893,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

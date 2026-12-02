@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS X2 (7 November 2026; the chart-describe seat's CD-15 (the chart-describe core as vendored at 721f5ed), relayed in the design seat's brief of 7 November 2026, RW1 X2). BEHAVIOUR: trend wording for a two-step series. The chart seat reported (a labelled expectation, matched by the capture): \"rises, then falls.\" MEASURED AT BINDING: the quoted sentence is PRESENT, unchanged, in the library as it stood before CD-15 (d8c8293c) and before CD-16 (fd6854bd), so the needle pins no new wording on this source. The fixture still reddens under both old files, through its short (the CD-16 headline 'peaks at 5 during \"Tue\", well above its average'), which is pinned by the short and shortHTML keys and by the forbidden needle. Every needle is verbatim from capture.mjs output on a clean copy of HEAD. Bound by serving the pre-round library file (record: docs/mermaid-chart-core-witnesses-2026-11-07.md).",
+  "labels": [
+    "Up then down",
+    "Mon",
+    "Wed"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Up then down\" showing \"Count\" over three days. The line series peaks at 5 during \"Tue\", well above its average.",
+  "shortHTML": "A line chart titled &quot;Up then down&quot; showing &quot;Count&quot; over three days. The line series peaks at 5 during &quot;Tue&quot;, well above its average.",
+  "expectedSubstrings": [
+    "<li>The line series rises, then falls.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The line series peaks significantly at 5 during \"Tue\".</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 835,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

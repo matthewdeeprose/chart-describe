@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source x-invisible-label-17b4 in the message of 9 November 2026). BEHAVIOUR: an x-axis label of only U+17B4 reads 'unlabelled category 2', in the insights and in the table. The chart seat quoted (a labelled expectation, matched by the capture): \"Highest value: 5 (unlabelled category 2).\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md).",
+  "labels": [
+    "label",
+    "A",
+    "C"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"label\" showing \"Y\" for three categories. The highest value, 5 at unlabelled category 2, is 88% above the average.",
+  "shortHTML": "A bar chart titled &quot;label&quot; showing &quot;Y&quot; for three categories. The highest value, 5 at unlabelled category 2, is 88% above the average.",
+  "expectedSubstrings": [
+    "<li>Highest value: 5 (unlabelled category 2).</li>",
+    "<tr><th scope=\"row\">Unlabelled category 2</th><td>5</td></tr>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Highest value: 5 (\"\u17b4\").</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 790,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

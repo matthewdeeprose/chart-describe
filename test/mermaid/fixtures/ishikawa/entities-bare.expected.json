@@ -1,0 +1,33 @@
+{
+  "note": "ITEM 125 SESSION 5. New. SA1's BARE arm: a bare ampersand beside a less-than, and beside a tag, arrive from the db as &amp; and &lt; and are read as the characters the author typed (& and <), each escaped once. Same db bytes as entities-typed, opposite words; the pair is bound by disjoint red sets (a served adapter copy).",
+  "labels": [
+    "Entity arms",
+    "Chips"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Entity arms\" with one category and two causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Entity arms&quot; with one category and two causes.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Entity arms\" at the head of the fish. It has one category and two causes, up to one level deep.</p>",
+    "<li>Category \"Chips\". This category has two causes, as follows.",
+    "<li>Cause \"fish &amp; chips &lt; pie\".</li>",
+    "<li>Cause \"docs &amp; &lt;i&gt;x&lt;/i&gt;\".</li>",
+    "<dt>Categories</dt><dd>one</dd>",
+    "<dt>Causes</dt><dd>two</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>two, in \"Chips\"</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Chips\". This category has two causes, as follows.\n<ol>\n<li>Cause \"fish &amp; chips &lt; pie\".</li>\n<li>Cause \"docs &amp; &lt;i&gt;x&lt;/i&gt;\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>one</dd>\n<dt>Causes</dt><dd>two</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>two, in \"Chips\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "&amp;lt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 600,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

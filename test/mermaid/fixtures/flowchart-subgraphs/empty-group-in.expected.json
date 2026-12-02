@@ -1,0 +1,24 @@
+{
+  "note": "Item 187 round B3, FB6 (finding 1), 28 November 2026. CD-102q: 'One step, Pending, is not connected to the others' is wrong. Pending links INTO an empty group, so it is connected (FB6, option A): it is numbered (step three, in its own flow), its way on reads as a way on into the group, and the group is an end. Authored at HEAD (B1, predicted needles, HEAD pins) and REPOINTED after the edit from scratch capture-FB-edited.md, which is the authority. The predicted needle held.",
+  "labels": [
+    "Start",
+    "Finish",
+    "Pending",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Start\" or \"Pending\" to \"Finish\" or \"Empty\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Start\" or \"Pending\" to \"Finish\" or \"Empty\".",
+  "expectedSubstrings": [
+    "Proceed to the group \"Empty\"."
+  ],
+  "forbiddenSubstrings": [
+    "One step, Pending, is not connected"
+  ],
+  "fingerprint": {
+    "detailedChars": 889,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 0
+  }
+}

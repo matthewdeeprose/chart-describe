@@ -1,0 +1,30 @@
+{
+  "note": "Banks the tied line LOWEST shape, which FS2 § 7.1 implemented, flagged as derived-from-the-peak-form rather than ruled, and left UNWITNESSED — `xychart-tied-extremes/twin-peaks` has tied maxima and a unique minimum, deliberately, so it could not reach this. Here the minimum is tied and the maximum unique, which is the mirror image, and the two fixtures together pin both halves of rule XC18's comma shape. The forbidden `at 10 (\"Jan\")` needle is the exact pre-XC18 form and cannot occur in correct output. It also sits as this session's only witness for the tied form's interaction with a UNIQUE extreme in the same list: `peaks at 48 (\"Feb\")` keeps the parenthetical while `reaches its lowest point at 10, at \"Jan\" and \"Mar\"` takes the comma, in adjacent list items, so a fix collapsing the two shapes reddens here. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This line chart titled \"Twin troughs in enquiries\" shows \"Enquiries\" over five months. The chart has It now says: This line chart titled \"Twin troughs in enquiries\" shows \"Enquiries\" over five months, from \"Jan\" to \"May\". The chart has 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); the headline \"peaks significantly at 48 during \"Feb\"\" became \"peaks at 48 during \"Feb\", well above its average\", so short, shortHTML and detailedChars (1056 to 1066) were re-recorded and the expectedSubstring that pinned the old paragraph was replaced verbatim from the run; the new forbidden needle \"The line series peaks significantly at 48 during \"Feb\".\" keeps the old sentence out.",
+  "labels": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Enquiries"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Twin troughs in enquiries\" showing \"Enquiries\" over five months. The line series peaks at 48 during \"Feb\", well above its average.",
+  "shortHTML": "A line chart titled &quot;Twin troughs in enquiries&quot; showing &quot;Enquiries&quot; over five months. The line series peaks at 48 during &quot;Feb&quot;, well above its average.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This line chart titled \"Twin troughs in enquiries\" shows \"Enquiries\" over five months, from \"Jan\" to \"May\". The chart has one data series.</p>\n<p>Months are plotted on the x-axis, and the y-axis, \"Enquiries\", runs from 0 to 60.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The line series peaks at 48 during \"Feb\", well above its average.</strong></li>\n<li>The line series shows a generally increasing trend, with fluctuations.</li>\n<li>The line series peaks at 48 (\"Feb\").</li>\n<li>The line series reaches its lowest point at 10, at \"Jan\" and \"Mar\".</li>\n<li>Overall increase of 150.0% from start to end.</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Twin troughs in enquiries</caption>\n<thead><tr><th scope=\"col\">Month</th><th scope=\"col\">Enquiries</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">Jan</th><td>10</td></tr>\n<tr><th scope=\"row\">Feb</th><td>48</td></tr>\n<tr><th scope=\"row\">Mar</th><td>10</td></tr>\n<tr><th scope=\"row\">Apr</th><td>30</td></tr>\n<tr><th scope=\"row\">May</th><td>25</td></tr>\n</tbody>\n</table>",
+    "<li>The line series reaches its lowest point at 10, at \"Jan\" and \"Mar\".</li>",
+    "<li>The line series peaks at 48 (\"Feb\").</li>"
+  ],
+  "forbiddenSubstrings": [
+    "at 10 (\"Jan\")",
+    "lowest point at 10, at \"Jan\", \"Mar\"",
+    "The line series peaks significantly at 48 during \"Feb\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 1066,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

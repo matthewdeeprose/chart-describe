@@ -1,0 +1,36 @@
+{
+  "note": "HOSTILE LABELS — decoding, escaping exactly once, and the item 82 markup ruling enacted where it is visible. Added 14 September 2026, register item 80 session 6 (fix), pinning hostile sweep P13; repointed 5 October 2026, item 82 markup enactment 3. FIVE AUTHOR-TYPED FORMS IN ONE FILE. `#quot;A#quot;` and `#35;9` are Mermaid's own character references, which ruling R1 chose `decodeAuthorText` over `decodePlaceholders` for on a measurement that this canvas resolves them: the db delivers `\"A\"` and `#9`, the canvas draws `\"A\"` and `#9`, and the description narrates `&quot;A&quot;` and `#9` — decoded once, then escaped once at the sink. `Tom & Jerry` proves a bare ampersand survives verbatim to the sink and is escaped EXACTLY ONCE. THE FORBIDDEN STRINGS ARE THE DOUBLE-ESCAPE, one per entity: `&amp;lt;`, `&amp;amp;` and `&amp;quot;` are each what a second pass through `escapeHtml` would produce, and each is invisible to a reader who only checks that the output looks escaped. The raw `<b>bold</b>` and `<img` stay forbidden as the OTHER failure — markup reaching the sink unescaped — with the sweep's own two-sided sink check behind them: parsed by the page's own `DOMParser`, the fragment carries ZERO `b`, `img` and `script` elements, against a positive control reporting 1 and 1 on a fragment that really carries both. NOTHING HERE IS A SECURITY FINDING. THE MARKUP RULING (Matthew, 4 and 5 October 2026) NOW MOVES THREE READINGS HERE, and this note replaces the one that was written to make the ruling visible in a diff: the canvas renders a label's markup as real HTML, so a sighted reader sees the word bold in bold type and a listener now hears `bold`, not the tags. Label `d` (`<b>bold</b>`) reads `bold`; the edge label `<b>edge</b>` reads `edge`; and label `e` (`<img src=x onerror=alert(1)>`, an image with no alt, which Mermaid's sanitiser has already stripped of `onerror`) reads as nothing, so the block is an empty label and reads `Unlabelled block \"e\"` in the type's own words. Detailed length 565 to 505. The edge label carries the same markup, on the same sink, because B8's label clause is a different code path from B5's cell sentence and an escape fixed in one has twice been found missing in the other. The block short tier carries no author label, so contract clause C2 is not reached.",
+  "labels": [
+    "\"A\"",
+    "#9",
+    "Tom & Jerry",
+    "bold",
+    "Plain"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with six blocks in three rows across two columns, and one arrow.",
+  "shortHTML": "A block diagram with six blocks in three rows across two columns, and one arrow.",
+  "coreShort": "A block diagram with six blocks in three rows across two columns, and one arrow.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows six blocks in three rows across two columns, connected by one arrow.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"&quot;A&quot;\".</li>\n<li>\"#9\".</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"Tom &amp; Jerry\".</li>\n<li>\"bold\".</li>\n</ul></li>\n<li>Row three:<ul>\n<li>Unlabelled block \"e\", with one arrow.</li>\n<li>\"Plain\", with one arrow.</li>\n</ul></li>\n</ol>\n<h4>Arrows</h4>\n<ol>\n<li>Unlabelled block \"e\" points to \"Plain\", to its right, labelled \"edge\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<li>\"&quot;A&quot;\".</li>",
+    "<li>\"#9\".</li>",
+    "<li>\"Tom &amp; Jerry\".</li>",
+    "<li>\"bold\".</li>",
+    "<li>Unlabelled block \"e\", with one arrow.</li>",
+    "labelled \"edge\"."
+  ],
+  "forbiddenSubstrings": [
+    "&amp;lt;",
+    "&amp;amp;",
+    "&amp;quot;",
+    "<b>bold</b>",
+    "<img"
+  ],
+  "fingerprint": {
+    "detailedChars": 505,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

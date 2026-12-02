@@ -1,0 +1,28 @@
+{
+  "note": "GOLD EXEMPLAR 6 of 6 — UNTITLED, with generated ids. Source, short and detailed VERBATIM from the frozen targets document; the .mmd was EXTRACTED from it programmatically. NOTE THE SOURCE IS THE AMENDED ONE: the ruling of 29 August 2026 removed this exemplar's accTitle, so clause X3's override is tested in its own fixture and not confused with a generator behaviour here. Sole witness for two rules that only an untitled chart can show. Rule G1's dropped title clause — 'A Gantt chart with three tasks', with no titled phrase at all and NO FALLBACK TITLE EVER — and rule G11's untitled caption, 'Data table for this Gantt chart', which is a different string rather than the same template with an empty slot. forbiddenSubstrings carries 'titled \"Gantt Chart\"', which is REDDENABLE and not decoration: it is the exact fabricated string the pre-rebuild module emitted from `titleMatch ? … : \"Gantt Chart\"`, so removing G1's guard reproduces it, and the capitalisation distinguishes it from the legitimate lower-case 'This Gantt chart'. It is also the corpus's only chart whose tasks carry generated ids (Mermaid assigns task1, task2, task3), narrated by name throughout; gantt-span/id-less holds the forbidden needle for that, being the fixture whose intent it is.",
+  "labels": [
+    "Pack boxes",
+    "Move boxes",
+    "Unpack"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with three tasks, running from 2 March 2026 to 7 March 2026.",
+  "shortHTML": "A Gantt chart with three tasks, running from 2 March 2026 to 7 March 2026.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This Gantt chart shows three tasks, running from 2 March 2026 to 7 March 2026.</p>\n<h4>Schedule</h4>\n<ul>\n<li>\"Pack boxes\" runs from 2 March 2026 to 4 March 2026, lasting 3 days.</li>\n<li>\"Move boxes\" runs on 5 March 2026, lasting 1 day.</li>\n<li>\"Unpack\" runs from 6 March 2026 to 7 March 2026, lasting 2 days.</li>\n</ul>\n<h4>Key Insights</h4>\n<p><strong>The longest task is \"Pack boxes\", lasting 3 days.</strong></p>\n<p>The schedule spans six calendar days.</p>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for this Gantt chart</caption>\n<thead>\n<tr><th scope=\"col\">Task</th><th scope=\"col\">Start</th><th scope=\"col\">End</th><th scope=\"col\">Duration</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Pack boxes</th><td>2 March 2026</td><td>4 March 2026</td><td>3 days</td></tr>\n<tr><th scope=\"row\">Move boxes</th><td>5 March 2026</td><td>5 March 2026</td><td>1 day</td></tr>\n<tr><th scope=\"row\">Unpack</th><td>6 March 2026</td><td>7 March 2026</td><td>2 days</td></tr>\n</tbody>\n</table>",
+    "<p>This Gantt chart shows three tasks, running from 2 March 2026 to 7 March 2026.</p>",
+    "<li>\"Move boxes\" runs on 5 March 2026, lasting 1 day.</li>",
+    "<p><strong>The longest task is \"Pack boxes\", lasting 3 days.</strong></p>",
+    "<p>The schedule spans six calendar days.</p>",
+    "<caption>Data table for this Gantt chart</caption>"
+  ],
+  "forbiddenSubstrings": [
+    "titled \"Gantt Chart\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1019,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 1
+  }
+}

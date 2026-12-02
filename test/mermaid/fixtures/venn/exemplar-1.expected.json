@@ -1,0 +1,50 @@
+{
+  "note": "ITEM 121 SESSION 5. EXTRACTED from docs/mermaid-venn-gold-targets-2026-10-22.md (VERSION 1, FROZEN) by scratch/venn-fixtures-5/build-fixtures.mjs, which types no pin: Gold E1, Matthew's three-set Biopsychosocial text, authored not generated. Four declared unions (every pair and the triple), so no derived pair and no not-drawn item; equal sizes, so no size clause. The core pair pins that the production path reaches this module.",
+  "labels": [
+    "Biological",
+    "Psychological",
+    "Social",
+    "Physical health",
+    "Disability",
+    "Genetic vulnerabilities",
+    "Self-esteem",
+    "Coping skills",
+    "Social skills",
+    "Peers",
+    "Family circumstances",
+    "School",
+    "Temperament",
+    "IQ",
+    "Family relationships",
+    "Trauma",
+    "Drug effects",
+    "Mental Health"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram titled \"The Biopsychosocial model\" with three circles, four intersections and 15 items.",
+  "shortHTML": "A Venn diagram titled &quot;The Biopsychosocial model&quot; with three circles, four intersections and 15 items.",
+  "coreShort": "A Venn diagram titled \"The Biopsychosocial model\" with three circles, four intersections and 15 items.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A Venn diagram titled \"The Biopsychosocial model\" with three circles, four intersections and 15 items. The three circles are labelled \"Biological\", \"Psychological\" and \"Social\".</p>\n<h4>Circles</h4>\n<ol>\n<li>\"Biological\". This circle contains three items, as follows.\n<ol>\n<li>\"Physical health\".</li>\n<li>\"Disability\".</li>\n<li>\"Genetic vulnerabilities\".</li>\n</ol>\n</li>\n<li>\"Psychological\". This circle contains three items, as follows.\n<ol>\n<li>\"Self-esteem\".</li>\n<li>\"Coping skills\".</li>\n<li>\"Social skills\".</li>\n</ol>\n</li>\n<li>\"Social\". This circle contains three items, as follows.\n<ol>\n<li>\"Peers\".</li>\n<li>\"Family circumstances\".</li>\n<li>\"School\".</li>\n</ol>\n</li>\n</ol>\n<h4>Intersections</h4>\n<ol>\n<li>\"Biological\" and \"Psychological\". This intersection includes two items, as follows.\n<ol>\n<li>\"Temperament\".</li>\n<li>\"IQ\".</li>\n</ol>\n</li>\n<li>\"Psychological\" and \"Social\". This intersection includes two items, as follows.\n<ol>\n<li>\"Family relationships\".</li>\n<li>\"Trauma\".</li>\n</ol>\n</li>\n<li>\"Biological\" and \"Social\". This intersection includes one item, as follows.\n<ol>\n<li>\"Drug effects\".</li>\n</ol>\n</li>\n<li>\"Biological\" and \"Psychological\" and \"Social\". This intersection includes one item, as follows.\n<ol>\n<li>\"Mental Health\".</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Circles</dt><dd>three</dd>\n<dt>Intersections</dt><dd>four</dd>\n<dt>Items</dt><dd>15</dd>\n<dt>Largest circle</dt><dd>none; every circle has the same size</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>A Venn diagram titled \"The Biopsychosocial model\" with three circles, four intersections and 15 items. The three circles are labelled \"Biological\", \"Psychological\" and \"Social\".</p>",
+    "<li>\"Biological\". This circle contains three items, as follows.",
+    "<li>\"Psychological\". This circle contains three items, as follows.",
+    "<li>\"Social\". This circle contains three items, as follows.",
+    "<li>\"Biological\" and \"Psychological\". This intersection includes two items, as follows.",
+    "<li>\"Psychological\" and \"Social\". This intersection includes two items, as follows.",
+    "<li>\"Biological\" and \"Social\". This intersection includes one item, as follows.",
+    "<li>\"Biological\" and \"Psychological\" and \"Social\". This intersection includes one item, as follows.",
+    "<dt>Circles</dt><dd>three</dd>",
+    "<dt>Intersections</dt><dd>four</dd>",
+    "<dt>Items</dt><dd>15</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Biological\". This circle contains three items, as follows.\n<ol>\n<li>\"Physical health\".</li>\n<li>\"Disability\".</li>\n<li>\"Genetic vulnerabilities\".</li>\n</ol>\n</li>\n<li>\"Psychological\". This circle contains three items, as follows.\n<ol>\n<li>\"Self-esteem\".</li>\n<li>\"Coping skills\".</li>\n<li>\"Social skills\".</li>\n</ol>\n</li>\n<li>\"Social\". This circle contains three items, as follows.\n<ol>\n<li>\"Peers\".</li>\n<li>\"Family circumstances\".</li>\n<li>\"School\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Biological\" and \"Psychological\". This intersection includes two items, as follows.\n<ol>\n<li>\"Temperament\".</li>\n<li>\"IQ\".</li>\n</ol>\n</li>\n<li>\"Psychological\" and \"Social\". This intersection includes two items, as follows.\n<ol>\n<li>\"Family relationships\".</li>\n<li>\"Trauma\".</li>\n</ol>\n</li>\n<li>\"Biological\" and \"Social\". This intersection includes one item, as follows.\n<ol>\n<li>\"Drug effects\".</li>\n</ol>\n</li>\n<li>\"Biological\" and \"Psychological\" and \"Social\". This intersection includes one item, as follows.\n<ol>\n<li>\"Mental Health\".</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1491,
+    "headings": 4,
+    "listItems": 22,
+    "tables": 0
+  }
+}

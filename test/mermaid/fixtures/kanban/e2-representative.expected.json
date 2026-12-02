@@ -1,0 +1,35 @@
+{
+  "note": "GOLD EXEMPLAR 2 of 6 — the representative board: three columns, seven cards, every combination of K7's optional parts, three of K8's four drawn priority values. SOURCE AND EVERY EXPECTED TIER EXTRACTED from the FROZEN gold document by gold-compare's own regexes and confirmed against the module's capture byte for byte. WHAT IT PINS THAT NO OTHER KANBAN FIXTURE DOES: K4's join at THREE items, which is the shortest list that can carry a serial comma, and K5's first sentence with THREE non-zero families, which is the arm where each family reads its own count. Four of its six needles are four distinct K7 shapes — ticket and assignee and priority; assignee alone; priority alone; ticket alone — so a builder that dropped one part would redden on the line that carries it rather than on a character count. The forbidden `, and ` is K4's no-serial-comma rule, and it is the needle the join inversion reddens.",
+  "labels": [
+    "To do",
+    "In progress",
+    "Done",
+    "Write the report",
+    "Book the room",
+    "Order the food",
+    "Fix the login page",
+    "Test the new form",
+    "Choose a date",
+    "Send the invitations"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with three columns and seven cards.",
+  "shortHTML": "A Kanban board with three columns and seven cards.",
+  "expectedSubstrings": [
+    "<p>From left to right, the columns are \"To do\" with three cards, \"In progress\" with two cards and \"Done\" with two cards.</p>",
+    "<p>Three cards carry a priority: one very high, one high and one low.</p>",
+    "<li>\"Write the report\", ticket \"DOC-12\", assigned to \"Sam\", high priority.</li>",
+    "<li>\"Order the food\", assigned to \"Kim\".</li>",
+    "<li>\"Test the new form\", low priority.</li>",
+    "<li>\"Send the invitations\", ticket \"DOC-9\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    ", and "
+  ],
+  "fingerprint": {
+    "detailedChars": 786,
+    "headings": 2,
+    "listItems": 10,
+    "tables": 0
+  }
+}

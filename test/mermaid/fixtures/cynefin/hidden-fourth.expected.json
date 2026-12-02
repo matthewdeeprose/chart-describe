@@ -1,0 +1,46 @@
+{
+  "note": "ITEM 135 FIXTURES 1. EXTRACTED from docs/mermaid-cynefin-gold-targets-2026-10-30.md (VERSION 1, FROZEN) by scratch/cynefin-fixtures-1/build-fixtures.mjs, which types no pin from prose: Gold EDGE 6: Confusion with exactly one item more than the picture draws. The hidden disclosure sits on the fourth item and the Overview says One item in Confusion is written in the code (the singular arm of CN2 item 4).",
+  "labels": [
+    "c1",
+    "c4"
+  ],
+  "detectedType": "cynefin",
+  "short": "A Cynefin diagram with four items.",
+  "shortHTML": "A Cynefin diagram with four items.",
+  "expectedSubstrings": [
+    "<li>This Cynefin diagram has four items.</li>",
+    "<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>",
+    "<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>",
+    "<li>One item in Confusion is written in the code, not drawn in the picture.</li>",
+    "<h5>Complex, top left</h5>",
+    "<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". No items.</p>",
+    "<h5>Complicated, top right</h5>",
+    "<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". No items.</p>",
+    "<h5>Chaotic, bottom left</h5>",
+    "<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". No items.</p>",
+    "<h5>Clear, bottom right</h5>",
+    "<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". No items.</p>",
+    "<h5>Confusion, centre</h5>",
+    "<p>Labelled \"Disorder\". Four items:</p>",
+    "<li>\"c1\"</li>",
+    "<li>\"c2\"</li>",
+    "<li>\"c3\"</li>",
+    "<li>\"c4\" (written in the code, not drawn in the picture)</li>",
+    "<dt>Items</dt><dd>four</dd>",
+    "<dt>Arrows</dt><dd>none</dd>",
+    "<dt>Most items</dt><dd>Confusion, with four items</dd>",
+    "<dt>Empty domains</dt><dd>Complex, Complicated, Chaotic and Clear</dd>",
+    "<h4>Overview</h4>\n<ul>\n<li>This Cynefin diagram has four items.</li>\n<li>The picture is divided into five domains: Complex at the top left, Complicated at the top right, Chaotic at the bottom left, Clear at the bottom right, and Confusion in the centre. Each domain is labelled with the framework's usual approach (drawn in the picture, not written in the code).</li>\n<li>A line called the cliff runs down the lower half of the boundary between Chaotic and Clear (drawn in the picture, not written in the code). It is called the cliff because, in the Cynefin framework, a situation treated as Clear can fall suddenly into Chaotic, and it is hard to climb back.</li>\n<li>One item in Confusion is written in the code, not drawn in the picture.</li>\n</ul>",
+    "<h4>Domains</h4>\n<h5>Complex, top left</h5>\n<p>Labelled \"Probe, then Sense, then Respond\" and \"Emergent Practices\". No items.</p>\n<h5>Complicated, top right</h5>\n<p>Labelled \"Sense, then Analyse, then Respond\" and \"Good Practices\". No items.</p>\n<h5>Chaotic, bottom left</h5>\n<p>Labelled \"Act, then Sense, then Respond\" and \"Novel Practices\". No items.</p>\n<h5>Clear, bottom right</h5>\n<p>Labelled \"Sense, then Categorise, then Respond\" and \"Best Practices\". No items.</p>\n<h5>Confusion, centre</h5>\n<p>Labelled \"Disorder\". Four items:</p>\n<ul>\n<li>\"c1\"</li>\n<li>\"c2\"</li>\n<li>\"c3\"</li>\n<li>\"c4\" (written in the code, not drawn in the picture)</li>\n</ul>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>four</dd>\n<dt>Arrows</dt><dd>none</dd>\n<dt>Most items</dt><dd>Confusion, with four items</dd>\n<dt>Empty domains</dt><dd>Complex, Complicated, Chaotic and Clear</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "One items in Confusion"
+  ],
+  "fingerprint": {
+    "detailedChars": 1618,
+    "headings": 8,
+    "listItems": 8,
+    "tables": 0
+  }
+}

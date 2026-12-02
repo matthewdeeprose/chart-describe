@@ -1,0 +1,8 @@
+flowchart TB
+    A(Begin) --- B((Hub))
+    B ==> C{{Check}}
+    C --o D[/Output/]
+    C --x E[Reject]
+    A <--> F[(Store)]
+    B --> G & H
+    G --> I

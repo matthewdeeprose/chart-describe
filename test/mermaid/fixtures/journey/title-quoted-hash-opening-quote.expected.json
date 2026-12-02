@@ -1,0 +1,25 @@
+{
+  "note": "Register item 208, 1 December 2026 (journey, the # comment). Mermaid's journey lexer starts a comment at # (with or without a space before it), so the picture draws only the text before it. The module now cuts a title, section or task line at its first # and trims trailing white space, in one place after the accTitle and accDescr checks. Here title \"Order #5\" is drawn as the opening quote and Order. Listed, not designed for (J3): the words read what the picture draws. Before the change the words kept the whole text; the old fragment is the forbidden needle. The short, shortHTML and coreShort below are the journey module's own output on a clean copy after the change. Measured in docs/mermaid-journey-title-fix-2026-11-30.md.",
+  "labels": [
+    "Order",
+    "Make tea",
+    "Read post",
+    "Me"
+  ],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"\"Order\" showing 2 tasks across 1 section involving Me with satisfaction scores ranging from 3 to 5.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">&quot;Order</span>\" showing <span class=\"diagram-count\">2</span> tasks across <span class=\"diagram-count\">1</span> section involving <span class=\"diagram-actors\">Me</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 3 to 5</span>.",
+  "coreShort": "A user journey diagram titled \"\"Order\" showing 2 tasks across 1 section involving Me with satisfaction scores ranging from 3 to 5.",
+  "expectedSubstrings": [
+    "<span class=\"diagram-title\">&quot;Order</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-title\">&quot;Order #5&quot;</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 3712,
+    "headings": 5,
+    "listItems": 12,
+    "tables": 0
+  }
+}

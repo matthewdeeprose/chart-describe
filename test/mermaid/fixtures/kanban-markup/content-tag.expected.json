@@ -1,0 +1,31 @@
+{
+  "note": "Register item 112, enact 1, iteration 5 (kanban, 23 October 2026): a tag outside the formatting list is read as the text it encloses. Measurement 1 (docs/mermaid-item-112-measure-1-2026-10-23.md): at all five kanban text positions the canvas draws the inner text of kbd, var, del, q, div, p and abbr, while the narration printed the tags. Column, unquoted card and quoted card are group P (Mermaid's database step has run) and take contentTags true; the ticket text and `assigned` are group Q (the raw string reaches the adapter) and take it with deleteWholeElements true. ticketUrl is never touched. Typed: `kbd` in the column, `var` and `del` in the card, `q` in the ticket, `div` and `p` in assigned, `abbr` in the quoted card. Needles taken verbatim from capture.mjs --out output. Bound by replaceDrawnMarkup's contentTags option: forced false, the tags print again.",
+  "labels": [
+    "Press Ctrl to start",
+    "Read x and old here",
+    "Quoted card text"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with one column and two cards.",
+  "shortHTML": "A Kanban board with one column and two cards.",
+  "expectedSubstrings": [
+    "<p>The column is \"Press Ctrl to start\" with two cards.</p>",
+    "<li>\"Read x and old here\", ticket \"T1\", assigned to \"Sam and Kim\".</li>",
+    "<li>\"Quoted card text\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;kbd&gt;",
+    "&lt;var&gt;",
+    "&lt;del&gt;",
+    "&lt;q&gt;",
+    "&lt;div&gt;",
+    "&lt;p&gt;",
+    "&lt;abbr&gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 314,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

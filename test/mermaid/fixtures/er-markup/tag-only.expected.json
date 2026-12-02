@@ -1,0 +1,35 @@
+{
+  "note": "Register item 82, markup slice, enactment 2 (5 October 2026), ER surface: a label that draws nothing after the markup rule is an EMPTY label and reads unlabelled, in the type's own words (the ruling of 2 October, enacted for a break-only label as enactment 3). Matthew's ruling of 4 October gives the tag-only label the same reading, because the picture draws nothing for it. Entity qa carries an alias of `<b></b>`; the role `<u></u>` and `<i> </i>` draw nothing; the attribute comments `<i></i>`, `<u> </u>` and an empty anchor draw nothing. The reading is the empty-label fixture's: `Unlabelled entity \"qa\"`, the neutral `is linked to` form for an empty role, and no `Comment:` part for an empty comment. The ER module tests a comment for truthiness, so the whitespace-only comment `<u> </u>` is bound by the collapse-and-trim rule, not by the module: without it the sentence reads `Comment:  .`. The ER short tier is count-only and carries no author label, so contract clause C2 is not reached. The forbidden strings are the tags read as characters.",
+  "labels": [
+    "BETA",
+    "GAMMA",
+    "x",
+    "y",
+    "z"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 3 entities and 3 relationships.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 1008,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>Unlabelled entity \"qa\": one attribute.",
+    "<li>x: string.</li>",
+    "<li>y: string.</li>",
+    "<li>z: string.</li>",
+    "<li>The \"pays\" relationship links each unlabelled entity \"qa\" to zero or more BETA records",
+    "<li>Each BETA is linked to zero or more GAMMA records; each GAMMA is linked to exactly one BETA record.</li>",
+    "<li>Each GAMMA is linked to zero or more BETA records; each BETA is linked to exactly one GAMMA record.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;b&gt;",
+    "&lt;i&gt;",
+    "&lt;u&gt;",
+    "&lt;a ",
+    "Comment:"
+  ]
+}

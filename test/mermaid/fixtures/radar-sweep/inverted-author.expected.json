@@ -1,0 +1,25 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR19 on RO-1, EDGE 5's own source (sweep p05a) taken verbatim. With min 100 above max 0 the renderer clamps every value to max, so every vertex sits at the scale's maximum whatever its value (sweep F2, mechanism isolated in Mermaid 11.6.0). WHAT IT PINS: the AUTHOR-branch inverted sentence exactly as EDGE 5 rules it, and that no clamped-value sentence follows even though all three values are above 0 and below 100. The series item and Data Table are kept, the numbers being in the code. Disjoint from inverted-data: reverting the author arm reddens this fixture and inverted-two-series, reverting the data arm reddens inverted-data alone. The forbidden needle is the below-minimum sentence, which removing the inverted branch altogether produces.",
+  "labels": [
+    "Attack",
+    "Defence",
+    "Speed",
+    "Team A"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and one series.",
+  "shortHTML": "A radar chart with three axes and one series.",
+  "expectedSubstrings": [
+    "<p>The scale runs from 100 to 0, so every value is drawn at the scale's maximum.</p>",
+    "<li>\"Team A\", averaging 55. Highest on \"Defence\", lowest on \"Attack\"."
+  ],
+  "forbiddenSubstrings": [
+    "drawn at the centre"
+  ],
+  "fingerprint": {
+    "detailedChars": 818,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "note": "ITEM 78'S WITNESS, and one of only two fixtures in the corpus that can see the fix at all. Added 4 September 2026. WHY IT HAD TO BE AUTHORED: the 4 September measurement (docs/mermaid-item-78-measurement-2026-09-04.md M5) ran the register's own predicate over all 193 fixtures and THE FLIP SET CAME BACK EMPTY — not one existing fixture's accTitle or accDescr carried a token matching `#\\w+;`, so run.mjs was structurally blind to the change and a green gate after it would have been an argument from construction. WHAT IT PINS: the core's author-override route reads the RAW diagram source through parseAccessibilityDirectives in mermaid-accessibility-utils.js, which Mermaid's own encodeEntities never ran over, so an author who wrote `accTitle: Acc #quot;A#quot; #35;9` was handed the LITERAL bytes `#quot;` on the SVG aria-label, the panel's short and detailed sinks and the figcaption, while the SVG <title> showed `Acc \"A\" #9`. That route now runs MermaidParseAdapter.decodeSourcePlaceholders — Mermaid's own `/#\\w+;/g` encoding followed by the shared decodePlaceholders — and `coreShort` and `coreDetailed` are the guard: they are the ONLY keys here that read the core production path, and nothing else in this file can see the override. Its sibling sequence/acctitle-accdescr carries the same directives in plain English and therefore cannot see it. WHY THE TAG IS IN THE accDescr AND NOT THE accTitle: `#lt;b#gt;` decodes to a real `<b>`, and contract clause C2 (short-no-html) reads the GENERATOR'S plain short (run.mjs:162), which the override never touches on a generator-bearing type — measured in M8. That safety is incidental rather than designed, so the tag sits in the description tier, where it also lets render-guard.mjs prove the decoded `<` is escaped at the detailed panel's innerHTML sink rather than injected. A no-generator type would not be safe and this pattern must not be copied to one. AN ACCEPTED, MEASURED DIVERGENCE: a BARE `<` is deliberately NOT chased and none is authored here. Mermaid double-escapes it — the raw SVG carries `T &amp;lt; T`, so the canvas <title> reads the eight characters `T &lt; T` while the override hands the reader a real `<`. The override is the more faithful of the two, and byte-equality with the canvas on that token would make the reader's text worse (measurement M3). LIMITS OF THE OTHER KEYS, stated so nobody reads them as coverage: `expectedSubstrings` and `forbiddenSubstrings` search the GENERATOR'S detailed HTML only (d.detailed), never the core tiers and never any short tier, so no substring key here can see the override; the two forbidden strings pin sequence rule S15's negative half — that the generator narrates neither directive — in both the raw source spelling and the decoded spelling, so a future generator that read those fields would redden whichever form it emitted. `short` and `shortHTML` are the generator's own tiers and are unaffected by the override by construction.",
+  "labels": [
+    "Alice",
+    "Bob",
+    "Hello"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with one message between \"Alice\" and \"Bob\".",
+  "shortHTML": "A sequence diagram with one message between &quot;Alice&quot; and &quot;Bob&quot;.",
+  "coreShort": "Acc \"A\" #9",
+  "coreDetailed": "Desc ; a ♥ and <b>bold</b> text",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows one message between two participants.</p>",
+    "<li>\"Alice\" sends \"Hello\" to \"Bob\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Acc #quot;A#quot; #35;9",
+    "Acc \"A\" #9",
+    "Desc #semi; a #9829;",
+    "Desc ; a ♥"
+  ],
+  "fingerprint": {
+    "detailedChars": 227,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

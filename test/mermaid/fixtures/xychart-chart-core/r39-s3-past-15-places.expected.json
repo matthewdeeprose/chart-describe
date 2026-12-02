@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 8 (14 November 2026; the chart-describe seat's round 8 (sync 0fb2db2, public 5f4ec5f), source r39-s3-past-15-places in the CD-39m pre-run message of 13 November 2026 (section 7, item S-3)). BEHAVIOUR: S-3, the narrow-range test applied to the two-figure ends of X3 (past the decimals that can be given back). On the library at 0fb2db2^ the short tier read \"Values range from about 0.000000000000000006 to about 0.0000000000000000061 with an average of 0.00000000000000000604.\" and now reads \"Values range from 0.00000000000000000603061 to 0.00000000000000000605339 with an average of 0.00000000000000000604.\". The source and the chart seat's before and after lines were taken from the message's bytes and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD. The change is in the short tiers only, so this fixture carries no forbidden needle (forbiddenSubstrings reads the detailed HTML only) and its one needle is an unchanged line; the exact short and shortHTML are the pins that go red under the old library. Bound by serving the pre-round-8 library file (record: docs/mermaid-chart-core-witnesses-round8-2026-11-14.md). ROUND 12 (20 November 2026; re-baselined, the chart-describe seat's CD-59s sync, public 2a9b2c6): on the earlier library (public 183cdea) the short tiers read \"Values range from 0.00000000000000000603061 to 0.00000000000000000605339 with an average of 0.00000000000000000604.\" and now read \"Values range from 0.00000000000000000603061 to 0.00000000000000000605339 with an average of 0.000000000000000006042.\"; and the detailed range sentence read \"Values range from 0.00000000000000000603061 to 0.00000000000000000605339 with an average of 0.00000000000000000604.\" and now reads \"Values range from 0.00000000000000000603061 to 0.00000000000000000605339 with an average of 0.000000000000000006042.\"; and the \"Average value:\" bullet read \"Average value: 0.00000000000000000604.\" and now reads \"Average value: 0.000000000000000006042.\"; and the fingerprint detailedChars read 854 and now reads 856. It changed by round 12 (X4: an average written beside two typed ends gets the more precise end's decimals where the magnitude rule misplaces it, in both tiers, and the \"Average value:\" bullet follows the range sentence's average). The \"Average value:\" bullet is not pinned by this fixture (unpinned, output moves). Every moved value was re-recorded from the run on the synced copy, none retyped. ROUND 12 PINNING (20 November 2026): the \"Average value:\" bullet was added to this fixture's expected needles by the round 12 pinning, because the 4e31687 re-baseline left it unpinned and its output moves (the chart seat's pre-run message of 16 November, section \"QUESTION 2\", gives it as \"Average value: 0.00000000000000000604.\" becoming \"Average value: 0.000000000000000006042.\", equal to the SYNC LANDED note of 20 November); its pre-sync wording is added as a forbidden needle, checked not to be a prefix of any part of the new output. Nothing else in this file was changed. Record: docs/mermaid-chart-core-witnesses-round12-2026-11-20.md.",
+  "labels": [
+    "t",
+    "L1",
+    "L2"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for two categories. Values range from 0.00000000000000000603061 to 0.00000000000000000605339 with an average of 0.000000000000000006042.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for two categories. Values range from 0.00000000000000000603061 to 0.00000000000000000605339 with an average of 0.000000000000000006042.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from 0.00000000000000000603061 to 0.00000000000000000605339 with an average of 0.000000000000000006042.</strong></li>",
+    "<li>Average value: 0.000000000000000006042.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Average value: 0.00000000000000000604.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 856,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

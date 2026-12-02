@@ -1,0 +1,26 @@
+{
+  "note": "CONTROL for item 195 build 1 (rule C14, ruling C4B3), 21 November 2026. A PERSON aliased `global` (measurement e1-person-global, byte for byte) draws normally, because shapes live in a separate array from boundaries, so the description reads as it always did and must NOT say the picture is blank. Values from the gate's own capture.",
+  "labels": [
+    "Alias global on a person",
+    "Other"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram with two elements and no relationships.",
+  "shortHTML": "A C4 system context diagram with two elements and no relationships.",
+  "coreShort": "A C4 system context diagram with two elements and no relationships.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram with two elements and no relationships.</p>\n<p>The elements are two people.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Alias global on a person\", a person.</li>\n<li>\"Other\", a person.</li>\n</ul>\n<h4>Relationships</h4>\n<p>None.</p>",
+  "expectedSubstrings": [
+    "<li>\"Alias global on a person\", a person.</li>",
+    "<li>\"Other\", a person.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "draws nothing",
+    "Mermaid keeps"
+  ],
+  "fingerprint": {
+    "detailedChars": 268,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

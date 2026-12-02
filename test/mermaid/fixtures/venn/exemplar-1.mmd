@@ -1,0 +1,24 @@
+venn-beta
+  title The Biopsychosocial model
+  set Bio["Biological"]
+  set Psy["Psychological"]
+  set Soc["Social"]
+  union Bio,Psy
+  union Psy,Soc
+  union Soc,Bio
+  union Bio,Psy,Soc
+text Bio pb1["Physical health"]
+text Bio pb2["Disability"]
+text Bio pb3["Genetic vulnerabilities"]
+text Psy pp1["Self-esteem"]
+text Psy pp2["Coping skills"]
+text Psy pp3["Social skills"]
+text Soc ps1["Peers"]
+text Soc ps2["Family circumstances"]
+text Soc ps3["School"]
+text Bio,Psy i1["Temperament"]
+text Bio,Psy i2["IQ"]
+text Psy,Soc i3["Family relationships"]
+text Psy,Soc i4["Trauma"]
+text Soc,Bio i5["Drug effects"]
+text Bio,Psy,Soc i6["Mental Health"]

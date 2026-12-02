@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source i31-pie-title-001d in the CD-31m message of 11 November 2026). BEHAVIOUR: ruling I: a pie title made of U+001D reads as no title, in the short and the opening paragraph. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A pie chart showing the distribution of two categories. B is the largest segment at 66.7%, representing over half of the total. || This pie chart shows the distribution of categories.The chart shows two categories:BA\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. The label [\"\\u001d\"] is not in \"labels\" because the completeness clause reads white-space-collapsed text (or, for a mark that draws nothing, the library now says 'unlabelled'). Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "A",
+    "B"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of two categories. B is the largest segment at 66.7%, representing over half of the total.",
+  "shortHTML": "A pie chart showing the distribution of two categories. B is the largest segment at 66.7%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<p>This pie chart shows the distribution of categories.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<p>This pie chart titled \"<span class=\"diagram-title\">\u001d</span>\" shows the distribution of categories.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1816,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

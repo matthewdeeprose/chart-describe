@@ -1,0 +1,33 @@
+{
+  "note": "ITEM 121 SESSION 7. The pins are taken verbatim from capture.mjs by scratch/venn-fix-7/build-fixtures-7.mjs, which types none, after each output was read against its rule. VR20 (sweep 6 F3). A union declared twice, the second time with no label: the canvas labels BOTH regions Kept, so both intersections read labelled Kept. Before VR20 the later declaration cleared the label and both read unlabelled. The unlabelled form is FORBIDDEN.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Kept",
+    "Shared"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with two circles, two intersections and one item.",
+  "shortHTML": "A Venn diagram with two circles, two intersections and one item.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with two circles, two intersections and one item. The two circles are labelled \"Alpha\" and \"Beta\".</p>",
+    "<li>\"Alpha\". This circle contains no items.</li>",
+    "<li>\"Beta\". This circle contains no items.</li>",
+    "<li>\"Alpha\" and \"Beta\", labelled \"Kept\". This intersection includes one item, as follows.",
+    "<dt>Circles</dt><dd>two</dd>",
+    "<dt>Intersections</dt><dd>two</dd>",
+    "<dt>Items</dt><dd>one</dd>",
+    "<dt>Largest circle</dt><dd>none; every circle has the same size</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Alpha\". This circle contains no items.</li>\n<li>\"Beta\". This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Alpha\" and \"Beta\", labelled \"Kept\". This intersection includes one item, as follows.\n<ol>\n<li>\"Shared\".</li>\n</ol>\n</li>\n<li>\"Alpha\" and \"Beta\", labelled \"Kept\". This intersection includes one item, as follows.\n<ol>\n<li>\"Shared\".</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Alpha\" and \"Beta\". This intersection"
+  ],
+  "fingerprint": {
+    "detailedChars": 737,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

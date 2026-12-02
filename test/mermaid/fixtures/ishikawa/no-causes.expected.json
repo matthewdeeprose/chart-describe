@@ -1,0 +1,32 @@
+{
+  "note": "ITEM 125 SESSION 5. EXTRACTED from docs/mermaid-ishikawa-gold-targets-2026-10-26.md (VERSION 1, FROZEN) by scratch/ishikawa-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold EDGE 9. Two categories and no causes: the zero kind is kept (IR1a) in the short and the Overview, with no depth clause; Cause levels and Most causes read none and both names are listed under Categories with no causes.",
+  "labels": [
+    "Bare bones",
+    "First",
+    "Second"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Bare bones\" with two categories and no causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Bare bones&quot; with two categories and no causes.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Bare bones\" at the head of the fish. It has two categories and no causes.</p>",
+    "<li>Category \"First\" has no causes.</li>",
+    "<li>Category \"Second\" has no causes.</li>",
+    "<dt>Categories</dt><dd>two</dd>",
+    "<dt>Causes</dt><dd>none</dd>",
+    "<dt>Cause levels</dt><dd>none</dd>",
+    "<dt>Most causes</dt><dd>none</dd>",
+    "<dt>Categories with no causes</dt><dd>\"First\" and \"Second\"</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"First\" has no causes.</li>\n<li>Category \"Second\" has no causes.</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>two</dd>\n<dt>Causes</dt><dd>none</dd>\n<dt>Cause levels</dt><dd>none</dd>\n<dt>Most causes</dt><dd>none</dd>\n<dt>Categories with no causes</dt><dd>\"First\" and \"Second\"</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "up to"
+  ],
+  "fingerprint": {
+    "detailedChars": 493,
+    "headings": 3,
+    "listItems": 2,
+    "tables": 0
+  }
+}

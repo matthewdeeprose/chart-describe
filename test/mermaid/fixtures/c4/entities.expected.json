@@ -1,0 +1,29 @@
+{
+  "note": "EDGE FIXTURE — C8 AND THE CONVENTIONS CLAUSE ON WHERE escapeHtml APPLIES. Added 17 September 2026, register item 84 session 5; REPOINTED 6 October 2026 by register item 82, entity slice, enactment 2. It closes the gold's EDGE GAP reading `A CHARACTER decodePlaceholders OR escapeHtml TOUCHES — UNREACHED BY ALL SIX`: no exemplar carries an ampersand, an angle bracket, an apostrophe or either of Mermaid's `#…;` escape spellings. EVERY EXPECTED VALUE HERE WAS TAKEN FROM THE CANVAS. THE 17 SEPTEMBER READING WAS WRONG ABOUT THE ELEMENT CANVAS and is replaced: it said the canvas draws `&amp;` and `&lt;` verbatim, so the words read `&amp;amp;` and `&amp;lt;`. Measured on 11.17.2 on 6 October 2026, the c4 ELEMENT canvas resolves an author's `&lt;` `&gt;` `&amp;` to the characters, and draws `Reader & Reviewer`, `Reads the <draft> and thereviewer&&#39;s notes.`, `Store, Archive & Index` and `Holds <b>bold</b> markersverbatim.`; the words now read the characters, escaped once (`&amp;`, `&lt;draft&gt;`). The numeric reference `&#39;` is garbled by Mermaid's own encode (it prints `&&#39;`) and still reads `&'`, as before: the numeric family is recorded, not chased. THE RELATIONSHIP IS DIFFERENT AND UNMOVED: the relationship label and technology are drawn by a canvas that prints an author's reference as written (`Searches &amp; retrieves`, `[HTTPS &amp; TLS]`), so those two keep reading `&amp;amp;` after the escape, which is what the picture shows. PROVED AS A CLAIM ABOUT WHAT A LISTENER IS TOLD, not about bytes: all six author strings are present in the detailed tier's decoded text, and the detailed HTML contains ZERO live markup elements — `<b>bold</b>` reaches the reader as literal text, exactly as it reaches the eye. A quoted comma inside a label is carried too, `\"Store, Archive & Index\"`, which stays one argument and one quoted run. THE TITLE LINE CANNOT CARRY ANY OF THIS: a bare `&` in a `title` line is a LEXICAL ERROR on this build — `Unrecognized text`, measured while authoring — so the hostile text lives in quoted arguments only and the title is plain.",
+  "labels": [
+    "Reader & Reviewer",
+    "Store, Archive & Index"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram titled \"Hostile Author Text\" with two elements and one relationship.",
+  "shortHTML": "A C4 system context diagram titled &quot;Hostile Author Text&quot; with two elements and one relationship.",
+  "coreShort": "A C4 system context diagram titled \"Hostile Author Text\" with two elements and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram titled \"Hostile Author Text\" with two elements and one relationship.</p>\n<p>The elements are one person and one software system.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Reader &amp; Reviewer\", a person: Reads the &lt;draft&gt; and the reviewer&amp;&#39;s notes.</li>\n<li>\"Store, Archive &amp; Index\", a software system: Holds &lt;b&gt;bold&lt;/b&gt; markers verbatim.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Reader &amp; Reviewer\", \"Searches &amp;amp; retrieves\", \"Store, Archive &amp; Index\", using \"HTTPS &amp;amp; TLS\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>A C4 system context diagram titled \"Hostile Author Text\" with two elements and one relationship.</p>",
+    "<p>The elements are one person and one software system.</p>",
+    "<li>\"Reader &amp; Reviewer\", a person: Reads the &lt;draft&gt; and the reviewer&amp;&#39;s notes.</li>",
+    "<li>\"Store, Archive &amp; Index\", a software system: Holds &lt;b&gt;bold&lt;/b&gt; markers verbatim.</li>",
+    "<li>\"Reader &amp; Reviewer\", \"Searches &amp;amp; retrieves\", \"Store, Archive &amp; Index\", using \"HTTPS &amp;amp; TLS\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Reader &amp;amp; Reviewer",
+    "Reads the &amp;lt;draft"
+  ],
+  "fingerprint": {
+    "detailedChars": 578,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

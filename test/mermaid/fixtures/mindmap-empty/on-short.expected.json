@@ -1,0 +1,28 @@
+{
+  "note": "Register item 82, held empties slice, 6 October 2026. Ruling (Matthew, 2 October 2026): a label that draws nothing is read as unlabelled, in each type's own words; the seat's mindmap form (6 October 2026, by delegation): `an unlabelled node`, positional as kanban K10, no id, no quotation marks (the phrase replaces the label and the author's quotes with it), capitalised at a list item's start and lower case mid-sentence. THE EMPTY NODES ARE ON THE SHORT PATH, deliberately, for the first time on this type: two main branches draw an empty node on 11.17.2, a break-only `b[\"<br>\"]` (the largest branch, so the insight names it, and on the deepest path) and a tag-only `c[\"<b></b>\"]`. Both shorts name them in place (`Alpha, an unlabelled node, an unlabelled node`) and carry no tag, so contract clause C2 is green; the held reading put `<br>` in the plain short and failed C2 on 2 October. The largest-branch insight carried the label in quotation marks, so it takes a clause: `the branch from an unlabelled node`. Both nodes are still counted (7 concepts). Authored as predictions from the step 0 draft; needles and both shorts then taken verbatim from capture.mjs --out output. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2759 to 2757. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. The shape sentence in the Visual Representation section also moved, from 'The diagram uses different shapes (rounded, square)' to 'The diagram uses different shapes (circle, square)', one more character, because the root now counts as a circle. Nothing else in this output moved; both short tiers are unchanged. 28 November 2026 (item 189 build 2c, ruling MM9, CD-102b M7): the largest-branch insight moved from `containing the most sub-topics (4)` to `(3)`. It had printed the whole subtree size, the branch itself included, as its sub-topic count; a branch's sub-topics are now the concepts below it, so the unlabelled `b` branch with three children reads 3, as its own overview line already did. Nothing else in this output moved.",
+  "labels": [
+    "Alpha"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Zq centre\" containing 7 concepts organised into 3 levels. The main branches are: Alpha, an unlabelled node, an unlabelled node.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Zq centre</span>\" containing <span class=\"diagram-node-count\">7</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Alpha</span>, <span class=\"diagram-branch-name\">an unlabelled node</span>, <span class=\"diagram-branch-name\">an unlabelled node</span></span>.",
+  "fingerprint": {
+    "detailedChars": 2757,
+    "headings": 4,
+    "listItems": 13,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li><span class=\"mindmap-topic\">An unlabelled node</span> (contains 3 sub-topics)</li><li><span class=\"mindmap-topic\">An unlabelled node</span></li>",
+    "<span class=\"mindmap-node-text mindmap-level-2\">An unlabelled node</span><ul class=\"mindmap-children\">",
+    "<span class=\"mindmap-node-text mindmap-level-2\">An unlabelled node</span></li></ul></li></ul>",
+    "with the branch from an unlabelled node containing the most sub-topics (3).",
+    "extends to 3 levels: Zq centre → an unlabelled node → Beta one",
+    "centred on the concept \"<span class=\"mindmap-root-concept\">Zq centre</span>\""
+  ],
+  "forbiddenSubstrings": [
+    "&quot;&lt;br&gt;&quot;",
+    "&quot;&lt;b&gt;&lt;/b&gt;&quot;",
+    "&quot;&quot;"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "note": "ITEM 125 SESSION 5. New. IR9: a bare break reads as one space (line break); an attributed break and a bold tag are read as written and escaped once. Pins the three forms without the surrounding noise of gold-e5.",
+  "labels": [
+    "Markup in labels",
+    "line break"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of \"Markup in labels\" with one category and three causes.",
+  "shortHTML": "An Ishikawa diagram of &quot;Markup in labels&quot; with one category and three causes.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has the effect \"Markup in labels\" at the head of the fish. It has one category and three causes, up to one level deep.</p>",
+    "<li>Category \"Text\". This category has three causes, as follows.",
+    "<li>Cause \"line break\".</li>",
+    "<li>Cause \"split&lt;br class=&quot;x&quot;&gt;kept\".</li>",
+    "<li>Cause \"Tag &lt;b&gt;bold&lt;/b&gt; shown\".</li>",
+    "<dt>Categories</dt><dd>one</dd>",
+    "<dt>Causes</dt><dd>three</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>three, in \"Text\"</dd>",
+    "<dt>Categories with no causes</dt><dd>none</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"Text\". This category has three causes, as follows.\n<ol>\n<li>Cause \"line break\".</li>\n<li>Cause \"split&lt;br class=&quot;x&quot;&gt;kept\".</li>\n<li>Cause \"Tag &lt;b&gt;bold&lt;/b&gt; shown\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>one</dd>\n<dt>Causes</dt><dd>three</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>three, in \"Text\"</dd>\n<dt>Categories with no causes</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "<b>",
+    "<br"
+  ],
+  "fingerprint": {
+    "detailedChars": 656,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

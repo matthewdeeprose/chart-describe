@@ -1,0 +1,30 @@
+{
+  "note": "WITNESS FOR RULE XC14, multi-series insight ordering, ruled on 23 August 2026. Gold exemplar 3 was the arc's only multi-series target and COULD NOT SETTLE THIS: its line mean is 275.0 against its bar mean 274.8333, so line-block-then-bar-block and highest-mean-first produce the same output there. This fixture is the discriminator build session 2 asked for — the BAR series has the higher mean (423.3 against 196.7) and the takeaway says so, while the LINE series' insights still come first. A regression to highest-mean-first would reorder the list and leave the takeaway alone, so the whole insight list is pinned as one needle: order, not merely wording, is the assertion. Secondary witnesses: the multi-series suppression of the statistics tier, pinned on its negative side by the FORBIDDEN `Average value:` — a single-series bar chart always emits that line (XC5), so its absence here is attributable to the multi-series rule and to nothing else. The start-to-end sentence is deliberately NOT pinned as forbidden: with three points it is suppressed three times over (multi-series, the four-point line gate, and a 16.7% change under the 50% threshold), so a needle on it would assert nothing about any one rule. Also a third witness for XC12's plain-year detection, and the corpus's second three-column table with series columns named by kind. D7 repoint, 30 Oct 2026 (Matthew's review of CD-3a; gold XC24 at 0ff8692): Construction's opening now ends with the declared span. It said: This combined chart titled \"Applications and offers by year\" shows \"Count\" for three shared years. The chart has It now says: This combined chart titled \"Applications and offers by year\" shows \"Count\" for three shared years, from \"2023\" to \"2025\". The chart has 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); \"The line series shows a consistently increasing trend.\" became \"The line series rises.\", so detailedChars went 1113 to 1081 and the two expectedSubstrings that pinned the old line were replaced verbatim from the run; the new forbidden needle \"The line series shows a consistently increasing trend.\" keeps the old sentence out.",
+  "labels": [
+    "Applications and offers by year",
+    "2023",
+    "2024",
+    "2025",
+    "Count"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"Applications and offers by year\" showing \"Count\" with one bar series and one line series over three shared years. The bar series shows the highest overall values.",
+  "shortHTML": "A combined chart titled &quot;Applications and offers by year&quot; showing &quot;Count&quot; with one bar series and one line series over three shared years. The bar series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<h4>Chart Construction</h4>\n<p>This combined chart titled \"Applications and offers by year\" shows \"Count\" for three shared years, from \"2023\" to \"2025\". The chart has two data series: a bar series and a line series.</p>\n<p>Years are plotted on the x-axis, and the y-axis, \"Count\", runs from 0 to 500.</p>\n<h4>Key Insights</h4>\n<ul>\n<li><strong>The bar series shows the highest overall values.</strong></li>\n<li>The line series rises.</li>\n<li>The line series peaks at 210 (\"2025\").</li>\n<li>The line series reaches its lowest point at 180 (\"2023\").</li>\n<li>Highest value in the bar series: 450 (\"2025\").</li>\n<li>Lowest value in the bar series: 400 (\"2023\").</li>\n</ul>\n<h4>Data Table</h4>\n<table>\n<caption>Data table for: Applications and offers by year</caption>\n<thead><tr><th scope=\"col\">Year</th><th scope=\"col\">Bar series</th><th scope=\"col\">Line series</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">2023</th><td>400</td><td>180</td></tr>\n<tr><th scope=\"row\">2024</th><td>420</td><td>200</td></tr>\n<tr><th scope=\"row\">2025</th><td>450</td><td>210</td></tr>\n</tbody>\n</table>",
+    "<ul>\n<li><strong>The bar series shows the highest overall values.</strong></li>\n<li>The line series rises.</li>\n<li>The line series peaks at 210 (\"2025\").</li>\n<li>The line series reaches its lowest point at 180 (\"2023\").</li>\n<li>Highest value in the bar series: 450 (\"2025\").</li>\n<li>Lowest value in the bar series: 400 (\"2023\").</li>\n</ul>",
+    "<li><strong>The bar series shows the highest overall values.</strong></li>",
+    "<li>Lowest value in the bar series: 400 (\"2023\").</li>",
+    "<thead><tr><th scope=\"col\">Year</th><th scope=\"col\">Bar series</th><th scope=\"col\">Line series</th></tr></thead>"
+  ],
+  "forbiddenSubstrings": [
+    "Average value:",
+    "The line series shows a consistently increasing trend."
+  ],
+  "fingerprint": {
+    "detailedChars": 1081,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 1
+  }
+}

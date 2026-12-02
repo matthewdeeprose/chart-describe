@@ -1,0 +1,19 @@
+{
+  "note": "Item 188 round A3, SA11 (28 November 2026; finding S3-1 of the CD-102c third review, source q08). A class shorthand followed by a real label (`Cold --> Warm:::hot : heat up`) carries the label 'heat up' and nothing else. At HEAD 74b64e3 the target was split at its first colon, so the label read '::hot : heat up'. The shorthand is now cut first, so the label is 'heat up'. The forbidden needle is the old label's first characters as the detailed HTML held them, and it is not a prefix of the correct text. shortHTML is null, pinning the state module's deliberate absence of that tier.",
+  "labels": ["Cold", "Warm"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the Cold state and ending at the Warm state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "proceeds to the <span class=\"diagram-state\">Warm</span> state, labelled \"<span class=\"diagram-label\">heat up</span>\", and then to completion."
+  ],
+  "forbiddenSubstrings": [
+    "::hot"
+  ],
+  "fingerprint": {
+    "detailedChars": 2278,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

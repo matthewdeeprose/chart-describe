@@ -1,0 +1,27 @@
+{
+  "note": "Register item 208, 1 December 2026 (journey round 2, CD-102aa JB28 to JB30). Here Week #35;1 and Week #35;2 are different stored strings, so two bands drawn Week #1 and Week #2 (JB28 with JB30); the words name them as typed and keep two sections. The old fragment is the forbidden needle where the words changed. The short, shortHTML and coreShort below are the journey module's own output on a clean copy after the change. Measured in docs/mermaid-journey-round2-2026-12-01.md.",
+  "labels": [
+    "A",
+    "B",
+    "Me"
+  ],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"T\" showing 2 tasks across 2 sections involving Me with satisfaction scores ranging from 3 to 4.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">T</span>\" showing <span class=\"diagram-count\">2</span> tasks across <span class=\"diagram-count\">2</span> sections involving <span class=\"diagram-actors\">Me</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 3 to 4</span>.",
+  "coreShort": "A user journey diagram titled \"T\" showing 2 tasks across 2 sections involving Me with satisfaction scores ranging from 3 to 4.",
+  "expectedSubstrings": [
+    "<h5 class=\"journey-section-name\">Section 1: Week #35;1</h5>",
+    "<h5 class=\"journey-section-name\">Section 2: Week #35;2</h5>",
+    "organised into <span class=\"diagram-count\">2</span> sections"
+  ],
+  "forbiddenSubstrings": [
+    "<h5 class=\"journey-section-name\">Section 1: Week</h5>",
+    "<h5 class=\"journey-section-name\">Section 2: Week</h5>"
+  ],
+  "fingerprint": {
+    "detailedChars": 3831,
+    "headings": 6,
+    "listItems": 12,
+    "tables": 0
+  }
+}

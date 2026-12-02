@@ -1,0 +1,40 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 4 (6 October 2026), state surface. REFUSED: an anchor is written only for an http or https address, so a javascript address, a mailto address (item 91), an ftp address, an anchor with no href and a link with an empty text each read as their text, or as nothing, with no anchor, on a state alias and on a transition label. `s6` and the last transition are an admitted link beside them: the positive canary that the reader ran, so a clean refusal cannot be an inert one. The empty link leaves `Zq` (its text trimmed) and writes no anchor. The forbidden anchor strings are the shapes admission-off would write. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Zq j",
+    "Zq m",
+    "Zq no href",
+    "Zq",
+    "Zq ftp",
+    "Zq ok"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 6 states, starting from the Zq j state and ending at the Zq ok state.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 3731,
+    "headings": 2,
+    "listItems": 7,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<dt><span class=\"diagram-state\">Zq m</span></dt>",
+    "<dt><span class=\"diagram-state\">Zq no href</span></dt>",
+    "<dt><span class=\"diagram-state\">Zq</span></dt>",
+    "<dt><span class=\"diagram-state\">Zq ftp</span></dt>",
+    "<dt><span class=\"diagram-state\">Zq <a href=\"https://example.org/ok\">ok</a></span></dt>",
+    "labelled \"<span class=\"diagram-label\">Zq m</span>\".",
+    "labelled \"<span class=\"diagram-label\">Zq no href</span>\".",
+    "labelled \"<span class=\"diagram-label\">Zq ftp</span>\".",
+    "labelled \"<span class=\"diagram-label\">Zq <a href=\"https://example.org/ok\">ok</a></span>\"."
+  ],
+  "forbiddenSubstrings": [
+    "&lt;a",
+    "<a href=\"javascript",
+    "<a href=\"mailto",
+    "<a href=\"ftp",
+    "<a>",
+    "<a href=\"\"",
+    "<a href=\"https://example.org\">"
+  ]
+}

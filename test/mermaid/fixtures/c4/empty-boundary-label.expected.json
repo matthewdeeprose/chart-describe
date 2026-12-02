@@ -1,0 +1,29 @@
+{
+  "note": "Register item 82, ruling of 2 October 2026, enactment 4 on the c4 surface: a label that draws nothing (only a break, or only spaces) is read as unlabelled, in the type's own words. One principle, P2 (a label that names a shape), on both boundary paths: an enterprise boundary and a system boundary (the ordinary path, which names a boundary kind) and two deployment nodes (the path with no kind). Each pair carries one label that is only a typed break and one of three spaces; the canvas draws a blank title for each and never the alias, and each must read as `unlabelled boundary \"ALIAS\"` ahead of its own kind phrase. The form is lower case at the start of the list line because c4's own CR18 form, `unlabelled element \"ALIAS\"`, opens its line in lower case, and the boundary form follows it. Before enactment 4 each line opened with a pair of empty quotation marks. The relationship-endpoint arm of the same helper is not fixtured: a boundary used as an endpoint parses and then throws at render, which the module's CR22 comment records. The decision is made in the c4 module on the delivered label: a boundary label is a required argument, so an empty one can only be a label that draws nothing. The adapter is unchanged. This fixture is named empty-boundary-label because c4/empty-label already pins CR18 on a shape. The short tier carries the title only. Authored as predictions from the step 1 draft; needles were then taken from capture.mjs --out output.",
+  "labels": [
+    "Web",
+    "Api",
+    "Store",
+    "Cache"
+  ],
+  "detectedType": "c4",
+  "short": "A C4 deployment diagram titled \"Empty boundary labels\" with four elements, two deployment nodes, two boundaries and one relationship.",
+  "shortHTML": "A C4 deployment diagram titled &quot;Empty boundary labels&quot; with four elements, two deployment nodes, two boundaries and one relationship.",
+  "fingerprint": {
+    "detailedChars": 797,
+    "headings": 3,
+    "listItems": 9,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>unlabelled boundary \"qb\", an enterprise boundary containing:",
+    "<li>unlabelled boundary \"qs\", a system boundary containing:",
+    "<li>unlabelled boundary \"qn\", a deployment node using \"Linux\" containing:",
+    "<li>unlabelled boundary \"qm\", a deployment node using \"Windows\" containing:"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"\", an enterprise boundary",
+    "<li>\"\", a system boundary",
+    "<li>\"\", a deployment node"
+  ]
+}

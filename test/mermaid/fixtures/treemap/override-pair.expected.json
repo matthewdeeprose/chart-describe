@@ -1,0 +1,30 @@
+{
+  "note": "ITEM 119 SESSION 5. THE CORE-OVERRIDE PAIR for treemap, contract clause X3, which no assertion on a GENERATOR tier can see. The same kind of source with an accTitle and an accDescr: the generator tiers are unchanged (the module never narrates the acc pair, TM11) while the core production path returns the author's accTitle as the short and the accDescr as the detailed. Hand-authored core pair; its sibling treemap/e1-basic-two-groups pins the arm with no override, disjoint.",
+  "labels": [
+    "Platform",
+    "Servers",
+    "Tooling",
+    "Support"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap titled \"Team budget\" with three items in one group, totalling 95.",
+  "shortHTML": "A treemap titled &quot;Team budget&quot; with three items in one group, totalling 95.",
+  "coreShort": "Budget by team",
+  "coreDetailed": "Two teams, with their spend shown as boxes sized by amount.",
+  "expectedSubstrings": [
+    "<p>A treemap titled \"Team budget\" with three items in one group, totalling 95. Groups do not nest.</p>",
+    "<li>\"Platform\", total 80 (84 per cent of the whole), two items.",
+    "<dt>Total</dt><dd>95</dd>",
+    "<dt>Largest item</dt><dd>\"Servers\" in \"Platform\", 63 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"Support\", 16 per cent of the whole</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 641,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "note": "Escaping-adoption fixture for the user-journey module. The title, a section name and a task name carry an ampersand and HTML tag characters. TWO sections deliberately: with one section the short tier reads \"across 1 sections\", a singular-agreement defect that a fixture must not pin — and one no contract clause would catch, C8 (no-singular-plural) being computed over the detailed tier only, so the short and shortHTML keys are the only guards on a short tier. No insight line is authored as an expectedSubstring — with two equal-sized sections the most-complex-stage insight can tie — but the forbidden raw <b> still guards the escaping of section names inside the insights. The labels array carries the RAW labels deliberately: the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again. The short string is the PLAIN tier, which this adoption deliberately leaves unescaped because it feeds the SVG aria-label and the textContent fallback. 21 November 2026 (item 189 build 3, JY4): detailedChars moved from 4167 to 4034, 133 fewer, because the detailed tier's Visual Representation paragraph no longer says 'Tasks are colour-coded according to their satisfaction score, with higher scores typically shown in deeper/brighter colours.' (the picture fills every task rectangle the same colour, so the sentence was false). Nothing else in this fixture moved. 29 November 2026 (journey stopgap 2, JY12): detailedChars moved from 4034 to 3956, 78 fewer, because the detailed tier's Visual Representation paragraph no longer says 'The actors involved in each task are listed alongside the task name.' (the picture draws a coloured dot on each task and lists the actor names once, in a key, so the sentence was false). Nothing else in this fixture moved.",
+  "labels": ["Tom & Jerry", "<b>bold</b>", "Plain task"],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"Tom & Jerry\" showing 2 tasks across 2 sections involving Student with satisfaction scores ranging from 3 to 5.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">Tom &amp; Jerry</span>\" showing <span class=\"diagram-count\">2</span> tasks across <span class=\"diagram-count\">2</span> sections involving <span class=\"diagram-actors\">Student</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 3 to 5</span>.",
+  "expectedSubstrings": [
+    "<h5 class=\"journey-section-name\">Section 1: &lt;b&gt;bold&lt;/b&gt;</h5>",
+    "<span class=\"task-name\">Tom &amp; Jerry</span>",
+    "\"<span class=\"diagram-title\">Tom &amp; Jerry</span>\""
+  ],
+  "forbiddenSubstrings": ["<b>"],
+  "fingerprint": {
+    "detailedChars": 3956,
+    "headings": 6,
+    "listItems": 12,
+    "tables": 0
+  }
+}

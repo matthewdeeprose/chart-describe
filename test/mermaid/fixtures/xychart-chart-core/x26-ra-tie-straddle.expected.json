@@ -1,0 +1,25 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source x26-ra-tie-straddle in the CD-27m message of 10 November 2026). BEHAVIOUR: ruling A, a highest value tied inside and past the labels: the highest value names only the drawn label, and the undrawn values carry the disclosure. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A bar chart titled \"Ruling A tie inside and past the labels\" showing \"Y\" for three categories. The highest value, 9 at \"A\", is 93% above the average. || The highest value, 9 at \"A\", is 93% above the average.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md). 12 November 2026 (CD-32s2): the vendored description library moved to public 22610a6 (round 6); the short description now says \"Two further values are written in the code and not drawn.\" after the category count, so short and shortHTML were re-recorded from the run.",
+  "labels": [
+    "Ruling A tie inside and past the labels",
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Ruling A tie inside and past the labels\" showing \"Y\" for three categories. Two further values are written in the code and not drawn. The highest value, 9 at \"A\", is 93% above the average.",
+  "shortHTML": "A bar chart titled &quot;Ruling A tie inside and past the labels&quot; showing &quot;Y&quot; for three categories. Two further values are written in the code and not drawn. The highest value, 9 at &quot;A&quot;, is 93% above the average.",
+  "expectedSubstrings": [
+    "<li><strong>The highest value, 9 at \"A\", is 93% above the average.</strong></li>",
+    "<li>The bar series also holds two values past the last label: 9 and 1 (written in the code, not drawn in the picture).</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The highest value, 9 at \"A\" and the fourth position, is 88% above the average.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1191,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 1
+  }
+}

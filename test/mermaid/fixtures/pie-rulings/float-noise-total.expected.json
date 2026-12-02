@@ -1,0 +1,17 @@
+{
+  "note": "Pie fix session (29 October 2026), PS2: 0.7 + 0.2 + 0.1 sums to 0.9999999999999999 in floating point, which the old module printed as the total. The total is now trimmed to twelve significant digits (whole numbers below 2^53 are left alone), so it reads 1. The values themselves still print as the author wrote them. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes. 6 November 2026 (CD-17s): the vendored description library moved to public 7099cc9 (round 2); the detailed text no longer carries the average segment size sentence or the Distribution Pattern section, so detailedChars went 2330 to 2116 and headings 4 to 3; the new forbidden needles \"The average segment size is\" and \"Distribution Pattern\" keep the old text out.",
+  "labels": ["Float noise", "One", "Two", "Seven"],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Float noise\" showing the distribution of three categories. Seven is the largest segment at 70.0%, representing over half of the total.",
+  "shortHTML": "A pie chart titled &quot;Float noise&quot; showing the distribution of three categories. Seven is the largest segment at 70.0%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">1</span></li>"
+  ],
+  "forbiddenSubstrings": ["0.9999999999999999", "The average segment size is", "Distribution Pattern"],
+  "fingerprint": {
+    "detailedChars": 2116,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

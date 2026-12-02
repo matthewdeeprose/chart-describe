@@ -1,0 +1,22 @@
+{
+  "note": "Pins the ORDER of the Notes list (register item 99, class notes fix). The class db's getNotes() was an Array on Mermaid 11.6.0 and a Map on 11.17.2, and the adapter now flattens either to declaration order. No other fixture binds that order: the fingerprint counts characters and items and cannot see a swap, and class/library has two notes whose text a reversed list would leave in the fingerprint unchanged. Three notes, unattached / attached / unattached, in an order that is neither alphabetical nor reverse-alphabetical, and one expectedSubstrings entry spanning all three list items so any reordering breaks it. shortHTML is asserted null: the class module registers no generateShortHTML at all.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Zulu note comes first",
+    "Yankee note comes second",
+    "Xray note comes third"
+  ],
+  "detectedType": "classDiagram",
+  "short": "A class diagram with 2 classes and 1 relationship.",
+  "shortHTML": null,
+  "fingerprint": {
+    "detailedChars": 758,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>A note reads: Zulu note comes first.</li>\n<li>A note on Beta reads: Yankee note comes second.</li>\n<li>A note reads: Xray note comes third.</li>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "note": "GOLD EXEMPLAR 5 of 6 - missing fields: no risk, no verification, neither, an element with no type, no relationships. Source and tiers extracted from the frozen gold by script. WHAT IT PINS: RR4's always-written second sentence in all four forms, RQ6's type not stated, RQ3's 'N not stated' tallies, and the Relationships row reading none (MR1).",
+  "labels": [
+    "no_risk",
+    "no_method",
+    "neither",
+    "untyped"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with three requirements, one element and no relationships.",
+  "shortHTML": "A requirement diagram with three requirements, one element and no relationships.",
+  "expectedSubstrings": [
+    "<h4>Overview</h4>",
+    "<p>A requirement diagram with three requirements, one element and no relationships.</p>",
+    "<h4>Requirements</h4>",
+    "<li>\"no_risk\", a requirement, id \"1\": \"has a method but no risk\". Risk not stated, verified by test.</li>",
+    "<li>\"no_method\", a requirement, id \"2\": \"has a risk but no method\". Risk medium, verification not stated.</li>",
+    "<li>\"neither\", a requirement, id \"3\": \"has neither\". Risk not stated, verification not stated.</li>",
+    "<h4>Elements</h4>",
+    "<li>\"untyped\", type not stated, document reference \"notes/untyped\".</li>",
+    "<h4>Summary</h4>",
+    "<dt>Risk</dt><dd>one medium and two not stated</dd>",
+    "<dt>Verification</dt><dd>one by test and two not stated</dd>",
+    "<dt>Relationships</dt><dd>none</dd>"
+  ],
+  "fingerprint": {
+    "detailedChars": 734,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

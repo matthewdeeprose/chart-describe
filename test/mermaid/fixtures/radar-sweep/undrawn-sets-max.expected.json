@@ -1,0 +1,26 @@
+{
+  "note": "RADAR SWEEP FIXTURE (register item 93, fix session 6) - ruling RR29 on RO-11, witness p12g taken verbatim (sweep F12). The renderer derives its maximum over EVERY series, so Team B, which has two values for three axes and is not plotted, sets the 95 that Team A is drawn against; the plotted vertices sit at 0.105 to 0.316 of the radius. WHAT IT PINS: RD4's data sentence with the RR29 clause, beside RD8's unplotted item and a one-column table. Its bite is DISJOINT from E1's data-branch bite: reverting the RR29 arm reddens this fixture and radar-sweep/one-axis only, and dropping the data clause from the plotted arm reddens E1 and the other plotted-maximum fixtures but not this one. The forbidden needle is the pre-RR29 reading.",
+  "labels": [
+    "Attack",
+    "Defence",
+    "Speed",
+    "Team A",
+    "Team B"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with three axes and two series.",
+  "shortHTML": "A radar chart with three axes and two series.",
+  "expectedSubstrings": [
+    "<p>The scale runs from 0 to 95, set by the highest value, which is in a series that is not plotted.</p>",
+    "<li>\"Team B\": two values for three axes, so it is not plotted, though the legend names it. Its values, in the order written:"
+  ],
+  "forbiddenSubstrings": [
+    "<p>The scale runs from 0 to 95, set by the highest value.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1001,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "note": "Item 189 build 1b (21 November 2026), TL1b, the NEGATIVE arm: a line starting `%{` is NOT a comment. Mermaid 11.17.2's first comment rule is `%(?!\\{)[^\\n]*`, so `%{ note : x` is read as a period named `%{ note` with the event `x`, and its db delivers three periods (2020, `%{ note`, 2021). The reader keeps the line as a period, as before; a drop rule of `startsWith(\"%\")` alone would remove it and say less than the canvas draws. The labels are not all dates, so the list reads as ordered, not chronological. Needles verbatim from capture.mjs output.",
+  "labels": ["A", "B", "x"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram spanning from 2020 to 2021 with 3 events.",
+  "shortHTML": "A timeline diagram spanning from <span class=\"timeline-start\">2020</span> to <span class=\"timeline-end\">2021</span> with <span class=\"timeline-events\">3</span> events.",
+  "expectedSubstrings": [
+    "<span class=\"timeline-time\">%{ note</span>",
+    "<li class=\"timeline-event\">x</li>",
+    "The timeline presents 3 periods in the order listed, from 2020 to 2021."
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"timeline-events\">2</span> total events",
+    "Chronological Progression"
+  ],
+  "fingerprint": {
+    "detailedChars": 1502,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

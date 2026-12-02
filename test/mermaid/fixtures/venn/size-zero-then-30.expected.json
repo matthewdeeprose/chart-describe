@@ -1,0 +1,33 @@
+{
+  "note": "ITEM 121 SESSION 8. The pins are taken verbatim from capture.mjs by scratch/venn-theming-8/build-fixtures-8.mjs, which types none, after the output was read against its rule. VR25 (session 7 finding F13). Set A is declared with size 0 and then with size 30: the canvas draws neither A circle, so BOTH circles read with the not-drawn disclosure whatever the last size, and the union naming A and the item on A carry it too. Before VR25 the doubled set read size 30 as drawn and counted the pair naming A as drawn. The undisclosed circle form is FORBIDDEN. Re-pinned in item 121 session 9 (VR28): the Largest circle row compares drawn circles only, so it reads \"Beta\", size 10 and no longer names the undrawn Alpha.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "On A"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with three circles, one intersection and one item.",
+  "shortHTML": "A Venn diagram with three circles, one intersection and one item.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with three circles, one intersection and one item. The three circles are labelled \"Alpha\", \"Alpha\" and \"Beta\". One item is written in the code and not drawn in the picture.</p>",
+    "<li>\"Alpha\", size 30 (written in the code, not drawn in the picture). This circle contains one item, as follows.",
+    "<li>\"Beta\", size 10. This circle contains no items.</li>",
+    "<li>\"Alpha\" and \"Beta\" (written in the code, not drawn in the picture). This intersection includes no items.</li>",
+    "<dt>Circles</dt><dd>three</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>one</dd>",
+    "<dt>Largest circle</dt><dd>\"Beta\", size 10</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Alpha\", size 30 (written in the code, not drawn in the picture). This circle contains one item, as follows.\n<ol>\n<li>\"On A\" (written in the code, not drawn in the picture).</li>\n</ol>\n</li>\n<li>\"Alpha\", size 30 (written in the code, not drawn in the picture). This circle contains one item, as follows.\n<ol>\n<li>\"On A\" (written in the code, not drawn in the picture).</li>\n</ol>\n</li>\n<li>\"Beta\", size 10. This circle contains no items.</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Alpha\" and \"Beta\" (written in the code, not drawn in the picture). This intersection includes no items.</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "\"Alpha\", size 30. This circle",
+    "<h4>Not drawn</h4>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1004,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

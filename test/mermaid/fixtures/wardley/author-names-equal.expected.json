@@ -1,0 +1,46 @@
+{
+  "note": "ITEM 130 SESSION 5. New. O12: author stage NAMES written with no boundaries deliver four equal bands (the adapter uses author boundaries only when every stage has one), so the Overview keeps the word equal and the ranges are the quarters, under the author's names. Counterpart of author-boundaries, where the author's own boundaries drop the word.",
+  "labels": [
+    "Named stages only",
+    "Concept",
+    "Best"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map titled \"Named stages only\" with one anchor, two components and two links.",
+  "shortHTML": "A Wardley map titled &quot;Named stages only&quot; with one anchor, two components and two links.",
+  "expectedSubstrings": [
+    "<p>This Wardley map is titled \"Named stages only\".</p>",
+    "<li>It has one anchor, two components and two links.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Concept\", from 0 up to 25.</li>",
+    "<li>\"Emerging\", from 25 up to 50.</li>",
+    "<li>\"Good\", from 50 up to 75.</li>",
+    "<li>\"Best\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<tr><td>\"Team\"</td><td>anchor</td><td>Good</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Idea board\"</td><td>component</td><td>Concept</td><td>10</td><td>80</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Cloud host\"</td><td>component</td><td>Best</td><td>90</td><td>30</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<li>\"Team\" is joined to \"Idea board\".</li>",
+    "<li>\"Idea board\" is joined to \"Cloud host\".</li>",
+    "<dt>Anchors</dt><dd>one</dd>",
+    "<dt>Components</dt><dd>two</dd>",
+    "<dt>Links</dt><dd>two</dd>",
+    "<dt>Pipelines</dt><dd>none</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>\"Idea board\", with two links</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Team\"</td><td>anchor</td><td>Good</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Idea board\"</td><td>component</td><td>Concept</td><td>10</td><td>80</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Cloud host\"</td><td>component</td><td>Best</td><td>90</td><td>30</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Links</h4>\n<ol>\n<li>\"Team\" is joined to \"Idea board\".</li>\n<li>\"Idea board\" is joined to \"Cloud host\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>one</dd>\n<dt>Components</dt><dd>two</dd>\n<dt>Links</dt><dd>two</dd>\n<dt>Pipelines</dt><dd>none</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>\"Idea board\", with two links</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "four stages:"
+  ],
+  "fingerprint": {
+    "detailedChars": 1710,
+    "headings": 4,
+    "listItems": 10,
+    "tables": 1
+  }
+}

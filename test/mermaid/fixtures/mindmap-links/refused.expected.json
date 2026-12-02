@@ -1,0 +1,40 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 4 (6 October 2026), mindmap surface. REFUSED: an anchor is written only for an http or https address, so a javascript address, a mailto address (item 91), an ftp address, an anchor with no href and a link with an empty text each read as their text, or as nothing, with no anchor. `f` is an admitted link beside them: the positive canary that the reader ran, so a clean refusal cannot be an inert one. The empty link `d` leaves `Zq` (its text trimmed) and writes no anchor. The forbidden anchor strings are the shapes admission-off would write. Needles taken verbatim from capture.mjs --out output. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 3018 to 3016. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. The shape sentence in the Visual Representation section also moved, from 'The diagram uses different shapes (rounded, square)' to 'The diagram uses different shapes (circle, square)', one more character, because the root now counts as a circle. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Links refused",
+    "Refused branch",
+    "Zq j",
+    "Zq m",
+    "Zq no href",
+    "Zq ftp",
+    "Zq ok",
+    "Plain branch"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Links refused\" containing 9 concepts organised into 3 levels. The main branches are: Refused branch, Plain branch.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Links refused</span>\" containing <span class=\"diagram-node-count\">9</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Refused branch</span>, <span class=\"diagram-branch-name\">Plain branch</span></span>.",
+  "fingerprint": {
+    "detailedChars": 3016,
+    "headings": 4,
+    "listItems": 14,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;Zq j&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;Zq m&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;Zq no href&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;Zq&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;Zq ftp&quot;</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">&quot;Zq <a href=\"https://example.org/ok\">ok</a>&quot;</span>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;a",
+    "<a href=\"javascript",
+    "<a href=\"mailto",
+    "<a href=\"ftp",
+    "<a>",
+    "<a href=\"\"",
+    "<a href=\"https://example.org\"></a>",
+    "<a href=\"https://example.org\">"
+  ]
+}

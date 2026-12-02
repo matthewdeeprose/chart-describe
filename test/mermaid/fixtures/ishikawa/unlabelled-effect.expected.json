@@ -1,0 +1,32 @@
+{
+  "note": "ITEM 125 SESSION 5. New, not on the brief's list. An effect that is only a bare break reads an unlabelled effect in the short (IK1) and the Overview (IK2), with the quote marks gone. Binds the two effect branches no other fixture reaches.",
+  "labels": [
+    "People",
+    "Too few drivers"
+  ],
+  "detectedType": "ishikawa",
+  "short": "An Ishikawa diagram of an unlabelled effect with two categories and one cause.",
+  "shortHTML": "An Ishikawa diagram of an unlabelled effect with two categories and one cause.",
+  "expectedSubstrings": [
+    "<p>This Ishikawa diagram (a fishbone diagram) has an unlabelled effect at the head of the fish. It has two categories and one cause, up to one level deep.</p>",
+    "<li>Category \"People\". This category has one cause, as follows.",
+    "<li>Cause \"Too few drivers\".</li>",
+    "<li>Category \"Process\" has no causes.</li>",
+    "<dt>Categories</dt><dd>two</dd>",
+    "<dt>Causes</dt><dd>one</dd>",
+    "<dt>Cause levels</dt><dd>one</dd>",
+    "<dt>Most causes</dt><dd>one, in \"People\"</dd>",
+    "<dt>Categories with no causes</dt><dd>\"Process\"</dd>",
+    "<h4>Categories</h4>\n<ol>\n<li>Category \"People\". This category has one cause, as follows.\n<ol>\n<li>Cause \"Too few drivers\".</li>\n</ol>\n</li>\n<li>Category \"Process\" has no causes.</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Categories</dt><dd>two</dd>\n<dt>Causes</dt><dd>one</dd>\n<dt>Cause levels</dt><dd>one</dd>\n<dt>Most causes</dt><dd>one, in \"People\"</dd>\n<dt>Categories with no causes</dt><dd>\"Process\"</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "the effect \"\""
+  ],
+  "fingerprint": {
+    "detailedChars": 586,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

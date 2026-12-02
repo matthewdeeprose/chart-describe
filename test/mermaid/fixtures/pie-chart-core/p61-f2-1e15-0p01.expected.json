@@ -1,0 +1,29 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 13 (21 November 2026; the chart-describe seat's round 13 (sync 486f750, public a072c52), source p61-f2-1e15-0p01 in the chart seat's round 13 pre-run message (CD-64m, 21 November 2026, section A) and its SYNC LANDED note (CD-67s)). BEHAVIOUR: moved by pie F2 (a part below the whole never reads 100.0%: it reads \"more than 99.9%\"); and pie F3 option (b) (a Total that is not the sum of the values reads \"about\", at any size). On the library at 486f750^ (public 2a9b2c6) the short tier read \"A is the largest segment at 100.0%, representing over half of the total.\" and now reads \"A is the largest segment at more than 99.9%, representing over half of the total.\"; and the detailed list item read \"A is the largest segment at 100.0%, representing over half of the total.\" and now reads \"A is the largest segment at more than 99.9%, representing over half of the total.\"; and the detailed list item read \"Total: 1000000000000000\" and now reads \"Total: about 1000000000000000\"; and the detailed list item read \"Largest segment: A (1000000000000000, 100.0%)\" and now reads \"Largest segment: A (1000000000000000, more than 99.9%)\"; and the detailed list item read \"A: 1000000000000000 (100.0%)\" and now reads \"A: 1000000000000000 (more than 99.9%)\". The before and after lines came from those messages' bytes, the whole .mmd from the chart seat's reach builders (make-reach61p.mjs, make-reach64.mjs's x64 sources), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at 486f750^, checked not to be a prefix of any part of the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round13-2026-11-21.md).",
+  "labels": [
+    "Share test",
+    "A",
+    "B"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of two categories. A is the largest segment at more than 99.9%, representing over half of the total.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of two categories. A is the largest segment at more than 99.9%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span> is the largest segment at <span class=\"diagram-percentage\">more than 99.9%</span>, representing <span class=\"diagram-proportion\">over half</span> of the total.</strong></li>",
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">about 1000000000000000</span></li>",
+    "<li class=\"diagram-insight diagram-insight-largest\">Largest segment: <span class=\"diagram-segment\">A</span> (<span class=\"diagram-value\">1000000000000000</span>, <span class=\"diagram-percentage\">more than 99.9%</span>)</li>",
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">A</span>: <span class=\"diagram-value\">1000000000000000</span> (<span class=\"diagram-percentage\">more than 99.9%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span> is the largest segment at <span class=\"diagram-percentage\">100.0%</span>, representing <span class=\"diagram-proportion\">over half</span> of the total.</strong></li>",
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">1000000000000000</span></li>",
+    "<li class=\"diagram-insight diagram-insight-largest\">Largest segment: <span class=\"diagram-segment\">A</span> (<span class=\"diagram-value\">1000000000000000</span>, <span class=\"diagram-percentage\">100.0%</span>)</li>",
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">A</span>: <span class=\"diagram-value\">1000000000000000</span> (<span class=\"diagram-percentage\">100.0%</span>)</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1976,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

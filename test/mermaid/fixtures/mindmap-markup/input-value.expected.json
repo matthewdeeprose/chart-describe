@@ -1,0 +1,26 @@
+{
+  "note": "Register item 112, enact 2 (mindmap, 23 October 2026), R2c: an input tag reads as its value attribute's text, and as nothing when it has none. The canvas draws a text box holding the value (the drawn control is item 107's), so the words read the value it carries. `<input value=Ann>` in a main branch, `<input>` with no value in a leaf, `<input value=Cy>` and a bare `<input>` in another leaf. Needles taken verbatim from capture.mjs --out output. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2360 to 2359. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Name Ann here",
+    "Blank field",
+    "Note Cy text end",
+    "Plain control"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Input values\" containing 5 concepts organised into 3 levels. The main branches are: Name Ann here, Plain control.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Input values</span>\" containing <span class=\"diagram-node-count\">5</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Name Ann here</span>, <span class=\"diagram-branch-name\">Plain control</span></span>.",
+  "expectedSubstrings": [
+    "<span class=\"mindmap-topic\">Name Ann here</span> (contains 2 sub-topics)",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Blank field</span>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">Note Cy text end</span>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;input"
+  ],
+  "fingerprint": {
+    "detailedChars": 2359,
+    "headings": 4,
+    "listItems": 10,
+    "tables": 0
+  }
+}

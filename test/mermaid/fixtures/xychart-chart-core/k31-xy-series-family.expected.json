@@ -1,0 +1,26 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source k31-xy-series-family in the CD-31m message of 11 November 2026). BEHAVIOUR: the repeat key: a bar and a line series named a family of three joined by zero-width joiners and three people side by side are two names, so neither is told apart by kind or numbered. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"The \"\ud83d\udc68\ud83d\udc69\ud83d\udc67\" series falls. || The \"\ud83d\udc68\ud83d\udc69\ud83d\udc67\" series peaks at 2 (\"x\").\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "t",
+    "x",
+    "y",
+    "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67",
+    "\ud83d\udc68\ud83d\udc69\ud83d\udc67"
+  ],
+  "detectedType": "xychart",
+  "short": "A combined chart titled \"t\" showing \"Y\" with one bar series and one line series over two shared categories. The series have the same average.",
+  "shortHTML": "A combined chart titled &quot;t&quot; showing &quot;Y&quot; with one bar series and one line series over two shared categories. The series have the same average.",
+  "expectedSubstrings": [
+    "<li>The \"\ud83d\udc68\ud83d\udc69\ud83d\udc67\" series falls.</li>",
+    "<li>The \"\ud83d\udc68\ud83d\udc69\ud83d\udc67\" series peaks at 2 (\"x\").</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The \"\ud83d\udc68\ud83d\udc69\ud83d\udc67\" line series falls.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 951,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 1
+  }
+}

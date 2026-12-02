@@ -1,0 +1,33 @@
+{
+  "note": "ITEM 122 SESSION 7 (the treeView fix). New. TF3 (TR5): a name made only of a zero-width space and a name made only of a soft hyphen are labels that draw nothing, so each reads An unlabelled file. The module only tests the name; the bytes are never altered. Disjoint from the other unlabelled fixtures, which hold empty or ordinary white-space names.",
+  "labels": [
+    "named.txt"
+  ],
+  "detectedType": "treeView",
+  "short": "A tree view with three items in one level.",
+  "shortHTML": "A tree view with three items in one level.",
+  "expectedSubstrings": [
+    "<p>The tree view has three items in one level: three files. A root marked \"/\" sits above the tree (drawn in the picture, not written in the code).</p>",
+    "<li>An unlabelled file.</li>",
+    "<li>File \"named.txt\".</li>",
+    "<dt>Items</dt><dd>three</dd>",
+    "<dt>Folders</dt><dd>none</dd>",
+    "<dt>Files</dt><dd>three</dd>",
+    "<dt>Leaves</dt><dd>three</dd>",
+    "<dt>Deepest level</dt><dd>one, with an unlabelled file, an unlabelled file and \"named.txt\"</dd>",
+    "<dt>Highlighted</dt><dd>none</dd>",
+    "<dt>Descriptions</dt><dd>none</dd>",
+    "<h4>Tree</h4>\n<ol>\n<li>An unlabelled file.</li>\n<li>An unlabelled file.</li>\n<li>File \"named.txt\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Items</dt><dd>three</dd>\n<dt>Folders</dt><dd>none</dd>\n<dt>Files</dt><dd>three</dd>\n<dt>Leaves</dt><dd>three</dd>\n<dt>Deepest level</dt><dd>one, with an unlabelled file, an unlabelled file and \"named.txt\"</dd>\n<dt>Highlighted</dt><dd>none</dd>\n<dt>Descriptions</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "File \"​\"",
+    "File \"­\""
+  ],
+  "fingerprint": {
+    "detailedChars": 589,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

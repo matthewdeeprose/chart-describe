@@ -1,0 +1,25 @@
+{
+  "note": "R25 SHAPE VOCABULARY, witness 2 of 2 (21 August 2026). Two of R25's three shapes in one diagram, both by ALIAS spelling: @{ shape: manual-input } collapses to sl-rect and @{ shape: out-in } to lean_left. The parallelogram is the LEFT-pointing one on purpose - flowchart-shapes/arrows already witnesses the right-pointing one through the classic [/x/] form, so the two fixtures together pin R25's ruling that BOTH directions take the one 'Input or output:' prefix while the adapter keeps their canonicals distinct. The manual-input step sits at the single-exit emission site and the parallelogram at the R5 ending site, so the two prefixes are pinned at two different sites. SHORT tier pinned unchanged, per R25 being detailed-tier only. forbiddenSubstrings pin both un-prefixed forms.",
+  "labels": [
+    "Student types their reference",
+    "Look up the record",
+    "Print the summary"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"Student types their reference\" to \"Print the summary\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"Student types their reference\" to \"Print the summary\".",
+  "expectedSubstrings": [
+    "<li>Manual input: <span class=\"diagram-action\">Student types their reference</span>.</li>",
+    "<li>Input or output: <span class=\"diagram-node\">Print the summary</span>. This is the end of the process.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><span class=\"diagram-action\">Student types their reference</span>",
+    "<li><span class=\"diagram-node\">Print the summary</span>"
+  ],
+  "fingerprint": {
+    "detailedChars": 647,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "note": "Register item 82, entity slice, enactment 1 (6 October 2026): the carve-out witness on a state alias and a transition label. Ruling (Matthew, 6 October 2026): where the picture prints an entity code for a character the author typed plainly, the words read the author's character. On these two positions the carve-out is not reached: the foreignObject canvas prints a bare & < > as typed (read on 11.17.2 for this file: `Marks < 40 and > 10`, `tom & jerry`), and the full decode leaves a bare character alone, so the words read the author's character, escaped once. The alias is the LAST state, so the plain short names it: `< 40 and >` is not a tag, so contract C2 holds. The forbidden `tom &amp;amp; jerry` is the literal entity-printing reading, reddened by the bite that reads a bare character as a title canvas prints it.",
+  "labels": ["s1", "Marks < 40 and > 10", "tom & jerry"],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 2 states, starting from the s1 state and ending at the Marks < 40 and > 10 state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<dt><span class=\"diagram-state\">Marks &lt; 40 and &gt; 10</span></dt>",
+    "labelled \"<span class=\"diagram-label\">tom &amp; jerry</span>\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "tom &amp;amp; jerry"
+  ],
+  "fingerprint": {
+    "detailedChars": 2412,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

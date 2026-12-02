@@ -1,0 +1,21 @@
+{
+  "note": "Item 189 build 2b (mindmap), 27 November 2026; finding R-M1 source C (CD-100c), byte for byte: the accTitle: line sits at the left margin straight under `mindmap`. Mermaid's mindmap lexer reads it as the first node, so it is the ROOT, and 'Root' is its child: 3 boxes. Build 2 (973197c, MM1) dropped the line and read root 'Root' with 2 concepts. MM6 (picture check) reading: 3 boxes, root 'accTitle: T', first-level child 'Root'. In production the core's override reads the accTitle: line from the raw source and uses it as the short ('T'), while the picture draws the line as the root node; that is item 81's family, recorded and not changed. Needles and both shorts taken verbatim from capture.mjs output.",
+  "labels": ["accTitle: T", "Root", "A"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"accTitle: T\" containing 3 concepts organised into 3 levels. The main branches are: Root.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">accTitle: T</span>\" containing <span class=\"diagram-node-count\">3</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Root</span></span>.",
+  "fingerprint": {
+    "detailedChars": 1989,
+    "headings": 4,
+    "listItems": 7,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<span class=\"mindmap-root-concept\">accTitle: T</span>",
+    "and contains 3 total concepts organised into 3 levels.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "contains 2 total concepts",
+    "the concept \"<span class=\"mindmap-root-concept\">Root</span>\""
+  ]
+}

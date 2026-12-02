@@ -1,0 +1,32 @@
+{
+  "note": "ITEM 78'S CROSS-TYPE WITNESS, the second of the two fixtures that can see the fix, and the one that reaches the REGEX-ONLY route. Added 4 September 2026 beside sequence/acctitle-placeholders. WHY A SECOND TYPE: item 78 reaches every diagram type, because the override is applied by the core from the raw source identically for all of them — a witness on one type would leave that claim resting on construction. Timeline is the type chosen because it is the extreme case, measured in M2 of docs/mermaid-item-78-measurement-2026-09-04.md: TIMELINE RENDERS NO SVG <title> AND NO <desc> AT ALL (presence census, both false), so there is no canvas counterpart for the description to disagree with, and the description tiers are THE ONLY PLACE THE AUTHOR'S TITLE REACHES ANYONE. Before the fix that place carried the literal bytes `Plan #quot;B#quot; #35;2`. WHAT PINS IT: `coreShort` and `coreDetailed` alone. They are the only keys here that read the core production path, and nothing else in this file can see the override. `expectedSubstrings` and `forbiddenSubstrings` search the GENERATOR'S detailed HTML only (d.detailed), never the core tiers and never any short tier. A SECOND, UNRELATED TIMELINE DEFECT IS PINNED HERE DELIBERATELY AND IS NOT ITEM 78: the timeline generator reads the diagram source itself and PARSES THE TWO acc LINES AS TIMELINE EVENTS, so its detailed tier lists `accTitle` and `accDescr` as time periods carrying the raw placeholder text, and its short claims 4 events where a reader would count 2. The core override replaces `short` and `detailed`, which masks it there — but `shortHTML` is NOT overridden by the core (only descriptions.short and descriptions.detailed are assigned), so the generated `spanning from accTitle to 2021 with 4 events` survives into the figcaption tier. The three expectedSubstrings pin that behaviour AS IT STANDS, in the harness's baseline sense of pinning what the engine currently does including known-bad output — so whoever fixes that defect will redden this fixture, which is the intended signal and not a regression. Recorded as contradiction 6 of the item 78 measurement; no change here would fix it. AN ACCEPTED, MEASURED DIVERGENCE, shared with the sequence witness: a BARE `<` is deliberately NOT chased and none is authored here. Mermaid double-escapes it, so the canvas shows the five literal characters `&lt;` where the override hands the reader a real `<`; the override is the more faithful of the two and byte-equality with the canvas would make the reader's text worse (measurement M3). PRE-CHECKED against the contract before authoring: `a ♥` puts no vowel-sound word after the article for C9, and `Two steps` is not a `one`-plural for C8. REPOINTED 6 October 2026 (register item 82, entity slice, enactment 1): the first two expectedSubstrings pinned the acc-as-event text UNDECODED, `Plan #quot;B#quot; #35;2` and `Two steps #semi; then a #9829;`, because the timeline generator read event text as typed. That reading was wrong under Matthew's ruling of 6 October 2026 (the words read the characters the picture prints, decoded once and escaped once): a timeline event's canvas resolves Mermaid's #name; and #digits; codes, so the event text now takes decodeSourcePlaceholders and reads `Plan &quot;B&quot; #2` and `Two steps ; then a ♥`, which is also what coreShort and coreDetailed already carry. The acc-as-event defect itself is UNCHANGED and still pinned by all three needles; only the text inside the two event items moved, and the fingerprint with it (1819 to 1806). REPOINTED 21 November 2026 (register item 189, build 1, ruling TL1): the pinned defect is FIXED. Mermaid reads an `accTitle:` and an `accDescr:` line as the accessible title and description, never as events, and the reader now drops both lines before it reads periods. The short now says `spanning from 2020 to 2021 with 2 events` (it said `from accTitle to 2021 with 4 events`), the detailed tier lists the two real events `Start` and `Ship`, and the fingerprint moved 1806 to 1422 characters and 8 to 4 list items, all read from the gate. The three needles that pinned the acc-as-event text are replaced by three that pin the real events and the chronological sentence; the acc text is now forbidden in the generator's detailed tier. `coreShort` and `coreDetailed` are unchanged, because the core override never depended on the generator. Values taken from the gate's own report, not from --record-baseline.",
+  "labels": [
+    "Release plan",
+    "2020",
+    "2021",
+    "Start",
+    "Ship"
+  ],
+  "detectedType": "timeline",
+  "short": "A timeline diagram titled \"Release plan\" spanning from 2020 to 2021 with 2 events.",
+  "shortHTML": "A timeline diagram titled \"<span class=\"diagram-title\">Release plan</span>\" spanning from <span class=\"timeline-start\">2020</span> to <span class=\"timeline-end\">2021</span> with <span class=\"timeline-events\">2</span> events.",
+  "coreShort": "Plan \"B\" #2",
+  "coreDetailed": "Two steps ; then a ♥",
+  "expectedSubstrings": [
+    "<li class=\"timeline-event\">Start</li>",
+    "<li class=\"timeline-event\">Ship</li>",
+    "<p>The timeline progresses chronologically from 2020 to 2021,"
+  ],
+  "forbiddenSubstrings": [
+    "accTitle",
+    "accDescr",
+    "Plan &quot;B&quot;",
+    "Two steps"
+  ],
+  "fingerprint": {
+    "detailedChars": 1422,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

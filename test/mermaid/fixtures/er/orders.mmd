@@ -1,0 +1,11 @@
+erDiagram
+    CUSTOMER ||--o{ ORDER : places
+    ORDER ||--|{ LINE_ITEM : contains
+    CUSTOMER {
+        string name PK "the customer name"
+        string(99) address
+        int custNumber FK
+    }
+    ORDER {
+        int orderNumber PK
+    }

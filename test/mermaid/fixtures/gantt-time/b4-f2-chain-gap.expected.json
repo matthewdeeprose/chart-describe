@@ -1,0 +1,36 @@
+{
+  "note": "Item 194 build 4, CD-102i F2 (a chain through the clock-change day in Asia/Beirut), ruling GR17, 28 November 2026. The words must not depend on the reader's time zone. Mermaid reads M as months and y as years (case-sensitive, measured in the bundle), and the wall clock is carried as numbers, so a clock-change gap cannot move a date (scratch/item194-build-4, Part A1). Before the fix, In Asia/Beirut: running from 27 March 2026 to 7 April 2026, a clock time on every task after the first, \"Four\" from 01:00 on 31 March 2026 to 01:00 on 7 April 2026, and a schedule of 12 calendar days. The other six zones read 6 April and 11 calendar days. THIS FIXTURE DOES NOT BITE IN THE HARNESS PAGE'S ZONE. run.mjs's page reads Europe/London on this machine, which has no clock-change gap at midnight, so this row is green with or without the fix. It bites only when the reader's zone skips midnight on the date (Asia/Beirut on 29 March 2026, Africa/Cairo on 24 April 2026). The seven-zone matrix (scratch/item194-build-4/zone-matrix.mjs), not run.mjs, is what binds it.",
+  "labels": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with four tasks, running from 27 March 2026 to 6 April 2026.",
+  "shortHTML": "A Gantt chart with four tasks, running from 27 March 2026 to 6 April 2026.",
+  "expectedSubstrings": [
+    "<li>\"One\" runs on 27 March 2026, lasting 1 day.</li>",
+    "<li>\"Two\" runs on 28 March 2026, lasting 1 day, starting after \"One\".</li>",
+    "<li>\"Three\" runs from 29 March 2026 to 30 March 2026, lasting 2 days, starting after \"Two\".</li>",
+    "<li>\"Four\" runs from 31 March 2026 to 6 April 2026, lasting 1 week, starting after \"Three\".</li>",
+    "<tr><th scope=\"row\">One</th><td>27 March 2026</td><td>27 March 2026</td><td>1 day</td></tr>",
+    "<tr><th scope=\"row\">Two</th><td>28 March 2026</td><td>28 March 2026</td><td>1 day</td></tr>",
+    "<tr><th scope=\"row\">Three</th><td>29 March 2026</td><td>30 March 2026</td><td>2 days</td></tr>",
+    "<tr><th scope=\"row\">Four</th><td>31 March 2026</td><td>6 April 2026</td><td>1 week</td></tr>",
+    "<p>The schedule spans 11 calendar days.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "to 7 April 2026",
+    "from 00:00 on 28 March 2026",
+    "01:00 on 29 March 2026",
+    "01:00 on 7 April 2026",
+    "12 calendar days"
+  ],
+  "fingerprint": {
+    "detailedChars": 1206,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 1
+  }
+}

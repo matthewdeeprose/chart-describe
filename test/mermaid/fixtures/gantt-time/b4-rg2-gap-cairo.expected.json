@@ -1,0 +1,27 @@
+{
+  "note": "Item 194 build 4, CD-102i RG2 (a one-day task on the clock-change day in Africa/Cairo), ruling GR17, 28 November 2026. The words must not depend on the reader's time zone. Mermaid reads M as months and y as years (case-sensitive, measured in the bundle), and the wall clock is carried as numbers, so a clock-change gap cannot move a date (scratch/item194-build-4, Part A1). Before the fix, In Africa/Cairo: \"Gap\" runs from 01:00 on 24 April 2026 to 01:00 on 25 April 2026, lasting 1 day. THIS FIXTURE DOES NOT BITE IN THE HARNESS PAGE'S ZONE. run.mjs's page reads Europe/London on this machine, which has no clock-change gap at midnight, so this row is green with or without the fix. It bites only when the reader's zone skips midnight on the date (Asia/Beirut on 29 March 2026, Africa/Cairo on 24 April 2026). The seven-zone matrix (scratch/item194-build-4/zone-matrix.mjs), not run.mjs, is what binds it.",
+  "labels": [
+    "Gap",
+    "After gap"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with two tasks, running from 24 April 2026 to 25 April 2026.",
+  "shortHTML": "A Gantt chart with two tasks, running from 24 April 2026 to 25 April 2026.",
+  "expectedSubstrings": [
+    "<li>\"Gap\" runs on 24 April 2026, lasting 1 day.</li>",
+    "<li>\"After gap\" runs on 25 April 2026, lasting 1 day.</li>",
+    "<tr><th scope=\"row\">Gap</th><td>24 April 2026</td><td>24 April 2026</td><td>1 day</td></tr>",
+    "<tr><th scope=\"row\">After gap</th><td>25 April 2026</td><td>25 April 2026</td><td>1 day</td></tr>",
+    "<p>The schedule spans two calendar days.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "from 01:00 on 24 April 2026",
+    "to 01:00 on 25 April 2026"
+  ],
+  "fingerprint": {
+    "detailedChars": 836,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

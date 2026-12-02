@@ -1,0 +1,26 @@
+{
+  "note": "Item 187 round C2, FC6 and FC6a (CD-102t G1e, FALSE), 29 November 2026. A group's labelled exit leads into an empty group, and a second labelled exit leads to a step. At HEAD the 'approved' way was dropped, so the group's exit line read only the 'rejected' way and the overview ended only at Rework. FC6a: both ways are kept with their labels, in the round C exit builder ('If rejected, go to step three, \"Rework\". If approved, go to the group \"Empty\".'; steps first), and the empty group is an end too. Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Rework",
+    "Review",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps in one group, from \"Alpha\" to \"Rework\" or \"Empty\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps in one group, from \"Alpha\" to \"Rework\" or \"Empty\".",
+  "expectedSubstrings": [
+    "It begins at \"Alpha\" and ends at either \"Rework\" or \"Empty\".",
+    "From the group \"Review\": If rejected, go to step three, \"Rework\". If approved, go to the group \"Empty\"."
+  ],
+  "forbiddenSubstrings": [
+    "ends at \"Rework\""
+  ],
+  "fingerprint": {
+    "detailedChars": 999,
+    "headings": 4,
+    "listItems": 3,
+    "tables": 0
+  }
+}

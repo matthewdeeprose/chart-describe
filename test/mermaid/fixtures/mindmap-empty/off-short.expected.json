@@ -1,0 +1,30 @@
+{
+  "note": "Register item 82, held empties slice, 6 October 2026: the fixture owed since enactment 5 (2 October 2026), an empty node OFF the short path, so the long tier alone is bound. Ruling (Matthew, 2 October 2026) and the seat's mindmap form (6 October 2026) as in mindmap-empty/on-short: `An unlabelled node` at a list item's start, `an unlabelled node` mid-sentence, no id, no quotation marks. Four children of the branch Alpha draw an empty node on 11.17.2, in this order: break-only `a1[\"<br>\"]`, a bare tag-only `<b></b>` (the only default-shaped node, so its needle is unique), spaces-only `a3[\"   \"]` and break-plus-spaces `a4[\" <br>  <br> \"]`, then a labelled leaf. Each needle spans a neighbour, so it pins a position. The short names only the root and the two main branches and does not move. The 2 October emptiness bite reddened nothing because the empty node could not sit in that fixture; here the same bite (the emptiness test switched off) reddens the four structure needles and the deepest-path needle, which ends at a1. Authored as predictions from the step 0 draft; needles and both shorts then taken verbatim from capture.mjs --out output. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 2789 to 2787. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. The shape sentence in the Visual Representation section also moved, from 'The diagram uses different shapes (rounded, square)' to 'The diagram uses different shapes (circle, square)', one more character, because the root now counts as a circle. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": [
+    "Zq leaf"
+  ],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Zq centre\" containing 8 concepts organised into 3 levels. The main branches are: Alpha, Beta.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Zq centre</span>\" containing <span class=\"diagram-node-count\">8</span> concepts organised into <span class=\"diagram-level-count\">3</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Alpha</span>, <span class=\"diagram-branch-name\">Beta</span></span>.",
+  "fingerprint": {
+    "detailedChars": 2787,
+    "headings": 4,
+    "listItems": 13,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<span class=\"mindmap-node-text mindmap-level-2\">Alpha</span><ul class=\"mindmap-children\"><li class=\"mindmap-node mindmap-node-square\"><span class=\"mindmap-node-text mindmap-level-3\">An unlabelled node</span></li>",
+    "<li class=\"mindmap-node mindmap-node-default\"><span class=\"mindmap-node-text mindmap-level-3\">An unlabelled node</span></li>",
+    "<li class=\"mindmap-node mindmap-node-default\"><span class=\"mindmap-node-text mindmap-level-3\">An unlabelled node</span></li><li class=\"mindmap-node mindmap-node-square\"><span class=\"mindmap-node-text mindmap-level-3\">An unlabelled node</span></li>",
+    "<span class=\"mindmap-node-text mindmap-level-3\">An unlabelled node</span></li><li class=\"mindmap-node mindmap-node-square\"><span class=\"mindmap-node-text mindmap-level-3\">Zq leaf</span>",
+    "extends to 3 levels: Zq centre → Alpha → an unlabelled node</li>",
+    "<span class=\"mindmap-topic\">Alpha</span> (contains 5 sub-topics)"
+  ],
+  "forbiddenSubstrings": [
+    "&quot;&lt;br&gt;&quot;",
+    "&lt;b&gt;&lt;/b&gt;",
+    "&quot;&quot;",
+    "&quot;   &quot;",
+    "mindmap-level-3\"></span>"
+  ]
+}

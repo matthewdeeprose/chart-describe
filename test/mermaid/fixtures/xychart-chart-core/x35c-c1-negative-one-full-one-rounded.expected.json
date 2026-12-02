@@ -1,0 +1,21 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 7 (14 November 2026; the chart-describe seat's CD-35c round 7 (sync 9d74b72, public 8ac6c92), source x35c-c1-negative-one-full-one-rounded in the CD-35c message of 13 November 2026). BEHAVIOUR: C1: of two negative range ends, the one printed exactly as typed (-0.12345) carries no 'about' and the rounded one (-0.12346) keeps it. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A bar chart titled \"t\" showing \"Y\" for two categories. Values range from about -0.12346 to -0.12345 with an average of -0.123453.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD. The change is in the short tiers only, so this fixture carries no forbidden needle (forbiddenSubstrings reads the detailed HTML only) and its one needle is an unchanged line; the exact short and shortHTML are the pins that go red under the old library. Bound by serving the pre-round-7 library file (record: docs/mermaid-chart-core-witnesses-round7-2026-11-14.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for two categories. Values range from about -0.12346 to -0.12345 with an average of -0.123453.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for two categories. Values range from about -0.12346 to -0.12345 with an average of -0.123453.",
+  "expectedSubstrings": [
+    "<li><strong>Values range from -0.123456 to -0.12345 with an average of -0.123453.</strong></li>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 729,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

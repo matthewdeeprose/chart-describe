@@ -1,0 +1,6 @@
+flowchart TD
+    A["First<br class='x'>part"] -->|"Pipe<br id=y>edge"| B["Upper<BR CLASS=x>case"]
+    B -- "Dash<br/ class=x>edge" --> C["Close<br class='x'/>slash"]
+    subgraph sg ["Group<br data-a='1' data-b='2'>title"]
+        C --> D["Plain control"]
+    end

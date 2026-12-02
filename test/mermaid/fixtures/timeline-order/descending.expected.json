@@ -1,0 +1,24 @@
+{
+  "note": "Item 189 build 1 (21 November 2026), TL4, finding T5. Source taken byte for byte from the measurement (T5a): the periods run 2020, 2010, 2000. HEAD said `spanning from 2020 to 2000` and `progresses chronologically from 2020 to 2000`, which tells the reader the timeline runs forward in time when its labels run backwards. A run of dates now reads as chronological only when no label goes backwards. Otherwise the span clause is left out of the short tier and the overview, and the insight uses the wording the module already has for labels that are not dates, `in the order listed, from X to Y`, which names the first and last as LISTED and claims no direction. THE BARE `from 2020 to 2000` CANNOT BE A FORBIDDEN NEEDLE: it is a prefix of that correct sentence, so the forbidden strings name the two false frames instead. Needles verbatim from capture.mjs output.",
+  "labels": ["Latest", "Earlier", "Earliest"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram with 3 events.",
+  "shortHTML": "A timeline diagram with <span class=\"timeline-events\">3</span> events.",
+  "expectedSubstrings": [
+    "<h4 class=\"timeline-section-heading\">Period Sequence</h4>",
+    "<p>The timeline presents 3 periods in the order listed, from 2020 to 2000.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Chronological Progression",
+    "progresses chronologically",
+    "chronologically from 2020 to 2000",
+    "spanning from 2020 to 2000",
+    "displaying how events develop over time"
+  ],
+  "fingerprint": {
+    "detailedChars": 1420,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

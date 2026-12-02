@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source p26-f3-above-2p53 in the CD-27m message of 10 November 2026). BEHAVIOUR: two segments above 2^53 that differ by 2: the total is exact and the largest-segments line names both values. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"Key InsightsB and A are the joint largest segments, at 50.0% each.Total: 20000000000000004Largest segments: B and A (10000000000000002 and 10000000000000000, 50.0% each)Smallest segment: C (1, less than 0.1%)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md). 12 November 2026 (CD-32s2): the vendored description library moved to public 22610a6 (round 6); two near-equal largest segments are now read \"the largest segments, about equal, at\" their share in place of \"the joint largest segments, at\", so short, shortHTML and detailedChars (2192 to 2199) were re-recorded from the run. ROUND 11 (16 November 2026; re-baselined, the chart-describe seat's CD-54s sync, public 183cdea): on the earlier library (public 2093432) the detailed tier read \"Total: 20000000000000004\" and now reads \"Total: 20000000000000003\". It changed by A2 (round 11): a pie in which every value is a whole number prints its written sum as the Total. Every moved value was re-recorded from the run on the synced copy, none retyped.",
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. B and A are the largest segments, about equal, at 50.0% each.",
+  "shortHTML": "A pie chart showing the distribution of three categories. B and A are the largest segments, about equal, at 50.0% each.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">20000000000000003</span></li>",
+    "<li class=\"diagram-insight diagram-insight-largest\">Largest segments: <span class=\"diagram-segment\">B</span> and <span class=\"diagram-segment\">A</span> (<span class=\"diagram-value\">10000000000000002</span> and <span class=\"diagram-value\">10000000000000000</span>, <span class=\"diagram-percentage\">50.0%</span> each)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-total\">Total: <span class=\"diagram-value\">20000000000000000</span></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2199,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

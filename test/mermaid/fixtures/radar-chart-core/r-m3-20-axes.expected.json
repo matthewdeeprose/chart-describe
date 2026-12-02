@@ -1,0 +1,22 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source r-m3-20-axes in the message of 9 November 2026). BEHAVIOUR: a series average of 0.95 prints in full, and a tie for the highest across 19 of 20 axes names all 19 (register item (d) asks whether that should become a count after five). The chart seat quoted (a labelled expectation, matched by the capture): \"\"S\", averaging 0.95. Highest on \"Axis2\", \"Axis3\", \"Axis4\", \"Axis5\", \"Axis6\", \"Axis7\", \"Axis8\", \"Axis9\", \"Axis10\", \"Axis11\", \"Axis12\", \"Axis13\", \"Axis14\", \"Axis15\", \"Axis16\", \"Axis17\", \"Axis18\", \"Axis19\" and \"Axis20\", lowest on \"Axis1\".\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md). 11 November 2026 (CD-28s): the vendored description library moved to public 7e8533d (round 5); a series that is highest on 19 axes now says \"Highest on 19 axes, lowest on \"Axis1\".\" in place of naming all nineteen, so detailedChars went 2249 to 2073 and the expectedSubstring that pinned the old line was replaced verbatim from the run.",
+  "labels": [
+    "Axis1",
+    "Axis20"
+  ],
+  "detectedType": "radar",
+  "short": "A radar chart with 20 axes and one series.",
+  "shortHTML": "A radar chart with 20 axes and one series.",
+  "expectedSubstrings": [
+    "<li>\"S\", averaging 0.95. Highest on 19 axes, lowest on \"Axis1\"."
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"S\", averaging 1. Highest on"
+  ],
+  "fingerprint": {
+    "detailedChars": 2073,
+    "headings": 3,
+    "listItems": 21,
+    "tables": 1
+  }
+}

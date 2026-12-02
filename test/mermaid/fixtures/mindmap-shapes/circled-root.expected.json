@@ -1,0 +1,20 @@
+{
+  "note": "Item 64, case C: the commonest mindmap form there is — a circled root with plain children. The root's ((...)) shape is the ONLY non-default shape in the diagram, so nothing is distinguished from anything and the Visual Representation section must carry no shape sentence at all. The two forbidden entries are deliberately separate: the first pins the removal of the old plural claim (it was present here before the fix, so it reddens by definition), the second pins that the singular case-B sentence does not leak into this case either — its bite is the root-exclusion itself, and disabling that exclusion reddens it. Note the shape word the module reports for ((...)) is 'rounded', not 'circle': the rounded regex is tested before the circle one and matches first. That misdetection is a SEPARATE pre-existing defect, out of item 64's scope, and this fixture deliberately pins neither the word nor the misdetection — it pins only that no shape sentence is emitted. 21 November 2026 (item 189 build 2, ruling MM3, item 71): fingerprint.detailedChars moved from 1977 to 1976. The root is written `((...))`, which the module now reads as a circle (it read it as rounded), so the structure list's class on the root's item reads `mindmap-node-circle` where it read `mindmap-node-rounded`, one character shorter. Nothing else in this output moved; both short tiers are unchanged.",
+  "labels": ["Feedback", "Draft", "Review"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Feedback\" containing 3 concepts organised into 2 levels. The main branches are: Draft, Review.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Feedback</span>\" containing <span class=\"diagram-node-count\">3</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Draft</span>, <span class=\"diagram-branch-name\">Review</span></span>.",
+  "expectedSubstrings": [
+    "<h4 class=\"mindmap-section-heading\">Visual Representation</h4>"
+  ],
+  "forbiddenSubstrings": [
+    "The diagram uses different shapes",
+    "The diagram uses the"
+  ],
+  "fingerprint": {
+    "detailedChars": 1976,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  }
+}

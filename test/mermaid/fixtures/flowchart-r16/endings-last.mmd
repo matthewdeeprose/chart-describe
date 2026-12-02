@@ -1,0 +1,5 @@
+flowchart TD
+    A[Open the case] --> B{Ready to close?}
+    B -->|Yes| C[Case closed]
+    B -->|No| D[Send back for more work]
+    D --> A

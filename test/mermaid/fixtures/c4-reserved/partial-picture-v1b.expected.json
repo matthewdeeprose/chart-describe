@@ -1,0 +1,22 @@
+{
+  "note": "Item 195 part 4, 29 November 2026, rule C14 (ruling C4P8; chart seat CD-102 fourth c4 review V-1, source V1b). No element is left out, only a boundary: Beside and Other are drawn with their arrow, and Mermaid keeps one entry for Outer and Inner, which is not reached, so neither is drawn. This reaches the boundaries-only form, which gives no number. HEAD said `One boundary written in the code is not drawn in the picture: ...`, but the code writes two boundary lines and the delivery holds one entry for them. Values from the gate's own capture, never --record-baseline.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram with two elements and one relationship.",
+  "shortHTML": "A C4 system context diagram with two elements and one relationship.",
+  "coreShort": "A C4 system context diagram with two elements and one relationship.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A C4 system context diagram with two elements and one relationship. Some boundaries written in the code are not drawn in the picture: a boundary reuses the alias \"e\" of the boundary that holds it.</p>\n<p>The elements are one person and one software system.</p>\n<h4>Elements</h4>\n<ul>\n<li>\"Beside\", a person.</li>\n<li>\"Other\", a software system.</li>\n</ul>\n<h4>Relationships</h4>\n<ol>\n<li>\"Beside\", \"uses\", \"Other\".</li>\n</ol>",
+  "expectedSubstrings": [
+    "Some boundaries written in the code are not drawn in the picture: a boundary reuses the alias \"e\" of the boundary that holds it.",
+    "<p>The elements are one person and one software system.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "One boundary written in the code"
+  ],
+  "fingerprint": {
+    "detailedChars": 446,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

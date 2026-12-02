@@ -1,0 +1,7 @@
+---
+title: "say \"hi\" now"
+---
+stateDiagram-v2
+    [*] --> Idle
+    Idle --> Busy : start
+    Busy --> [*]

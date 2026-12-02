@@ -1,0 +1,63 @@
+{
+  "note": "Register item 82, markup slice, enactment 4 (5 October 2026), state surface: formatting the picture draws is read as the plain text it formats, on a state alias and on a transition label. State's canvas draws formatting tags (every case, nested and unclosed included), an image (read as its alt text as written, nothing when it has none), a link (read as its text) and markdown emphasis, and PRINTS backticks, so the markup rule runs with tags and emphasis on and codespan off: `**bold** and _italic_` reads `bold and italic` and a code span keeps its backticks. The alias attributes are single-quoted: an alias containing a DOUBLE quote is dropped from the words altogether, before any rule runs (the declaration's pattern stops at the first inner quote), which is a separate defect minted at this slice's close; the transition labels use double quotes freely. The first alias (`<b>Bold</b> start`) and the last (`Plain end`) are the two states the plain short names, so the short pins the plain-text reading and contract clause C2 is satisfied; the state module has no HTML short. A state alias that is only tags is a HELD position and is not in this file. The rule runs on the RAW source after the break rule, where a typed tag and an author-escaped one are still different strings; the escaped forms are in state-markup/escaped, which carries no typed tag. REPOINTED at item 82, L2 enactment 4 (6 October 2026): the two link positions here, the alias `s6` and the transition `s3 --> s4`, are now working links in the words, once each, at the per-state list and the per-state transition list; the plain readings still stand at every other site, and the fingerprint is 68 characters longer (two anchors of 34). The labels array carries the plain readings the detailed text must contain.",
+  "labels": [
+    "Bold start",
+    "x and x and x",
+    "upper and s and e",
+    "unclosed",
+    "nested pair",
+    "link text",
+    "a picture here",
+    "no alt",
+    "red and plain",
+    "bold and italic and `tick`",
+    "snake_case_id and abc",
+    "Plain end",
+    "bold"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 12 states, starting from the Bold start state and ending at the Plain end state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<span class=\"diagram-state\">Bold start</span>",
+    "<span class=\"diagram-state\">x and x and x</span>",
+    "<span class=\"diagram-state\">upper and s and e</span>",
+    "<span class=\"diagram-state\">unclosed</span>",
+    "<span class=\"diagram-state\">nested pair</span>",
+    "<span class=\"diagram-state\">link text</span>",
+    "<span class=\"diagram-state\">a picture here</span>",
+    "<span class=\"diagram-state\">no alt</span>",
+    "<span class=\"diagram-state\">red and plain</span>",
+    "<span class=\"diagram-state\">bold and italic and `tick`</span>",
+    "<span class=\"diagram-state\">snake_case_id and abc</span>",
+    "<span class=\"diagram-label\">bold</span>",
+    "<span class=\"diagram-label\">x and x and x</span>",
+    "<span class=\"diagram-label\"><a href=\"https://example.org\">link</a> text</span>",
+    "<dt><span class=\"diagram-state\"><a href=\"https://example.org\">link</a> text</span></dt>",
+    "<span class=\"diagram-label\">a picture here</span>",
+    "<span class=\"diagram-label\">no alt</span>",
+    "<span class=\"diagram-label\">red and plain</span>",
+    "<span class=\"diagram-label\">bold and italic and `tick`</span>",
+    "<span class=\"diagram-label\">nested pair</span>",
+    "<span class=\"diagram-label\">upper and s and e</span>",
+    "<span class=\"diagram-label\">snake_case_id and abc</span>",
+    "<span class=\"diagram-label\">unclosed</span>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;b&gt;",
+    "&lt;i&gt;x",
+    "&lt;strong&gt;",
+    "&lt;em&gt;",
+    "&lt;span",
+    "&lt;a href",
+    "&lt;img",
+    "\"> no alt<",
+    "**bold** and _italic_"
+  ],
+  "fingerprint": {
+    "detailedChars": 5983,
+    "headings": 2,
+    "listItems": 13,
+    "tables": 0
+  }
+}

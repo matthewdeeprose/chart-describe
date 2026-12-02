@@ -1,0 +1,46 @@
+{
+  "note": "ITEM 130 SESSION 5. New. MQ8's untitled arm on a small plural source: no <p> title sentence and the first item reads This Wardley map has. Disjoint from the titled fixtures, which forbid-free read It has.",
+  "labels": [
+    "Reader",
+    "Book",
+    "Shelf"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map with one anchor, two components and two links.",
+  "shortHTML": "A Wardley map with one anchor, two components and two links.",
+  "expectedSubstrings": [
+    "<li>This Wardley map has one anchor, two components and two links.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four equal stages:",
+    "<li>\"Genesis\", from 0 up to 25.</li>",
+    "<li>\"Custom Built\", from 25 up to 50.</li>",
+    "<li>\"Product\", from 50 up to 75.</li>",
+    "<li>\"Commodity\", from 75 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<tr><td>\"Reader\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Book\"</td><td>component</td><td>Custom Built</td><td>40</td><td>70</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Shelf\"</td><td>component</td><td>Commodity</td><td>80</td><td>40</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<li>\"Reader\" is joined to \"Book\".</li>",
+    "<li>\"Book\" is joined to \"Shelf\".</li>",
+    "<dt>Anchors</dt><dd>one</dd>",
+    "<dt>Components</dt><dd>two</dd>",
+    "<dt>Links</dt><dd>two</dd>",
+    "<dt>Pipelines</dt><dd>none</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>\"Book\", with two links</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Reader\"</td><td>anchor</td><td>Product</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Book\"</td><td>component</td><td>Custom Built</td><td>40</td><td>70</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Shelf\"</td><td>component</td><td>Commodity</td><td>80</td><td>40</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Links</h4>\n<ol>\n<li>\"Reader\" is joined to \"Book\".</li>\n<li>\"Book\" is joined to \"Shelf\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>one</dd>\n<dt>Components</dt><dd>two</dd>\n<dt>Links</dt><dd>two</dd>\n<dt>Pipelines</dt><dd>none</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>\"Book\", with two links</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>It has",
+    "is titled"
+  ],
+  "fingerprint": {
+    "detailedChars": 1664,
+    "headings": 4,
+    "listItems": 10,
+    "tables": 1
+  }
+}

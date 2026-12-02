@@ -1,0 +1,21 @@
+{
+  "note": "Item 194 build 1, CONTROL for GA-1. A 48-hour task ends exactly on a midnight (00:00 on 7 January), so convention C's last-day-before-the-end rule was already right and must not move: 5 January to 6 January, dates only, no clock time (GR1 midnight branch, GR2). The forbidden needles are the clock forms, which would mean the midnight test had been loosened or the clock rule over-fired.",
+  "labels": ["C"],
+  "detectedType": "gantt",
+  "short": "A Gantt chart with one task, running from 5 January 2026 to 6 January 2026.",
+  "shortHTML": "A Gantt chart with one task, running from 5 January 2026 to 6 January 2026.",
+  "expectedSubstrings": [
+    "<li>\"C\" runs from 5 January 2026 to 6 January 2026, lasting 48 hours.</li>",
+    "<td>5 January 2026</td><td>6 January 2026</td><td>48 hours</td>"
+  ],
+  "forbiddenSubstrings": [
+    "runs from 00:00",
+    ", 00:00</td>"
+  ],
+  "fingerprint": {
+    "detailedChars": 683,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

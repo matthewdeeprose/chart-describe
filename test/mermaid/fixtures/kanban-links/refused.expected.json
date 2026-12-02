@@ -1,0 +1,30 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 3 (6 October 2026), kanban surface, on Matthew's rulings of 5 and 6 October 2026 (see kanban-links/typed for the rule and the admission test). REFUSED: an address that is not http: or https: is text (mailto: on a column and on an assignee; Mermaid's own sanitiser removes a javascript: href before the adapter sees it, so that anchor arrives with no href, which is also text), an anchor with no href is text on a column, a card label and an assignee, and an anchor with an href but no text leaves no text and no anchor (on a card label and on an assignee). The words read 'Write to the team', 'Run it', 'Mail the team', 'No address here', 'No address owner', 'No address column', 'Empty link' and 'Kim', with no anchor anywhere. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Write to the team",
+    "Run it",
+    "No address here",
+    "No address column",
+    "Empty link"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with two columns and three cards.",
+  "shortHTML": "A Kanban board with two columns and three cards.",
+  "fingerprint": {
+    "detailedChars": 472,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"Write to the team\", two cards:<ol>",
+    "<li>\"Run it\", assigned to \"Mail the team\".</li>",
+    "<li>\"No address here\", assigned to \"No address owner\".</li>",
+    "<li>\"No address column\", one card:<ol>",
+    "<li>\"Empty link\", assigned to \"Kim\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<a href",
+    "mailto:"
+  ]
+}

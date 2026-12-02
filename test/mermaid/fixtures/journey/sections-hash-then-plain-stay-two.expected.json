@@ -1,0 +1,22 @@
+{
+  "note": "Register item 208, 1 December 2026 (journey round 2, CD-102aa JB28 to JB30). Here section Week #1 stores Week with a trailing space and section Week stores Week, so they are two bands (a control: the merge needs the stored strings to match byte for byte). This one is a control: the old and the new words are the same. The short, shortHTML and coreShort below are the journey module's own output on a clean copy after the change. Measured in docs/mermaid-journey-round2-2026-12-01.md.",
+  "labels": [
+    "A",
+    "B",
+    "Me"
+  ],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"T\" showing 2 tasks across 2 sections involving Me with satisfaction scores ranging from 3 to 4.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">T</span>\" showing <span class=\"diagram-count\">2</span> tasks across <span class=\"diagram-count\">2</span> sections involving <span class=\"diagram-actors\">Me</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 3 to 4</span>.",
+  "coreShort": "A user journey diagram titled \"T\" showing 2 tasks across 2 sections involving Me with satisfaction scores ranging from 3 to 4.",
+  "expectedSubstrings": [
+    "organised into <span class=\"diagram-count\">2</span> sections"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 3801,
+    "headings": 6,
+    "listItems": 12,
+    "tables": 0
+  }
+}

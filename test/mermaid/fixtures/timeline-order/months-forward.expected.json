@@ -1,0 +1,21 @@
+{
+  "note": "Item 189 follow-up (29 November 2026), CD-100c N-T1, ruling TL7. The positive arm for months-backward and months-wrap. THIS SOURCE IS NOT FROM THE ATTACHED MESSAGE: it was written for this fixture (Jan, Feb, Mar with no year, each month later in the year than the one before). A month list that is a forward run keeps today's wording exactly: `spanning from Jan to Mar` in the short tier and overview and `progresses chronologically from Jan to Mar` in the insight. It proves the month rule did not turn every year-less month list into `in the order listed`. Needles verbatim from capture.mjs output.",
+  "labels": ["a", "b", "c"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram spanning from Jan to Mar with 3 events.",
+  "shortHTML": "A timeline diagram spanning from <span class=\"timeline-start\">Jan</span> to <span class=\"timeline-end\">Mar</span> with <span class=\"timeline-events\">3</span> events.",
+  "expectedSubstrings": [
+    "<h4 class=\"timeline-section-heading\">Chronological Progression</h4>",
+    "The timeline progresses chronologically from Jan to Mar,"
+  ],
+  "forbiddenSubstrings": [
+    "Period Sequence",
+    "in the order listed"
+  ],
+  "fingerprint": {
+    "detailedChars": 1539,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

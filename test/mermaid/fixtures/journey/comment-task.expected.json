@@ -1,0 +1,21 @@
+{
+  "note": "Item 189 build 3 follow-up, JY9 (CD-100d JB4, 27 November 2026). A line whose first non-space characters are %% inside a section is a comment to Mermaid's journey lexer (mermaid 11.17.2: the lexer rules begin with a '%' comment rule and a '%%' comment rule), so the picture draws two tasks (A and B) and one actor (Me). Before this change the module read '%% note: 4: You' as a task with the actor 'You', and the short said '3 tasks ... involving Me and You'. The module now drops every line that starts with %% before the scan. The exact sentence the short writes: 'showing 2 tasks across 1 section involving Me with satisfaction scores ranging from 3 to 5'. forbiddenSubstrings pins the old count ('3</span> tasks organised') and the invented actor ('Me and You'); neither is a prefix of the correct output, which says '2</span> tasks organised' and 'involving <span class=\"diagram-actors\">Me</span>'. A %% part-way along a line is NOT handled in this build (JY9). 29 November 2026 (journey stopgap 2, JY12): detailedChars moved from 3726 to 3648, 78 fewer, because the detailed tier's Visual Representation paragraph no longer says 'The actors involved in each task are listed alongside the task name.' (the picture draws a coloured dot on each task and lists the actor names once, in a key, so the sentence was false). Nothing else in this fixture moved.",
+  "labels": ["A", "B", "Me"],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"T\" showing 2 tasks across 1 section involving Me with satisfaction scores ranging from 3 to 5.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">T</span>\" showing <span class=\"diagram-count\">2</span> tasks across <span class=\"diagram-count\">1</span> section involving <span class=\"diagram-actors\">Me</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 3 to 5</span>.",
+  "expectedSubstrings": [
+    "with <span class=\"diagram-count\">2</span> tasks organised into <span class=\"diagram-count\">1</span> section.",
+    "<span class=\"task-name\">B</span>"
+  ],
+  "forbiddenSubstrings": [
+    "<span class=\"diagram-count\">3</span> tasks organised",
+    "Me and You"
+  ],
+  "fingerprint": {
+    "detailedChars": 3648,
+    "headings": 5,
+    "listItems": 12,
+    "tables": 0
+  }
+}

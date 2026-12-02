@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 5 (11 November 2026; the chart-describe seat's CD-27m round 5 (sync 6ec8431), source h-pie-name-0600 in the CD-27m message of 10 November 2026). BEHAVIOUR: ruling H: a segment named with U+0600, a mark Chromium draws as ink, is a name and is narrated as written. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"This pie chart shows the distribution of categories.The chart shows three categories:Real\\u0600Other || Real: 50 (50.0%)\\u0600: 30 (30.0%)Other: 20 (20.0%)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6ec8431. Bound by serving the pre-round-5 library file (record: docs/mermaid-chart-core-witnesses-round5-2026-11-11.md).",
+  "labels": [
+    "Real",
+    "\u0600",
+    "Other"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. Real is the largest segment at 50.0%, representing exactly half of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. Real is the largest segment at 50.0%, representing exactly half of the total.",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-segment\">\u0600</span></li>",
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">\u0600</span>: <span class=\"diagram-value\">30</span> (<span class=\"diagram-percentage\">30.0%</span>)</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-data-item\"><span class=\"diagram-segment\">Unlabelled segment 2</span>: <span class=\"diagram-value\">30</span> (<span class=\"diagram-percentage\">30.0%</span>)</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2058,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

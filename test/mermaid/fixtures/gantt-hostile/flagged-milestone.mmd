@@ -1,0 +1,8 @@
+gantt
+    title Flags and dependencies collide
+    dateFormat YYYY-MM-DD
+    excludes weekends
+    section Collide
+      Research :done, crit, r1, 2026-01-05, 5d
+      Build :active, crit, b1, after r1, 4d
+      Ship :milestone, crit, s1, after b1, 0d

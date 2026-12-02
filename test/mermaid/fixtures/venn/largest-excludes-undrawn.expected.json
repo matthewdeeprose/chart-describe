@@ -1,0 +1,33 @@
+{
+  "note": "ITEM 121 SESSION 9. The pins are taken verbatim from capture.mjs by scratch/venn-close-9/build-fixtures-9.mjs, which types none, after the output was read against its rule. VR28 (session 7 finding F13, the Largest circle row). Set A is declared with size 0 and then with size 30, so A is undrawn; set B is drawn at size 20. The Largest circle row compares DRAWN circles only and reads \"Beta\", size 20; it never names the undrawn A. Before VR28 it read \"Alpha\" and \"Alpha\", size 30.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "On A",
+    "On B"
+  ],
+  "detectedType": "venn",
+  "short": "A Venn diagram with three circles, one intersection and two items.",
+  "shortHTML": "A Venn diagram with three circles, one intersection and two items.",
+  "expectedSubstrings": [
+    "<p>A Venn diagram with three circles, one intersection and two items. The three circles are labelled \"Alpha\", \"Alpha\" and \"Beta\". One item is written in the code and not drawn in the picture.</p>",
+    "<li>\"Alpha\", size 30 (written in the code, not drawn in the picture). This circle contains one item, as follows.",
+    "<li>\"Beta\", size 20. This circle contains one item, as follows.",
+    "<li>\"Alpha\" and \"Beta\" (written in the code, not drawn in the picture). This intersection includes no items.</li>",
+    "<dt>Circles</dt><dd>three</dd>",
+    "<dt>Intersections</dt><dd>one</dd>",
+    "<dt>Items</dt><dd>two</dd>",
+    "<dt>Largest circle</dt><dd>\"Beta\", size 20</dd>",
+    "<h4>Circles</h4>\n<ol>\n<li>\"Alpha\", size 30 (written in the code, not drawn in the picture). This circle contains one item, as follows.\n<ol>\n<li>\"On A\" (written in the code, not drawn in the picture).</li>\n</ol>\n</li>\n<li>\"Alpha\", size 30 (written in the code, not drawn in the picture). This circle contains one item, as follows.\n<ol>\n<li>\"On A\" (written in the code, not drawn in the picture).</li>\n</ol>\n</li>\n<li>\"Beta\", size 20. This circle contains one item, as follows.\n<ol>\n<li>\"On B\".</li>\n</ol>\n</li>\n</ol>",
+    "<h4>Intersections</h4>\n<ol>\n<li>\"Alpha\" and \"Beta\" (written in the code, not drawn in the picture). This intersection includes no items.</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "<dt>Largest circle</dt><dd>\"Alpha\""
+  ],
+  "fingerprint": {
+    "detailedChars": 1046,
+    "headings": 4,
+    "listItems": 7,
+    "tables": 0
+  }
+}

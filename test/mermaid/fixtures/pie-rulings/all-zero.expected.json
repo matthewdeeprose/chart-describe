@@ -1,0 +1,18 @@
+{
+  "note": "Pie fix session (29 October 2026), PQ3: when every value is zero the words say so and narrate NO percentage. Before the fix a total of zero divided by zero and read \"NaN%\" in five places. Mermaid draws no slice for this source (measured by the earlier seat), so the words and the picture agree that there is nothing to compare. Key Insights keep the primary line and the total; the Largest, Smallest, percentage and Distribution Pattern content is absent. 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes.",
+  "labels": ["All zero", "A", "B"],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"All zero\" showing the distribution of two categories. Every value is zero, so no segment is larger than another.",
+  "shortHTML": "A pie chart titled &quot;All zero&quot; showing the distribution of two categories. Every value is zero, so no segment is larger than another.",
+  "expectedSubstrings": [
+    "<strong>Every value is zero, so no segment is larger than another.</strong>",
+    "<span class=\"diagram-segment\">A</span>: <span class=\"diagram-value\">0</span></li>"
+  ],
+  "forbiddenSubstrings": ["NaN", "is the largest segment", "diagram-percentage"],
+  "fingerprint": {
+    "detailedChars": 1245,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-m7-small-wiggle in the CD-26m message of 10 November 2026). BEHAVIOUR: a small repeating wiggle reads 'rises and falls repeatedly, with four peaks and three troughs', and the separate 'fluctuates' and 'cyclic pattern' lines are gone. The chart seat quoted (a labelled expectation, matched by the capture): \"The data rises and falls repeatedly, with four peaks and three troughs.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Observation for the design seat (R3-5 c): the first Key Insights bullet reads 'is fluctuating with no clear trend', where the earlier zigzag fixture (labelled-zigzag-no-trend, round 2) reads 'fluctuates with no clear trend'. Pinned as the capture reads today; no wording was changed. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md). 11 November 2026 (CD-28s): the vendored description library moved to public 7e8533d (round 5); the opening sentence now reads \"The line series fluctuates with no clear trend\" in place of \"is fluctuating with no clear trend\", so short, shortHTML and detailedChars (1200 to 1196) were re-recorded from the run.",
+  "labels": [
+    "Small wiggle",
+    "L1",
+    "L9"
+  ],
+  "detectedType": "xychart",
+  "short": "A line chart titled \"Small wiggle\" showing \"Y\" over nine categories. The line series fluctuates with no clear trend, with values between 100 and 100.1.",
+  "shortHTML": "A line chart titled &quot;Small wiggle&quot; showing &quot;Y&quot; over nine categories. The line series fluctuates with no clear trend, with values between 100 and 100.1.",
+  "expectedSubstrings": [
+    "<li>The data rises and falls repeatedly, with four peaks and three troughs.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>The data shows a cyclic pattern with four peaks and three troughs.</li>",
+    "<li>The line series fluctuates with no clear trend.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1196,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 1
+  }
+}

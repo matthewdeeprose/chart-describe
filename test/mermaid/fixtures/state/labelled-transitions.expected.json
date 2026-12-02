@@ -1,0 +1,33 @@
+{
+  "note": "Ledger item 11 entries 4 and 5 (docs/mermaid-state-wording-2026-08-07.md). One diagram exercising all four arms of transitionLabelPhrase — (a) \"if ready\" spoken as-is, (b) \"payment occurs\" as \"when the …\", (c) \"Start\" as \"after start\", (d) \"Manual override by Sam\" quoted verbatim, which is the arm that replaces the old \"when the <label>\" default and the case-mangling that came with it. It also pins entry 5 on both keyword families: `state \"Job Done\" as jd` must file under Completion States (the display name matches \"done\"; the id \"jd\" matches nothing) and `state \"Send failure\" as sf` under Error States (\"fail\"). Both group pins carry the group heading, its description and the state's own dt in one string, so a substring that merely names the state somewhere cannot satisfy them. The labels are deliberately grammar-safe — no ampersand, tag, quote or numeral — because escaping is pinned by state-escaping/hostile and is not this fixture's job. The `[*] --> Draft` edge is UNLABELLED on purpose, and the reason CHANGED on 13 August 2026: it was originally left bare because the module narrated no transition out of `[*]` at all, so a label there was silently dropped (measured 7 August 2026, recorded under item 11); since ledger entry 8 that is no longer true — labels on edges out of `[*]` ARE narrated, at the singular Initial State dd, at each item of the multi-initial list and at the Process Overview opening, pinned by state/initial-label and state/initial-labels-multi. The edge stays unlabelled here so this fixture's baselines stay independent of the entry-8 fix and keep pinning the four transitionLabelPhrase arms and the entry-5 classification families alone. \"Start\" is left out of the labels array for the same kind of reason — it reaches the output only lower-cased, as \"after start\", and would pass the completeness clause solely by matching inside \"Starting States\". The forbidden strings carry the opening span tag on purpose, and this was MEASURED rather than assumed: the haystack is the RAW detailed HTML, in which a <span class=\"diagram-label\"> always sits between the wording and the label, so the bare forms \"when the Manual\" / \"when the manual\" / \"when the if \" cannot match any output this module can produce and would have been three guards that guard nothing. Bite-checked 7 August 2026 — reverting arm (d) to the old \"when the\" default reddens the span-aware \"when the <span class=\"diagram-label\">manual\" form, and reddened none of the bare ones.",
+  "labels": [
+    "Job Done",
+    "Send failure",
+    "Draft",
+    "Review",
+    "if ready",
+    "payment occurs",
+    "Manual override by Sam"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the Draft state and ending at the Job Done state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    ", labelled \"<span class=\"diagram-label\">Manual override by Sam</span>\"",
+    "when the <span class=\"diagram-label\">payment occurs</span>",
+    "after <span class=\"diagram-label\">start</span>",
+    "        <dt class=\"state-group-heading\">Completion States</dt>\n        <dd class=\"state-group-description\">\n          <p>States representing successful completion of the process.</p>\n        </dd>\n\n        <dt><span class=\"diagram-state\">Job Done</span></dt>",
+    "        <dt class=\"state-group-heading\">Error States</dt>\n        <dd class=\"state-group-description\">\n          <p>States representing error conditions or failures.</p>\n        </dd>\n\n        <dt><span class=\"diagram-state\">Send failure</span></dt>"
+  ],
+  "forbiddenSubstrings": [
+    "when the <span class=\"diagram-label\">Manual",
+    "when the <span class=\"diagram-label\">manual",
+    "when the <span class=\"diagram-label\">if "
+  ],
+  "fingerprint": {
+    "detailedChars": 3615,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 3 (10 November 2026; the chart-describe seat's CD-26m round 3 (sync 2781f28), source x3-close-means-13th in the CD-26m message of 10 November 2026). BEHAVIOUR: two series whose means differ in the 13th significant figure: the higher one is named, not 'the same average'. The chart seat quoted (a labelled expectation, matched by the capture): \"The \"North\" series shows the highest overall values.\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 2781f28. Bound by serving the pre-round-3 library file (record: docs/mermaid-chart-core-witnesses-round3-2026-11-10.md).",
+  "labels": [
+    "Close means",
+    "North",
+    "South"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"Close means\" showing \"Y\" for two categories. The \"North\" series shows the highest overall values.",
+  "shortHTML": "A bar chart titled &quot;Close means&quot; showing &quot;Y&quot; for two categories. The &quot;North&quot; series shows the highest overall values.",
+  "expectedSubstrings": [
+    "<li><strong>The \"North\" series shows the highest overall values.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li><strong>The series have the same average.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 898,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 1
+  }
+}

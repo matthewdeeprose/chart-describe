@@ -1,0 +1,24 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 8 (14 November 2026; the chart-describe seat's round 8 (sync 0fb2db2, public 5f4ec5f), source r39-x1-i1-median-inf-6 in the CD-39m pre-run message of 13 November 2026 (section 7, item X1)). BEHAVIOUR: X1, the overflowing even-count median reads the exact middle pair (the even-count median of a middle pair whose sum overflows). On the library at 0fb2db2^ the detailed tier read \"Median value: Infinity.\" and now reads \"Median value: 17<307 zeros>.\". The source and the chart seat's before and after lines were taken from the message's bytes and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at 0fb2db2^. Bound by serving the pre-round-8 library file (record: docs/mermaid-chart-core-witnesses-round8-2026-11-14.md).",
+  "labels": [
+    "t",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "detectedType": "xychart",
+  "short": "A bar chart titled \"t\" showing \"Y\" for six categories. The lowest value, 1 at \"L1\", is more than 99% below the average.",
+  "shortHTML": "A bar chart titled &quot;t&quot; showing &quot;Y&quot; for six categories. The lowest value, 1 at &quot;L1&quot;, is more than 99% below the average.",
+  "expectedSubstrings": [
+    "<li>Median value: 170000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>Median value: Infinity.</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 3455,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 1
+  }
+}

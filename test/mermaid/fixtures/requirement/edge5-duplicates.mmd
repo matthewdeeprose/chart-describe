@@ -1,0 +1,16 @@
+requirementDiagram
+  requirement dup {
+    id: 1
+    text: "first"
+    risk: low
+  }
+  requirement dup {
+    id: 2
+    text: "second"
+    risk: high
+  }
+  element e1 {
+    type: t
+  }
+  e1 - satisfies -> dup
+  e1 - satisfies -> dup

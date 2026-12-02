@@ -1,0 +1,15 @@
+requirementDiagram
+  requirement r {
+    id: 1
+    text: "t"
+    risk: high
+    verifymethod: test
+  }
+  element "<a href='https://example.org/elname'>elname</a>" {
+    type: t
+  }
+  element plain_el {
+    type: t
+  }
+  "<a href='https://example.org/elname'>elname</a>" - satisfies -> r
+  plain_el - satisfies -> r

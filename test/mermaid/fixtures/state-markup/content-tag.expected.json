@@ -1,0 +1,35 @@
+{
+  "note": "Register item 112, enact 2 (state, 23 October 2026): a tag outside the formatting list is read as the text it encloses. Measurement 1 (docs/mermaid-item-112-measure-1-2026-10-23.md): at both state positions (alias name, transition label) the canvas draws the inner text of kbd, var, del, div, p, abbr and q, while the narration printed the tags. Both are group Q (the raw string reaches the adapter), so contentTags and deleteWholeElements are both true at STATE_DRAWN_MARKUP. Typed: kbd in an alias, var and del in an alias, p and abbr in an alias, an unclosed q in an alias, div in a transition label, kbd and var in another. Needles taken verbatim from capture.mjs --out output. Bound by replaceDrawnMarkup's contentTags option: forced false, the tags print again.",
+  "labels": [
+    "Press Ctrl to start",
+    "Read x and old here",
+    "Note text with abbr",
+    "Open quote",
+    "go now",
+    "Ctrl then y"
+  ],
+  "detectedType": "stateDiagram",
+  "short": "A state diagram showing a lifecycle with 4 states, starting from the Press Ctrl to start state and ending at the Open quote state.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<span class=\"diagram-state\">Press Ctrl to start</span>",
+    "<span class=\"diagram-state\">Read x and old here</span> state, labelled \"<span class=\"diagram-label\">go now</span>\"",
+    "<span class=\"diagram-state\">Note text with abbr</span> state, labelled \"<span class=\"diagram-label\">Ctrl then y</span>\"",
+    "<span class=\"diagram-state\">Open quote</span>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;kbd&gt;",
+    "&lt;var&gt;",
+    "&lt;del&gt;",
+    "&lt;div&gt;",
+    "&lt;p&gt;",
+    "&lt;abbr&gt;",
+    "&lt;q&gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 3167,
+    "headings": 2,
+    "listItems": 5,
+    "tables": 0
+  }
+}

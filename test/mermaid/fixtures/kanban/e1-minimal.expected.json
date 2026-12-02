@@ -1,0 +1,29 @@
+{
+  "note": "GOLD EXEMPLAR 1 of 6 — the minimal board: two columns, one card each, no metadata. SOURCE AND EVERY EXPECTED TIER EXTRACTED from the FROZEN gold document docs/mermaid-kanban-gold-targets-2026-09-19.md (VERSION 1) by gold-compare.mjs's own regexes, never typed, with the document's named target count asserted before a byte was used; the module's capture was then compared with those bytes and agreed exactly, which is the two routes to one number this fixture rests on. --record-baseline was not used. WHAT IT PINS THAT NO OTHER KANBAN FIXTURE DOES: K4's TWO-COLUMN sentence with both counts singular, and K7's label-only card line — a card with no ticket, no assignee and no priority, so the line is a quoted label and a full stop and nothing else. It is also the corpus's `coreShort`/`coreDetailed` pair for kanban with NO author override present: the core production path returns the generator's own two tiers, so the pair pins that the core REACHES this module at all rather than answering the honest-unsupported fallback. Its sibling `kanban/override` pins the other arm, where an accTitle and an accDescr are present. `shortHTML` equals `short` here and on every kanban fixture, by rule K1: the short carries no author text, so escapeHtml of it is a no-op — a property of the sentence rather than a coincidence.",
+  "labels": [
+    "To do",
+    "Done",
+    "Write the report",
+    "Book the room"
+  ],
+  "detectedType": "kanban",
+  "short": "A Kanban board with two columns and two cards.",
+  "shortHTML": "A Kanban board with two columns and two cards.",
+  "coreShort": "A Kanban board with two columns and two cards.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This Kanban board shows two cards in two columns.</p>\n<p>From left to right, the columns are \"To do\" with one card and \"Done\" with one card.</p>\n<h4>Columns</h4>\n<ol>\n<li>\"To do\", one card:<ol>\n<li>\"Write the report\".</li>\n</ol></li>\n<li>\"Done\", one card:<ol>\n<li>\"Book the room\".</li>\n</ol></li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This Kanban board shows two cards in two columns.</p>",
+    "<p>From left to right, the columns are \"To do\" with one card and \"Done\" with one card.</p>",
+    "<li>\"To do\", one card:<ol>",
+    "<li>\"Write the report\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    ", and "
+  ],
+  "fingerprint": {
+    "detailedChars": 323,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

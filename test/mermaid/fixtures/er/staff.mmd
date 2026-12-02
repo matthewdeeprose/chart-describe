@@ -1,0 +1,9 @@
+erDiagram
+    direction LR
+    p[Person]
+    p ||--o{ "Order Line" : creates
+    EMPLOYEE ||--o{ EMPLOYEE : manages
+    EMPLOYEE |o--|| DESK : ""
+    ARCHIVE {
+        string label
+    }

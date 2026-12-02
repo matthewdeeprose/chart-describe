@@ -1,0 +1,26 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 14 (24 November 2026; the chart-describe seat's round 14 (sync 0105378, public 9f0423c), source p71-three-named-differ in the chart seat's round 14 messages (CD-70m pre-run message and CD-71p wording message, 22 November 2026; CD-74s SYNC LANDED note) and CD-72m's sync note (.claude/measurements/cd-72m-round14-final/sync-note-lines.md)). BEHAVIOUR: moved by pie, the tie wording (CD-71p: a named tie whose members print different shares gives each member's share in the order of the names, with no \"each\"). On the library at 0105378^ (public a072c52) the short tier read \"A, C, and B are the largest segments, about equal, at 20.0% to 20.1% each.\" and now reads \"A, C, and B are the largest segments, about equal, at 20.1%, 20.1%, and 20.0%.\"; and the detailed tier read \"A, C, and B are the largest segments, about equal, at 20.0% to 20.1% each.\" and now reads \"A, C, and B are the largest segments, about equal, at 20.1%, 20.1%, and 20.0%.\". The before and after lines came from CD-72m's sync note, the whole .mmd from the chart seat's round 14 reach builder (make-reach72.mjs and its chain, by derived copies), and each line was matched against the capture on a clean copy; every needle is verbatim from capture.mjs output on a clean copy of HEAD, and each forbidden needle is text the library printed at 0105378^, checked by script not to occur in, or be a prefix of, any part of the new output. Bound by serving the pre-sync library file (record: docs/mermaid-chart-core-witnesses-round14-2026-11-24.md).",
+  "labels": [
+    "Share test",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart titled \"Share test\" showing the distribution of five categories. A, C, and B are the largest segments, about equal, at 20.1%, 20.1%, and 20.0%.",
+  "shortHTML": "A pie chart titled &quot;Share test&quot; showing the distribution of five categories. A, C, and B are the largest segments, about equal, at 20.1%, 20.1%, and 20.0%.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span>, <span class=\"diagram-segment\">C</span>, and <span class=\"diagram-segment\">B</span> are the largest segments, about equal, at <span class=\"diagram-percentage\">20.1%</span>, <span class=\"diagram-percentage\">20.1%</span>, and <span class=\"diagram-percentage\">20.0%</span>.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">A</span>, <span class=\"diagram-segment\">C</span>, and <span class=\"diagram-segment\">B</span> are the largest segments, about equal, at <span class=\"diagram-percentage\">20.0%</span> to <span class=\"diagram-percentage\">20.1%</span> each.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 3378,
+    "headings": 4,
+    "listItems": 14,
+    "tables": 0
+  }
+}

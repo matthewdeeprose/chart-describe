@@ -1,0 +1,22 @@
+{
+  "note": "RULES G1/G4's SINGLE-DAY WITNESS, minted 30 August 2026 — the sweep's own p15 (docs/mermaid-gantt-probe-sweep-2026-08-30.md finding F13), verbatim. One task of one day, so the narrated project start and end are the same date and the opening announced \"running from 5 January 2026 to 5 January 2026\" — one line above the task sentence saying \"runs on 5 January 2026\" correctly, because G4 had given the TASK sentence a same-day form and the opening had none. Same date twice is not a span, and a listener has to parse the whole clause to discover nothing was said. THE `short` KEY IS THE SHORT TIER'S ASSERTION and the forbidden needle searches the DETAILED tier, where the same sentence is rebuilt with the detailed lead: one builder writes both, so the two cannot drift, and the fixture pins each on its own channel.",
+  "labels": [
+    "Solo"
+  ],
+  "detectedType": "gantt",
+  "short": "A Gantt chart titled \"One task only\" with one task, on 5 January 2026.",
+  "shortHTML": "A Gantt chart titled &quot;One task only&quot; with one task, on 5 January 2026.",
+  "expectedSubstrings": [
+    "<p>This Gantt chart titled \"One task only\" shows one task, on 5 January 2026.</p>",
+    "<li>\"Solo\" runs on 5 January 2026, lasting 1 day.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "running from 5 January 2026 to 5 January 2026"
+  ],
+  "fingerprint": {
+    "detailedChars": 655,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 6 (12 November 2026; the chart-describe seat's CD-31m round 6 (sync 6bdcb4f, public 22610a6), source p30-p1-near-tie-middle in the CD-31m message of 11 November 2026). BEHAVIOUR: two near-equal largest segments (B and C) read 'the largest segments, about equal, at 50.0% each', not 'the joint largest segments'. The chart seat quoted (labelled expectations, each matched by the capture; tag text is joined without spaces in its layout): \"A pie chart showing the distribution of three categories. B and C are the largest segments, about equal, at 50.0% each. || Key InsightsB and C are the largest segments, about equal, at 50.0% each.Total: 2000000000006Largest segments: B and C (1000000000001 and 1000000000000, 50.0% each)Smallest segment: A (5, less than 0.1%)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and the forbidden needle is text the library printed at the parent of 6bdcb4f. Bound by serving the pre-round-6 library file (record: docs/mermaid-chart-core-witnesses-round6-2026-11-12.md).",
+  "labels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. B and C are the largest segments, about equal, at 50.0% each.",
+  "shortHTML": "A pie chart showing the distribution of three categories. B and C are the largest segments, about equal, at 50.0% each.",
+  "expectedSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">B</span> and <span class=\"diagram-segment\">C</span> are the largest segments, about equal, at <span class=\"diagram-percentage\">50.0%</span> each.</strong></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li class=\"diagram-insight diagram-insight-primary\"><strong><span class=\"diagram-segment\">B</span> and <span class=\"diagram-segment\">C</span> are the joint largest segments, at <span class=\"diagram-percentage\">50.0%</span> each.</strong></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2179,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

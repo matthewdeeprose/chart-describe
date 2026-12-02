@@ -1,0 +1,17 @@
+flowchart TD
+    A([Results released on results day]) --> B{Firm offer conditions met?}
+    B -->|Met in full| C[Place confirmed at firm choice]
+    B -->|Narrowly missed| D[Admissions team reviews the borderline case]
+    B -->|Missed by a clear margin| E[Applicant enters Clearing]
+    B -->|Exceeded conditions| F[Applicant considers a change of course]
+    D --> G{Discretionary place offered?}
+    G -->|Yes| C
+    G -->|No| E
+    F --> H{Applicant wants to switch?}
+    H -->|Yes| E
+    H -->|No| C
+    E --> I[Applicant contacts universities with vacancies]
+    I --> J{Verbal offer received?}
+    J -->|Yes| K[Offer added in the UCAS Hub]
+    J -->|No| L[Applicant continues the search with other providers]
+    K --> M([Place confirmed through Clearing])

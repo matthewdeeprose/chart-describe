@@ -1,0 +1,23 @@
+{
+  "note": "CHART-CORE WITNESS, ROUND 4 (9 November 2026; the chart-describe seat's CD-24s round 4 (sync 9cad673), source p-invisible-name-180b in the message of 9 November 2026). BEHAVIOUR: a pie segment named with only U+180B reads 'Unlabelled segment N' by declaration position, and the smallest-segments line names it in lower case. The chart seat quoted (a labelled expectation, matched by the capture): \"Smallest segments: Cats and unlabelled segment 2 (30 each, 30.0% each)\" Every needle is verbatim from capture.mjs output on a clean copy of HEAD, and every forbidden needle is text the library printed at the parent of 9cad673. Bound by serving the pre-round-4 library file (record: docs/mermaid-chart-core-witnesses-round4-2026-11-09.md).",
+  "labels": [
+    "Cats",
+    "Dogs"
+  ],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of three categories. Dogs is the largest segment at 40.0%, representing over a third of the total.",
+  "shortHTML": "A pie chart showing the distribution of three categories. Dogs is the largest segment at 40.0%, representing over a third of the total.",
+  "expectedSubstrings": [
+    "<li><span class=\"diagram-segment\">Unlabelled segment 2</span></li>",
+    "Smallest segments: <span class=\"diagram-segment\">Cats</span> and <span class=\"diagram-segment\">unlabelled segment 2</span> (<span class=\"diagram-value\">30</span> each, <span class=\"diagram-percentage\">30.0%</span> each)"
+  ],
+  "forbiddenSubstrings": [
+    "<li><span class=\"diagram-segment\">\u180b</span></li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 2166,
+    "headings": 3,
+    "listItems": 10,
+    "tables": 0
+  }
+}

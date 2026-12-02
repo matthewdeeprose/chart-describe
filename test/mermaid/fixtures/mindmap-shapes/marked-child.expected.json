@@ -1,0 +1,17 @@
+{
+  "note": "Item 64, case B: exactly one distinct non-default shape, carried by a node BELOW the root. Deliberately paired with circled-root.mmd — before the fix the two diagrams produced the IDENTICAL sentence 'The diagram uses different shapes (rounded) to visually distinguish between different types of concepts.', because both have a shapes set of size one; after it they must diverge, one to a singular sentence and one to silence. That divergence is what makes the pair a test of the root/non-root distinction rather than of the set size alone. The child's shape is deliberately the SAME word as the root's, so the set stays at size one and the fixture cannot be satisfied by a set-size test. The expected substring is asserted in raw-HTML shape because that is what expectedSubstrings searches. The shape word 'rounded' is the module's own vocabulary and is generator furniture, never author text, so it is not escaped. 21 November 2026 (item 189 build 2, ruling MM3, item 71): REPOINTED. This fixture pinned a defect as correct: its root is written `root((Assessment))`, a circle, which the module read as rounded, so the shape set held one word and the singular sentence 'The diagram uses the rounded shape to visually mark some concepts.' was produced. The module now reads the root as a circle, so the set holds two shapes (circle, rounded) and the output is 'The diagram uses different shapes (circle, rounded) to visually distinguish between different types of concepts.' The expected substring and detailedChars (2074 to 2119, the gate's reported value) are repointed, and the forbidden needle 'The diagram uses different shapes', which is now the correct sentence's own opening, is replaced by 'The diagram uses the rounded shape', the old false text. The singular marking branch described above is now reached only with a plain (default-shaped) root, and no fixture has one: that coverage gap is recorded in docs/mermaid-item-189-build-2-mindmap-2026-11-21.md.",
+  "labels": ["Assessment", "Formative", "Summative"],
+  "detectedType": "mindmap",
+  "short": "A mindmap diagram with the central concept \"Assessment\" containing 3 concepts organised into 2 levels. The main branches are: Formative, Summative.",
+  "shortHTML": "A mindmap diagram with the central concept \"<span class=\"diagram-root-node\">Assessment</span>\" containing <span class=\"diagram-node-count\">3</span> concepts organised into <span class=\"diagram-level-count\">2</span> levels. The main branches are: <span class=\"diagram-main-branches\"><span class=\"diagram-branch-name\">Formative</span>, <span class=\"diagram-branch-name\">Summative</span></span>.",
+  "expectedSubstrings": [
+    "<p>The diagram uses different shapes (circle, rounded) to visually distinguish between different types of concepts.</p>"
+  ],
+  "forbiddenSubstrings": ["The diagram uses the rounded shape"],
+  "fingerprint": {
+    "detailedChars": 2119,
+    "headings": 4,
+    "listItems": 8,
+    "tables": 0
+  }
+}

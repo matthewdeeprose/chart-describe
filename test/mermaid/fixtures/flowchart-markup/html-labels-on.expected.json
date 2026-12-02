@@ -1,0 +1,28 @@
+{
+  "note": "Register item 116, part 2 (20 October 2026): the ON half of the htmlLabels pair, the same source as html-labels-off without the frontmatter config. Labels draw as HTML, so formatting tags are read as the text they format, an anchor is a working link in the list site and its text in every sentence, and markdown emphasis and backticks are printed and read as written (flowchart-markup/typed). The escaped break `Keep&lt;br&gt;this` reads exactly as it does in the off half. Needles taken verbatim from capture.mjs --out output. Moved 30 November 2026 (item 210 round D, RD3): the overview said \"whose names appear as headings in the list below\" for its one group; it now says \"whose name appears as a heading in the list below\". Changed from the gate's reported values (detailedChars 931 to 932).",
+  "labels": [
+    "Open the file",
+    "Close the file"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Open the file\" to \"Close the file\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Open the file\" to \"Close the file\".",
+  "expectedSubstrings": [
+    "<h5 class=\"flow-heading group-heading\">Review *stage*</h5>",
+    "<li>If ok *yes* `go`, go to step two, \"Check *now* `c` link\".</li>",
+    "<li><span class=\"diagram-action\">Check *now* `c` <a href=\"https://example.org\">link</a></span>.</li>",
+    "<li><span class=\"diagram-action\">Keep&lt;br&gt;this</span>.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;b&gt;",
+    "&lt;i&gt;",
+    "&lt;u&gt;",
+    "&lt;a href"
+  ],
+  "fingerprint": {
+    "detailedChars": 932,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

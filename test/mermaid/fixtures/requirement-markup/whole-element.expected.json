@@ -1,0 +1,29 @@
+{
+  "note": "Register item 112, enact 1, iteration 7 (requirement, 23 October 2026): script, style and iframe carry nothing into the words. All three requirement positions are group Q: the raw string reaches the adapter, where `Start<script>alert(1)</script> here` (a name), `Middle<style>p{}</style> step<iframe src=x></iframe> end` (a text) and `Doc<script>alert(2)</script> now` (a document reference) would be read out with their content before this change, and now read `Start here`, `Middle step end` and `Doc now` by deleteWholeElements. Needles taken verbatim from capture.mjs --out output. Bound by replaceDrawnMarkup's deleteWholeElements option: forced false, every forbidden string appears.",
+  "labels": [
+    "Start here",
+    "Middle step end",
+    "Doc now"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with two requirements, one element and one relationship.",
+  "shortHTML": "A requirement diagram with two requirements, one element and one relationship.",
+  "expectedSubstrings": [
+    "<li>\"Start here\", a requirement, id \"1\": \"Middle step end\". Risk low, verified by test.</li>",
+    "<li>\"e1\", type \"service\", document reference \"Doc now\"."
+  ],
+  "forbiddenSubstrings": [
+    "alert(1)",
+    "alert(2)",
+    "p{}",
+    "&lt;script",
+    "&lt;style",
+    "&lt;iframe"
+  ],
+  "fingerprint": {
+    "detailedChars": 654,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

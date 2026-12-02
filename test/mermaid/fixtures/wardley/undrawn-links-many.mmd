@@ -1,0 +1,15 @@
+wardley-beta
+title Several lost links
+anchor Shopper [0.95, 0.50]
+component Basket [0.70, 0.50]
+component Till [0.40, 0.70]
+component Power [0.20, 0.60]
+Shopper -> Basket
+Basket -> Till
+Till -> Ghost
+Phantom -> Basket
+pipeline Power {
+  component Gas [0.20]
+  component Mains [0.60]
+}
+Gas -> Power

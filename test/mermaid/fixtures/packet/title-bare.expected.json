@@ -1,0 +1,27 @@
+{
+  "note": "ITEM 114 SESSION 5, PR12 (Matthew's carve-out of 6 October 2026). A BODY title with a bare & and a bare < in it. Mermaid's sanitiser encodes both when the title holds a <, so the canvas prints 'Audit \"trail\" &amp; co &lt;3' although the author typed 'Audit \"trail\" & co <3'; the module reads the author's characters, escaped once at the DETAILED sink and verbatim in the plain short. The delivered db title cannot carry them (a typed '&' and a typed '&amp;' both arrive as '&amp;'), so the surface reads the raw title line, the routine c4's title took, under a source test. EXTRACTED from docs/mermaid-packet-gold-targets-2026-10-14.md EDGE 16 (VERSION 1, FROZEN) by a script that types nothing; the module's capture agreed byte for byte. The forbidden needle is the double escape a resolver that is off would write.",
+  "labels": [
+    "a"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Audit \"trail\" & co <3\" with one field over 8 bits in one row of 32 bits.",
+  "shortHTML": "A packet diagram titled &quot;Audit &quot;trail&quot; &amp; co &lt;3&quot; with one field over 8 bits in one row of 32 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Audit &quot;trail&quot; &amp; co &lt;3\" with one field over 8 bits in one row of 32 bits. Bit numbers are shown.</p>",
+    "<h4>Fields</h4>\n<table>\n<caption>Fields</caption>",
+    "<tr><td>\"a\"</td><td>bits 0 to 7</td><td>8 bits</td><td>row one</td></tr>",
+    "<li>Row one, bits 0 to 7: \"a\".</li>",
+    "<dt>Length</dt><dd>8 bits (1 byte)</dd>",
+    "<dt>Narrowest field</dt><dd>\"a\", 8 bits</dd>"
+  ],
+  "forbiddenSubstrings": [
+    "&amp;amp;",
+    "&amp;lt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 655,
+    "headings": 4,
+    "listItems": 1,
+    "tables": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "note": "ITEM 119 SESSION 5. EXTRACTED from docs/mermaid-treemap-gold-targets-2026-10-21.md (VERSION 1, FROZEN, amendment 5 applied), E1, by a script that types nothing; the module's capture agreed with those bytes on short, detailed and HTML short exactly, which is the two routes to one number this fixture rests on. Mermaid's own documentation example, no title: two groups of two items, both reordered, halves rounding up (62.5 and 37.5), per cents summing to 101. It is the corpus's coreShort/coreDetailed pair for treemap with NO author override: the core production path returns the generator's own two tiers, so the pair pins that the core REACHES this module at all. Its sibling treemap/override-pair pins the other arm, disjoint.",
+  "labels": [
+    "Category A",
+    "Item A1",
+    "Item A2",
+    "Category B",
+    "Item B1",
+    "Item B2"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with four items in two groups, totalling 70.",
+  "shortHTML": "A treemap with four items in two groups, totalling 70.",
+  "coreShort": "A treemap with four items in two groups, totalling 70.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>A treemap with four items in two groups, totalling 70. Groups do not nest.</p>\n<h4>Contents</h4>\n<ol>\n<li>\"Category B\", total 40 (57 per cent of the whole), two items.\n<ol>\n<li>\"Item B2\", 25 (63 per cent of \"Category B\").</li>\n<li>\"Item B1\", 15 (38 per cent of \"Category B\").</li>\n</ol>\n</li>\n<li>\"Category A\", total 30 (43 per cent of the whole), two items.\n<ol>\n<li>\"Item A2\", 20 (67 per cent of \"Category A\").</li>\n<li>\"Item A1\", 10 (33 per cent of \"Category A\").</li>\n</ol>\n</li>\n</ol>\n<h4>Summary</h4>\n<dl>\n<dt>Total</dt><dd>70</dd>\n<dt>Largest group</dt><dd>\"Category B\", 57 per cent</dd>\n<dt>Largest item</dt><dd>\"Item B2\" in \"Category B\", 36 per cent of the whole</dd>\n<dt>Smallest item</dt><dd>\"Item A1\" in \"Category A\", 14 per cent of the whole</dd>\n</dl>",
+  "expectedSubstrings": [
+    "<p>A treemap with four items in two groups, totalling 70. Groups do not nest.</p>",
+    "<li>\"Item B1\", 15 (38 per cent of \"Category B\").</li>",
+    "<li>\"Category B\", total 40 (57 per cent of the whole), two items.",
+    "<dt>Largest group</dt><dd>\"Category B\", 57 per cent</dd>",
+    "<dt>Total</dt><dd>70</dd>",
+    "<dt>Largest item</dt><dd>\"Item B2\" in \"Category B\", 36 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"Item A1\" in \"Category A\", 14 per cent of the whole</dd>",
+    "<h4>Contents</h4>\n<ol>\n<li>\"Category B\", total 40 (57 per cent of the whole), two items.\n<ol>\n<li>\"Item B2\", 25 (63 per cent of \"Category B\").</li>\n<li>\"Item B1\", 15 (38 per cent of \"Category B\").</li>\n</ol>\n</li>\n<li>\"Category A\", total 30 (43 per cent of the whole), two items.\n<ol>\n<li>\"Item A2\", 20 (67 per cent of \"Category A\").</li>\n<li>\"Item A1\", 10 (33 per cent of \"Category A\").</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 786,
+    "headings": 3,
+    "listItems": 6,
+    "tables": 0
+  }
+}

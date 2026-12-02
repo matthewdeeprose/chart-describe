@@ -1,0 +1,25 @@
+{
+  "note": "ITEM 114 FIX 6B, R3. A flow-style frontmatter config, `config: {packet: {bitsPerRow: 16}}`. Mermaid draws two rows of 16 (measured on the canvas 16 October 2026); the surface used to STOP on it (sweep 6, F3), so the reader got the generation-failed text. Bound by the flow branch of readPacketFrontmatterConfig.",
+  "labels": [
+    "Type",
+    "Code",
+    "Checksum"
+  ],
+  "detectedType": "packet",
+  "short": "A packet diagram titled \"Flow config width\" with three fields over 32 bits in two rows of 16 bits.",
+  "shortHTML": "A packet diagram titled &quot;Flow config width&quot; with three fields over 32 bits in two rows of 16 bits.",
+  "expectedSubstrings": [
+    "<p>A packet diagram titled \"Flow config width\" with three fields over 32 bits in two rows of 16 bits. Bit numbers are shown.</p>",
+    "<li>Row two, bits 16 to 31: \"Code\" (continued), \"Checksum\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "one row of 32 bits",
+    "could not be generated"
+  ],
+  "fingerprint": {
+    "detailedChars": 923,
+    "headings": 4,
+    "listItems": 2,
+    "tables": 1
+  }
+}

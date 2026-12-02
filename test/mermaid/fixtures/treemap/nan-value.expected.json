@@ -1,0 +1,31 @@
+{
+  "note": "ITEM 119 SESSION 6b (sweep F1, ruling R1, gold EDGE 21). Two value tokens Mermaid stores as NaN (`.` and `..`). The canvas sums each as 0 and draws a nameless empty box, so the words read TM4's corrupted zero, the total is the plain leaf's alone, and the Summary names both zeros once with the standing disclosure. Before the fix the description read 'totalling NaN', listed the NaN items first and read ' and undefined' in the Summary.",
+  "labels": [
+    "Shop",
+    "Till",
+    "Stock",
+    "Float"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with three items in one group, totalling 4.",
+  "shortHTML": "A treemap with three items in one group, totalling 4.",
+  "expectedSubstrings": [
+    "<p>A treemap with three items in one group, totalling 4. Groups do not nest.</p>",
+    "<li>\"Till\", 0 (written as \".\" in the code, not drawn in the picture).</li>",
+    "<li>\"Float\", 0 (written as \"..\" in the code, not drawn in the picture).</li>",
+    "<dt>Total</dt><dd>4</dd>",
+    "<dt>Largest item</dt><dd>\"Stock\" in \"Shop\", 100 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"Till\" in \"Shop\" and \"Float\" in \"Shop\", 0 per cent of the whole (written in the code, not drawn in the picture)</dd>",
+    "<h4>Contents</h4>\n<ol>\n<li>\"Shop\", total 4 (100 per cent of the whole), three items.\n<ol>\n<li>\"Stock\", 4 (100 per cent of \"Shop\").</li>\n<li>\"Till\", 0 (written as \".\" in the code, not drawn in the picture).</li>\n<li>\"Float\", 0 (written as \"..\" in the code, not drawn in the picture).</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "NaN",
+    "undefined"
+  ],
+  "fingerprint": {
+    "detailedChars": 727,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

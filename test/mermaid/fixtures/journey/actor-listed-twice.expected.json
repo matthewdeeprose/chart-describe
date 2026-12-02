@@ -1,0 +1,23 @@
+{
+  "note": "Item 189 build 3, JY3 (CD-44b J5, and J12). An actor is counted once per task, however many times the task lists it. 'Plan: 3: Me, Me' lists Me twice and 'Review: 4: Me' lists Me once, so Me takes part in 2 tasks of 2. Before this build the key-participant line read 'Me is involved in 3 tasks (150% of the journey)' and the Plan task's actor list read 'Me and Me'. Now it reads 2 tasks and 100%, the percentage can never pass 100, and Plan lists Me once. TITLED on purpose, so JY5 is not in play. 29 November 2026 (journey stopgap 2, JY12): detailedChars moved from 3765 to 3687, 78 fewer, because the detailed tier's Visual Representation paragraph no longer says 'The actors involved in each task are listed alongside the task name.' (the picture draws a coloured dot on each task and lists the actor names once, in a key, so the sentence was false). Nothing else in this fixture moved.",
+  "labels": ["Plan", "Review", "Me"],
+  "detectedType": "userJourney",
+  "short": "A user journey diagram titled \"Shared steps\" showing 2 tasks across 1 section involving Me with satisfaction scores ranging from 3 to 4.",
+  "shortHTML": "A user journey diagram titled \"<span class=\"diagram-title\">Shared steps</span>\" showing <span class=\"diagram-count\">2</span> tasks across <span class=\"diagram-count\">1</span> section involving <span class=\"diagram-actors\">Me</span><span class=\"diagram-scores\"> with satisfaction scores ranging from 3 to 4</span>.",
+  "expectedSubstrings": [
+    "is involved in 2 tasks (100% of the journey).",
+    "<span class=\"actor-list\">Me</span>"
+  ],
+  "forbiddenSubstrings": [
+    "Me and Me",
+    "is involved in 3 tasks",
+    "150%",
+    "colour-coded"
+  ],
+  "fingerprint": {
+    "detailedChars": 3687,
+    "headings": 5,
+    "listItems": 12,
+    "tables": 0
+  }
+}

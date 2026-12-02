@@ -1,0 +1,39 @@
+{
+  "note": "GOLD EXEMPLAR 6 of 6 — six participants, both bidirectional arrows, a dotted cross, all three single-actor note placements and a link. Source VERBATIM from the FROZEN targets document, asserted byte-identical to its SOURCE block by a comparator carrying its own positive control. Added 3 September 2026, item 70 step 5. WHAT IT PINS: ruling R4's COUNT form on the short — at six participants the names are replaced by 'between six participants', and this is the ONLY fixture in the corpus on that side of the boundary (exemplar 5 holds the four-name side). R4 was ruled precisely so this diagram would not need a per-fixture shortMaxChars override, and the 89-character short is the evidence; rule S7's BOTH bidirectional forms, LINETYPE 33 '\"A\" and \"B\" exchange \"TEXT\".' and 34 '… on a dotted line.' — two forms the old module's source regex DROPPED ENTIRELY (grounding A4.5), so nothing in the corpus had ever pinned them; rule S7's DOTTED CROSS, LINETYPE 4, which composes the reply verb with the cross suffix and is the only fixture where the two meet; rule S11's three SINGLE-ACTOR placements, left / right / over, all in one diagram — the db's PLACEMENT constants LEFTOF, RIGHTOF and OVER, with the third distinguished from a spanning note only by from === to; ruling R8's LINK, label AND url, ', with one link: \"Status page\" (https://status.example.org).' — the URL delivered VERBATIM by ruling R10, never decoded and never transformed; and rule S5's qualifier order with the link last. Short tiers guarded by `short` and `shortHTML`; expectedSubstrings verbatim from a capture.mjs run.",
+  "labels": [
+    "Lead",
+    "Operations",
+    "Network",
+    "Database",
+    "Application",
+    "Communications",
+    "Status page",
+    "Open bridge",
+    "Lead chairs the call",
+    "Check links",
+    "No response",
+    "Check replication",
+    "Lag of two minutes",
+    "Compare error rates",
+    "Drafts the status update",
+    "Publish update",
+    "Posted to the status page"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram titled \"Incident bridge\" with seven messages between six participants.",
+  "shortHTML": "A sequence diagram titled &quot;Incident bridge&quot; with seven messages between six participants.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram titled \"Incident bridge\" shows seven messages between six participants.</p>",
+    "<li>\"Communications\", with one link: \"Status page\" (https://status.example.org).</li>",
+    "<li>\"Lead\" and \"Operations\" exchange \"Open bridge\". Note to the left of \"Lead\": \"Lead chairs the call\".</li>",
+    "<li>\"Network\" replies to \"Operations\" with \"No response\", marked with a cross.</li>",
+    "<li>\"Operations\" and \"Application\" exchange \"Compare error rates\" on a dotted line. Note to the right of \"Communications\": \"Drafts the status update\".</li>",
+    "<li>\"Lead\" sends \"Publish update\" to \"Communications\". Note over \"Communications\": \"Posted to the status page\".</li>"
+  ],
+  "fingerprint": {
+    "detailedChars": 1046,
+    "headings": 3,
+    "listItems": 13,
+    "tables": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "note": "The item 9 adoption fixture for the HTML-label surfaces (8 August 2026). It pins the placeholder decode the parse adapter now applies, and it is the only fixture in the corpus containing a quote character — quotes were banned from every hostile field until this landed, because an undecoded #quot; placeholder would have pinned the defect. Both author routes to a quote are exercised in one diagram: node A uses Mermaid's own #quot; escape, which reaches the adapter as private delimiter bytes, and node B uses a raw HTML character reference, which reaches it untouched. Flowchart's measured verdict is C-FULL — its labels are drawn inside an HTML label subtree (foreignObject > div > span > p), so the browser resolves the author's own references on the canvas too, and the description must resolve both classes to match it. Verdict table in docs/mermaid-quot-adoption-2026-08-08.md section 1; mechanism and the quoted Mermaid source in docs/mermaid-quot-placeholder-capture-2026-08-08.md section 3. The forbiddenSubstrings pin the failure in BOTH directions and each was demonstrated to redden by a counted bite: the delimiter prefix catches an under-decode of node A leaking Mermaid internals into the description, and '&amp;quot;' catches the un-decoded node B, whose raw entity Common.escapeHtml would double-escape so a reader hears the characters 'a &quot; b' where the canvas shows 'a \" b'. The labels array carries the DECODED character forms rather than the author's source bytes, which is the same rule the other escaping fixtures follow for a different notation: the completeness clause compares against the detailed output's textContent, in which correctly escaped entities are decoded again, and #quot; is Mermaid's escape syntax for a quote exactly as &quot; is HTML's. No numeric character reference appears here: an author-typed &#nn; is still banned corpus-wide because Mermaid's own drawing is wrong for it, and #34; covers that class instead.",
+  "labels": [
+    "say \"stop\" now",
+    "a \" b",
+    "all done here"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 3 steps from \"say \"stop\" now\" to \"all done here\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">3</span> steps from \"say &quot;stop&quot; now\" to \"all done here\".",
+  "expectedSubstrings": [
+    "say &quot;stop&quot; now",
+    "a &quot; b"
+  ],
+  "forbiddenSubstrings": ["\uFB02\u00B0", "&amp;quot;"],
+  "fingerprint": {
+    "detailedChars": 590,
+    "headings": 2,
+    "listItems": 3,
+    "tables": 0
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "note": "Register item 112, enact 1, iteration 7 (requirement, 23 October 2026): the negative arm. A tag the author ESCAPED (`&lt;kbd&gt;`, and `#lt;div#gt;` as Mermaid's entity form) is characters, not a tag, and is kept as written in the name, the text (including an escaped script) and the document reference: the rule runs on the raw string before the decode, where a typed tag and an escaped one are different bytes. Pins only that contentTags and deleteWholeElements did not touch the escaped forms; the entity reading itself is item 82 point 2's. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Keep <kbd>x</kbd> as typed",
+    "Text <script>w</script> kept"
+  ],
+  "detectedType": "requirement",
+  "short": "A requirement diagram with two requirements, one element and one relationship.",
+  "shortHTML": "A requirement diagram with two requirements, one element and one relationship.",
+  "expectedSubstrings": [
+    "<li>\"Keep &lt;kbd&gt;x&lt;/kbd&gt; as typed\", a requirement, id \"1\": \"Text &lt;script&gt;w&lt;/script&gt; kept\". Risk low, verified by test.</li>",
+    "<li>\"e1\", type \"service\", document reference \"Doc &lt;div&gt;y&lt;/div&gt; kept\"."
+  ],
+  "forbiddenSubstrings": [
+    "Keep x as typed",
+    "Text w kept",
+    "Doc y kept"
+  ],
+  "fingerprint": {
+    "detailedChars": 733,
+    "headings": 4,
+    "listItems": 5,
+    "tables": 0
+  }
+}

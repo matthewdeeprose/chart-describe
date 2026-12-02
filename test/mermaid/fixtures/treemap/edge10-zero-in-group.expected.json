@@ -1,0 +1,30 @@
+{
+  "note": "ITEM 119 SESSION 5. EXTRACTED from docs/mermaid-treemap-gold-targets-2026-10-21.md (VERSION 1, FROZEN, amendment 5 applied), EDGE 10, by a script that types nothing; the module's capture agreed with those bytes on short, detailed exactly, which is the two routes to one number this fixture rests on. A group whose items are all zero, beside a non-zero item: the group reads total 0 and the zero item carries the standing disclosure in the Contents and as the Smallest item (MR2, TR13).",
+  "labels": [
+    "Money",
+    "Zero",
+    "Other"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with two items in one group, totalling 10.",
+  "shortHTML": "A treemap with two items in one group, totalling 10.",
+  "expectedSubstrings": [
+    "<p>A treemap with two items in one group, totalling 10. Groups do not nest.</p>",
+    "<li>\"Zero\", 0 (written in the code, not drawn in the picture).</li>",
+    "<dt>Smallest item</dt><dd>\"Zero\" in \"Money\", 0 per cent of the whole (written in the code, not drawn in the picture)</dd>",
+    "<li>\"Money\", total 0 (0 per cent of the whole), one item.",
+    "<dt>Total</dt><dd>10</dd>",
+    "<dt>Largest item</dt><dd>\"Other\", 100 per cent of the whole</dd>",
+    "<h4>Contents</h4>\n<ol>\n<li>\"Other\", 10 (100 per cent of the whole).</li>\n<li>\"Money\", total 0 (0 per cent of the whole), one item.\n<ol>\n<li>\"Zero\", 0 (written in the code, not drawn in the picture).</li>\n</ol>\n</li>\n</ol>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Zero\", 0.</li>",
+    "Values are shown on the picture."
+  ],
+  "fingerprint": {
+    "detailedChars": 611,
+    "headings": 3,
+    "listItems": 3,
+    "tables": 0
+  }
+}

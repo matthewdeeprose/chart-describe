@@ -1,0 +1,25 @@
+{
+  "note": "Item 187 round C, FC3 (CD-102s F5), 29 November 2026. CD-102s: the group's two exits carry conditions ('approved', 'rejected'), and at HEAD the line read 'proceed to steps three and four', dropping both. FC3: the group's exit lines are built by the way-on builder, so labels are kept in the decision's wording. The existing exit line of a group whose exits are all unlabelled is unchanged (FC5; the difference in step previews is recorded for round D). Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module. Moved 30 November 2026 (item 210 round D, RD3): the overview said \"whose names appear as headings in the list below\" for its one group; it now says \"whose name appears as a heading in the list below\". Changed from the gate's reported values (detailedChars 1012 to 1013).",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Publish",
+    "Rework",
+    "Review"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps in one group, from \"Alpha\" to \"Publish\" or \"Rework\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps in one group, from \"Alpha\" to \"Publish\" or \"Rework\".",
+  "expectedSubstrings": [
+    "From the group \"Review\": If approved, go to step three, \"Publish\". If rejected, go to step four, \"Rework\"."
+  ],
+  "forbiddenSubstrings": [
+    "proceed to steps three and four"
+  ],
+  "fingerprint": {
+    "detailedChars": 1013,
+    "headings": 4,
+    "listItems": 4,
+    "tables": 0
+  }
+}

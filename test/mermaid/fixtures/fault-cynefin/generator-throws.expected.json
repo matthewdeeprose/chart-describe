@@ -1,0 +1,19 @@
+{
+  "note": "Fault-injection fixture, register item 135 fixtures 1, 1 November 2026: the CYNEFIN generator is stubbed to throw so the core's generation-failed fallback (contract clause X2) is the output under test. It binds the bare `cynefin` row in UNSUPPORTED_HUMAN_NAMES (added with the registering change beb8e2b); without that row both tiers say \"a diagram\" instead of \"a Cynefin diagram\". The generation-failed message deliberately makes no content claims, so labels is empty. WHICH TIER GUARDS WHAT: forbiddenSubstrings and expectedSubstrings read the DETAILED HTML only, so they guard the detailed tier; the SHORT tier is guarded by the `short` baseline key and by nothing else. No `shortHTML` key: under generator-throw the HTML short tier is preempted and the captured value is always null (fault-block, fault-pie).",
+  "inject": "generator-throw",
+  "labels": [],
+  "detectedType": "cynefin",
+  "short": "A Cynefin diagram. A description could not be generated for this diagram.",
+  "expectedSubstrings": [
+    "<p>This is a Cynefin diagram. A description could not be generated for it on this occasion, so no account of its contents can be given here.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "<p>This is a diagram. A description could not be generated for it on this occasion, so no account of its contents can be given here.</p>"
+  ],
+  "fingerprint": {
+    "detailedChars": 459,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

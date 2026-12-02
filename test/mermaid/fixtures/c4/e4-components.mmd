@@ -1,0 +1,9 @@
+C4Component
+    Container_Boundary(apiapp, "API Application") {
+        Component(controller, "Sign In Controller", "Spring MVC Rest Controller", "Allows users to sign in.")
+        Component(security, "Security Component", "Spring Bean", "Provides functionality related to signing in.")
+        ComponentDb(store, "Credential Store", "Spring Bean", "Reads credentials from the database.")
+    }
+    Rel(controller, security, "Uses")
+    Rel(security, store, "Reads from", "JDBC")
+    Rel(security, security, "Retries against itself", "In-process")

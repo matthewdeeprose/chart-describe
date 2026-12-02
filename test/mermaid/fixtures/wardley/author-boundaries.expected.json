@@ -1,0 +1,50 @@
+{
+  "note": "ITEM 130 SESSION 5. EXTRACTED from docs/mermaid-wardley-gold-targets-2026-10-27.md (VERSION 1, FROZEN) by scratch/wardley-fixtures-5/build-fixtures.mjs, which types no pin from prose: Gold EDGE 1. Author stage names with every boundary given (@0.20, @0.45, @0.80, @1.0): the word equal is dropped and the ranges use the author's boundaries (MQ4a, O12), and nodes fall in the author's stages.",
+  "labels": [
+    "Delivery maturity",
+    "Concept",
+    "Best"
+  ],
+  "detectedType": "wardley",
+  "short": "A Wardley map titled \"Delivery maturity\" with one anchor, four components and four links.",
+  "shortHTML": "A Wardley map titled &quot;Delivery maturity&quot; with one anchor, four components and four links.",
+  "expectedSubstrings": [
+    "<p>This Wardley map is titled \"Delivery maturity\".</p>",
+    "<li>It has one anchor, four components and four links.</li>",
+    "<li>Its axes are labelled \"Evolution\" and \"Visibility\", and positions on both run from 0 to 100.</li>",
+    "<li>Evolution runs from 0 on the left to 100 on the right, through four stages:",
+    "<li>\"Concept\", from 0 up to 20.</li>",
+    "<li>\"Emerging\", from 20 up to 45.</li>",
+    "<li>\"Good\", from 45 up to 80.</li>",
+    "<li>\"Best\", from 80 to 100.</li>",
+    "<li>Visibility runs from 0 at the bottom to 100 at the top: the higher a component, the more visible it is to the user.</li>",
+    "<tr><td>\"Team\"</td><td>anchor</td><td>Good</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Idea board\"</td><td>component</td><td>Concept</td><td>10</td><td>80</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Pipeline tool\"</td><td>component</td><td>Emerging</td><td>30</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Test suite\"</td><td>component</td><td>Good</td><td>45</td><td>50</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<tr><td>\"Cloud host\"</td><td>component</td><td>Best</td><td>90</td><td>30</td><td>none</td><td>no</td><td>none</td></tr>",
+    "<li>\"Team\" is joined to \"Idea board\".</li>",
+    "<li>\"Team\" is joined to \"Pipeline tool\".</li>",
+    "<li>\"Pipeline tool\" is joined to \"Test suite\".</li>",
+    "<li>\"Test suite\" is joined to \"Cloud host\".</li>",
+    "<dt>Anchors</dt><dd>one</dd>",
+    "<dt>Components</dt><dd>four</dd>",
+    "<dt>Links</dt><dd>four</dd>",
+    "<dt>Pipelines</dt><dd>none</dd>",
+    "<dt>Evolving components</dt><dd>none</dd>",
+    "<dt>Most linked</dt><dd>\"Team\", \"Pipeline tool\" and \"Test suite\", with two links each</dd>",
+    "<dt>Sourcing</dt><dd>none</dd>",
+    "<h4>Components</h4>\n<table>\n<caption>Components</caption>\n<thead>\n<tr><th scope=\"col\">Component</th><th scope=\"col\">Kind</th><th scope=\"col\">Stage</th><th scope=\"col\">Evolution</th><th scope=\"col\">Visibility</th><th scope=\"col\">Sourcing</th><th scope=\"col\">Inertia</th><th scope=\"col\">Evolves to</th></tr>\n</thead>\n<tbody>\n<tr><td>\"Team\"</td><td>anchor</td><td>Good</td><td>50</td><td>95</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Idea board\"</td><td>component</td><td>Concept</td><td>10</td><td>80</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Pipeline tool\"</td><td>component</td><td>Emerging</td><td>30</td><td>60</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Test suite\"</td><td>component</td><td>Good</td><td>45</td><td>50</td><td>none</td><td>no</td><td>none</td></tr>\n<tr><td>\"Cloud host\"</td><td>component</td><td>Best</td><td>90</td><td>30</td><td>none</td><td>no</td><td>none</td></tr>\n</tbody>\n</table>",
+    "<h4>Links</h4>\n<ol>\n<li>\"Team\" is joined to \"Idea board\".</li>\n<li>\"Team\" is joined to \"Pipeline tool\".</li>\n<li>\"Pipeline tool\" is joined to \"Test suite\".</li>\n<li>\"Test suite\" is joined to \"Cloud host\".</li>\n</ol>",
+    "<h4>Summary</h4>\n<dl>\n<dt>Anchors</dt><dd>one</dd>\n<dt>Components</dt><dd>four</dd>\n<dt>Links</dt><dd>four</dd>\n<dt>Pipelines</dt><dd>none</dd>\n<dt>Evolving components</dt><dd>none</dd>\n<dt>Most linked</dt><dd>\"Team\", \"Pipeline tool\" and \"Test suite\", with two links each</dd>\n<dt>Sourcing</dt><dd>none</dd>\n</dl>"
+  ],
+  "forbiddenSubstrings": [
+    "equal"
+  ],
+  "fingerprint": {
+    "detailedChars": 2088,
+    "headings": 4,
+    "listItems": 12,
+    "tables": 1
+  }
+}

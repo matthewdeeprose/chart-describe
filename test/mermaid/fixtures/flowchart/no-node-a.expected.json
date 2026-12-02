@@ -1,0 +1,19 @@
+{
+  "note": "No node is named A, so the hard-coded A-first ordering rule has nothing to grip. Added per measurement report F5.",
+  "labels": [
+    "Fetch record",
+    "Valid?",
+    "Publish record",
+    "Reject with error",
+    "Notify subscribers"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps from \"Fetch record\" to \"Notify subscribers\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps from \"Fetch record\" to \"Notify subscribers\", with one decision point.",
+  "fingerprint": {
+    "detailedChars": 995,
+    "headings": 2,
+    "listItems": 7,
+    "tables": 0
+  }
+}

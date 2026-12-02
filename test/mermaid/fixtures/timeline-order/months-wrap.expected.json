@@ -1,0 +1,23 @@
+{
+  "note": "Item 189 follow-up (29 November 2026), CD-100c N-T1, rulings TL7 and TL7a. Source taken byte for byte from msg-wave-1-CD-100.md (Message 3 of 4, N-T1, the forward run across a year end): Nov, Dec, Jan with no year. The message says a forward run across a year end reads `chronologically` and that is true; the seat ruled that there is NO year-wrap rule, because a wrap cannot be proved without a year, so this list reads in the order listed, which is true either way. An academic-year list (Sep to Feb) reads the same. HEAD said `spanning from Nov to Jan` and `progresses chronologically from Nov to Jan`. Now the span clause leaves the short tier and the overview, and the insight says `in the order listed, from Nov to Jan`. The bare `from Nov to Jan` is a prefix of the correct sentence, so the forbidden strings name the two false frames, and neither is a prefix of correct output (checked). Needles verbatim from capture.mjs output.",
+  "labels": ["a", "b", "c"],
+  "detectedType": "timeline",
+  "short": "A timeline diagram with 3 events.",
+  "shortHTML": "A timeline diagram with <span class=\"timeline-events\">3</span> events.",
+  "expectedSubstrings": [
+    "<h4 class=\"timeline-section-heading\">Period Sequence</h4>",
+    "<p>The timeline presents 3 periods in the order listed, from Nov to Jan.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "Chronological Progression",
+    "progresses chronologically from Nov to Jan",
+    "spanning from Nov to Jan",
+    "displaying how events develop over time"
+  ],
+  "fingerprint": {
+    "detailedChars": 1397,
+    "headings": 4,
+    "listItems": 6,
+    "tables": 0
+  }
+}

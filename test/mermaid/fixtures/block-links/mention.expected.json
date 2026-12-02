@@ -1,0 +1,28 @@
+{
+  "note": "Register item 82, L2 link pass, enactment 3 (6 October 2026), block surface, on Matthew's rulings of 5 and 6 October 2026 (see block-links/typed for the rule). MENTION: a linked block that is the subject of three arrows (it starts one, ends one and points to itself). The block names itself in all three arrow sentences, which is the UNBOUNDED multi-mention case on this surface; the anchor is written once, in the row list's cell sentence, and every arrow sentence reads the text. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Open the guide",
+    "Second",
+    "Third"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with three blocks in one row across three columns, and three arrows.",
+  "shortHTML": "A block diagram with three blocks in one row across three columns, and three arrows.",
+  "fingerprint": {
+    "detailedChars": 537,
+    "headings": 3,
+    "listItems": 7,
+    "tables": 0
+  },
+  "expectedSubstrings": [
+    "<li>\"Open <a href=\"https://example.org/open\">the guide</a>\", with three arrows.</li>",
+    "<li>\"Open the guide\" points to \"Second\", to its right.</li>",
+    "<li>\"Third\" points to \"Open the guide\", to its left.</li>",
+    "<li>\"Open the guide\" points to itself, labelled \"back\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>\"Open the guide\", with three arrows.</li>",
+    "\"Third\" points to \"Open <a ",
+    "<li>\"Open <a href=\"https://example.org/open\">the guide</a>\" points"
+  ]
+}

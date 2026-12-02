@@ -1,0 +1,26 @@
+{
+  "note": "ITEM 119 SESSION 5. showValues false by FRONTMATTER alone, with no valueFormat (E4 carries a format beside it). The same tree as showvalues-false-directive, so the two routes are pinned to the same words.",
+  "labels": [
+    "Fruit",
+    "Apples",
+    "Pears",
+    "Veg"
+  ],
+  "detectedType": "treemap",
+  "short": "A treemap with three items in one group, totalling 25.",
+  "shortHTML": "A treemap with three items in one group, totalling 25.",
+  "expectedSubstrings": [
+    "<p>A treemap with three items in one group, totalling 25. Groups do not nest. Values are not shown on the picture.</p>",
+    "<li>\"Fruit\", total 20 (80 per cent of the whole), two items.",
+    "<dt>Total</dt><dd>25</dd>",
+    "<dt>Largest item</dt><dd>\"Apples\" in \"Fruit\", 48 per cent of the whole</dd>",
+    "<dt>Smallest item</dt><dd>\"Veg\", 20 per cent of the whole</dd>"
+  ],
+  "forbiddenSubstrings": [],
+  "fingerprint": {
+    "detailedChars": 628,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

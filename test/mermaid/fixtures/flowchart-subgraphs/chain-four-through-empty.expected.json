@@ -1,0 +1,25 @@
+{
+  "note": "Item 187 round C, FC1 and FC2 (CD-102s, 'a four-step chain'), 29 November 2026. The source is the smallest one that matches those words: A --> B, B --> E, E --> C, C --> F. At HEAD it read as two flows of two steps. FC1 makes it one flow numbered one to four, and FC2 says the empty group leads to Gamma. Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module.",
+  "labels": [
+    "Alpha",
+    "Beta",
+    "Gamma",
+    "Delta",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Alpha\" to \"Delta\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Alpha\" to \"Delta\".",
+  "expectedSubstrings": [
+    "From the group \"Empty\", proceed to step three, \"Gamma\"."
+  ],
+  "forbiddenSubstrings": [
+    "separate flows"
+  ],
+  "fingerprint": {
+    "detailedChars": 790,
+    "headings": 2,
+    "listItems": 4,
+    "tables": 0
+  }
+}

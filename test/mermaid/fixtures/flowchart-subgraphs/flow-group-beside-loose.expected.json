@@ -1,0 +1,28 @@
+{
+  "note": "Item 187 round B2, FA9d, 28 November 2026. CD-102m m14 (FALSE, real, from the fourth review of round A3): a numbered flow inside one group beside a group holding only an unconnected step. The overview promised that the group names appear as headings in the list, but the group 'Loose' gets no heading, so its name never reached the reader. FA9d names every group in FA9's form when at least one group gets no heading, and adds one sentence naming the groups that do get a heading. Source taken from the review's fenced block: the attached message was not available as a file, so its SHA-256 was not checked. Expected values authored from the captured output of the edited module.",
+  "labels": [
+    "Start",
+    "Finish",
+    "Flow group",
+    "Alpha",
+    "Beta",
+    "Loose",
+    "Hammer"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 5 steps in two groups, from \"Start\" or \"Alpha\" to \"Finish\" or \"Beta\".",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">5</span> steps in two groups, from \"Start\" or \"Alpha\" to \"Finish\" or \"Beta\".",
+  "expectedSubstrings": [
+    "The steps fall into two groups: \"Flow group\" and \"Loose\"; steps one and two sit outside the groups.",
+    "The group \"Flow group\" appears as a heading in the list below."
+  ],
+  "forbiddenSubstrings": [
+    "whose names appear as headings"
+  ],
+  "fingerprint": {
+    "detailedChars": 1121,
+    "headings": 5,
+    "listItems": 4,
+    "tables": 0
+  }
+}

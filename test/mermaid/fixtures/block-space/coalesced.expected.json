@@ -1,0 +1,29 @@
+{
+  "note": "THE U1 WITNESS. Added 13 September 2026, register item 80 session 5 (fixtures). This is the source the U1 measurement was taken on, and it is the ONLY fixture in the corpus that carries a run of two or more consecutive space cells — the six gold exemplars carry one bare space between them, in E3, which is a run of ONE and which the withdrawn adapter mapping and the corrected one happen to agree on exactly. WHAT IT PINS, AND THE TWO HALVES ARE INDEPENDENT. (1) THE GRID, which is the defect and not merely the sentence: the db hands out ONE CELL PER COLUMN a gap occupies and its `width` key carries the RUN's declared K on every one of the K cells, so the surface's old `width`-to-`widthInColumns` mapping gave each cell of a `space:2` a span of two, consumed four of four columns before reaching \"B\", and reported THREE ROWS on a diagram the canvas draws in TWO — with \"B\" and \"C\" in one row when they are the last cell of row one and the first cell of row two. The short tier, the overview sentence and the row ordinals all carry that, which is why the fingerprint and `short` alone redden on it. (2) RULING R7's COALESCING: a run of consecutive space cells in one row is ONE sentence, `An empty space spanning two columns.`, because the canvas draws ONE gap — and `space:2` on row one and two written spaces on row two draw THE SAME GAP, which is why both rows narrate identically and why this source carries both spellings. A SUBSTRING CHECK CANNOT COUNT, so the once-per-row claim is held by the forbiddenSubstring below rather than by the expectedSubstrings: it is the doubled sequence the pre-R7 module emitted, taken verbatim from a capture made with the adapter fix in place and the coalescing not yet written. BOTH BITES WERE RUN AND BOTH REDDEN DISJOINT SIGNALS — disabling the coalescing reddens the forbidden substring and the fingerprint while leaving `short` and the grid green; reverting the adapter mapping reddens `short`, `shortHTML`, the core tiers and every fingerprint row while the forbidden substring stays green, because a doubled `An empty space spanning two columns.` is not the doubled `An empty space.` the coalescing bite produces. Neither bite alone would have proved the other's guard. `coreShort` and `coreDetailed` are hand-authored, equal to the generator's own tiers: block has no author-override route at all (B10), so the core path can only return the generator's text, and the pair is what pins that the core REACHES the module rather than the honest-unsupported fallback. Space ids are generated and non-deterministic between parses (census Q3), so nothing here is keyed on one and the space labels — which are machine text — are absent from `labels` and never appear in any needle.",
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with four blocks in two rows across four columns.",
+  "shortHTML": "A block diagram with four blocks in two rows across four columns.",
+  "coreShort": "A block diagram with four blocks in two rows across four columns.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This block diagram shows four blocks in two rows across four columns.</p>\n<h4>Blocks</h4>\n<ol>\n<li>Row one:<ul>\n<li>\"A\".</li>\n<li>An empty space spanning two columns.</li>\n<li>\"B\".</li>\n</ul></li>\n<li>Row two:<ul>\n<li>\"C\".</li>\n<li>An empty space spanning two columns.</li>\n<li>\"D\".</li>\n</ul></li>\n</ol>",
+  "expectedSubstrings": [
+    "<p>This block diagram shows four blocks in two rows across four columns.</p>",
+    "<li>Row one:<ul>\n<li>\"A\".</li>\n<li>An empty space spanning two columns.</li>\n<li>\"B\".</li>\n</ul></li>",
+    "<li>Row two:<ul>\n<li>\"C\".</li>\n<li>An empty space spanning two columns.</li>\n<li>\"D\".</li>\n</ul></li>"
+  ],
+  "forbiddenSubstrings": [
+    "<li>An empty space.</li>\n<li>An empty space.</li>",
+    "<li>Row three:<ul>"
+  ],
+  "fingerprint": {
+    "detailedChars": 325,
+    "headings": 2,
+    "listItems": 8,
+    "tables": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "note": "Item 195 part 2, 29 November 2026, rule C14 (rulings C4P1, C4P2). A DIFFERENT KIND from nested-alias-blank: the repeated alias belongs to the GRANDPARENT (Outer e, Middle m, Inner e), so the entries form a parent cycle e to m to e and not a boundary that is its own parent (measurement a07). The picture draws nothing. The detector walks parent links, so it still fires, and it names the first-declared boundary on the cycle, `e`. A detector that looked only for a boundary that is its own parent would miss this source, so this row is the one that proves the walk (the self-only mutant reddens here). Values from the gate's own capture.",
+  "labels": [],
+  "detectedType": "c4",
+  "short": "A C4 system context diagram that draws nothing: a boundary reuses the alias \"e\" of the boundary that holds it.",
+  "shortHTML": "A C4 system context diagram that draws nothing: a boundary reuses the alias &quot;e&quot; of the boundary that holds it.",
+  "coreShort": "A C4 system context diagram that draws nothing: a boundary reuses the alias \"e\" of the boundary that holds it.",
+  "coreDetailed": "<h4>Overview</h4>\n<p>This C4 system context diagram draws nothing. A boundary reuses the alias \"e\" of the boundary that holds it, so no element written in the code is drawn in the picture.</p>",
+  "expectedSubstrings": [
+    "<p>This C4 system context diagram draws nothing. A boundary reuses the alias \"e\" of the boundary that holds it, so no element written in the code is drawn in the picture.</p>"
+  ],
+  "forbiddenSubstrings": [
+    "\"P\", a person",
+    "\"Middle\", a system boundary",
+    "<h4>Elements</h4>",
+    "containing:"
+  ],
+  "fingerprint": {
+    "detailedChars": 192,
+    "headings": 1,
+    "listItems": 0,
+    "tables": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "note": "Register item 112, enact 1, iteration 4 (block, 23 October 2026): script, style and iframe carry nothing into the words. At both block positions (group P) Mermaid's own database step has already removed them before the adapter sees the string, so this fixture pins only that the words carry nothing of them: the deletion is Mermaid's, not the adapter's, and deleteWholeElements stays false at this surface, where a bite of it moves nothing. Needles taken verbatim from capture.mjs --out output.",
+  "labels": [
+    "Start here",
+    "Middle step",
+    "End now",
+    "labelled \"Link now\""
+  ],
+  "detectedType": "block",
+  "short": "A block diagram with three blocks in one row across three columns, and one arrow.",
+  "shortHTML": "A block diagram with three blocks in one row across three columns, and one arrow.",
+  "expectedSubstrings": [
+    "<li>\"Start here\", with one arrow.</li>",
+    "<li>\"End now\".</li>",
+    "<li>\"Start here\" points to \"Middle step\", to its right, labelled \"Link now\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "alert(1)",
+    "alert(2)",
+    "p{}",
+    "&lt;script",
+    "&lt;style",
+    "&lt;iframe"
+  ],
+  "fingerprint": {
+    "detailedChars": 382,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "Item 187 round C, FC1 and FC2 (CD-102s F1b), 29 November 2026. CD-102s: the 'yes' branch runs through an empty group to Finish, so it is one flow and 'separate flows' is false. FC1 joins it, and that RENUMBERS it (accepted by the seat as an FC1 renumbering, FC4e): at HEAD Wait was step three and Finish step four, in two flows; joined, Finish is step three and Wait step four. FC2: the empty group says where it leads. Authored from scratch capture-DRAFT.md (the edited module), which is the authority; B1 shows it red at the HEAD module. Moved 30 November 2026 (item 210 round D, RD2): the diamond \"Ready\" has one way to a step and one into the empty group, and the way into an empty group now counts, so it reads as a decision. Before, the step read \"Ready.\" and the short ended \"to \"Finish\" or \"Wait\".\"; now the step reads \"Decision point: Ready\", the overview says \"through 4 steps, including one decision point\", and the short ends \", with one decision point\". Changed from the gate's reported values (detailedChars 906 to 953).",
+  "labels": [
+    "Start",
+    "Ready",
+    "Finish",
+    "Wait",
+    "Empty"
+  ],
+  "detectedType": "flowchart",
+  "short": "A flowchart of 4 steps from \"Start\" to \"Finish\" or \"Wait\", with one decision point.",
+  "shortHTML": "A flowchart of <span class=\"diagram-count\">4</span> steps from \"Start\" to \"Finish\" or \"Wait\", with one decision point.",
+  "expectedSubstrings": [
+    "If no, go to step four, \"Wait\".",
+    "From the group \"Empty\", proceed to step three, \"Finish\"."
+  ],
+  "forbiddenSubstrings": [
+    "separate flows",
+    "If no, go to step three, \"Wait\"."
+  ],
+  "fingerprint": {
+    "detailedChars": 953,
+    "headings": 2,
+    "listItems": 6,
+    "tables": 0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "note": "THE CLAUSE X3 PAIR, COLON FORM. Added 3 September 2026, item 70 step 5, following the gantt, git graph, state and quadrant pattern. Its sibling is sequence/accdescr-block, the same diagram with the same accTitle and the block-form accDescr. WHAT ONLY THIS PAIR CAN SEE: the author override is applied in mermaid-accessibility-core.js AFTER the generator block, from a regex over the RAW DIAGRAM SOURCE in mermaid-accessibility-utils.js (around :261; the line moves). It never consults the engine and never touches the generator's return value, so NO assertion on a generator tier can reach it, however many are added — which is why the `coreShort` and `coreDetailed` keys exist. WHAT IT PINS, IN BOTH DIRECTIONS: positively, that the core REPLACES the short with the accTitle verbatim and the detailed with the accDescr verbatim, so `coreShort` is 'Password reset handshake' and `coreDetailed` is the one-line accDescr — no heading, no markup, none of the generator's own detailed tier surviving; and negatively, that the GENERATOR does not narrate either field, which rule S15 requires and which `short`, `shortHTML` and the forbiddenSubstring on the accTitle hold. Ruling R11 is what makes the negative half load-bearing rather than pedantic: the surface delivers accTitle and accDescr UNDECODED, alone among the author-text fields, precisely because they belong to the core and reach no reader through the generator. CORRECTED 4 SEPTEMBER 2026 BY REGISTER ITEM 78: this note read \"if a future change made the generator read them, the undecoded placeholder bytes would start reaching people\", which invited the reading that they did not reach people. THEY DID, BY A DIFFERENT ROUTE — the core's own author override, which regexes the RAW diagram source and hands the result to the SVG aria-label, both panel sinks and the figcaption undecoded, while Mermaid's SVG <title> showed the decoded characters. That route was fixed on 4 September 2026 and now runs MermaidParseAdapter.decodeSourcePlaceholders. THIS FIXTURE CARRIES NO PLACEHOLDER AND COULD NOT SEE ANY OF IT: its directives are plain English, so it was green before the defect was found, green while it stood, and green after the fix. sequence/acctitle-placeholders is the witness that can see it, with timeline/acctitle-placeholders as the cross-type second; this pair's own job is unchanged. The R11 sentence above stands on its own terms — the SURFACE still delivers both fields undecoded, and if a generator ever read them this fixture is still what reddens. NO transform is applied to either field on any surface — the standing carve-out. Short tiers guarded by `short` and `shortHTML`; core tiers by `coreShort` and `coreDetailed`, hand-authored and never written by --record-baseline.",
+  "labels": [
+    "Member",
+    "Service",
+    "Request reset link",
+    "Reset link sent"
+  ],
+  "detectedType": "sequenceDiagram",
+  "short": "A sequence diagram with two messages between \"Member\" and \"Service\".",
+  "shortHTML": "A sequence diagram with two messages between &quot;Member&quot; and &quot;Service&quot;.",
+  "coreShort": "Password reset handshake",
+  "coreDetailed": "The member asks for a reset link and the service sends one.",
+  "expectedSubstrings": [
+    "<p>This sequence diagram shows two messages between two participants.</p>",
+    "<li>\"Member\" sends \"Request reset link\" to \"Service\".</li>",
+    "<li>\"Service\" replies to \"Member\" with \"Reset link sent\".</li>"
+  ],
+  "forbiddenSubstrings": [
+    "Password reset handshake",
+    "The member asks for a reset link"
+  ],
+  "fingerprint": {
+    "detailedChars": 314,
+    "headings": 3,
+    "listItems": 4,
+    "tables": 0
+  }
+}

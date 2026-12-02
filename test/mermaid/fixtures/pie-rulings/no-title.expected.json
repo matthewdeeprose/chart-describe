@@ -1,0 +1,17 @@
+{
+  "note": "Pie fix session (29 October 2026), PQ4: a pie with no title has no \"titled\" clause in any tier. Before the fix the module invented the title \"Pie Chart\" (an untitled chart's drawn title element is empty), so the words claimed a title the picture does not have. The Chart Construction sentence reads \"This pie chart shows the distribution of categories.\" 4 November 2026: shortHTML re-baselined after CD-U1 (9409eba, 4a415de) unified pie's HTML short to escapeHtml(short); it previously carried highlight spans and bare quotes.",
+  "labels": ["Yes", "No"],
+  "detectedType": "pieChart",
+  "short": "A pie chart showing the distribution of two categories. Yes is the largest segment at 60.0%, representing over half of the total.",
+  "shortHTML": "A pie chart showing the distribution of two categories. Yes is the largest segment at 60.0%, representing over half of the total.",
+  "expectedSubstrings": [
+    "<p>This pie chart shows the distribution of categories.</p>"
+  ],
+  "forbiddenSubstrings": ["Pie Chart", "titled"],
+  "fingerprint": {
+    "detailedChars": 1833,
+    "headings": 3,
+    "listItems": 8,
+    "tables": 0
+  }
+}

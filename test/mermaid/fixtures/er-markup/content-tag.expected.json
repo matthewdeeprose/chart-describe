@@ -1,0 +1,32 @@
+{
+  "note": "Register item 112, enact 1, iteration 6 (er, 23 October 2026): a tag outside the formatting list is read as the text it encloses. Measurement 1 (docs/mermaid-item-112-measure-1-2026-10-23.md): at all three ER positions (relationship label, entity alias, attribute comment) the canvas draws the inner text of kbd, var, del, div, p and abbr, while the narration printed the tags. All three are group Q (the raw string reaches the adapter), so contentTags and deleteWholeElements are both true. Typed: `kbd` in the alias of ALPHA, `var` and `del` in the alias of BETA, `p` and `abbr` in an attribute comment, `div` in the relationship label. Needles taken verbatim from capture.mjs --out output. Bound by replaceDrawnMarkup's contentTags option: forced false, the tags print again.",
+  "labels": [
+    "Press Ctrl to start",
+    "Read x and old here",
+    "Note text with abbr",
+    "go now"
+  ],
+  "detectedType": "entityRelationshipDiagram",
+  "short": "An entity relationship diagram with 2 entities and 1 relationship.",
+  "shortHTML": null,
+  "expectedSubstrings": [
+    "<li>Press Ctrl to start: one attribute.",
+    "<li>name: string. Comment: Note text with abbr.</li>",
+    "<li>Read x and old here: one attribute.",
+    "<li>The \"go now\" relationship links each Press Ctrl to start to zero or more Read x and old here records; each Read x and old here is linked to exactly one Press Ctrl to start record.</li>"
+  ],
+  "forbiddenSubstrings": [
+    "&lt;kbd&gt;",
+    "&lt;var&gt;",
+    "&lt;del&gt;",
+    "&lt;div&gt;",
+    "&lt;p&gt;",
+    "&lt;abbr&gt;"
+  ],
+  "fingerprint": {
+    "detailedChars": 799,
+    "headings": 3,
+    "listItems": 5,
+    "tables": 0
+  }
+}
