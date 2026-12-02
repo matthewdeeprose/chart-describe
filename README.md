@@ -1,15 +1,35 @@
 # chart-describe
 
-chart-describe writes plain-language descriptions of charts, for people who cannot see them. You give it the facts of a chart. It gives you words.
+chart-describe writes plain-language descriptions of Chart.js charts and Mermaid diagrams, for people who cannot see them. You give it the facts of a chart or diagram. It gives you words.
 
-It works with **Chart.js**. Pass a bar, line or pie config to one call, `ChartDescribeChartJs.describe(config)`, and you get the words back. It also takes the data behind Mermaid's pie, radar and xychart diagrams: the builders below accept that shape. Beyond charts, it describes 25 other types of Mermaid diagram: see [Mermaid diagrams](#mermaid-diagrams).
+## What it works with
 
-The chart builders describe three kinds of chart: bar and line charts (together called xychart), pie charts, and radar charts. Every chart gets two descriptions:
+For Chart.js:
+
+- Pass a bar, line or pie config to one call, `ChartDescribeChartJs.describe(config)`
+- You get the words back
+
+For Mermaid there are two routes:
+
+- Pie, radar and xychart: the builders take the data behind the chart
+- 25 other diagram types: a module describes the diagram after Mermaid has drawn it
+
+The three chart builders cover bar and line charts (together called xychart), pie charts, and radar charts. The 25 diagram types are listed under [Mermaid diagrams](#mermaid-diagrams).
+
+## What you get
+
+Every chart gets two descriptions:
 
 - **Short.** One or two sentences. Use it as an `aria-label` or a caption.
 - **Detailed.** Headed sections: how the chart is built, the main facts, and every value in a table.
 
-The rules are fixed. The same chart always gets the same words. There is no model to train and no service to call. The library has no dependencies and no build step. Read [docs/STANDARD.md](docs/STANDARD.md) to see every wording rule.
+## Three facts about it
+
+- The same chart always gets the same words.
+- There is no model to train and no service to call.
+- The library has no dependencies and no build step.
+
+Read [docs/STANDARD.md](docs/STANDARD.md) to see every wording rule.
 
 ## Try the example
 
@@ -111,17 +131,58 @@ ChartDescribeRender.renderMarkdown(model);
 
 ## Mermaid diagrams
 
-chart-describe also describes 25 types of Mermaid diagram. Each type has its own module in `src/mermaid/`, named `mermaid-accessibility-<type>.js`. A module gives one description for each diagram, and the description follows what Mermaid draws. The manifest `MERMAID-EXPORT.json` names the Mermaid version these files were exported against: 11.17.2.
+chart-describe describes 25 types of Mermaid diagram. Each type has its own module in `src/mermaid/`, named `mermaid-accessibility-<type>.js`. A module gives one description for each diagram. The description follows what Mermaid draws. The manifest `MERMAID-EXPORT.json` names the Mermaid version these files were exported against: 11.17.2.
 
-The 25 types are: architecture, block, c4, class, cynefin, er, flowchart, gantt, git, info, ishikawa, kanban, mindmap, packet, quadrant, requirement, sankey, sequence, state, timeline, treemap, treeview, user-journey, venn and wardley. The folder also holds modules for the Mermaid forms of the three chart kinds above (`pie`, `radar` and `xychart`).
+The 25 types are:
+
+- architecture
+- block
+- c4
+- class
+- cynefin
+- er
+- flowchart
+- gantt
+- git
+- info
+- ishikawa
+- kanban
+- mindmap
+- packet
+- quadrant
+- requirement
+- sankey
+- sequence
+- state
+- timeline
+- treemap
+- treeview
+- user-journey
+- venn
+- wardley
+
+The folder also holds modules for the Mermaid forms of the three chart kinds above (`pie`, `radar` and `xychart`).
 
 ### How to call a module
 
-The files show this call. Draw the diagram with Mermaid first, then pass the drawn SVG element, the source and the type name to `window.MermaidAccessibility.getDiagramDescriptions(svgElement, code, diagramType)`. It returns a promise of `{ short, shortHTML, detailed }`. `window.MermaidDiagramDetection.detectDiagramType(code)` returns the type name for a source. The names are those the modules register under, such as `flowchart`, `stateDiagram` and `userJourney`. Load the files in the order `test/mermaid/standalone.html` lists them.
+The files show this call:
+
+1. Draw the diagram with Mermaid.
+2. Pass the drawn SVG element, the source and the type name to `window.MermaidAccessibility.getDiagramDescriptions(svgElement, code, diagramType)`.
+3. You get back a promise of `{ short, shortHTML, detailed }`.
+
+To find the type name for a source, call `window.MermaidDiagramDetection.detectDiagramType(code)`. The names are those the modules register under, such as `flowchart`, `stateDiagram` and `userJourney`. Load the files in the order `test/mermaid/standalone.html` lists them.
 
 ### The standalone page
 
-[test/mermaid/standalone.html](test/mermaid/standalone.html) loads Mermaid 11.17.2 from the jsDelivr CDN, the 7 files of the Mermaid engine, the 8 chart files, and the 28 type modules. It has no input box and no button, and it describes nothing by itself. Use it to see the files and the order they load in. You need a network connection for Mermaid.
+[test/mermaid/standalone.html](test/mermaid/standalone.html) shows which files to load, and in what order. It loads:
+
+- Mermaid 11.17.2 from the jsDelivr CDN
+- the 7 files of the Mermaid engine
+- the 8 chart files
+- the 28 type modules
+
+The page has no input box and no button, and it describes nothing by itself. You need a network connection for Mermaid.
 
 ### How the Mermaid part is tested
 
