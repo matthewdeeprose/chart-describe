@@ -1,6 +1,6 @@
 {
   "note": "Written by .claude/chart-describe/export-mermaid.mjs. Each hash is the SHA-256 of the file's bytes as written.",
-  "sourceCommit": "76dd4d5e017cb2434fcce9efd28c1de2bc155a1e",
+  "sourceCommit": "077c3a2cef47b2fc8fc9477b089c12ff92ad7f0a",
   "toolSha256": "0c1379f03c4cddc308f02defbc5014640300b3d92d4449c60b5279b5add4f4f9",
   "mermaidVersion": "11.17.2",
   "files": {
@@ -37,7 +37,7 @@
     "src/mermaid/mermaid-accessibility-wardley.js": "02eaca4e85052db24e8eb754e5b0c5ae549369a1f540d2f2c6963accce627346",
     "src/mermaid/mermaid-accessibility-xychart.js": "a98ee28eefed3ecfd8dfe9c3585da0a8d2cafda8153566130c60a67bfbc02729",
     "src/mermaid/mermaid-diagram-detection.js": "685202ec5f574ebb2226005b7aedaf167847938fcc98790d2d8d02a7380e1504",
-    "src/mermaid/mermaid-parse-adapter.js": "8018c0d3f06ad19bcde05897b1d38fac461633d3192005cb5569ce9fb00e691d",
+    "src/mermaid/mermaid-parse-adapter.js": "986f5d2f8d7c4820b07dede8a4f2a1fdb161fde80c1dd269181c4981a3f94ef4",
     "src/mermaid/mermaid-type-primers.js": "9f6aed48c58a0c31e816624d771c3c16e259ad13153c9b5233ac4397999e4da1",
     "test/mermaid/fixtures/architecture-entity/bare.expected.json": "9840ecdc44f4eaa9a83bc74df1f047da93600eeff670899ba6b90e90fed24aaa",
     "test/mermaid/fixtures/architecture-entity/bare.mmd": "d7091ef7769d0efda96babc214887f15115b1dc9963726bf630def7fb91ccdef",
