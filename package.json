@@ -1,7 +1,7 @@
 {
   "name": "chart-describe",
   "version": "0.1.0",
-  "description": "Plain-language descriptions of charts, for people who cannot see them.",
+  "description": "Plain-language descriptions of charts and diagrams, for people who cannot see them.",
   "license": "MIT",
   "private": true,
   "scripts": {
