@@ -168,25 +168,25 @@ Only an array that has lost or replaced its `map` method triggers these. Ordinar
 
 ## Known issues in the Mermaid descriptions
 
-We reviewed these descriptions against the drawn picture, type by type, until none had a regression or a false sentence that an ordinary diagram can reach. The limits below remain. Two labels help you read them:
+We compared each description with the picture Mermaid draws, type by type, and fixed every sentence we found to be false on an ordinary diagram. The limits below remain. Some of them can mislead. Two labels help you read them:
 
 - "Rare" marks a case that needs an unusual diagram.
-- "UPSTREAM" marks a case whose cause is in Mermaid itself.
+- "Cause in Mermaid" marks a limit that comes from how Mermaid itself reads or draws the diagram.
 
 ### All types
 
 - When a diagram carries the author's own `accTitle:` or `accDescr:`, the library uses that text as the description, as the author typed it, and does not escape it. `short` can then hold the `accTitle:` text and `detailed` the `accDescr:` text, with any HTML the author wrote. The return object flags each case with `shortIsAuthorText: true` or `detailedIsAuthorText: true`. `shortHTML` is always escaped. To stay safe, show `shortHTML` with `innerHTML`, or `short` with `textContent`. Show `detailed` with `textContent` whenever `detailedIsAuthorText` is true. Never pass author text to `innerHTML`.
-- A `#` after a space in a frontmatter `title:` starts a YAML comment. Mermaid draws only the text before it, and the description follows the picture. For example, `title: Order #5` reads "Order". To keep the `#`, put the title in quotes.
-- These types draw a frontmatter `title:` but do not read it: flowchart, sequence, user journey, gantt, quadrant, entity relationship, class, git graph, xychart and radar.
-- Rare: in the frontmatter title reader used by state, requirement, packet, treemap, venn, treeView, wardley and cynefin, some forms read differently from the picture. A title with no space after the colon (`title:Cost`) is read although Mermaid draws no title. A YAML anchor or tag (`&x`, `!!str`) is read as part of the title. `title: 0` and `title: false` are read although Mermaid draws no title (UPSTREAM in part). A title made only of a braille blank is read as a title.
-- Rare, UPSTREAM: `title: a < b > c` is drawn by Mermaid as `a &lt; b &gt; c`. The description gives the characters the author typed, except on requirement diagrams, which read the title as drawn.
-- When an author's label already ends in a full stop, the description can add a second one (`"Done.".`).
 - When an author's label contains quotation marks, the description puts its own quotation marks around it, so a listener cannot tell where the label ends (`"Say "hi" now"`).
+- When an author's label already ends in a full stop, the description can add a second one (`"Done.".`).
 - When two things in a diagram have the same name, the description names both the same way and does not say which is which.
 - Where several items tie for "most" or "longest", the description names them all, however many there are.
-- When a drawn diagram's describer fails, the fallback message suggests `accTitle` and `accDescr`. On block and venn diagrams these are parse errors, and on kanban, ishikawa and mindmap diagrams Mermaid draws them as nodes or columns. Rare: only a diagram that draws but whose describer fails reaches this message.
+- A `#` after a space in a frontmatter `title:` starts a YAML comment. Mermaid draws only the text before it, and the description follows the picture. For example, `title: Order #5` reads "Order". To keep the `#`, put the title in quotes.
+- These types draw a frontmatter `title:` but do not read it: flowchart, sequence, user journey, gantt, quadrant, entity relationship, class, git graph, xychart and radar.
+- Rare: in the frontmatter title reader used by state, requirement, packet, treemap, venn, treeView, wardley and cynefin, some forms read differently from the picture. A title with no space after the colon (`title:Cost`) is read although Mermaid draws no title. A YAML anchor or tag (`&x`, `!!str`) is read as part of the title. `title: 0` and `title: false` are read although Mermaid draws no title (cause partly in Mermaid). A title made only of a braille blank is read as a title.
+- Rare. Cause in Mermaid: `title: a < b > c` is drawn by Mermaid as `a &lt; b &gt; c`. The description gives the characters the author typed, except on requirement diagrams, which read the title as drawn.
 - An `accTitle:` line replaces the short description on every type that accepts it. On kanban, ishikawa and mindmap diagrams, Mermaid also draws that line as a column or a node, so the detailed description counts it as one.
-- The standalone page was tested without the toolkit's five private files (theme, controls, full screen, view controls and diagram export). In that test, the core's six calls into those files are guarded and do nothing, and the description panel's copy and download buttons were not run.
+- When a drawn diagram's describer fails, the fallback message suggests `accTitle` and `accDescr`. On block and venn diagrams these are parse errors, and on kanban, ishikawa and mindmap diagrams Mermaid draws them as nodes or columns. Rare: only a diagram that draws but whose describer fails reaches this message.
+- The tests ran on a standalone page that loads only the public files. Parts of the full toolkit, such as theming, full screen and the copy and download buttons, were not tested there.
 
 ### Flowchart
 
@@ -197,14 +197,21 @@ We reviewed these descriptions against the drawn picture, type by type, until no
 - Markdown emphasis in a label or group title (`**bold**`, `_italic_`) is read with its markers.
 - One group whose steps fall into two separate flows is read under two headings, and nothing says they are the same group.
 - Rare: an invisible link (`~~~`) or a link hidden with `linkStyle` can still be told as a connection or a loop. A step list whose names hold commas is not quoted, so "Smith, J" sounds like two names.
-- Rare: loops and splits through empty groups are spoken step by step, not named as a loop or a rejoin. Several arrows to one target each count as a separate way. A loop on a step can switch off its "splits" sentence. A self-link on a group is not narrated. A step whose only way on is a loop to itself is listed as an end.
-- Rare: in "including one decision point, one of which is not connected", the "one of which" can be heard as the decision point. A decision whose "No" branch loops to itself is not called a decision. Steps joined only by open links read as "threads". A group nested in another reads as its sibling. An unlabelled exit beside a labelled one is not said to be the "otherwise". A step labelled `1` reads "1.".
+- Rare: a loop or a split that passes through an empty group is said step by step, not named as a loop or a rejoin.
+- Rare: several arrows to one target each count as a separate way.
+- Rare: a loop on a step can switch off its "splits" sentence.
+- Rare: a link from a group to itself is not said.
+- Rare: a step whose only way on is a loop to itself is listed as an end.
+- Rare: in "including one decision point, one of which is not connected", the "one of which" can be heard as the decision point.
+- Rare: a decision whose "No" branch loops to itself is not called a decision.
+- Rare: steps joined only by open links are called "threads".
+- Rare: a group nested in another is said as its sibling.
+- Rare: an unlabelled exit beside a labelled one is not said to be the "otherwise". A step labelled `1` is said as "1.".
 
 ### State
 
 - The description sorts states into completion, error and operational groups by the words in their names. It can misfile a state: `Published` reads as operational, and `Fail2Ban` or `NotDone` can land in the wrong group.
 - The "Main flow" line can repeat a loop many times, stop before the end of a long chain, or follow only one of several exits.
-- Every state diagram is called "a lifecycle", and small counts are written in digits ("3 states").
 - Fork and join pseudo-states are counted as states. Two regions of a composite separated by `--` are not mentioned. Notes and state descriptions (`s1 : text`) are not read.
 - A self-transition can be told as the way on, or as a return to the start. A composite's own inner start, end and cycle are not tied to the composite.
 - A number inside a transition label can be read as a clause ("when the 2 jobs").
@@ -212,15 +219,15 @@ We reviewed these descriptions against the drawn picture, type by type, until no
 
 ### Gantt
 
-Most gantt rows depend on the reader's time zone.
+Some limits below show only in some time zones, because Mermaid draws some bars from UTC while the description keeps the author's dates. A chart written with dates only, with no clock times and no `excludes`, avoids most of them.
 
-- UPSTREAM: under `excludes weekends`, a duration in hours that runs into a weekend is read from Mermaid's data, which skips the weekend, while Mermaid draws the bar for the elapsed hours. A 40-hour task from Friday 20:00 reads as ending on Monday at 12:00, while its bar ends on Sunday at 12:00.
-- UPSTREAM: under a `dateFormat` with a time, a bare date is read as the author's midnight, while Mermaid draws it from midnight UTC. A task chained after a whole-day task carries the same offset into its clock time.
-- UPSTREAM: under `dateFormat X`, Mermaid reads the number as milliseconds, and the description gives the date Mermaid holds.
+- Cause in Mermaid: under `excludes weekends`, a duration in hours that runs into a weekend is read from Mermaid's data, which skips the weekend, while Mermaid draws the bar for the elapsed hours. A 40-hour task from Friday 20:00 reads as ending on Monday at 12:00, while its bar ends on Sunday at 12:00.
+- Cause in Mermaid: under a `dateFormat` with a time, a bare date is read as the author's midnight, while Mermaid draws it from midnight UTC. A task chained after a whole-day task carries the same offset into its clock time.
+- Cause in Mermaid: under `dateFormat X`, Mermaid reads the number as milliseconds, and the description gives the date Mermaid holds.
 - Rare: under `dateFormat X`, a duration written as a bare number (`3600`) can give an end before the start.
 - A task that runs `until` a task starting at the same moment reads "lasting one calendar day", while Mermaid draws no bar.
 - A task chained after a task that does not exist reads from today's date.
-- Several first-review rows stand:
+- These limits also remain:
   - The takeaway names only the first critical task.
   - A repeated section name is counted as a new section.
   - A `vert` marker is read as a task.
@@ -238,7 +245,7 @@ Most gantt rows depend on the reader's time zone.
 - In a deployment diagram, some sentences say "boundary" where the diagram's word is "deployment node".
 - "One of them external" is said even when there is only one. A deployment node with no technology reads "using "node"", which is the word the picture prints. "Four elements in four boundaries" does not say how the boundaries nest.
 - Rare: when an alias is reused, so that Mermaid draws less than the code holds, the sentence about what is not drawn can start with a numeral, name only the first reused alias, or fail to name a lost element. An element written before a boundary with the same alias is listed though it is not drawn.
-- UPSTREAM: Mermaid throws an error for a relationship into a part it does not draw, and for a global boundary with any relationship. `Boundary("", ...)` can stop Mermaid's parser from returning. Two empty boundaries are drawn on top of each other.
+- Cause in Mermaid: Mermaid throws an error for a relationship into a part it does not draw, and for a global boundary with any relationship. `Boundary("", ...)` can stop Mermaid's parser from returning. Two empty boundaries are drawn on top of each other.
 
 ### Timeline
 
@@ -262,7 +269,11 @@ Most gantt rows depend on the reader's time zone.
 - Rare: a task line with a colon in its name (`Step 1: part 2: 3: Me`) is read differently from the picture. A score typed `03` is read as "03".
 - The "highest" and "lowest" score sentences use the chart's own range, so in a chart scored only 1 and 2, "2" is called the highest. In a tie for "most steps", only one section is named.
 - An entity code such as `#35;` in a name is read as typed, while the picture prints the character.
-- Rare: a task or a title written on the `journey` line itself is not read. A frontmatter line that starts with `journey` is mistaken for the header. An empty `section` after tasks is counted. A journey with no tasks leaves its headings empty. An actor named like a JavaScript property (`constructor`) can be missed or added.
+- Rare: a task or a title written on the `journey` line itself is not read.
+- Rare: a frontmatter line that starts with `journey` is mistaken for the header.
+- Rare: an empty `section` after the tasks is counted.
+- Rare: a journey with no tasks leaves its headings empty.
+- Rare: an actor named like a JavaScript property (`constructor`) can be missed or added.
 
 ### Sequence
 
@@ -285,11 +296,11 @@ Most gantt rows depend on the reader's time zone.
 - Lollipop interface circles are not counted.
 - A return type written with a leading colon reads "returns : void". The list of unrelated classes drops a class's generic type.
 - Rare: a bracket label with two tildes (`~5 to ~10`) is read as a generic. A two-headed dependency reads "are linked". A self-association with multiplicities repeats its clause. Unusual multiplicity words are spoken as written. A label holding `&` and a tag gains a space before its colon.
-- Rare, UPSTREAM in part: nested generics (`Map~K, List~int~~`) are garbled by Mermaid, and the description garbles them too.
+- Rare. Cause partly in Mermaid: nested generics (`Map~K, List~int~~`) are garbled by Mermaid, and the description garbles them too.
 
 ### Entity relationship
 
-- A self-relationship reads its reverse clause in the same words as the forward one (kept by ruling).
+- A self-relationship reads its reverse clause in the same words as the forward one (by design).
 - Rare: an entity whose label matches another entity's name reads as one entity related to itself. A key repeated in a column (`PK, PK`) is read twice.
 
 ### Sankey
@@ -307,7 +318,7 @@ Most gantt rows depend on the reader's time zone.
 ### Block
 
 - "To the right" under a block that spans several columns can mean a block in the row below, under its right half.
-- UPSTREAM: a block arrow with two directions (`<["x"]>(right, down)`) reads "an arrow pointing right and down", while Mermaid draws a triangle with no head.
+- Cause in Mermaid: a block arrow with two directions (`<["x"]>(right, down)`) reads "an arrow pointing right and down", while Mermaid draws a triangle with no head.
 - A repeated direction reads "up and up".
 
 ### Requirement
@@ -320,7 +331,7 @@ Most gantt rows depend on the reader's time zone.
 
 - A one-column board reads "one card in one column", then names the column.
 - Rare: Font Awesome icon text in a column or card is read as written.
-- Rare, UPSTREAM: when a ticket holds a `$` pattern, the description's link uses the ticket as typed, while Mermaid's link differs. A `mailto:` ticket base gives no link in the description.
+- Rare. Cause in Mermaid: when a ticket holds a `$` pattern, the description's link uses the ticket as typed, while Mermaid's link differs. A `mailto:` ticket base gives no link in the description.
 - Rare: a priority typed with an entity code reads as "not drawn". A label that looks like the description's own words can be mistaken for them.
 
 ### Packet
@@ -351,7 +362,7 @@ Most gantt rows depend on the reader's time zone.
 - "Most causes" counts causes under one category, but it can sound like the total.
 - A very long effect makes the short description very long.
 - Rare: a label that is only a quotation mark reads `"""`.
-- UPSTREAM: Mermaid draws `A & B <br/> C` as `A &amp; B C`. The description reads `A & B C`.
+- Cause in Mermaid: Mermaid draws `A & B <br/> C` as `A &amp; B C`. The description reads `A & B C`.
 
 ### Wardley
 
@@ -359,7 +370,6 @@ Most gantt rows depend on the reader's time zone.
 - A heading "Components" is followed by a table with the caption "Components", so a screen reader says the word twice.
 - "Spans its variants from evolution 20 to evolution 20" is said when all variants sit at one point.
 - "Two more links are written in the code, not drawn" is said when no drawn link is counted.
-- A plain link reads "is joined to". Whether it should read "depends on" is an open question.
 - A very long title makes the short description very long.
 - Rare: an evolved anchor reads "One component evolves". A pipeline variant with its parent's name, or two pipelines each with a variant of one name, read the same name twice.
 
@@ -368,10 +378,6 @@ Most gantt rows depend on the reader's time zone.
 - The short description and the Summary count every item written in a domain. Mermaid draws at most three items in Confusion, and many items in one domain can spill into a neighbouring region. The overview discloses items that are not drawn.
 - A very long title makes the short description very long. When all five domains tie for "most items", all five are named.
 - An arrow from a domain to itself is not narrated, and Mermaid draws none.
-
-### Info
-
-- The short description says "Mermaid" twice: "A Mermaid information panel showing Mermaid version 11.17.2."
 
 ### Architecture
 
@@ -387,5 +393,14 @@ Most gantt rows depend on the reader's time zone.
   - Services with no icons are said to be "represented by icons".
   - Three nested groups are called "a complex hierarchical organisation".
   - A service outside an empty group is said to be "organised into 1 group".
-- Side wording such as "from the top to the bottom" can be heard as a direction of travel. Icon names are given in several forms, some with slashes. A junction whose only connections are to other junctions has an empty list. Arrowheads on junction edges are not read. Small counts are written in digits.
-- Rare: a service connected to itself reads "A connects with A". Markdown in an edge label is read with its markers, and an entity code in an edge label is read as typed. Mermaid prints `&#35;` for one such code (UPSTREAM).
+- Side wording such as "from the top to the bottom" can be heard as a direction of travel. Icon names are given in several forms, some with slashes. A junction whose only connections are to other junctions has an empty list. Arrowheads on junction edges are not read.
+- Rare: a service connected to itself reads "A connects with A". Markdown in an edge label is read with its markers, and an entity code in an edge label is read as typed. Mermaid prints `&#35;` for one such code (cause in Mermaid).
+
+### Wording we may change
+
+These are choices of wording, not mistakes. We may change them.
+
+- State: every state diagram is called "a lifecycle", and small counts are written in digits ("3 states").
+- Wardley: a plain link is said as "is joined to". "Depends on" may suit Wardley maps better.
+- Info: the short description says "Mermaid" twice.
+- Architecture: small counts are written in digits.

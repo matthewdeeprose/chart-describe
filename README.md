@@ -43,6 +43,13 @@ Read [docs/STANDARD.md](docs/STANDARD.md) to see every wording rule for the thre
 - You need a network connection. The page loads Chart.js 4.5.1 from the jsDelivr CDN.
 - The config and the wiring are in [examples/chartjs-example.js](examples/chartjs-example.js).
 
+[examples/demo.html](examples/demo.html) is a second page with both demos. Chart.js has a bar chart and a pie chart. Mermaid has a pie chart, a flowchart, a line chart, a Gantt chart and a sequence diagram. You can edit the values, and the descriptions update as you type.
+
+- Open the file in a browser. It works from a local file and from a web server. We opened it both ways in a headless browser, and both showed the charts and their descriptions.
+- You need a network connection. The page loads Chart.js 4.5.1 and Mermaid 11.17.2 from the jsDelivr CDN.
+
+[chart-describe.css](chart-describe.css) is a stylesheet for the descriptions. It styles them under a `.chart-describe` wrapper, so it cannot touch the rest of your page. It has light, dark and forced-colours rules, and colours you can change with custom properties.
+
 ## Get the files
 
 Clone or download this repository. The library is the `src/` folder. There is nothing to install and nothing to build.
