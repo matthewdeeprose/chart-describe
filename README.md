@@ -421,6 +421,16 @@ This runs Node's built-in test runner. There is nothing to install.
 - Each of the 181 goldens in `test/goldens/` is a chart input with the exact output the library gave for it. If any word changes, a test fails.
 - Further tests check that markup in a title or a label cannot get through.
 
+## Why it describes charts in words
+
+We give you a written description, not an interactive chart or another alternative. A screen reader reads written words without any new controls to learn, and the words still work in print and in a document you share.
+
+The descriptions follow the practice educators recommend for describing diagrams. The detailed description uses the structure that screen reader users and many neurodivergent readers value: headings to move between sections, lists for the facts, and a data table wherever the data allows one.
+
+Our Mermaid descriptions follow the same principles, and apply them in the way each type of diagram needs. A Gantt chart and a mindmap, for example, are described in different ways.
+
+The Key Insights section gives you, at a glance, what a sighted reader takes from the chart in its first 10 to 20 seconds, such as the largest and smallest values and the total.
+
 ## How it differs from other tools
 
 Other projects also help people who cannot see a chart. We know of these three, and we describe them as we understand them:
