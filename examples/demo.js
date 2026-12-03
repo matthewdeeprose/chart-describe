@@ -399,7 +399,7 @@
     }
 
     byId("mm-code").addEventListener("input", mmScheduleRun);
-    byId("mm-code").value = MERMAID_STARTERS.pie;
+    byId("mm-code").value = MERMAID_STARTERS.flowchart;
     mmRun();
   }
 
