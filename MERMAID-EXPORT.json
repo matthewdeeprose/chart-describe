@@ -1,7 +1,7 @@
 {
   "note": "Written by .claude/chart-describe/export-mermaid.mjs. Each hash is the SHA-256 of the file's bytes as written.",
   "sourceCommit": "76dd4d5e017cb2434fcce9efd28c1de2bc155a1e",
-  "toolSha256": "9ec4910e9e2afcd140620fc6d514170b27f741ea1a07d84aba6aa4762ffb75f0",
+  "toolSha256": "0c1379f03c4cddc308f02defbc5014640300b3d92d4449c60b5279b5add4f4f9",
   "mermaidVersion": "11.17.2",
   "files": {
     "src/mermaid/mermaid-accessibility-architecture.js": "2921963b8ade0147f5e62d8067b366b09788a46659c9535ad04d1d490c1ad0a2",
@@ -3115,7 +3115,7 @@
     "test/mermaid/fixtures/xychart-tied-extremes/tied-minima.mmd": "320e2125c3f9ce725c7c2dbb85a35b5c218c2d005d05a1984f69ea1b039e2985",
     "test/mermaid/fixtures/xychart-tied-extremes/twin-peaks.expected.json": "8d5a7ca865553b7188ad253bb55839b82b3b6a121af712f06505d188f7b8704c",
     "test/mermaid/fixtures/xychart-tied-extremes/twin-peaks.mmd": "27cf4369dfd17e7900fbc4f2627ddbb3810d654d5854cd429cfbe7c14d40c765",
-    "test/mermaid/standalone.html": "97b4861df7bd2a325a986bdc8888bbdb7c1f2d0d85c57a8900c23d9ee77dad25",
+    "test/mermaid/standalone.html": "1d90edd9920b13166c092afd08f7858b27433fc87640e6339e83bee8d102db8a",
     "tools/gen-primers.mjs": "6455fb7b50c5d36d0cab4f0e5796a1d52e279e5994ccc605df7388320854e733",
     "tools/mermaid-type-primers-2026-11-03.md": "bea20e3ac9a3b408f47498bb7c79db4200dd244022673a23232d12a3200937e4"
   }
