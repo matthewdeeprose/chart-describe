@@ -261,7 +261,6 @@
   .chart-describe h5,
   .chart-describe h6 {
     color: CanvasText;
-    border-inline-start-color: CanvasText;
   }
 
   .chart-describe li::marker {
