@@ -72,8 +72,6 @@
   font-size: 1.125rem;
   line-height: 1.3;
   margin: 1.25rem 0 0.5rem;
-  padding-inline-start: 0.6rem;
-  border-inline-start: 0.3rem solid var(--cd-heading);
 }
 
 .chart-describe > :first-child,
