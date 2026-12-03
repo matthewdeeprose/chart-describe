@@ -1,0 +1,385 @@
+<!doctype html>
+<!--
+  chart-describe demo page.
+  Copyright (c) 2026 Matthew Deeprose. MIT License.
+  Everything on this page comes from this folder plus two pinned libraries
+  (Chart.js 4.5.1 and Mermaid 11.17.2) from jsDelivr.
+-->
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>chart-describe demo</title>
+    <link rel="stylesheet" href="../chart-describe.css" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --page-bg: #ffffff;
+        --page-text: #1a1a1a;
+        --page-border: #767676;
+        --page-focus: #0b5cad;
+        --page-error: #a30f0f;
+        --button-bg: #f0f0f0;
+        --field-bg: #ffffff;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --page-bg: #1b1b1b;
+          --page-text: #f0f0f0;
+          --page-border: #8c8c8c;
+          --page-focus: #9fc9ff;
+          --page-error: #ff9d9d;
+          --button-bg: #333333;
+          --field-bg: #262626;
+        }
+      }
+
+      body {
+        margin: 0;
+        background: var(--page-bg);
+        color: var(--page-text);
+        font-family: system-ui, sans-serif;
+        line-height: 1.5;
+      }
+
+      main {
+        max-width: 56rem;
+        margin: 0 auto;
+        padding: 1rem;
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.25;
+      }
+
+      h2 {
+        margin-block-start: 2.5rem;
+        padding-block-start: 1rem;
+        border-block-start: 2px solid var(--page-border);
+      }
+
+      .skip-link {
+        position: absolute;
+        inset-inline-start: 0.5rem;
+        inset-block-start: -4rem;
+        padding: 0.5rem 1rem;
+        background: var(--page-bg);
+        color: var(--page-text);
+        border: 2px solid var(--page-text);
+        z-index: 10;
+      }
+
+      .skip-link:focus {
+        inset-block-start: 0.5rem;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      :focus-visible {
+        outline: 3px solid var(--page-focus);
+        outline-offset: 2px;
+      }
+
+      fieldset {
+        border: 1px solid var(--page-border);
+        border-radius: 0.25rem;
+        margin: 0 0 1rem;
+        padding: 0.5rem 1rem 0.75rem;
+        min-width: 0;
+      }
+
+      legend {
+        font-weight: 700;
+        padding: 0 0.4rem;
+      }
+
+      .radio-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 1.5rem;
+      }
+
+      .radio-row label {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        min-height: 2rem;
+      }
+
+      .value-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem 1rem;
+      }
+
+      .value-field {
+        display: flex;
+        flex-direction: column;
+        gap: 0.2rem;
+      }
+
+      input[type="number"] {
+        width: 6.5rem;
+        font: inherit;
+        padding: 0.35rem 0.5rem;
+        background: var(--field-bg);
+        color: var(--page-text);
+        border: 2px solid var(--page-border);
+        border-radius: 0.25rem;
+      }
+
+      textarea {
+        display: block;
+        box-sizing: border-box;
+        width: 100%;
+        font-family: ui-monospace, Consolas, monospace;
+        font-size: 0.95rem;
+        line-height: 1.4;
+        padding: 0.5rem;
+        background: var(--field-bg);
+        color: var(--page-text);
+        border: 2px solid var(--page-border);
+        border-radius: 0.25rem;
+      }
+
+      [aria-invalid="true"] {
+        border-color: var(--page-error);
+      }
+
+      button {
+        font: inherit;
+        padding: 0.45rem 1.1rem;
+        background: var(--button-bg);
+        color: var(--page-text);
+        border: 2px solid var(--page-text);
+        border-radius: 0.25rem;
+        cursor: pointer;
+      }
+
+      .message {
+        margin: 0.5rem 0 0;
+        padding: 0.4rem 0.75rem;
+        border-inline-start: 0.3rem solid var(--page-error);
+        color: var(--page-error);
+        font-weight: 700;
+      }
+
+      .message[hidden] {
+        display: none;
+      }
+
+      .help {
+        margin: 0.5rem 0 1rem;
+      }
+
+      /* The drawing sits on white in both colour schemes, so the chart and
+         diagram colours keep the contrast they were chosen for. */
+      .chart-box {
+        position: relative;
+        height: 22rem;
+        max-width: 100%;
+        background: #ffffff;
+        border: 1px solid var(--page-border);
+        margin: 0 0 1rem;
+      }
+
+      .diagram-box {
+        background: #ffffff;
+        color: #1a1a1a;
+        border: 1px solid var(--page-border);
+        margin: 0 0 1rem;
+        padding: 0.5rem;
+      }
+
+      .diagram-box svg {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .scroll-box {
+        overflow-x: auto;
+        max-width: 100%;
+      }
+
+      .error-pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        margin: 0.5rem 0 0;
+        font-size: 0.9rem;
+      }
+
+      @media (forced-colors: active) {
+        .skip-link,
+        button,
+        input[type="number"],
+        textarea {
+          border-color: ButtonText;
+        }
+
+        :focus-visible {
+          outline-color: Highlight;
+        }
+
+        .message {
+          border-inline-start-color: CanvasText;
+          color: CanvasText;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" id="skip-link" href="#main">Skip to the demos</a>
+
+    <main id="main">
+      <h1>chart-describe demo</h1>
+      <p>
+        chart-describe writes a short and a detailed description of a chart, in
+        plain words, for people who cannot see it. Change a value or some
+        diagram code below, and the words change with it.
+      </p>
+      <p>
+        The page uses only the files in this folder, plus Chart.js and Mermaid.
+        The numbers are made up.
+      </p>
+
+      <h2 id="chartjs-heading">Chart.js demo</h2>
+
+      <fieldset>
+        <legend>Chart type</legend>
+        <div class="radio-row">
+          <label><input type="radio" id="cj-type-bar" name="cj-type" value="bar" checked /> Bar</label>
+          <label><input type="radio" id="cj-type-pie" name="cj-type" value="pie" /> Pie</label>
+        </div>
+      </fieldset>
+
+      <fieldset id="cj-values" aria-describedby="cj-help">
+        <legend id="cj-values-legend">Values</legend>
+        <div class="value-grid" id="cj-fields"></div>
+      </fieldset>
+      <p class="help" id="cj-help">Change a number to see the chart and its description change.</p>
+      <p class="message" id="cj-message" hidden></p>
+      <p><button type="button" id="cj-reset">Reset</button></p>
+
+      <div class="chart-box">
+        <canvas id="cj-canvas" role="img" aria-labelledby="cj-short"></canvas>
+      </div>
+
+      <h3 id="cj-short-heading">Short description</h3>
+      <div class="chart-describe" id="cj-short"></div>
+      <h3 id="cj-detailed-heading">Detailed description</h3>
+      <div class="chart-describe" id="cj-detailed"></div>
+
+      <h2 id="mermaid-heading">Mermaid demo</h2>
+
+      <fieldset>
+        <legend>Diagram type</legend>
+        <div class="radio-row">
+          <label><input type="radio" id="mm-type-pie" name="mm-type" value="pie" checked /> Pie</label>
+          <label><input type="radio" id="mm-type-flowchart" name="mm-type" value="flowchart" /> Flowchart</label>
+          <label><input type="radio" id="mm-type-line" name="mm-type" value="line" /> Line chart</label>
+          <label><input type="radio" id="mm-type-gantt" name="mm-type" value="gantt" /> Gantt</label>
+          <label><input type="radio" id="mm-type-sequence" name="mm-type" value="sequence" /> Sequence</label>
+        </div>
+      </fieldset>
+
+      <p>
+        <label for="mm-code"><strong>Diagram code</strong> (you can edit it)</label>
+      </p>
+      <textarea id="mm-code" rows="12" spellcheck="false" aria-describedby="mm-help"></textarea>
+      <p class="help" id="mm-help">
+        Some edits confuse the description: more x-axis labels than values in a
+        line chart, a negative or very large value, a new decision after the
+        last step of a flowchart, and a capital letter in a Gantt length such as
+        10D.
+      </p>
+      <div class="message" id="mm-message" hidden>
+        <p id="mm-message-text">
+          The diagram has a mistake, so the description shows the last version
+          that worked.
+        </p>
+        <details>
+          <summary>Details for people who write Mermaid</summary>
+          <pre class="error-pre" id="mm-error-text"></pre>
+        </details>
+      </div>
+
+      <div class="scroll-box" id="mm-scroll" data-scroll-label="Diagram">
+        <div class="diagram-box" id="mm-diagram" role="img" aria-labelledby="mm-short"></div>
+      </div>
+
+      <h3 id="mm-short-heading">Short description</h3>
+      <div class="chart-describe" id="mm-short"></div>
+      <h3 id="mm-detailed-heading">Detailed description</h3>
+      <div class="chart-describe" id="mm-detailed"></div>
+    </main>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.js"
+      integrity="sha384-hfkuqrKeWFmnTMWN31VWyoe8xgdTADD11kgxmdpx2uyE6j5Az5uZq6u6AKYYmAOw"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.min.js"
+      integrity="sha384-EOXBFmc3gx5mb+vn0vPvvGqACToJD24hhacX5Yx+8NUUQrHIle/Qi5Bg9o3zKwW2"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- The Mermaid engine: 7 files, core last of the engine set -->
+    <script src="../src/mermaid/mermaid-accessibility-utils.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-export-utils.js"></script>
+    <script src="../src/mermaid/mermaid-diagram-detection.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-common.js"></script>
+    <script src="../src/mermaid/mermaid-parse-adapter.js"></script>
+    <script src="../src/mermaid/mermaid-type-primers.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-core.js"></script>
+
+    <!-- The chart core (8 files), then the Chart.js adapter -->
+    <script src="../src/text.js"></script>
+    <script src="../src/model.js"></script>
+    <script src="../src/render.js"></script>
+    <script src="../src/charts-shared.js"></script>
+    <script src="../src/charts-xychart.js"></script>
+    <script src="../src/charts-pie.js"></script>
+    <script src="../src/charts-radar.js"></script>
+    <script src="../src/charts.js"></script>
+    <script src="../src/chartjs.js"></script>
+
+    <!-- The 28 Mermaid diagram types -->
+    <script src="../src/mermaid/mermaid-accessibility-pie.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-flowchart.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-gantt.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-state.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-mindmap.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-timeline.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-user-journey.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-sequence.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-block.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-c4.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-kanban.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-radar.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-info.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-requirement.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-packet.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-treemap.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-venn.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-treeview.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-ishikawa.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-wardley.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-cynefin.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-architecture.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-quadrant.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-er.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-class.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-git.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-sankey.js"></script>
+    <script src="../src/mermaid/mermaid-accessibility-xychart.js"></script>
+
+    <script src="demo.js"></script>
+  </body>
+</html>
