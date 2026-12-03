@@ -196,6 +196,7 @@ We compared each description with the picture Mermaid draws, type by type, and f
 - Where a split inside a split rejoins at one step, the join sentence names only some of the paths that meet there.
 - Markdown emphasis in a label or group title (`**bold**`, `_italic_`) is read with its markers.
 - One group whose steps fall into two separate flows is read under two headings, and nothing says they are the same group.
+- A node made into a link with `click ... href` is not said to be a link, and its address is not given.
 - Rare: an invisible link (`~~~`) or a link hidden with `linkStyle` can still be told as a connection or a loop. A step list whose names hold commas is not quoted, so "Smith, J" sounds like two names.
 - Rare: a loop or a split that passes through an empty group is said step by step, not named as a loop or a rejoin.
 - Rare: several arrows to one target each count as a separate way.
