@@ -1,6 +1,6 @@
 # chart-mermaid-describe
 
-chart-mermaid-describe writes plain-language descriptions of Chart.js charts and Mermaid diagrams, for people who cannot see them. You give it the facts of a chart or diagram. It gives you words. The stylesheet and the CSS class keep the name `chart-describe`.
+chart-mermaid-describe writes plain-language descriptions of Chart.js charts and Mermaid diagrams, for people who cannot see them. It reads the code you give Chart.js or Mermaid, and gives you a written description.
 
 To see it work, open [examples/demo.html](examples/demo.html) in a browser. It has a Chart.js demo and a Mermaid demo. Both example pages are described under [Try the examples](#try-the-examples).
 
@@ -49,7 +49,7 @@ Read [docs/STANDARD.md](docs/STANDARD.md) to see every wording rule for the thre
 - You need a network connection. The page loads Chart.js 4.5.1 from the jsDelivr CDN.
 - The config and the wiring are in [examples/chartjs-example.js](examples/chartjs-example.js).
 
-[chart-describe.css](chart-describe.css) is a stylesheet for the descriptions. It styles them under a `.chart-describe` wrapper, so it cannot touch the rest of your page. It has light, dark and forced-colours rules, and colours you can change with custom properties.
+[chart-describe.css](chart-describe.css) is a stylesheet for the descriptions. It styles them under a `.chart-describe` wrapper, so it cannot touch the rest of your page. It has light, dark and forced-colours rules, and colours you can change with custom properties. The stylesheet and the CSS class keep the library's first name, `chart-describe`.
 
 ## Get the files
 
