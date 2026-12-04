@@ -70,6 +70,9 @@ For charts, load these files with script tags, in this order:
 <script src="src/charts-pie.js"></script>
 <script src="src/charts-radar.js"></script>
 <script src="src/charts.js"></script>
+<script src="src/chartjs-read.js"></script>
+<script src="src/chartjs-cartesian.js"></script>
+<script src="src/chartjs-proportion.js"></script>
 <script src="src/chartjs.js"></script>
 ```
 

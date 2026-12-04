@@ -1,4 +1,4 @@
-// Loads the nine source files in their documented order and returns their public objects.
+// Loads the twelve source files in their documented order and returns their public objects.
 // Each file also puts its object on globalThis, because the files find each other there.
 "use strict";
 
@@ -14,10 +14,13 @@ const LOAD_ORDER = [
   "charts-pie.js",
   "charts-radar.js",
   "charts.js",
+  "chartjs-read.js",
+  "chartjs-cartesian.js",
+  "chartjs-proportion.js",
   "chartjs.js",
 ];
 
-const [text, model, render, shared, xychart, pie, radar, charts, chartjs] = LOAD_ORDER.map((name) =>
+const [text, model, render, shared, xychart, pie, radar, charts, chartjsRead, chartjsCartesian, chartjsProportion, chartjs] = LOAD_ORDER.map((name) =>
   require(path.join(SRC, name)),
 );
 
@@ -89,4 +92,4 @@ function collect(kind, built, shortHTML, detailedHTML) {
   return { detailedHTML, textDetailed: plain.detailed, markdownDetailed: markdown.detailed };
 }
 
-module.exports = { text, model, render, shared, xychart, pie, radar, charts, chartjs, decode, decodeArgs, runEntry, LOAD_ORDER };
+module.exports = { text, model, render, shared, xychart, pie, radar, charts, chartjsRead, chartjsCartesian, chartjsProportion, chartjs, decode, decodeArgs, runEntry, LOAD_ORDER };
