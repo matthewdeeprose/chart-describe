@@ -142,7 +142,7 @@ These are the reasons:
 - `unsupported-type`: the chart is any other type that is not bar, line or pie.
 - `unsupported-series-type`: a series has its own `type` that is not bar or line, or, in a pie, not pie.
 - `multi-line-title`: the title runs over more than one line.
-- `hidden-series`: a series is hidden (`hidden: true`).
+- `hidden-series`: a series is hidden (`hidden: true`, or any other value Chart.js reads as true, such as `1` or `"yes"`).
 - `stacked`: the bars or lines are stacked.
 - `named-stack-groups`: a dataset sets `stack`.
 - `multiple-value-axes`: the chart has more than one value axis.
@@ -158,7 +158,7 @@ These are the reasons:
 - `pie-length-mismatch`: a pie has a different number of names and values.
 - `partial-circle`: a pie does not draw a whole circle (`circumference` is not 360).
 - `non-finite-total`: the values add up to more than a number can hold.
-- `invalid-config`: the config is malformed, or it sets something that would make the words differ from the picture, such as a window on the category scale.
+- `invalid-config`: the config is malformed, or it sets something that would make the words differ from the picture, such as a window on the category scale, `parsing: false` on a bar or line chart with plain numbers, or `options.plugins: null`.
 - `builder-error`: the config passed the checks, but writing the words failed.
 
 ## Mermaid diagrams

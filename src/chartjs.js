@@ -217,9 +217,11 @@
    * or callback. Every visible series must be currency with one shared
    * symbol, or every one a percentage; anything else (basic mode, numbers,
    * mixed types, mixed symbols) is null.
+   * @param {Array<Object>} datasets - `config.data.datasets`
+   * @param {Array<Object>} series - The model's series, one per dataset, whose `shown` was read once from `hidden`
    */
-  function declaredFormat(datasets) {
-    const visible = datasets.filter((ds) => ds.hidden !== true);
+  function declaredFormat(datasets, series) {
+    const visible = datasets.filter((ds, i) => series[i].shown);
     if (visible.length === 0) return null;
 
     if (visible.every((ds) => ds._columnType === GB_DECLARED.TYPE_PERCENTAGE)) {
@@ -277,7 +279,9 @@
         key: null,
         name: orNull(ds.label),
         kind: KIND_BY_TYPE[ds.type || config.type] || null,
-        shown: ds.hidden !== true,
+        // Chart.js hides a dataset whose own `hidden` is truthy (isDatasetVisible reads `!dataset.hidden`), so `1` or "yes" hides it as
+        // `true` does: measured in 4.5.1, 0 pixels differ. It is read once here, and everything after uses `shown`.
+        shown: !ds.hidden,
         // Array.from visits holes (`[1,,3]`), where map skips them, so a hole
         // reads as the null that an explicit `undefined` already reads as.
         values: isPoints
@@ -315,7 +319,7 @@
     const min = authorBound(valueScale, "min");
     const max = authorBound(valueScale, "max");
     // The proportion family has no value axis, so a pie never carries a format.
-    const format = family !== "proportion" ? declaredFormat(datasets) : null;
+    const format = family !== "proportion" ? declaredFormat(datasets, series) : null;
     const hasValueAxis =
       family !== "proportion" &&
       (valueTitle !== null || min !== null || max !== null || format !== null);
@@ -400,6 +404,12 @@
   const SUPPORTED = Object.freeze({ supported: true });
   const isFiniteNumber = (v) => typeof v === "number" && Number.isFinite(v);
 
+  /** True when `options.plugins` is null, which Chart.js 4.5.1 cannot draw (measured on bar, line and pie: it throws). */
+  const pluginsAreNull = (config) => {
+    const options = config.options;
+    return options !== null && typeof options === "object" && options.plugins === null;
+  };
+
   /** A title written with a line break is drawn on several lines, like an array title. */
   const hasLineBreak = (title) => typeof title === "string" && /[\r\n]/.test(title);
 
@@ -457,6 +467,9 @@
     if (model.series.some((r) => r.values.some((v) => !isFiniteNumber(v)))) {
       return unsupported(REASONS.NON_NUMERIC_VALUES);
     }
+
+    // Chart.js 4.5.1 throws while it builds a chart whose `options.plugins` is null (its colours plugin reads a property of it), so nothing is drawn.
+    if (pluginsAreNull(config)) return unsupported(REASONS.INVALID_CONFIG);
 
     // What is left depends on the family. Each family's own classifier gives a reason or null, in the order it has always applied them.
     const reason =

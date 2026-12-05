@@ -223,6 +223,8 @@
     if (hasOptionsScaleLabels(options)) return REASONS.INVALID_CONFIG;
     // Chart.js shows only the categories between the index scale's min and max, and the shared builders would describe every one.
     if (hasCategoryWindow(scales[model.orientation === ORIENTATION_HORIZONTAL ? "y" : "x"])) return REASONS.INVALID_CONFIG;
+    // With `parsing: false` Chart.js takes each plain number as an already parsed row with no x or y, and draws nothing for it.
+    if (hasParsingOff(config, options)) return REASONS.INVALID_CONFIG;
     return null;
   }
 
@@ -230,17 +232,75 @@
   // Composition
   // ---------------------------------------------------------------------
 
+  /** True for an object or an array: something whose properties Chart.js reads as options. */
+  const isOptionObject = (value) => value !== null && typeof value === "object";
+
   /**
-   * Does Chart.js draw the series name? It does, in its legend, unless the
-   * author sets `options.plugins.legend.display` to false. The xychart
-   * builder needs to know, because it names the series only when the picture
-   * does.
+   * Is the font of a legend entry one that draws its text? A font that is not set takes Chart.js's own, which does. A size that is set must be
+   * a number above zero, or a string Chart.js reads as one (it reads a string size with parseInt). A size of 0, "0" or one from a function draws
+   * no text that can be read (measured in Chart.js 4.5.1), so it is not known to draw the name.
+   * @param {*} font - `options.plugins.legend.labels.font`
+   * @returns {boolean} True when the text is drawn at a size above zero
+   */
+  function legendFontDraws(font) {
+    if (font === undefined) return true;
+    if (!isOptionObject(font)) return false;
+    const size = font.size;
+    if (size === undefined) return true;
+    const read = typeof size === "string" ? Number.parseInt(size, 10) : size;
+    return typeof read === "number" && Number.isFinite(read) && read > 0;
+  }
+
+  /**
+   * Does Chart.js draw the series name? It does, in its legend, by default. The xychart builder needs to know, because it names the series in
+   * place of an untitled y-axis only when the picture does. This answers true only for a legend that Chart.js 4.5.1 was measured to draw with the
+   * series name in it, and false for every other form, because saying less is never false. Measured as drawing no legend, or no name: `legend` false
+   * or null and `plugins` false (the legend plugin does not run); `display` 0, null, "", NaN or a function that returns false (the legend runs and
+   * draws nothing); a `labels.filter` that drops the entry; `labels.generateLabels`, which draws the author's own text; a font size of 0. A filter
+   * or a function cannot be read from the config, so either is taken as not drawing the name. `plugins: null` makes Chart.js throw. Each part is
+   * read once.
    * @param {Object} config - A Chart.js config
-   * @returns {boolean} True when the legend is drawn
+   * @returns {boolean} True when the legend is drawn with the series name in it
    */
   function legendIsDrawn(config) {
-    const plugins = (config.options && config.options.plugins) || {};
-    return !(plugins.legend && plugins.legend.display === false);
+    const options = isOptionObject(config.options) ? config.options : {};
+    const plugins = options.plugins;
+    if (plugins === undefined) return true;
+    if (!isOptionObject(plugins)) return false;
+    const legend = plugins.legend;
+    if (legend === undefined || legend === true) return true;
+    if (!isOptionObject(legend)) return false;
+    // Chart.js draws the legend when `display` is truthy, and its default is true. A function is resolved by Chart.js and cannot be read here.
+    const display = legend.display;
+    if (typeof display === "function") return false;
+    if (display !== undefined && !display) return false;
+    const labels = legend.labels;
+    if (labels === undefined) return true;
+    if (!isOptionObject(labels)) return false;
+    if (labels.filter !== undefined || labels.generateLabels !== undefined) return false;
+    return legendFontDraws(labels.font);
+  }
+
+  /**
+   * Does Chart.js take a bar or line dataset's rows as already parsed? It reads `parsing` from the dataset, then `options.datasets.<the dataset's
+   * type>`, then `options`, and the first that is not undefined wins. When that is `false`, a plain number has no x and no y, and Chart.js 4.5.1 draws
+   * no bar and no line (measured: dataset ink 0), so the words would describe values that are not drawn. Each place is read once.
+   * @param {Object} config - A Chart.js config
+   * @param {Object} options - `config.options`, or an empty object
+   * @returns {boolean} True when any dataset's rows are taken as already parsed
+   */
+  function hasParsingOff(config, options) {
+    const perType = isOptionObject(options.datasets) ? options.datasets : {};
+    const chartWide = options.parsing;
+    return config.data.datasets.some((dataset) => {
+      const type = dataset.type || config.type;
+      const own = dataset.parsing;
+      if (own !== undefined) return own === false;
+      const typeOptions = perType[type];
+      const typed = isOptionObject(typeOptions) ? typeOptions.parsing : undefined;
+      if (typed !== undefined) return typed === false;
+      return chartWide === false;
+    });
   }
 
   /**
