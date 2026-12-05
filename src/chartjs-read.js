@@ -251,6 +251,237 @@
     return data !== undefined && data !== null && typeof data !== "object";
   }
 
+  // ---------------------------------------------------------------------
+  // One option, read from every place Chart.js 4.5.1 reads it
+  // ---------------------------------------------------------------------
+
+  // The option names Chart.js resolves for each element: Object.keys(Chart.defaults.elements[element]) in 4.5.1, read off the
+  // live library (CD-116m). An element resolves these names and no others, so a name not listed is never read for it.
+  const ELEMENT_OPTION_NAMES = Object.freeze({
+    point: Object.freeze(["borderWidth", "hitRadius", "hoverBorderWidth", "hoverRadius", "pointStyle", "radius", "rotation", "backgroundColor", "borderColor"]),
+    line: Object.freeze([
+      "borderCapStyle",
+      "borderDash",
+      "borderDashOffset",
+      "borderJoinStyle",
+      "borderWidth",
+      "capBezierPoints",
+      "cubicInterpolationMode",
+      "fill",
+      "spanGaps",
+      "stepped",
+      "tension",
+      "backgroundColor",
+      "borderColor",
+    ]),
+    bar: Object.freeze(["borderSkipped", "borderWidth", "borderRadius", "inflateAmount", "pointStyle", "backgroundColor", "borderColor"]),
+    arc: Object.freeze([
+      "borderAlign",
+      "borderColor",
+      "borderDash",
+      "borderDashOffset",
+      "borderJoinStyle",
+      "borderRadius",
+      "borderWidth",
+      "offset",
+      "spacing",
+      "angle",
+      "circular",
+      "selfJoin",
+      "backgroundColor",
+    ]),
+  });
+
+  // Chart.js reads `hidden` from the dataset alone (Chart.isDatasetVisible), never through the option scopes.
+  const DATASET_ONLY_NAMES = Object.freeze(["hidden"]);
+
+  // The types whose controller is Chart.js's DoughnutController (a pie's controller extends it). Its descriptors make `spacing`
+  // neither scriptable nor indexable, for the dataset's options and for its arcs alike.
+  const DOUGHNUT_FAMILY = Object.freeze(["pie", "doughnut"]);
+  const POLAR_AREA = "polarArea";
+
+  // The colours plugin's palette (Chart.js 4.5.1, plugin.colors): border colours, and the same at half opacity for fills.
+  const PALETTE_BORDER = Object.freeze(["rgb(54, 162, 235)", "rgb(255, 99, 132)", "rgb(255, 159, 64)", "rgb(255, 205, 86)", "rgb(75, 192, 192)", "rgb(153, 102, 255)", "rgb(201, 203, 207)"]);
+  const PALETTE_FILL = Object.freeze(PALETTE_BORDER.map((colour) => colour.replace("rgb(", "rgba(").replace(")", ", 0.5)")));
+  const PLUGIN_COLOUR_NAMES = Object.freeze(["backgroundColor", "borderColor"]);
+  const PLUGIN_PLACE = "colors plugin";
+
+  /**
+   * The value Chart.js 4.5.1 uses for one option of one dataset, read from a plain config the way Chart.js reads it. Nothing in
+   * this library calls it yet; it is here so every rule can ask one question in one way.
+   *
+   * The places, in the order Chart.js tries them (Config.getOptionScopes with datasetScopeKeys or datasetElementScopeKeys), where T
+   * is the dataset's own type (`dataset.type`, else `config.type`) and E the element:
+   *   a dataset option:  the dataset, dataset.datasets.T, options.datasets.T, options
+   *   an element option: the dataset, dataset.datasets.T.elements.E, dataset.datasets.T, dataset.elements.E,
+   *                      options.datasets.T.elements.E, options.datasets.T, options.elements.E, options
+   * The dataset itself is read BEFORE its own `datasets.T` entry. An element option is tried first under the element's prefixed
+   * name (pointRadius for a point's radius) in EVERY place, and only then under its plain name in every place. A place that is
+   * not an object (absent, null, 0, a string) holds nothing; the same object reached twice counts once, at its first place.
+   * Chart.js's own defaults come after all of these; they are not read here, so no place found means Chart.js's default applies.
+   *
+   * What a value does, as Chart.js does it (measured in CD-116m):
+   *   undefined - holds nothing: the next place is tried.
+   *   null      - is a value: it is used, and no later place is tried.
+   *   function  - for an option Chart.js treats as scriptable, it is called with `settings.context` and its result is used, even
+   *               when the result is undefined (no later place is tried). Without a context it is returned uncalled, `resolved: false`.
+   *   list      - for an option Chart.js treats as indexable, a list (or typed array) that is not empty gives its element at
+   *               `context.index % length`. Without a context the whole list is returned, `resolved: false`.
+   * `hidden` is read from the dataset alone, and returned as written: Chart.js hides the series when it is truthy.
+   * The colours plugin's palette is read where the plugin would write it into the dataset (`place: "colors plugin"`).
+   *
+   * @param {Object} config - A Chart.js config
+   * @param {number} datasetIndex - The dataset's index in `config.data.datasets`
+   * @param {string} name - The option's plain name (`radius`, not `pointRadius`)
+   * @param {Object} [settings] - `element`: "point", "line", "bar" or "arc" for an element's option, absent for the dataset's own;
+   *   `context`: what Chart.js would pass a function (its `index` is the item's for a data element, else the dataset's)
+   * @returns {{found: boolean, value: *, place: (string|null), key: (string|null), resolved: boolean, notRead: boolean}}
+   *   `place` names where the value came from and `key` the name it was found under; `notRead` is true when the element has no
+   *   such option, so Chart.js never reads it
+   */
+  function readOption(config, datasetIndex, name, settings = {}) {
+    const { element, context } = settings;
+    const datasets = config && config.data && config.data.datasets;
+    const dataset = datasets ? datasets[datasetIndex] : undefined;
+    // Chart.js replaces a missing or falsy `options` with a new object, so it holds nothing.
+    const options = (config && config.options) || {};
+    const type = (dataset && dataset.type) || (config && config.type);
+
+    if (DATASET_ONLY_NAMES.includes(name)) {
+      const own = dataset ? dataset.hidden : undefined;
+      return answer(own !== undefined, own, own !== undefined ? "dataset" : null, own !== undefined ? name : null, true);
+    }
+    if (element && !(ELEMENT_OPTION_NAMES[element] || []).includes(name)) return { ...answer(false, undefined, null, null, true), notRead: true };
+
+    const places = optionPlaces(dataset, options, type, element);
+    const written = PLUGIN_COLOUR_NAMES.includes(name) ? pluginColour(config, options, datasetIndex, name) : undefined;
+    // Chart.js tries each prefix in every place before the next prefix: [element, ""] for an element, [""] for the dataset.
+    const keys = element ? [element + name.charAt(0).toUpperCase() + name.slice(1), name] : [name];
+    for (const key of keys) {
+      for (const { scope, place } of places) {
+        if (!scope) continue;
+        // The colours plugin writes its palette into the dataset itself, under the plain name, over whatever was there.
+        const fromPlugin = scope === dataset && key === name && written !== undefined;
+        const raw = fromPlugin ? written : scope[key];
+        if (raw === undefined) continue;
+        return finish(raw, fromPlugin ? PLUGIN_PLACE : place, key, name, type, element, context);
+      }
+    }
+    return answer(false, undefined, null, null, true);
+  }
+
+  function answer(found, value, place, key, resolved) {
+    return { found, value, place, key, resolved, notRead: false };
+  }
+
+  /**
+   * The places Chart.js reads, in its order, each with the object found there (or the non-object, which holds nothing).
+   * @returns {Array<{scope: *, place: string}>}
+   */
+  function optionPlaces(dataset, options, type, element) {
+    const paths = element ? [`datasets.${type}.elements.${element}`, `datasets.${type}`, `elements.${element}`, ""] : [`datasets.${type}`, ""];
+    const places = [];
+    const seen = new Set();
+    const add = (owner, ownerName, path) => {
+      const scope = path ? readPath(owner, path) : owner;
+      if (scope === undefined || seen.has(scope)) return;
+      seen.add(scope);
+      places.push({ scope, place: path ? `${ownerName}.${path}` : ownerName });
+    };
+    if (dataset) {
+      add(dataset, "dataset", "");
+      for (const path of paths) add(dataset, "dataset", path);
+    }
+    for (const path of paths) add(options, "options", path);
+    return places;
+  }
+
+  // A dotted path read as Chart.js's resolveObjectKey reads it: each step is `value && value[part]`, so a falsy step stops there.
+  function readPath(owner, path) {
+    let value = owner;
+    for (const part of path.split(".")) value = value && value[part];
+    return value;
+  }
+
+  /** A found value, after Chart.js's two context steps: call a scriptable function, then index an indexable list. */
+  function finish(raw, place, key, name, type, element, context) {
+    let value = raw;
+    if (typeof value === "function" && isScriptable(name, type, element)) {
+      if (!context) return answer(true, value, place, key, false);
+      value = value(context);
+    }
+    if (isListLike(value) && value.length && isIndexable(name, type, element)) {
+      if (!context || context.index === undefined) return answer(true, value, place, key, false);
+      value = value[context.index % value.length];
+    }
+    return answer(true, value, place, key, true);
+  }
+
+  // Chart.js's isArray: an array, or anything whose tag ends "Array]" (every typed array).
+  function isListLike(value) {
+    if (Array.isArray(value)) return true;
+    const tag = Object.prototype.toString.call(value);
+    return tag.slice(0, 7) === "[object" && tag.slice(-6) === "Array]";
+  }
+
+  // Chart.js's descriptors: the controller's (pie, doughnut) come before the element's (line, arc), and both before the defaults'.
+  function isScriptable(name, type, element) {
+    if (DOUGHNUT_FAMILY.includes(type)) return name !== "spacing";
+    if (element === "line" || element === "arc") return true;
+    return !name.startsWith("on");
+  }
+
+  function isIndexable(name, type, element) {
+    if (DOUGHNUT_FAMILY.includes(type)) return name !== "spacing" && !name.startsWith("borderDash") && !name.startsWith("hoverBorderDash");
+    if (element === "line") return name !== "borderDash" && name !== "fill";
+    if (element === "arc") return name !== "borderDash";
+    return name !== "events";
+  }
+
+  /**
+   * The colour the colours plugin writes into this dataset under `name`, or undefined when it writes none. The plugin runs unless
+   * every plugin is off (`options.plugins: false`), it is off by name (`plugins.colors` false or null), or its `enabled` is falsy;
+   * it then writes nothing when a colour is set where it looks (a truthy borderColor or backgroundColor on any dataset, on
+   * `options`, or on any `options.elements` entry) unless `forceOverride` is truthy. It reads neither option through a function.
+   * Each dataset takes the next palette colour; a pie or doughnut takes one fill per item, a polar area one half-opacity fill per item.
+   */
+  function pluginColour(config, options, datasetIndex, name) {
+    const plugins = options.plugins === undefined ? {} : options.plugins;
+    if (plugins === false || plugins === null) return undefined;
+    const own = plugins.colors;
+    if (own === false || own === null) return undefined;
+    const enabled = own && own.enabled !== undefined ? own.enabled : true;
+    const force = own && own.forceOverride !== undefined ? own.forceOverride : false;
+    if (!enabled) return undefined;
+    const datasets = (config.data && config.data.datasets) || [];
+    const colourSet = (list) => {
+      for (const key in list) if (list[key] && (list[key].borderColor || list[key].backgroundColor)) return true;
+      return false;
+    };
+    const seen = colourSet(datasets) || !!(options.borderColor || options.backgroundColor) || (!!options.elements && colourSet(options.elements));
+    if (seen && !force) return undefined;
+
+    let next = 0;
+    let found;
+    datasets.forEach((dataset, index) => {
+      if (!dataset) return;
+      const type = dataset.type || config.type;
+      const writes = {};
+      if (DOUGHNUT_FAMILY.includes(type) || type === POLAR_AREA) {
+        // One colour per item, in order. (Chart.js maps over the data list itself; a hole or a typed array is not followed here.)
+        const palette = type === POLAR_AREA ? PALETTE_FILL : PALETTE_BORDER;
+        const count = isListLike(dataset.data) ? dataset.data.length : 0;
+        writes.backgroundColor = Array.from({ length: count }, () => palette[next++ % palette.length]);
+      } else {
+        writes.borderColor = PALETTE_BORDER[next % PALETTE_BORDER.length];
+        writes.backgroundColor = PALETTE_FILL[next % PALETTE_FILL.length];
+        next += 1;
+      }
+      if (index === datasetIndex) found = writes[name];
+    });
+    return found;
+  }
+
   logDebug("Chart.js config reader initialised");
 
   const api = {
@@ -265,6 +496,8 @@
     hasKeyedData,
     hasRangeRows,
     hasMalformedData,
+    ELEMENT_OPTION_NAMES,
+    readOption,
     setLogLevel: function (level) {
       if (typeof level === "number" && level >= 0 && level <= 3) {
         currentLogLevel = level;
