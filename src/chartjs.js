@@ -437,10 +437,26 @@
   };
 
   /**
+   * Does this object set a looping animation? A truthy `loop` on its `animation`, or on any entry of its `animations`, is one: Chart.js
+   * restarts the animation each time it ends, so the chart never settles (measured, CD-117t). Which entry loops depends on what moves, so
+   * every entry is tested, including `x` and `colors`, which settled on a static draw.
+   * @param {*} holder - A place Chart.js reads animation options from
+   * @returns {boolean} True when a truthy `loop` is set
+   */
+  function loopIsSet(holder) {
+    const { isOptionObject } = readCore();
+    if (!isOptionObject(holder)) return false;
+    if (isOptionObject(holder.animation) && holder.animation.loop) return true;
+    return isOptionObject(holder.animations) && Object.values(holder.animations).some((entry) => isOptionObject(entry) && entry.loop);
+  }
+
+  /**
    * Does the chart's animation leave a picture the words do not describe? Chart.js reads `animation` and `animations` from the dataset, the
    * dataset's own `datasets.<type>`, `options.datasets.<type>` and `options`, and joins what it finds, so every place is tested and any one
    * refuses. Refused (owner ruling 2): a `delay` or `duration` over 10 seconds, or one that cannot be read; and an entry of `animations` with a
    * `to`, an end value, which makes Chart.js finish on a picture that is not the data's (measured: a `to` of 0 leaves no bar, line or segment).
+   * Refused (owner ruling D, CD-117t): a truthy `loop`, in each of those places and in the same place's `transitions.default`, which Chart.js
+   * also reads for the first draw.
    * @param {Object} config - A Chart.js config
    * @returns {boolean} True when the animation is refused
    */
@@ -456,6 +472,7 @@
     return places.filter(isOptionObject).some((place) => {
       const { animation, animations } = place;
       if (typeof animation === "function" || typeof animations === "function") return true;
+      if (loopIsSet(place) || loopIsSet(isOptionObject(place.transitions) ? place.transitions.default : undefined)) return true;
       if (isOptionObject(animation) && (timingIsRefused(animation.delay) || timingIsRefused(animation.duration))) return true;
       if (!isOptionObject(animations)) return false;
       return Object.values(animations).some((entry) => {

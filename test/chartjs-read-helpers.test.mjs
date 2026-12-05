@@ -143,10 +143,10 @@ test("the floors are the owner's (register 398, ruling 1), frozen", () => {
   assert.equal(Object.isFrozen(read.FLOORS), true);
 });
 
-test("the limits are the owner's (rulings 2 and 10), with the legend label padding tightened to 50, frozen", () => {
+test("the limits are the owner's (rulings 2 and 10, then ruling B of register 401), with the legend label padding at 50, frozen", () => {
   assert.deepEqual(
     { ...read.LIMITS },
-    { PADDING: 50, TEXT_SIZE: 100, LEGEND_BOX_WIDTH: 100, LEGEND_LABEL_PADDING: 50, POINT_RADIUS: 20, LINE_WIDTH: 20, GRID_LINE_WIDTH: 20, ANIMATION_MS: 10000, TICK_COUNT: 1000 },
+    { PADDING: 25, TEXT_SIZE: 100, TITLE_TEXT_SIZE: 30, LEGEND_BOX_WIDTH: 100, LEGEND_LABEL_PADDING: 50, POINT_RADIUS: 20, LINE_WIDTH: 20, GRID_LINE_WIDTH: 20, ANIMATION_MS: 10000, TICK_COUNT: 1000 },
   );
   assert.equal(Object.isFrozen(read.LIMITS), true);
 });
@@ -167,8 +167,9 @@ test("each floor has its own test: a value at the floor passes and one just belo
 
 test("each limit has its own test: a value at the limit passes and one just over does not", () => {
   const limits = [
-    [read.paddingIsOverLimit, 50],
+    [read.paddingIsOverLimit, 25],
     [read.textIsOverLimit, 100],
+    [read.titleTextIsOverLimit, 30],
     [read.legendBoxIsOverLimit, 100],
     [read.legendLabelPaddingIsOverLimit, 50],
     [read.pointIsOverLimit, 20],
@@ -291,9 +292,12 @@ test("a title block's text is read only when Chart.js draws it where a reader ca
 
 test("a title block is refused when it may be drawn over a limit, or cannot be read", () => {
   const refused = [
+    { display: true, text: "T", padding: 26 },
     { display: true, text: "T", padding: 51 },
     { display: true, text: "T", padding: { top: 200 } },
     { display: true, text: "T", padding: () => 5 },
+    { display: true, text: "T", font: { size: 31 } },
+    { display: true, text: "T", font: { size: 100 } },
     { display: true, text: "T", font: { size: 101 } },
     { display: true, text: "T", font: () => ({ size: 3 }) },
     { display: true, text: "T", color: () => "red" },
@@ -304,7 +308,7 @@ test("a title block is refused when it may be drawn over a limit, or cannot be r
     assert.equal(read.readTitleBlock(titled(title), "title").refused, true, JSON.stringify(title));
     assert.equal(read.readTitleBlock({ plugins: { subtitle: title } }, "subtitle").refused, true, JSON.stringify(title));
   }
-  assert.equal(read.readTitleBlock(titled({ display: true, text: "T", padding: 50, font: { size: 100 } }), "title").refused, false);
+  assert.equal(read.readTitleBlock(titled({ display: true, text: "T", padding: 25, font: { size: 30 } }), "title").refused, false);
 });
 
 test("an axis title is read only when its display is truthy and the axis is shown (ruling 3)", () => {

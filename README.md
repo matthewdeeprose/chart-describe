@@ -170,8 +170,8 @@ These are the reasons:
 - a pie whose values are all zero, or whose segments all have one colour with no border between them.
 - a colour or a text size the library cannot read, such as `hwb()`, `lab()`, `color()`, `calc()`, or a value from a function.
 - an option that makes Chart.js throw, such as `layout: null` or a scale's `ticks: null`.
-- a size that can leave no room for the chart: padding over 50 pixels, text over 100 pixels, a legend box over 100 pixels wide or legend label padding over 50, a point radius or line width over 20, or a grid line over 20.
-- an animation `delay` or `duration` over 10 seconds, an animation with an end value (`to`), or a `devicePixelRatio` below 0.5.
+- a size that can leave no room for the chart: padding over 25 pixels (layout, title and subtitle), title or subtitle text over 30 pixels, legend, axis title or tick text over 100 pixels, a legend box over 100 pixels wide or legend label padding over 50, a point radius or line width over 20, or a grid line over 20.
+- an animation `delay` or `duration` over 10 seconds, an animation with an end value (`to`), an animation that loops (`loop: true`), or a `devicePixelRatio` below 0.5.
 - a scale hook function such as `afterDataLimits`, a `ticks.count` over 1000, or a tick `callback` or `format` beside a `min` or `max` on the value axis.
 - a series label that is a list.
 

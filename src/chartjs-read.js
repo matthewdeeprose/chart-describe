@@ -520,11 +520,13 @@
   /**
    * The most an option may take before the chart is refused, because past it Chart.js can leave no room for the plot, the names or the legend.
    * Each was checked on a 300 by 300 and a 600 by 400 canvas (CD-117s). `LEGEND_LABEL_PADDING` is 50, not the 100 first ruled: at 100 a
-   * 300 pixel pie loses its legend names.
+   * 300 pixel pie loses its legend names. `PADDING` and `TITLE_TEXT_SIZE` were tightened (CD-117t, register 401 ruling B) so that a 300 by 150
+   * canvas, Chart.js's own shape for a 300 pixel width, keeps a plot at each: 25 pixels high at the padding limits, 34 at a title of 30.
    */
   const LIMITS = Object.freeze({
-    PADDING: 50, // pixels: layout, title and subtitle
-    TEXT_SIZE: 100, // pixels
+    PADDING: 25, // pixels: layout, title and subtitle (CD-117t, owner ruling B: a 300 by 150 chart keeps a plot)
+    TEXT_SIZE: 100, // pixels: legend, axis title and tick text
+    TITLE_TEXT_SIZE: 30, // pixels: the chart title and subtitle only (CD-117t, owner ruling B)
     LEGEND_BOX_WIDTH: 100, // pixels
     LEGEND_LABEL_PADDING: 50, // pixels
     POINT_RADIUS: 20, // pixels
@@ -544,6 +546,7 @@
   const pixelRatioIsBelowFloor = (ratio) => ratio < FLOORS.PIXEL_RATIO;
   const paddingIsOverLimit = (padding) => padding > LIMITS.PADDING;
   const textIsOverLimit = (size) => size > LIMITS.TEXT_SIZE;
+  const titleTextIsOverLimit = (size) => size > LIMITS.TITLE_TEXT_SIZE;
   const legendBoxIsOverLimit = (width) => width > LIMITS.LEGEND_BOX_WIDTH;
   const legendLabelPaddingIsOverLimit = (padding) => padding > LIMITS.LEGEND_LABEL_PADDING;
   const pointIsOverLimit = (radius) => radius > LIMITS.POINT_RADIUS;
@@ -670,11 +673,12 @@
    * (text that large can push the plot off the canvas); NOT_SHOWN when the size or the colour's opacity is below its floor; otherwise SHOWN.
    * @param {*} font - The text's `font` option
    * @param {*} colour - The text's colour as written, or undefined when none is set and Chart.js's own opaque grey applies
+   * @param {function(number): boolean} [isOverLimit] - The size limit to hold the text to: the general text limit, unless the caller (the chart title) has its own
    * @returns {string} One of TEXT
    */
-  function readTextVisibility(font, colour) {
+  function readTextVisibility(font, colour, isOverLimit = textIsOverLimit) {
     const size = readFontSize(font);
-    if (size === null || textIsOverLimit(size)) return TEXT.REFUSED;
+    if (size === null || isOverLimit(size)) return TEXT.REFUSED;
     const alpha = colour === undefined ? 1 : readColourAlpha(colour);
     if (alpha === null) return TEXT.REFUSED;
     return textIsBelowFloor(size) || opacityIsBelowFloor(alpha) ? TEXT.NOT_SHOWN : TEXT.SHOWN;
@@ -715,7 +719,7 @@
     if (!isOptionObject(block) || !block.display) return absent;
     const padding = readPadding(block.padding);
     if (padding === null || paddingIsOverLimit(padding)) return { text: undefined, refused: true };
-    const visibility = readTextVisibility(block.font, block.color);
+    const visibility = readTextVisibility(block.font, block.color, titleTextIsOverLimit);
     if (visibility === TEXT.REFUSED) return { text: undefined, refused: true };
     const shown = visibility === TEXT.SHOWN && typeof block.display !== "function";
     return { text: shown ? block.text : undefined, refused: false };
@@ -814,6 +818,7 @@
     pixelRatioIsBelowFloor,
     paddingIsOverLimit,
     textIsOverLimit,
+    titleTextIsOverLimit,
     legendBoxIsOverLimit,
     legendLabelPaddingIsOverLimit,
     pointIsOverLimit,

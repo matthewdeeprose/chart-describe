@@ -238,13 +238,13 @@ test("legend text at the floors keeps the series name", () => {
 
 test("an option over a size limit is refused for bar, line and pie, and the same option at the limit is not (ruling 10)", () => {
   const pairs = {
-    "layout padding": [{ layout: { padding: 50 } }, { layout: { padding: 51 } }],
-    "layout padding, one side": [{ layout: { padding: { left: 50 } } }, { layout: { padding: { left: 300, right: 300 } } }],
-    "title padding": [{ plugins: { title: { display: true, text: "T", padding: 50 } } }, { plugins: { title: { display: true, text: "T", padding: 200 } } }],
-    "title padding, one side": [{ plugins: { title: { display: true, text: "T", padding: { top: 50 } } } }, { plugins: { title: { display: true, text: "T", padding: { top: 51 } } } }],
-    "title text": [{ plugins: { title: { display: true, text: "T", font: { size: 100 } } } }, { plugins: { title: { display: true, text: "T", font: { size: 400 } } } }],
-    "subtitle padding": [{ plugins: { subtitle: { display: true, text: "S", padding: 50 } } }, { plugins: { subtitle: { display: true, text: "S", padding: 200 } } }],
-    "subtitle text": [{ plugins: { subtitle: { display: true, text: "S", font: { size: 100 } } } }, { plugins: { subtitle: { display: true, text: "S", font: { size: 101 } } } }],
+    "layout padding": [{ layout: { padding: 25 } }, { layout: { padding: 26 } }],
+    "layout padding, one side": [{ layout: { padding: { left: 25 } } }, { layout: { padding: { left: 300, right: 300 } } }],
+    "title padding": [{ plugins: { title: { display: true, text: "T", padding: 25 } } }, { plugins: { title: { display: true, text: "T", padding: 200 } } }],
+    "title padding, one side": [{ plugins: { title: { display: true, text: "T", padding: { top: 25 } } } }, { plugins: { title: { display: true, text: "T", padding: { top: 26 } } } }],
+    "title text": [{ plugins: { title: { display: true, text: "T", font: { size: 30 } } } }, { plugins: { title: { display: true, text: "T", font: { size: 31 } } } }],
+    "subtitle padding": [{ plugins: { subtitle: { display: true, text: "S", padding: 25 } } }, { plugins: { subtitle: { display: true, text: "S", padding: 26 } } }],
+    "subtitle text": [{ plugins: { subtitle: { display: true, text: "S", font: { size: 30 } } } }, { plugins: { subtitle: { display: true, text: "S", font: { size: 31 } } } }],
     "legend text": [{ plugins: { legend: { labels: { font: { size: 100 } } } } }, { plugins: { legend: { labels: { font: { size: 5000 } } } } }],
     "legend box width": [{ plugins: { legend: { labels: { boxWidth: 100 } } } }, { plugins: { legend: { labels: { boxWidth: 5000 } } } }],
     "legend label padding": [{ plugins: { legend: { labels: { padding: 50 } } } }, { plugins: { legend: { labels: { padding: 51 } } } }],
