@@ -155,8 +155,11 @@ test("the colours plugin's palette is read where it writes it, and only when it 
   assert.equal(forced.place, "colors plugin");
 });
 
-test("no rule calls readOption yet: only chartjs-read.js names it", () => {
+// Until CD-117s this test held that no rule called readOption. It is its opposite on purpose now: every rule that reads a dataset or element
+// option goes through it (readOption itself, or readPlainOption, which calls it), and these are the files that do.
+test("the rules read dataset and element options through readOption: the front door, the bar and line rules and the pie rules name it", () => {
   const dir = new URL("../src/", import.meta.url);
-  const callers = readdirSync(dir).filter((name) => name.endsWith(".js") && name !== "chartjs-read.js" && readFileSync(new URL(name, dir), "utf8").includes("readOption"));
-  assert.deepEqual(callers, []);
+  const names = (name) => /\bread(?:Plain)?Option\b/.test(readFileSync(new URL(name, dir), "utf8"));
+  const callers = readdirSync(dir).filter((name) => name.endsWith(".js") && name !== "chartjs-read.js" && names(name));
+  assert.deepEqual(callers.sort(), ["chartjs-cartesian.js", "chartjs-proportion.js", "chartjs.js"]);
 });

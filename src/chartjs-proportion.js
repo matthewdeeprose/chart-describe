@@ -7,8 +7,9 @@
  * under PIE_PROFILE. The class names in PIE_PROFILE are part of the output, so
  * change them only on purpose.
  *
- * It reads window.ChartDescribeCharts, ChartDescribeModel and
- * ChartDescribeRender when a function runs, never when the file loads. In Node
+ * It reads window.ChartDescribeChartJsRead, ChartDescribeCharts,
+ * ChartDescribeModel and ChartDescribeRender when a function runs, never when
+ * the file loads. In Node
  * each one falls back to require. The front door, chartjs.js, calls classify
  * and composePie from here.
  *
@@ -72,6 +73,17 @@
   // ---------------------------------------------------------------------
 
   /**
+   * ChartDescribeChartJsRead: from the global when present, otherwise (Node only)
+   * from ./chartjs-read.js. Throws if neither exists.
+   * @returns {Object} ChartDescribeChartJsRead
+   */
+  function readCore() {
+    if (root.ChartDescribeChartJsRead) return root.ChartDescribeChartJsRead;
+    if (typeof require === "function") return require("./chartjs-read.js");
+    throw new Error("ChartDescribeChartJsRead is not loaded");
+  }
+
+  /**
    * ChartDescribeCharts: from the global when present, otherwise (Node only)
    * from ./charts.js. Throws if neither exists, so describe() reports a
    * builder-error instead of returning wrong text.
@@ -123,9 +135,8 @@
    * @returns {boolean} True when the picture is not a whole circle
    */
   function drawsPartialCircle(config) {
-    const dataset = config.data.datasets[0] || {};
-    const options = config.options || {};
-    const value = dataset.circumference !== undefined ? dataset.circumference : options.circumference;
+    // Read from the place Chart.js takes it: the dataset, its own `datasets.<type>`, `options.datasets.<type>`, then `options`.
+    const value = readCore().readOption(config, 0, "circumference").value;
     if (value === undefined || value === null) return false;
     return value !== FULL_CIRCLE_DEGREES;
   }
@@ -139,9 +150,8 @@
    * @returns {boolean} True when the picture is a ring
    */
   function drawsRing(config) {
-    const dataset = config.data.datasets[0] || {};
-    const options = config.options || {};
-    const value = dataset.cutout !== undefined ? dataset.cutout : options.cutout;
+    // Read from the place Chart.js takes it: the dataset, its own `datasets.<type>`, `options.datasets.<type>`, then `options`.
+    const value = readCore().readOption(config, 0, "cutout").value;
     if (value === undefined || value === null) return false;
     const size = typeof value === "number" ? value : Number.parseFloat(value);
     return size !== 0;
@@ -174,7 +184,54 @@
     }
     // A half-circle or other arc is a gauge, not a whole pie.
     if (drawsPartialCircle(config)) return REASONS.PARTIAL_CIRCLE;
+    // Chart.js draws nothing for a pie whose values are all zero (measured in 4.5.1), and the words would give each a share (owner ruling 6).
+    // A pie with no values at all is the empty pie it always was, and is not refused here.
+    const values = model.series[0].values;
+    if (values.length > 0 && values.every((value) => value === 0)) return REASONS.INVALID_CONFIG;
+    // A segment drawn with nothing a reader could see, or segments that cannot be told apart, are described as if they were in the picture.
+    if (!segmentsAreDrawn(config, model.series[0].values.length)) return REASONS.INVALID_CONFIG;
     return null;
+  }
+
+  // Chart.js's own values for a pie's segments where a config sets none (Chart.defaults.elements.arc in 4.5.1): 10 per cent black, with a
+  // white border two pixels wide.
+  const ARC_DEFAULTS = Object.freeze({ backgroundColor: "rgba(0,0,0,0.1)", borderColor: "#fff", borderWidth: 2 });
+
+  /**
+   * Does Chart.js 4.5.1 draw every segment where a reader can see it and tell it from the next (owner rulings 1 and 7)? Each option is read
+   * through readOption, so it comes from the place Chart.js takes it, and a fill comes from the colours plugin's palette where the plugin
+   * writes one. Refused:
+   * - a segment whose fill is below the opacity floor and whose border is narrower than a pixel or below that floor too (ruling 1);
+   * - two or more segments that all have one fill, with every border narrower than a pixel or written as that same colour (ruling 7, the
+   *   narrow case: the pie is one flat disc);
+   * - a value from a function, and a colour the reader does not read: nothing is guessed.
+   * @param {Object} config - A Chart.js config
+   * @param {number} count - How many segments the pie has
+   * @returns {boolean} True when every segment is in the picture
+   */
+  function segmentsAreDrawn(config, count) {
+    const { readPlainOption, readColourAlpha, opacityIsBelowFloor, lineIsBelowFloor, isPlainNumber, sameColourText } = readCore();
+    const read = (name, index) => {
+      const option = readPlainOption(config, 0, name, "arc", index);
+      return option.cannotRead ? null : { value: option.found ? option.value : ARC_DEFAULTS[name] };
+    };
+    const segments = [];
+    for (let index = 0; index < count; index += 1) {
+      const fill = read("backgroundColor", index);
+      const width = read("borderWidth", index);
+      const border = read("borderColor", index);
+      if (fill === null || width === null || border === null) return false;
+      const fillAlpha = readColourAlpha(fill.value);
+      if (fillAlpha === null) return false;
+      const hasBorder = isPlainNumber(width.value) && !lineIsBelowFloor(width.value);
+      if (opacityIsBelowFloor(fillAlpha)) {
+        const borderAlpha = hasBorder ? readColourAlpha(border.value) : 0;
+        if (borderAlpha === null || opacityIsBelowFloor(borderAlpha)) return false;
+      }
+      segments.push({ fill: fill.value, parted: hasBorder && !sameColourText(border.value, fill.value) });
+    }
+    const oneFill = segments.length > 1 && segments.every((segment) => sameColourText(segment.fill, segments[0].fill));
+    return !(oneFill && segments.every((segment) => !segment.parted));
   }
 
   // ---------------------------------------------------------------------

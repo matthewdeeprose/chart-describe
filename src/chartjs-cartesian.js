@@ -224,82 +224,234 @@
     // Chart.js shows only the categories between the index scale's min and max, and the shared builders would describe every one.
     if (hasCategoryWindow(scales[model.orientation === ORIENTATION_HORIZONTAL ? "y" : "x"])) return REASONS.INVALID_CONFIG;
     // With `parsing: false` Chart.js takes each plain number as an already parsed row with no x or y, and draws nothing for it.
-    if (hasParsingOff(config, options)) return REASONS.INVALID_CONFIG;
+    if (hasParsingOff(config)) return REASONS.INVALID_CONFIG;
+    // Chart.js draws a series label that is a list on several lines of the legend, one per item, and the words would join them with a comma.
+    if (config.data.datasets.some((dataset) => Array.isArray(dataset.label))) return REASONS.INVALID_CONFIG;
+    // The words state the value axis's ends when the author set one, and a function or format on its tick labels can make the picture show others.
+    if (model.valueAxis !== null && (model.valueAxis.min !== null || model.valueAxis.max !== null)) {
+      if (rewritesTickLabels(scales[model.orientation === ORIENTATION_HORIZONTAL ? "x" : "y"])) return REASONS.INVALID_CONFIG;
+    }
+    // A series Chart.js draws with nothing a reader could see, or draws another series on top of, is described as if it were in the picture.
+    if (config.data.datasets.some((dataset, index) => !seriesIsDrawn(config, index, model.series[index]))) return REASONS.INVALID_CONFIG;
+    if (hasCoveredBars(config)) return REASONS.INVALID_CONFIG;
     return null;
+  }
+
+  /**
+   * Does a scale rewrite its tick labels? A `ticks.callback` returns its own text for each tick, and `ticks.format` changes how the number is
+   * written. Either is refused only beside a `min` or `max` the author set, because only then do the words state the axis's ends (owner ruling 2).
+   * @param {Object|undefined} scale - The value axis's scale object, when it has one
+   * @returns {boolean} True when the scale has a tick callback or format
+   */
+  function rewritesTickLabels(scale) {
+    const { isOptionObject } = readCore();
+    return isOptionObject(scale) && isOptionObject(scale.ticks) && (scale.ticks.callback !== undefined || scale.ticks.format !== undefined);
+  }
+
+  // ---------------------------------------------------------------------
+  // Is each series in the picture? (owner rulings 1, 4 and 10)
+  // ---------------------------------------------------------------------
+
+  // Chart.js's own values where a config sets none (Chart.defaults in 4.5.1). The colours are its 10 per cent black, which is below the opacity
+  // floor: a dataset reaches it only when the colours plugin is off or another dataset sets a colour and this one does not.
+  const DEFAULT_COLOUR = "rgba(0,0,0,0.1)";
+  const DEFAULTS = Object.freeze({
+    bar: Object.freeze({ backgroundColor: DEFAULT_COLOUR, borderColor: DEFAULT_COLOUR, borderWidth: 0 }),
+    line: Object.freeze({ borderColor: DEFAULT_COLOUR, borderWidth: 3 }),
+    point: Object.freeze({ backgroundColor: DEFAULT_COLOUR, borderColor: DEFAULT_COLOUR, borderWidth: 1, radius: 3 }),
+  });
+  const DEFAULT_SHOW_LINE = true;
+  const DEFAULT_BAR_PERCENTAGE = 0.9;
+  const DEFAULT_CATEGORY_PERCENTAGE = 0.8;
+  const BAR_THICKNESS_FLEX = "flex";
+
+  /** Thrown inside a series reading when an option cannot be read from the config, so the chart is refused and nothing is guessed. */
+  const CANNOT_READ = Object.freeze({ cannotRead: true });
+
+  /**
+   * One option of one dataset or of one of its elements, as a plain value, with Chart.js's own default where no place sets it.
+   * @throws {Object} CANNOT_READ when the value comes from a function
+   */
+  function optionOf(config, datasetIndex, name, element, index, fallback) {
+    const read = readCore().readPlainOption(config, datasetIndex, name, element, index);
+    if (read.cannotRead) throw CANNOT_READ;
+    return read.found ? read.value : fallback;
+  }
+
+  /**
+   * The opacity of one element's colour.
+   * @throws {Object} CANNOT_READ when the colour is one the reader does not read (owner ruling 1: refused, never trusted)
+   */
+  function alphaOf(config, datasetIndex, name, element, index) {
+    const alpha = readCore().readColourAlpha(optionOf(config, datasetIndex, name, element, index, DEFAULTS[element][name]));
+    if (alpha === null) throw CANNOT_READ;
+    return alpha;
+  }
+
+  /**
+   * Is a shape (a bar or a point) drawn where a reader can see it? It is when its fill is at or above the opacity floor, or when its border is
+   * at least a pixel wide in a colour at or above that floor. The border's colour is read only when the fill does not settle it.
+   */
+  function shapeIsVisible(config, datasetIndex, element, index) {
+    const { opacityIsBelowFloor, isPlainNumber, lineIsBelowFloor } = readCore();
+    if (!opacityIsBelowFloor(alphaOf(config, datasetIndex, "backgroundColor", element, index))) return true;
+    const width = optionOf(config, datasetIndex, "borderWidth", element, index, DEFAULTS[element].borderWidth);
+    if (!isPlainNumber(width) || lineIsBelowFloor(width)) return false;
+    return !opacityIsBelowFloor(alphaOf(config, datasetIndex, "borderColor", element, index));
+  }
+
+  /**
+   * Does Chart.js give this bar dataset a width a reader can see? Refused: a `barThickness` or `maxBarThickness` below a pixel, and a
+   * `barPercentage` or `categoryPercentage` that is not above zero (each measured in 4.5.1 as drawing no bar at 0). A value that is not a number
+   * cannot be read, except the thickness "flex".
+   */
+  function barHasWidth(config, datasetIndex) {
+    const { isPlainNumber, lineIsBelowFloor } = readCore();
+    const thickness = optionOf(config, datasetIndex, "barThickness", undefined, datasetIndex, undefined);
+    if (thickness !== undefined && thickness !== null && thickness !== BAR_THICKNESS_FLEX && (!isPlainNumber(thickness) || lineIsBelowFloor(thickness))) return false;
+    const most = optionOf(config, datasetIndex, "maxBarThickness", undefined, datasetIndex, undefined);
+    if (most !== undefined && most !== null && (!isPlainNumber(most) || lineIsBelowFloor(most))) return false;
+    return ["barPercentage", "categoryPercentage"].every((name) => {
+      const share = optionOf(config, datasetIndex, name, undefined, datasetIndex, 1);
+      return isPlainNumber(share) && share > 0;
+    });
+  }
+
+  /**
+   * Is a line dataset's line drawn where a reader can see it? It needs two values to join, `showLine` on, a width of at least a pixel and a
+   * colour at or above the opacity floor. A width over the limit is refused (it can cover the other series).
+   * @throws {Object} CANNOT_READ for a width over the limit or a colour that cannot be read
+   */
+  function lineIsVisible(config, datasetIndex, valueCount) {
+    const { isPlainNumber, lineIsBelowFloor, lineIsOverLimit, opacityIsBelowFloor } = readCore();
+    if (!optionOf(config, datasetIndex, "showLine", undefined, datasetIndex, DEFAULT_SHOW_LINE)) return false;
+    const width = optionOf(config, datasetIndex, "borderWidth", "line", datasetIndex, DEFAULTS.line.borderWidth);
+    if (isPlainNumber(width) && lineIsOverLimit(width)) throw CANNOT_READ;
+    if (valueCount < 2 || !isPlainNumber(width) || lineIsBelowFloor(width)) return false;
+    return !opacityIsBelowFloor(alphaOf(config, datasetIndex, "borderColor", "line", datasetIndex));
+  }
+
+  /**
+   * Is one point of a line dataset drawn where a reader can see it? It needs a radius of at least a pixel, a `pointStyle` that is not false
+   * (Chart.js draws no point for false), and a visible fill or border. A radius over the limit is refused.
+   * @throws {Object} CANNOT_READ for a radius over the limit or a colour that cannot be read
+   */
+  function pointIsVisible(config, datasetIndex, index) {
+    const { isPlainNumber, pointIsBelowFloor, pointIsOverLimit } = readCore();
+    const radius = optionOf(config, datasetIndex, "radius", "point", index, DEFAULTS.point.radius);
+    if (isPlainNumber(radius) && pointIsOverLimit(radius)) throw CANNOT_READ;
+    if (!isPlainNumber(radius) || pointIsBelowFloor(radius)) return false;
+    if (optionOf(config, datasetIndex, "pointStyle", "point", index, undefined) === false) return false;
+    return shapeIsVisible(config, datasetIndex, "point", index);
+  }
+
+  /**
+   * Does Chart.js 4.5.1 draw this series where a reader can see it (owner rulings 1 and 4)? A bar series is drawn when it has a width and every
+   * bar has a visible fill or border. A line series is drawn when its line is visible, or when every one of its points is. Every option is read
+   * through readOption, so it comes from the place Chart.js takes it, and a colour comes from the colours plugin's palette where the plugin
+   * writes one. A value from a function, and a colour the reader does not read, refuse the chart: nothing is guessed.
+   * @param {Object} config - A Chart.js config
+   * @param {number} datasetIndex - The dataset's index
+   * @param {Object} series - The model's series for that dataset
+   * @returns {boolean} True when the series is in the picture
+   */
+  function seriesIsDrawn(config, datasetIndex, series) {
+    const items = series.values.map((_, index) => index);
+    try {
+      if (series.kind === "bar") return barHasWidth(config, datasetIndex) && items.every((index) => shapeIsVisible(config, datasetIndex, "bar", index));
+      // Every point's radius is read even when the line is drawn, because a radius over the limit is refused either way.
+      const points = items.map((index) => pointIsVisible(config, datasetIndex, index));
+      return lineIsVisible(config, datasetIndex, items.length) || points.every(Boolean);
+    } catch (problem) {
+      if (problem === CANNOT_READ) return false;
+      throw problem;
+    }
+  }
+
+  /**
+   * Where Chart.js 4.5.1 puts one bar dataset's bars across a category, as a centre and a width, in pixels when `barThickness` is a number and
+   * otherwise in shares of the category's width. A grouped dataset takes one of the slots the grouped datasets share; a dataset whose `grouped`
+   * is falsy is centred on the category at its own width. Null when the place cannot be read (a thickness of "flex", a `maxBarThickness`).
+   */
+  function barPlace(config, datasetIndex, groupedIndexes) {
+    const { isPlainNumber } = readCore();
+    const thickness = optionOf(config, datasetIndex, "barThickness", undefined, datasetIndex, undefined);
+    const most = optionOf(config, datasetIndex, "maxBarThickness", undefined, datasetIndex, undefined);
+    if ((thickness !== undefined && thickness !== null && !isPlainNumber(thickness)) || (most !== undefined && most !== null)) return null;
+    const inPixels = isPlainNumber(thickness);
+    const category = optionOf(config, datasetIndex, "categoryPercentage", undefined, datasetIndex, DEFAULT_CATEGORY_PERCENTAGE);
+    const bar = optionOf(config, datasetIndex, "barPercentage", undefined, datasetIndex, DEFAULT_BAR_PERCENTAGE);
+    const slot = groupedIndexes.indexOf(datasetIndex);
+    if (slot === -1) return { inPixels, centre: 0, width: inPixels ? thickness : category * bar };
+    const slots = groupedIndexes.length;
+    const span = inPixels ? thickness * slots : category;
+    const chunk = span / slots;
+    return { inPixels, centre: -span / 2 + chunk * (slot + 0.5), width: inPixels ? chunk : chunk * bar };
+  }
+
+  /**
+   * Is a bar series drawn completely behind another (owner ruling 4)? With `grouped: false` Chart.js centres a dataset's bars on the category,
+   * so they sit on top of the others'. It draws the datasets from the last to the first (a lower `order` is drawn later), so the first is on
+   * top. A series is refused when one drawn on top of it reaches at least as far to each side: it is then as wide or wider, and the one
+   * behind shows only where its bars are taller. Two series that cannot be compared (one in pixels and one in shares, or a width that cannot
+   * be read) are refused when either is not grouped.
+   * @param {Object} config - A Chart.js config
+   * @returns {boolean} True when a bar series sits behind another that is at least as wide
+   */
+  function hasCoveredBars(config) {
+    const { KIND_BY_TYPE } = readCore();
+    const datasets = config.data.datasets;
+    const bars = datasets.map((dataset, index) => index).filter((index) => KIND_BY_TYPE[datasets[index].type || config.type] === "bar");
+    if (bars.length < 2) return false;
+    try {
+      const grouped = bars.filter((index) => optionOf(config, index, "grouped", undefined, index, true));
+      if (grouped.length === bars.length) return false;
+      const places = new Map(bars.map((index) => [index, barPlace(config, index, grouped)]));
+      // Chart.js sorts by `order` (not set is 0) and then by index, and draws from the end of that list, so the first in it is on top.
+      const drawOrder = bars.slice().sort((a, b) => (datasets[a].order || 0) - (datasets[b].order || 0) || a - b);
+      return drawOrder.some((top, position) =>
+        drawOrder.slice(position + 1).some((behind) => {
+          if (grouped.includes(top) && grouped.includes(behind)) return false;
+          const front = places.get(top);
+          const back = places.get(behind);
+          if (front === null || back === null || front.inPixels !== back.inPixels) return true;
+          return front.centre - front.width / 2 <= back.centre - back.width / 2 && front.centre + front.width / 2 >= back.centre + back.width / 2;
+        }),
+      );
+    } catch (problem) {
+      if (problem === CANNOT_READ) return true;
+      throw problem;
+    }
   }
 
   // ---------------------------------------------------------------------
   // Composition
   // ---------------------------------------------------------------------
 
-  /** True for an object or an array: something whose properties Chart.js reads as options. */
-  const isOptionObject = (value) => value !== null && typeof value === "object";
-
-  /**
-   * Is the font of a legend entry one that draws its text? A font that is not set takes Chart.js's own, which does. A size that is set must be
-   * a number above zero, or a string Chart.js reads as one (it reads a string size with parseInt). A size of 0, "0" or one from a function draws
-   * no text that can be read (measured in Chart.js 4.5.1), so it is not known to draw the name.
-   * @param {*} font - `options.plugins.legend.labels.font`
-   * @returns {boolean} True when the text is drawn at a size above zero
-   */
-  function legendFontDraws(font) {
-    if (font === undefined) return true;
-    if (!isOptionObject(font)) return false;
-    const size = font.size;
-    if (size === undefined) return true;
-    const read = typeof size === "string" ? Number.parseInt(size, 10) : size;
-    return typeof read === "number" && Number.isFinite(read) && read > 0;
-  }
-
   /**
    * Does Chart.js draw the series name? It does, in its legend, by default. The xychart builder needs to know, because it names the series in
-   * place of an untitled y-axis only when the picture does. This answers true only for a legend that Chart.js 4.5.1 was measured to draw with the
-   * series name in it, and false for every other form, because saying less is never false. Measured as drawing no legend, or no name: `legend` false
-   * or null and `plugins` false (the legend plugin does not run); `display` 0, null, "", NaN or a function that returns false (the legend runs and
-   * draws nothing); a `labels.filter` that drops the entry; `labels.generateLabels`, which draws the author's own text; a font size of 0. A filter
-   * or a function cannot be read from the config, so either is taken as not drawing the name. `plugins: null` makes Chart.js throw. Each part is
-   * read once.
+   * place of an untitled y-axis only when the picture does. The legend is read in chartjs-read.js (readLegend), which answers true only for a
+   * legend that Chart.js 4.5.1 was measured to draw with the series name where a reader can see it.
    * @param {Object} config - A Chart.js config
    * @returns {boolean} True when the legend is drawn with the series name in it
    */
   function legendIsDrawn(config) {
-    const options = isOptionObject(config.options) ? config.options : {};
-    const plugins = options.plugins;
-    if (plugins === undefined) return true;
-    if (!isOptionObject(plugins)) return false;
-    const legend = plugins.legend;
-    if (legend === undefined || legend === true) return true;
-    if (!isOptionObject(legend)) return false;
-    // Chart.js draws the legend when `display` is truthy, and its default is true. A function is resolved by Chart.js and cannot be read here.
-    const display = legend.display;
-    if (typeof display === "function") return false;
-    if (display !== undefined && !display) return false;
-    const labels = legend.labels;
-    if (labels === undefined) return true;
-    if (!isOptionObject(labels)) return false;
-    if (labels.filter !== undefined || labels.generateLabels !== undefined) return false;
-    return legendFontDraws(labels.font);
+    return readCore().readLegend(config).drawsName;
   }
 
   /**
-   * Does Chart.js take a bar or line dataset's rows as already parsed? It reads `parsing` from the dataset, then `options.datasets.<the dataset's
-   * type>`, then `options`, and the first that is not undefined wins. When that is `false`, a plain number has no x and no y, and Chart.js 4.5.1 draws
-   * no bar and no line (measured: dataset ink 0), so the words would describe values that are not drawn. Each place is read once.
+   * Does Chart.js take a bar or line dataset's rows as already parsed? It reads `parsing` from the dataset, the dataset's own
+   * `datasets.<type>`, `options.datasets.<type>` and `options`, and the first that is not undefined wins (readOption). When that is `false`, a
+   * plain number has no x and no y, and Chart.js 4.5.1 draws no bar and no line (measured: dataset ink 0), so the words would describe values
+   * that are not drawn. A function is called by Chart.js and cannot be read here, so it is refused too.
    * @param {Object} config - A Chart.js config
-   * @param {Object} options - `config.options`, or an empty object
-   * @returns {boolean} True when any dataset's rows are taken as already parsed
+   * @returns {boolean} True when any dataset's rows are, or may be, taken as already parsed
    */
-  function hasParsingOff(config, options) {
-    const perType = isOptionObject(options.datasets) ? options.datasets : {};
-    const chartWide = options.parsing;
-    return config.data.datasets.some((dataset) => {
-      const type = dataset.type || config.type;
-      const own = dataset.parsing;
-      if (own !== undefined) return own === false;
-      const typeOptions = perType[type];
-      const typed = isOptionObject(typeOptions) ? typeOptions.parsing : undefined;
-      if (typed !== undefined) return typed === false;
-      return chartWide === false;
+  function hasParsingOff(config) {
+    const { readOption } = readCore();
+    return config.data.datasets.some((dataset, index) => {
+      const parsing = readOption(config, index, "parsing").value;
+      return parsing === false || typeof parsing === "function";
     });
   }
 

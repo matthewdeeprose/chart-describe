@@ -202,15 +202,12 @@
     gridShape: null,
   });
 
+  // An axis title is used only when Chart.js draws it where a reader can see it (chartjs-read.js readAxisTitle).
   // An exact match on the host's placeholder is treated as no title (case-sensitive).
-  const axisTitle = (scale, placeholder) =>
-    scale &&
-    scale.title &&
-    scale.title.display !== false &&
-    scale.title.text !== undefined &&
-    scale.title.text !== placeholder
-      ? scale.title.text
-      : null;
+  const axisTitle = (scale, placeholder) => {
+    const text = readCore().readAxisTitle(scale).text;
+    return text !== undefined && text !== placeholder ? text : null;
+  };
 
   /**
    * valueAxis.format from what the person DECLARED, never from a title, label
@@ -259,7 +256,7 @@
    * @returns {Object} A ChartModel v0
    */
   function toModel(config) {
-    const { readScales, indexAxesOf, categoryNames, dataList, readLabels, KIND_BY_TYPE } = readCore();
+    const { readScales, indexAxesOf, categoryNames, dataList, readLabels, readOption, readTitleBlock, KIND_BY_TYPE } = readCore();
     const family = FAMILY_BY_TYPE[config.type];
     const options = config.options || {};
     const scales = readScales(options);
@@ -271,7 +268,7 @@
     const labels = categoryNames(config.type, data, domainScale, horizontal);
     const datasets = data.datasets || [];
 
-    const series = datasets.map((ds) => {
+    const series = datasets.map((ds, datasetIndex) => {
       const rows = dataList(ds) ?? [];
       const first = rows.find((d) => d !== null);
       const isPoints = first !== undefined && typeof first === "object";
@@ -281,7 +278,7 @@
         kind: KIND_BY_TYPE[ds.type || config.type] || null,
         // Chart.js hides a dataset whose own `hidden` is truthy (isDatasetVisible reads `!dataset.hidden`), so `1` or "yes" hides it as
         // `true` does: measured in 4.5.1, 0 pixels differ. It is read once here, and everything after uses `shown`.
-        shown: !ds.hidden,
+        shown: !readOption(config, datasetIndex, "hidden").value,
         // Array.from visits holes (`[1,,3]`), where map skips them, so a hole
         // reads as the null that an explicit `undefined` already reads as.
         values: isPoints
@@ -324,10 +321,9 @@
       family !== "proportion" &&
       (valueTitle !== null || min !== null || max !== null || format !== null);
     // Chart.js draws a title only when `display` is truthy (its default is false),
-    // so a title with no `display` key is not in the picture.
-    const titleCfg = options.plugins && options.plugins.title;
-    const titleText =
-      titleCfg && titleCfg.display ? titleCfg.text : undefined;
+    // so a title with no `display` key is not in the picture. Nor is one drawn too
+    // small or too faint to see (chartjs-read.js readTitleBlock).
+    const titleText = readTitleBlock(options, "title").text;
 
     return {
       modelVersion: 0,
@@ -404,11 +400,144 @@
   const SUPPORTED = Object.freeze({ supported: true });
   const isFiniteNumber = (v) => typeof v === "number" && Number.isFinite(v);
 
-  /** True when `options.plugins` is null, which Chart.js 4.5.1 cannot draw (measured on bar, line and pie: it throws). */
-  const pluginsAreNull = (config) => {
-    const options = config.options;
-    return options !== null && typeof options === "object" && options.plugins === null;
+  /** `config.options` when it is an object Chart.js reads options from, otherwise an empty object. */
+  const optionsOf = (config) => (config.options !== null && typeof config.options === "object" ? config.options : {});
+
+  // The elements Chart.js's colours plugin reads on every chart, whatever its type.
+  const ELEMENT_NAMES = Object.freeze(["bar", "line", "point", "arc"]);
+  // The parts of a scale that Chart.js reads a property of without testing that the part is there.
+  const SCALE_PARTS = Object.freeze(["title", "ticks", "grid", "border"]);
+
+  /**
+   * Does Chart.js 4.5.1 throw while it builds this chart, because an option it reads a property of is null (or, for the legend, a list)?
+   * Measured on bar, line and pie, and the same on each: `options.plugins` null; `options.layout` null; `options.elements.bar`, `.line`,
+   * `.point` or `.arc` null; `options.plugins.legend` a list; the legend's `labels` or `title` null while the legend is drawn; and a scale's
+   * `title`, `ticks`, `grid` or `border` null. Nothing is drawn, so nothing can be described.
+   * @param {Object} config - A Chart.js config
+   * @returns {boolean} True when Chart.js would throw
+   */
+  function drawingThrows(config) {
+    const { readScales, isOptionObject } = readCore();
+    const options = optionsOf(config);
+    if (options.plugins === null || options.layout === null) return true;
+    if (isOptionObject(options.elements) && ELEMENT_NAMES.some((name) => options.elements[name] === null)) return true;
+    const legend = isOptionObject(options.plugins) ? options.plugins.legend : undefined;
+    if (Array.isArray(legend)) return true;
+    if (isOptionObject(legend) && (legend.display === undefined || legend.display) && (legend.labels === null || legend.title === null)) return true;
+    return Object.values(readScales(options)).some((scale) => SCALE_PARTS.some((part) => scale[part] === null));
+  }
+
+  /**
+   * Is a delay or duration one the words can stand beside? Not set is Chart.js's own (a second at most). A number up to the limit is. A longer
+   * one leaves the chart empty or part drawn for as long, and one that is not a number (a function, a string) cannot be read.
+   */
+  const timingIsRefused = (value) => {
+    const { isPlainNumber, animationIsOverLimit } = readCore();
+    return value !== undefined && (!isPlainNumber(value) || animationIsOverLimit(value));
   };
+
+  /**
+   * Does the chart's animation leave a picture the words do not describe? Chart.js reads `animation` and `animations` from the dataset, the
+   * dataset's own `datasets.<type>`, `options.datasets.<type>` and `options`, and joins what it finds, so every place is tested and any one
+   * refuses. Refused (owner ruling 2): a `delay` or `duration` over 10 seconds, or one that cannot be read; and an entry of `animations` with a
+   * `to`, an end value, which makes Chart.js finish on a picture that is not the data's (measured: a `to` of 0 leaves no bar, line or segment).
+   * @param {Object} config - A Chart.js config
+   * @returns {boolean} True when the animation is refused
+   */
+  function animationIsRefused(config) {
+    const { isOptionObject } = readCore();
+    const options = optionsOf(config);
+    const places = [options];
+    for (const dataset of config.data.datasets) {
+      if (!isOptionObject(dataset)) continue;
+      const type = dataset.type || config.type;
+      places.push(dataset, isOptionObject(dataset.datasets) ? dataset.datasets[type] : undefined, isOptionObject(options.datasets) ? options.datasets[type] : undefined);
+    }
+    return places.filter(isOptionObject).some((place) => {
+      const { animation, animations } = place;
+      if (typeof animation === "function" || typeof animations === "function") return true;
+      if (isOptionObject(animation) && (timingIsRefused(animation.delay) || timingIsRefused(animation.duration))) return true;
+      if (!isOptionObject(animations)) return false;
+      return Object.values(animations).some((entry) => {
+        if (typeof entry === "function") return true;
+        return isOptionObject(entry) && (entry.to !== undefined || timingIsRefused(entry.delay) || timingIsRefused(entry.duration));
+      });
+    });
+  }
+
+  /**
+   * Is `options.devicePixelRatio` below the floor? Chart.js uses it when it is truthy (otherwise the screen's own), so 0 and "" are not set.
+   * Below 0.5 the picture is a few blurred pixels (measured: 6 by 4 at 0.01 on a 600 by 400 canvas). A function is called by Chart.js and
+   * cannot be read, and a string is used as its number.
+   */
+  function pixelRatioIsRefused(options) {
+    const ratio = options.devicePixelRatio;
+    if (!ratio) return false;
+    if (typeof ratio === "function") return true;
+    const read = Number(ratio);
+    return !(read >= 0) || readCore().pixelRatioIsBelowFloor(read);
+  }
+
+  // The functions Chart.js calls while it fits a scale. Each can move the scale's ends or its ticks after the config was read (owner ruling 2).
+  const SCALE_HOOKS = Object.freeze([
+    "beforeUpdate",
+    "beforeSetDimensions",
+    "afterSetDimensions",
+    "beforeDataLimits",
+    "afterDataLimits",
+    "beforeBuildTicks",
+    "afterBuildTicks",
+    "beforeTickToLabelConversion",
+    "afterTickToLabelConversion",
+    "beforeCalculateLabelRotation",
+    "afterCalculateLabelRotation",
+    "beforeFit",
+    "afterFit",
+    "afterUpdate",
+  ]);
+
+  /**
+   * Does one scale set something the words cannot stand beside? Refused: a hook function; a `ticks.count` over the limit or not a number
+   * (Chart.js 4.5.1 takes about 10 seconds to draw a million ticks); tick text over the size limit; a grid line over the width limit; and an
+   * axis title that may be drawn with a size over the limit, or a size or colour that cannot be read.
+   * @param {Object} scale - One entry of `options.scales`
+   * @returns {boolean} True when the scale is refused
+   */
+  function scaleIsRefused(scale) {
+    const { isOptionObject, isPlainNumber, tickCountIsOverLimit, textIsOverLimit, gridLineIsOverLimit, readFontSize, readAxisTitle } = readCore();
+    if (SCALE_HOOKS.some((hook) => typeof scale[hook] === "function")) return true;
+    if (isOptionObject(scale.ticks)) {
+      const { count, font } = scale.ticks;
+      if (count !== undefined && (!isPlainNumber(count) || tickCountIsOverLimit(count))) return true;
+      const size = readFontSize(font);
+      if (size === null || textIsOverLimit(size)) return true;
+    }
+    if (isOptionObject(scale.grid) && scale.grid.lineWidth !== undefined) {
+      const widths = Array.isArray(scale.grid.lineWidth) ? scale.grid.lineWidth : [scale.grid.lineWidth];
+      if (widths.some((width) => !isPlainNumber(width) || gridLineIsOverLimit(width))) return true;
+    }
+    return readAxisTitle(scale).refused;
+  }
+
+  /**
+   * The checks every chart type shares that are about the picture, not the data (owner rulings 1, 2 and 10, register 398). True when the
+   * config sets something that makes Chart.js throw, leaves no room for the chart, never settles on the data's picture, or cannot be read.
+   * These are chart-level options, which Chart.js reads from `options` alone, so they are read there directly. Chart.js calls a function it
+   * finds at any of them; a function cannot be read from a config, so it is refused.
+   * @param {Object} config - A Chart.js config
+   * @returns {boolean} True when the config is refused
+   */
+  function pictureIsRefused(config) {
+    const { readScales, readPadding, paddingIsOverLimit, readTitleBlock, readLegend, isOptionObject } = readCore();
+    if (drawingThrows(config)) return true;
+    const options = optionsOf(config);
+    const padding = readPadding(isOptionObject(options.layout) ? options.layout.padding : undefined);
+    if (padding === null || paddingIsOverLimit(padding)) return true;
+    if (readTitleBlock(options, "title").refused || readTitleBlock(options, "subtitle").refused) return true;
+    if (readLegend(config).refused) return true;
+    if (animationIsRefused(config) || pixelRatioIsRefused(options)) return true;
+    return Object.values(readScales(options)).some(scaleIsRefused);
+  }
 
   /** A title written with a line break is drawn on several lines, like an array title. */
   const hasLineBreak = (title) => typeof title === "string" && /[\r\n]/.test(title);
@@ -469,7 +598,8 @@
     }
 
     // Chart.js 4.5.1 throws while it builds a chart whose `options.plugins` is null (its colours plugin reads a property of it), so nothing is drawn.
-    if (pluginsAreNull(config)) return unsupported(REASONS.INVALID_CONFIG);
+    // The same refusal covers every other option that stops the picture being the data's: see pictureIsRefused.
+    if (pictureIsRefused(config)) return unsupported(REASONS.INVALID_CONFIG);
 
     // What is left depends on the family. Each family's own classifier gives a reason or null, in the order it has always applied them.
     const reason =
@@ -527,7 +657,7 @@
         model.family === "proportion"
           ? composePie(model.title ?? "", toPieSegmentsShape(model))
           : composeXychart(toXychartShape(model), {
-              drawsSeriesName: cartesianCore().legendIsDrawn(config),
+              drawsSeriesName: readCore().readLegend(config).drawsName,
             });
       return { supported: true, ...tiers };
     } catch (err) {

@@ -111,11 +111,16 @@ test("every form that draws no legend, or no series name in it, gives the words 
     'font size "0"': { plugins: { legend: { labels: { font: { size: "0" } } } } },
     "font a function": { plugins: { legend: { labels: { font: () => ({ size: 0 }) } } } },
   };
+  // Two of the forms are refused since CD-117s (owner rulings 1 and 10, register 398). With `plugins: false` the colours plugin does not run,
+  // so the series is drawn in Chart.js's own 10 per cent black, below the opacity floor. A font from a function cannot be read, so its size
+  // cannot be held to the text limit.
+  const refused = ["plugins false", "font a function"];
   for (const type of ["bar", "line"]) {
     const off = lib.chartjs.describe(legendOff(type));
     assert.equal(off.supported, true, type);
     for (const [name, options] of Object.entries(forms)) {
-      assert.deepEqual(lib.chartjs.describe(oneSeries(type, options)), off, `${type}, ${name}`);
+      const expected = refused.includes(name) ? { supported: false, reason: "invalid-config" } : off;
+      assert.deepEqual(lib.chartjs.describe(oneSeries(type, options)), expected, `${type}, ${name}`);
     }
   }
 });

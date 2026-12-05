@@ -482,6 +482,311 @@
     return found;
   }
 
+  /**
+   * One option as a plain value, for a rule to test. It is `readOption`, with a list resolved at `index` as Chart.js resolves it, and with a
+   * function NEVER called: a function's answer depends on a context only Chart.js has, so it is reported as `cannotRead` and the rule refuses.
+   * @param {Object} config - A Chart.js config
+   * @param {number} datasetIndex - The dataset's index
+   * @param {string} name - The option's plain name
+   * @param {string} [element] - "point", "line", "bar" or "arc" for an element's option
+   * @param {number} [index] - The item's index for a point, bar or arc; the dataset's index for a line or a dataset option
+   * @returns {{found: boolean, value: *, cannotRead: boolean}} `found: false` means no place sets it and Chart.js's own default applies
+   */
+  function readPlainOption(config, datasetIndex, name, element, index) {
+    const first = readOption(config, datasetIndex, name, { element });
+    if (!first.found) return { found: false, value: undefined, cannotRead: false };
+    if (typeof first.value === "function") return { found: true, value: undefined, cannotRead: true };
+    if (first.resolved) return { found: true, value: first.value, cannotRead: false };
+    const value = readOption(config, datasetIndex, name, { element, context: { index } }).value;
+    return typeof value === "function" ? { found: true, value: undefined, cannotRead: true } : { found: true, value, cannotRead: false };
+  }
+
+  // ---------------------------------------------------------------------
+  // Floors and limits (owner rulings, register 398), with one function per test
+  // ---------------------------------------------------------------------
+
+  /**
+   * The least a mark or a piece of text may be and still count as drawn. Text below a floor counts as not shown; a series below a floor is refused.
+   * `PIXEL_RATIO` is the least `devicePixelRatio` whose picture still has a shape.
+   */
+  const FLOORS = Object.freeze({
+    TEXT_SIZE: 6, // pixels
+    POINT_RADIUS: 1, // pixels
+    LINE_WIDTH: 1, // pixels: a line, a border, a bar's thickness
+    OPACITY: 0.2, // a colour's alpha, 0 to 1
+    PIXEL_RATIO: 0.5,
+  });
+
+  /**
+   * The most an option may take before the chart is refused, because past it Chart.js can leave no room for the plot, the names or the legend.
+   * Each was checked on a 300 by 300 and a 600 by 400 canvas (CD-117s). `LEGEND_LABEL_PADDING` is 50, not the 100 first ruled: at 100 a
+   * 300 pixel pie loses its legend names.
+   */
+  const LIMITS = Object.freeze({
+    PADDING: 50, // pixels: layout, title and subtitle
+    TEXT_SIZE: 100, // pixels
+    LEGEND_BOX_WIDTH: 100, // pixels
+    LEGEND_LABEL_PADDING: 50, // pixels
+    POINT_RADIUS: 20, // pixels
+    LINE_WIDTH: 20, // pixels
+    GRID_LINE_WIDTH: 20, // pixels
+    ANIMATION_MS: 10000, // an animation's delay or duration
+    TICK_COUNT: 1000, // `ticks.count`: Chart.js 4.5.1 takes about 10 seconds to draw a million
+  });
+
+  /** True for a number that is not NaN or infinite: the only kind of value a floor or limit is tested on. */
+  const isPlainNumber = (value) => typeof value === "number" && Number.isFinite(value);
+
+  const textIsBelowFloor = (size) => size < FLOORS.TEXT_SIZE;
+  const pointIsBelowFloor = (radius) => radius < FLOORS.POINT_RADIUS;
+  const lineIsBelowFloor = (width) => width < FLOORS.LINE_WIDTH;
+  const opacityIsBelowFloor = (alpha) => alpha < FLOORS.OPACITY;
+  const pixelRatioIsBelowFloor = (ratio) => ratio < FLOORS.PIXEL_RATIO;
+  const paddingIsOverLimit = (padding) => padding > LIMITS.PADDING;
+  const textIsOverLimit = (size) => size > LIMITS.TEXT_SIZE;
+  const legendBoxIsOverLimit = (width) => width > LIMITS.LEGEND_BOX_WIDTH;
+  const legendLabelPaddingIsOverLimit = (padding) => padding > LIMITS.LEGEND_LABEL_PADDING;
+  const pointIsOverLimit = (radius) => radius > LIMITS.POINT_RADIUS;
+  const lineIsOverLimit = (width) => width > LIMITS.LINE_WIDTH;
+  const gridLineIsOverLimit = (width) => width > LIMITS.GRID_LINE_WIDTH;
+  const animationIsOverLimit = (milliseconds) => milliseconds > LIMITS.ANIMATION_MS;
+  const tickCountIsOverLimit = (count) => count > LIMITS.TICK_COUNT;
+
+  // ---------------------------------------------------------------------
+  // A colour's opacity
+  // ---------------------------------------------------------------------
+
+  // The CSS named colours, every one opaque. `transparent` is read apart from these.
+  const NAMED_COLOURS = Object.freeze(
+    (
+      "aliceblue antiquewhite aqua aquamarine azure beige bisque black blanchedalmond blue blueviolet brown burlywood cadetblue chartreuse chocolate coral " +
+      "cornflowerblue cornsilk crimson cyan darkblue darkcyan darkgoldenrod darkgray darkgreen darkgrey darkkhaki darkmagenta darkolivegreen darkorange " +
+      "darkorchid darkred darksalmon darkseagreen darkslateblue darkslategray darkslategrey darkturquoise darkviolet deeppink deepskyblue dimgray dimgrey " +
+      "dodgerblue firebrick floralwhite forestgreen fuchsia gainsboro ghostwhite gold goldenrod gray green greenyellow grey honeydew hotpink indianred indigo " +
+      "ivory khaki lavender lavenderblush lawngreen lemonchiffon lightblue lightcoral lightcyan lightgoldenrodyellow lightgray lightgreen lightgrey lightpink " +
+      "lightsalmon lightseagreen lightskyblue lightslategray lightslategrey lightsteelblue lightyellow lime limegreen linen magenta maroon mediumaquamarine " +
+      "mediumblue mediumorchid mediumpurple mediumseagreen mediumslateblue mediumspringgreen mediumturquoise mediumvioletred midnightblue mintcream mistyrose " +
+      "moccasin navajowhite navy oldlace olive olivedrab orange orangered orchid palegoldenrod palegreen paleturquoise palevioletred papayawhip peachpuff peru " +
+      "pink plum powderblue purple rebeccapurple red rosybrown royalblue saddlebrown salmon sandybrown seagreen seashell sienna silver skyblue slateblue " +
+      "slategray slategrey snow springgreen steelblue tan teal thistle tomato turquoise violet wheat white whitesmoke yellow yellowgreen"
+    ).split(" "),
+  );
+  const TRANSPARENT = "transparent";
+
+  // The parts of a colour function this reader takes: a number, a percentage, and (for a hue) a number with an angle unit.
+  const NUMBER = "[+-]?(?:\\d+\\.?\\d*|\\.\\d+)(?:e[+-]?\\d+)?";
+  const PERCENT = `${NUMBER}%`;
+  const HUE = `${NUMBER}(?:deg|grad|rad|turn)?`;
+  const ALPHA = `(${NUMBER}%?)`;
+  // Each of the three colour parts, by function: all numbers or all percentages for rgb; a hue and two percentages for hsl.
+  const COLOUR_PARTS = Object.freeze({
+    rgb: [`${NUMBER}`, `${PERCENT}`].map((part) => [part, part, part]),
+    hsl: [[HUE, PERCENT, PERCENT]],
+  });
+  // The two ways the parts are joined: commas with a fourth part for the alpha, or spaces with the alpha after a slash.
+  const COLOUR_FUNCTIONS = Object.freeze(
+    Object.entries(COLOUR_PARTS).flatMap(([name, lists]) =>
+      lists.flatMap((parts) => [
+        new RegExp(`^${name}a?\\(\\s*${parts.join("\\s*,\\s*")}\\s*(?:,\\s*${ALPHA}\\s*)?\\)$`),
+        new RegExp(`^${name}a?\\(\\s*${parts.join("\\s+")}\\s*(?:/\\s*${ALPHA}\\s*)?\\)$`),
+      ]),
+    ),
+  );
+  const HEX_COLOUR = /^#(?:[0-9a-f]{3}|[0-9a-f]{4}|[0-9a-f]{6}|[0-9a-f]{8})$/;
+  const HEX_SHORT_WITH_ALPHA = 5; // "#rgba"
+  const HEX_LONG_WITH_ALPHA = 9; // "#rrggbbaa"
+  const HEX_SHORT_MAX = 15;
+  const HEX_LONG_MAX = 255;
+
+  /**
+   * The opacity (alpha, 0 to 1) a canvas draws a colour string with, or null when this reader cannot read the string. Null means "cannot read",
+   * never "opaque": a rule that gets null must refuse the chart, because a canvas may still draw the colour, and may draw it clear.
+   *
+   * It reads `rgb()` and `rgba()` with commas or with spaces and a slash, in numbers or in percentages; `hsl()` and `hsla()` the same way, with
+   * the saturation and lightness as percentages; `#rgb`, `#rgba`, `#rrggbb` and `#rrggbbaa`; the CSS colour names; and `transparent`. Letter
+   * case and outer spaces do not matter. An alpha is a number or a percentage, and is held between 0 and 1 as a canvas holds it.
+   *
+   * It does not read `hwb()`, `lab()`, `lch()`, `oklab()`, `oklch()`, `color()`, `color-mix()`, `calc()`, `none`, a relative colour, a comment,
+   * `currentcolor`, a system colour, or a value that is not a string (a gradient, a pattern, a function). Chart.js 4.5.1 draws most of those
+   * (measured in CD-117s), which is why they are refused and not taken as opaque.
+   * @param {*} colour - A colour as written in a config
+   * @returns {number|null} The alpha, or null when the colour cannot be read
+   */
+  function readColourAlpha(colour) {
+    if (typeof colour !== "string") return null;
+    const text = colour.trim().toLowerCase();
+    if (text === TRANSPARENT) return 0;
+    if (NAMED_COLOURS.includes(text)) return 1;
+    if (HEX_COLOUR.test(text)) {
+      if (text.length === HEX_SHORT_WITH_ALPHA) return Number.parseInt(text.slice(-1), 16) / HEX_SHORT_MAX;
+      if (text.length === HEX_LONG_WITH_ALPHA) return Number.parseInt(text.slice(-2), 16) / HEX_LONG_MAX;
+      return 1;
+    }
+    for (const pattern of COLOUR_FUNCTIONS) {
+      const match = pattern.exec(text);
+      if (!match) continue;
+      if (match[1] === undefined) return 1;
+      const alpha = match[1].endsWith("%") ? Number.parseFloat(match[1]) / 100 : Number.parseFloat(match[1]);
+      return Math.min(1, Math.max(0, alpha));
+    }
+    return null;
+  }
+
+  /** Two colour strings written the same way, letter case and spaces aside. It does not know that "red" and "#f00" are one colour. */
+  const sameColourText = (a, b) => typeof a === "string" && typeof b === "string" && a.replace(/\s+/g, "").toLowerCase() === b.replace(/\s+/g, "").toLowerCase();
+
+  // ---------------------------------------------------------------------
+  // Text Chart.js draws: its size, its colour, and whether a reader can see it
+  // ---------------------------------------------------------------------
+
+  // Chart.js's own font size (Chart.defaults.font.size). A chart's `options.font` does not change the size of a title, a legend entry or an axis
+  // title (measured in 4.5.1: each stays 12px), so it is not read.
+  const DEFAULT_FONT_SIZE = 12;
+
+  /** What a reading of some text says: it is drawn and can be seen, it is not shown, or the config cannot be trusted to say. */
+  const TEXT = Object.freeze({ SHOWN: "shown", NOT_SHOWN: "not-shown", REFUSED: "refused" });
+
+  /** True for an object or an array: something whose properties Chart.js reads as options. */
+  const isOptionObject = (value) => value !== null && typeof value === "object";
+
+  /**
+   * The size in pixels Chart.js 4.5.1 draws text at, from that text's `font` option, or null when it cannot be read from the config. A font that
+   * is not set, or is null, takes Chart.js's own 12 pixels; so does a size that is not set. A string size is read with parseInt, as Chart.js
+   * reads it. A font or a size from a function, and a size that is not a number, cannot be read.
+   * @param {*} font - A `font` option
+   * @returns {number|null} The size, or null
+   */
+  function readFontSize(font) {
+    if (font === undefined || font === null) return DEFAULT_FONT_SIZE;
+    if (typeof font !== "object") return null;
+    const size = font.size;
+    if (size === undefined || size === null) return DEFAULT_FONT_SIZE;
+    const read = typeof size === "string" ? Number.parseInt(size, 10) : size;
+    return isPlainNumber(read) && read >= 0 ? read : null;
+  }
+
+  /**
+   * Can a reader see text drawn with this font and colour? REFUSED when the size or the colour cannot be read, or the size is over the limit
+   * (text that large can push the plot off the canvas); NOT_SHOWN when the size or the colour's opacity is below its floor; otherwise SHOWN.
+   * @param {*} font - The text's `font` option
+   * @param {*} colour - The text's colour as written, or undefined when none is set and Chart.js's own opaque grey applies
+   * @returns {string} One of TEXT
+   */
+  function readTextVisibility(font, colour) {
+    const size = readFontSize(font);
+    if (size === null || textIsOverLimit(size)) return TEXT.REFUSED;
+    const alpha = colour === undefined ? 1 : readColourAlpha(colour);
+    if (alpha === null) return TEXT.REFUSED;
+    return textIsBelowFloor(size) || opacityIsBelowFloor(alpha) ? TEXT.NOT_SHOWN : TEXT.SHOWN;
+  }
+
+  /**
+   * The widest side of a padding, in pixels, as Chart.js reads it: one number for every side, or an object with `top`, `right`, `bottom`,
+   * `left`, `x` and `y`. Not set, or null, is 0. Null when it cannot be read (a function, a string, a side that is not a number).
+   * @param {*} padding - A `padding` option
+   * @returns {number|null} The widest side, or null
+   */
+  function readPadding(padding) {
+    if (padding === undefined || padding === null) return 0;
+    if (isPlainNumber(padding)) return padding;
+    if (typeof padding !== "object" || Array.isArray(padding)) return null;
+    let widest = 0;
+    for (const side of ["top", "right", "bottom", "left", "x", "y"]) {
+      const value = padding[side];
+      if (value === undefined || value === null) continue;
+      if (!isPlainNumber(value)) return null;
+      widest = Math.max(widest, value);
+    }
+    return widest;
+  }
+
+  /**
+   * The chart's title or subtitle, as Chart.js 4.5.1 draws it. `text` is the title's text when a reader can see it, and undefined when it is
+   * not drawn, is drawn below a floor, or its `display` comes from a function (Chart.js resolves that; the config cannot say). `refused` is true
+   * when the block may be drawn and its padding or text size is over a limit, or its size or colour cannot be read. A title's colour is its own
+   * `color` or Chart.js's grey: `options.color` does not reach it (measured).
+   * @param {Object} options - `config.options`, or an empty object
+   * @param {string} key - "title" or "subtitle"
+   * @returns {{text: *, refused: boolean}}
+   */
+  function readTitleBlock(options, key) {
+    const absent = { text: undefined, refused: false };
+    const block = isOptionObject(options.plugins) ? options.plugins[key] : undefined;
+    if (!isOptionObject(block) || !block.display) return absent;
+    const padding = readPadding(block.padding);
+    if (padding === null || paddingIsOverLimit(padding)) return { text: undefined, refused: true };
+    const visibility = readTextVisibility(block.font, block.color);
+    if (visibility === TEXT.REFUSED) return { text: undefined, refused: true };
+    const shown = visibility === TEXT.SHOWN && typeof block.display !== "function";
+    return { text: shown ? block.text : undefined, refused: false };
+  }
+
+  /**
+   * An axis title, as Chart.js 4.5.1 draws it. It is drawn only when the title's own `display` is truthy (its default is false) and the axis
+   * itself is shown (`display` not set, or truthy). `text` is undefined when it is not drawn, is below a floor, or either `display` comes from
+   * a function. `refused` is true when the title may be drawn and its text size is over the limit, or its size or colour cannot be read.
+   * @param {Object|undefined} scale - One entry of `options.scales`
+   * @returns {{text: *, refused: boolean}}
+   */
+  function readAxisTitle(scale) {
+    const absent = { text: undefined, refused: false };
+    if (!isOptionObject(scale) || !isOptionObject(scale.title)) return absent;
+    const title = scale.title;
+    const axisShown = scale.display === undefined || !!scale.display;
+    if (!title.display || !axisShown) return absent;
+    const visibility = readTextVisibility(title.font, title.color);
+    if (visibility === TEXT.REFUSED) return { text: undefined, refused: true };
+    const fromFunction = typeof title.display === "function" || typeof scale.display === "function";
+    return { text: visibility === TEXT.SHOWN && !fromFunction ? title.text : undefined, refused: false };
+  }
+
+  // Where Chart.js 4.5.1 draws a legend. Any other `position` (a word it does not know, "", null, 0) draws no legend text (measured).
+  const LEGEND_POSITIONS = Object.freeze(["top", "bottom", "left", "right", "chartArea"]);
+  const DEFAULT_LEGEND_BOX_WIDTH = 40;
+  const DEFAULT_LEGEND_LABEL_PADDING = 10;
+
+  /**
+   * The legend, as Chart.js 4.5.1 draws it. `drawsName` is true only for a legend measured to draw each entry's name where a reader can see
+   * it, and false for every other form, because saying less is never false. `refused` is true when the legend may be drawn and an entry's
+   * text size, box width or padding is over a limit, or its size or colour cannot be read.
+   *
+   * Measured as drawing no legend, or no name: `legend` false or null and `plugins` false (the legend plugin does not run); `display` 0, null,
+   * "", NaN or a function; a `position` Chart.js does not know; a `labels.filter` or `labels.generateLabels`; a `maxHeight` or `maxWidth` that
+   * is set (a small one cuts the names off, and how small depends on the canvas); text below 6 pixels; and a text colour below the opacity
+   * floor. The text colour is `labels.color`, then `options.color`, then Chart.js's grey.
+   * @param {Object} config - A Chart.js config
+   * @returns {{drawsName: boolean, refused: boolean}}
+   */
+  function readLegend(config) {
+    const NOT_DRAWN = { drawsName: false, refused: false };
+    const REFUSED = { drawsName: false, refused: true };
+    const options = isOptionObject(config.options) ? config.options : {};
+    const plugins = options.plugins === undefined ? {} : options.plugins;
+    if (!isOptionObject(plugins)) return NOT_DRAWN;
+    const legend = plugins.legend === undefined || plugins.legend === true ? {} : plugins.legend;
+    if (!isOptionObject(legend)) return NOT_DRAWN;
+    // Chart.js draws the legend when `display` is truthy, and its default is true. A function is resolved by Chart.js and cannot be read here,
+    // so the name is not counted, but the legend may still take room: its limits are tested below.
+    const display = legend.display;
+    if (display !== undefined && !display) return NOT_DRAWN;
+    const labels = legend.labels === undefined ? {} : legend.labels;
+    if (!isOptionObject(labels)) return NOT_DRAWN;
+
+    const boxWidth = labels.boxWidth === undefined ? DEFAULT_LEGEND_BOX_WIDTH : labels.boxWidth;
+    const padding = labels.padding === undefined ? DEFAULT_LEGEND_LABEL_PADDING : labels.padding;
+    if (!isPlainNumber(boxWidth) || legendBoxIsOverLimit(boxWidth)) return REFUSED;
+    if (!isPlainNumber(padding) || legendLabelPaddingIsOverLimit(padding)) return REFUSED;
+    const colour = labels.color !== undefined ? labels.color : options.color;
+    const visibility = readTextVisibility(labels.font, colour);
+    if (visibility === TEXT.REFUSED) return REFUSED;
+
+    if (typeof display === "function") return NOT_DRAWN;
+    if (legend.position !== undefined && !LEGEND_POSITIONS.includes(legend.position)) return NOT_DRAWN;
+    if (legend.maxHeight || legend.maxWidth) return NOT_DRAWN;
+    if (labels.filter !== undefined || labels.generateLabels !== undefined) return NOT_DRAWN;
+    return { drawsName: visibility === TEXT.SHOWN, refused: false };
+  }
+
   logDebug("Chart.js config reader initialised");
 
   const api = {
@@ -498,6 +803,35 @@
     hasMalformedData,
     ELEMENT_OPTION_NAMES,
     readOption,
+    readPlainOption,
+    FLOORS,
+    LIMITS,
+    isPlainNumber,
+    textIsBelowFloor,
+    pointIsBelowFloor,
+    lineIsBelowFloor,
+    opacityIsBelowFloor,
+    pixelRatioIsBelowFloor,
+    paddingIsOverLimit,
+    textIsOverLimit,
+    legendBoxIsOverLimit,
+    legendLabelPaddingIsOverLimit,
+    pointIsOverLimit,
+    lineIsOverLimit,
+    gridLineIsOverLimit,
+    animationIsOverLimit,
+    tickCountIsOverLimit,
+    NAMED_COLOURS,
+    readColourAlpha,
+    sameColourText,
+    TEXT,
+    isOptionObject,
+    readFontSize,
+    readTextVisibility,
+    readPadding,
+    readTitleBlock,
+    readAxisTitle,
+    readLegend,
     setLogLevel: function (level) {
       if (typeof level === "number" && level >= 0 && level <= 3) {
         currentLogLevel = level;

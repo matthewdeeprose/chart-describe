@@ -129,6 +129,8 @@ The result holds:
 
 The call never throws. See [Safe output](#safe-output) before you put any of these in your page.
 
+The words describe the chart's own settings. The page's colour, Chart.js defaults set for the whole page and plugins are outside what the library reads, and it assumes that a plugin does not hide or change the chart's marks.
+
 ### When the Chart.js call says no
 
 The Chart.js call refuses a chart when it cannot describe it truthfully. It gives you `supported: false` and a `reason`, and it writes no description. Check `supported` each time. When it is `false`, give your reader another way to get the data.
@@ -160,6 +162,20 @@ These are the reasons:
 - `non-finite-total`: the values add up to more than a number can hold.
 - `invalid-config`: the config is malformed, or it sets something that would make the words differ from the picture, such as a window on the category scale, `parsing: false` on a bar or line chart with plain numbers, or `options.plugins: null`.
 - `builder-error`: the config passed the checks, but writing the words failed.
+
+`invalid-config` also covers a bar, line or pie chart whose picture would not match the words. The library refuses a chart with:
+
+- a series a reader could not see. That is a fill below 0.2 opacity with no border, a line, border or bar under 1 pixel wide, or a point under 1 pixel in radius. A series left in Chart.js's own faint grey (10% black) counts, which happens when its colours plugin is off or only some datasets set a colour.
+- a bar series drawn behind another that is at least as wide (`grouped: false`).
+- a pie whose values are all zero, or whose segments all have one colour with no border between them.
+- a colour or a text size the library cannot read, such as `hwb()`, `lab()`, `color()`, `calc()`, or a value from a function.
+- an option that makes Chart.js throw, such as `layout: null` or a scale's `ticks: null`.
+- a size that can leave no room for the chart: padding over 50 pixels, text over 100 pixels, a legend box over 100 pixels wide or legend label padding over 50, a point radius or line width over 20, or a grid line over 20.
+- an animation `delay` or `duration` over 10 seconds, an animation with an end value (`to`), or a `devicePixelRatio` below 0.5.
+- a scale hook function such as `afterDataLimits`, a `ticks.count` over 1000, or a tick `callback` or `format` beside a `min` or `max` on the value axis.
+- a series label that is a list.
+
+The words leave out a title, an axis title or a legend name that Chart.js does not draw, or draws under 6 pixels or below 0.2 opacity. An axis title needs `display: true`, as it does in Chart.js.
 
 ## Mermaid diagrams
 
